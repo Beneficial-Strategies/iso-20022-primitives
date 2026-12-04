@@ -27,7 +27,7 @@ public enum ExternalSystemEventTypeCode
     [EnumMember(Value = "CRCO")]
     [IsoId("_uhK2Y_RYEeuLhpyIdtJzwg")]
     [Description(@"Event is the cutoff for the cash reservation window.")]
-    CashReservationCutOff,
+    CashReservationCutOff = 1,
 
     /// <summary>
     /// Event is the cutoff for customer payments.

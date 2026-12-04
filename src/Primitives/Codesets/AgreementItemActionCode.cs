@@ -27,7 +27,7 @@ public enum AgreementItemActionCode
     [EnumMember(Value = "DEAC")]
     [IsoId("_OTMxOTY3-AOSNFX-0262741L")]
     [Description(@"Deactivate agreement item.")]
-    Deactivate,
+    Deactivate = 1,
 
     /// <summary>
     /// Hold the agreement item.

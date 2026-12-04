@@ -24,7 +24,7 @@ public enum OvernightIndexSwapTypeCode
     [EnumMember(Value = "PAID")]
     [IsoId("_82nLALu8EeSXxOgurgHGgw")]
     [Description(@"Fixed interest rate is paid by the reporting agent.")]
-    Paid,
+    Paid = 1,
 
     /// <summary>
     /// Fixed interest rate is received by the reporting agent.

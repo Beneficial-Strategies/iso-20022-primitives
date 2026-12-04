@@ -24,7 +24,7 @@ public enum StatementUpdateTypeV2Code
     [EnumMember(Value = "COMP")]
     [IsoId("_ZQWvFdp-Ed-ak6NoX_4Aeg_-843564993")]
     [Description(@"Statement is complete.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Statement contains changes only.

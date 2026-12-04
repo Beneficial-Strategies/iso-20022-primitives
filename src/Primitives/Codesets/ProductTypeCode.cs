@@ -24,7 +24,7 @@ public enum ProductTypeCode
     [EnumMember(Value = "AGEN")]
     [IsoId("_ZWUNJNp-Ed-ak6NoX_4Aeg_-2015814182")]
     [Description(@"Identifies categories of instruments issued by federal agencies.")]
-    Agency,
+    Agency = 1,
 
     /// <summary>
     /// Identifies categories of instruments that are commodities.

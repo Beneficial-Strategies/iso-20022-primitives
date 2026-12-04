@@ -24,7 +24,7 @@ public enum ExchangeRateTypeCode
     [EnumMember(Value = "SPOT")]
     [IsoId("_ak11xNp-Ed-ak6NoX_4Aeg_-83849440")]
     [Description(@"Exchange rate applied is the spot rate.")]
-    Spot,
+    Spot = 1,
 
     /// <summary>
     /// Exchange rate applied is the market rate at the time of the sale.

@@ -24,7 +24,7 @@ public enum MatchingProcessCode
     [EnumMember(Value = "UNMT")]
     [IsoId("_aVDGQdp-Ed-ak6NoX_4Aeg_-796590257")]
     [Description(@"The referenced transaction is requested to be unmatched.")]
-    Unmatch,
+    Unmatch = 1,
 
     /// <summary>
     /// Matching process is to be resumed for the referenced transaction.

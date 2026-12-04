@@ -28,7 +28,7 @@ public enum QuoteTypeCode
     [Description(
         @"Indicates the type of quote is an indicative quote. ||An indicative quote is used to inform a counterparty of a market. An indicative quote does not result directly in a trade."
     )]
-    Indicative,
+    Indicative = 1,
 
     /// <summary>
     /// Indicates the type of quote is a tradeable quote. |A tradeable quote is submitted to a market and will result directly in a trade against other orders and quotes in a market.

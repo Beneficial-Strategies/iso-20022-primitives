@@ -24,7 +24,7 @@ public enum InvestigationLocationMethodCode
     [EnumMember(Value = "EDIC")]
     [IsoId("_Yx5Xw1T_Ee2at7Z9GFZ2Mw")]
     [Description(@"Investigation related data must be sent through Electronic Data Interchange (EDI).")]
-    ElectronicDataInterchange,
+    ElectronicDataInterchange = 1,
 
     /// <summary>
     /// Investigation related data must be sent through e-mail.

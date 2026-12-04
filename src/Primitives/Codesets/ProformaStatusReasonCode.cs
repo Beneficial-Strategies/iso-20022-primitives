@@ -24,7 +24,7 @@ public enum ProformaStatusReasonCode
     [EnumMember(Value = "RIGH")]
     [IsoId("_XJWtcE_vEeaB8-OWTiMVrQ")]
     [Description(@"Account opening is waiting for rights holder information.")]
-    Rights,
+    Rights = 1,
 
     /// <summary>
     /// Modification to the account data is in process.

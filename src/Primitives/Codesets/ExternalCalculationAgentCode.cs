@@ -25,7 +25,7 @@ public enum ExternalCalculationAgentCode
     [EnumMember(Value = "CNTP")]
     [IsoId("_ExternalCalculationAgentCode_CounterpartySide")]
     [Description(@"Counterparty side will act.")]
-    CounterpartySide,
+    CounterpartySide = 1,
 
     /// <summary>
     /// As defined in the ISDA Master Agreement.

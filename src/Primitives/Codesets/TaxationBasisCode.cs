@@ -29,7 +29,7 @@ public enum TaxationBasisCode
     [EnumMember(Value = "FLAT")]
     [IsoId("_ZSljtNp-Ed-ak6NoX_4Aeg_-1127639624")]
     [Description(@"Charge/tax basis is a lump sum.")]
-    Flat,
+    Flat = 1,
 
     /// <summary>
     /// Charges/tax basis is per unit of financial instrument.

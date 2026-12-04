@@ -24,7 +24,7 @@ public enum ChequeDeliveryCode
     [EnumMember(Value = "MLDB")]
     [IsoId("_a-oOxtp-Ed-ak6NoX_4Aeg_369384589")]
     [Description(@"Cheque is to be sent through mail services to debtor.")]
-    MailToDebtor,
+    MailToDebtor = 1,
 
     /// <summary>
     /// Cheque is to be sent through mail services to creditor.

@@ -44,7 +44,7 @@ public enum ValidationRuleCode
     [EnumMember(Value = "ACCR")]
     [IsoId("_h-RVMh-yEeuxStysDTgLiw")]
     [Description(@"Accepted cancellation request.")]
-    AcceptedCancellationRequest,
+    AcceptedCancellationRequest = 1,
 
     /// <summary>
     /// Accepted customer profile.

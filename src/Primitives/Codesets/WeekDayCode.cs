@@ -24,7 +24,7 @@ public enum WeekDayCode
     [EnumMember(Value = "WDAY")]
     [IsoId("_xLwXMA3eEeW9YKj3GUmIEw")]
     [Description(@"Weekdays.")]
-    Weekdays,
+    Weekdays = 1,
 
     /// <summary>
     /// Weekend.

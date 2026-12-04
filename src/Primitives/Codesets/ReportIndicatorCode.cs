@@ -24,7 +24,7 @@ public enum ReportIndicatorCode
     [EnumMember(Value = "STND")]
     [IsoId("_ZTCPptp-Ed-ak6NoX_4Aeg_1052080555")]
     [Description(@"Requested report must contain information in the format of a statement.")]
-    Standard,
+    Standard = 1,
 
     /// <summary>
     /// Requested report must contain information in a bilaterally agreed format.

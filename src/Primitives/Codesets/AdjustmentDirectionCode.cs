@@ -24,7 +24,7 @@ public enum AdjustmentDirectionCode
     [EnumMember(Value = "ADDD")]
     [IsoId("_bnKOZNp-Ed-ak6NoX_4Aeg_-644239632")]
     [Description(@"Adjustment amount must be added to the total amount.")]
-    Added,
+    Added = 1,
 
     /// <summary>
     /// Adjustment amount must be substracted from the total amount.

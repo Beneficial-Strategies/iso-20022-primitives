@@ -24,7 +24,7 @@ public enum CollateralCode
     [EnumMember(Value = "COLL")]
     [IsoId("_Ey4TkCC-EeWPMvNwVtiMsA")]
     [Description(@"Item is used as collateral.")]
-    Collateral,
+    Collateral = 1,
 
     /// <summary>
     /// Item is not used as collateral.

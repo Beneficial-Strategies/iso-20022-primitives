@@ -30,7 +30,7 @@ public enum CardServiceTypeCode
     [EnumMember(Value = "PART")]
     [IsoId("_pMYS8Hu8EeSLmfFG0DG7zQ")]
     [Description(@"Partial reconciliation of the day.")]
-    CheckPoint,
+    CheckPoint = 1,
 
     /// <summary>
     /// Final reconciliation.

@@ -29,7 +29,7 @@ public enum ProrationBelowMinimumQuantityCode
     [Description(
         @"Instructions will be accepted in full (with their original quantity of securities)."
     )]
-    AcceptedInFull,
+    AcceptedInFull = 1,
 
     /// <summary>
     /// Instructions will be accepted but prorated to the minimum quantity to instruct.

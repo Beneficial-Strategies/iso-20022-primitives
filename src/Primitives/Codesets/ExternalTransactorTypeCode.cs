@@ -27,7 +27,7 @@ public enum ExternalTransactorTypeCode
     [EnumMember(Value = "DWTP")]
     [IsoId("_XZNlsFwtEfCoP_h9uwd39Q")]
     [Description(@"Entity that offers a digital wallet solution enabling users to store payment instruments and initiate transactions electronically.")]
-    DigitalWalletProvider,
+    DigitalWalletProvider = 1,
 
     /// <summary>
     /// Service provider that acts as an intermediary between merchants and payment networks, securely transmitting transaction data.

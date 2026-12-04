@@ -24,5 +24,5 @@ public enum ProxyNotAllowedCode
     [EnumMember(Value = "NPRO")]
     [IsoId("_ZWd-Jtp-Ed-ak6NoX_4Aeg_-1195919766")]
     [Description(@"Proxy not allowed.")]
-    NotAllowed,
+    NotAllowed = 1,
 }

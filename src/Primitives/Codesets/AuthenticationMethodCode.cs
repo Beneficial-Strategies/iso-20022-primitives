@@ -35,7 +35,7 @@ public enum AuthenticationMethodCode
     [EnumMember(Value = "UKNW")]
     [IsoId("_TV8F4QEcEeCQm6a_G2yO_w_567294757")]
     [Description(@"Authentication method is performed unknown.")]
-    UnknownMethod,
+    UnknownMethod = 1,
 
     /// <summary>
     /// Authentication bypassed by the merchant.

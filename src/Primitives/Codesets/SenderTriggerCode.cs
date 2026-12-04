@@ -24,7 +24,7 @@ public enum SenderTriggerCode
     [EnumMember(Value = "DTTM")]
     [IsoId("_jSXz4MmLEeWAGphE2LvqeA")]
     [Description(@"File generated based on a date/time event.")]
-    DateTime,
+    DateTime = 1,
 
     /// <summary>
     /// File generated based on a forced event (file generation has been forced).

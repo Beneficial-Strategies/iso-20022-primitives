@@ -24,7 +24,7 @@ public enum SystemEventTypeCode
     [EnumMember(Value = "LVCO")]
     [IsoId("_ZR180dp-Ed-ak6NoX_4Aeg_-812777006")]
     [Description(@"Event is the cutoff time for low value payments processed by the system.")]
-    LVPCutOff,
+    LVPCutOff = 1,
 
     /// <summary>
     /// Event is the cutoff time after which low value payments can no longer be cancelled.

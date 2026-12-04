@@ -31,7 +31,7 @@ public enum ATMCommandCode
     [EnumMember(Value = "ABAL")]
     [IsoId("_y-VqgIqJEeSRT5rEzcAHEw")]
     [Description(@"Provide the ATM counters, resetting those that are applicable.")]
-    ATMBalance,
+    ATMBalance = 1,
 
     /// <summary>
     /// Status of the ATM required by the ATM manager.

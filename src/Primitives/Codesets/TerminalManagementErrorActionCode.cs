@@ -27,7 +27,7 @@ public enum TerminalManagementErrorActionCode
     [EnumMember(Value = "IGNR")]
     [IsoId("_KUq-gX1DEeCF8NjrBemJWQ_-2103855543")]
     [Description(@"Ignore the error.")]
-    IgnoreError,
+    IgnoreError = 1,
 
     /// <summary>
     /// Send a status report immediately.

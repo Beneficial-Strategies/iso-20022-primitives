@@ -24,7 +24,7 @@ public enum EndpointCode
     [EnumMember(Value = "DEST")]
     [IsoId("_QzGoEINnEeuHqfO1LgkE9Q")]
     [Description(@"Destination	")]
-    Destination,
+    Destination = 1,
 
     /// <summary>
     /// Origination

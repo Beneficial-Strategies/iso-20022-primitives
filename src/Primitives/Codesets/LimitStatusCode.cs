@@ -24,7 +24,7 @@ public enum LimitStatusCode
     [EnumMember(Value = "ENAB")]
     [IsoId("_aecS09p-Ed-ak6NoX_4Aeg_231381285")]
     [Description(@"Limit is currently in effect.")]
-    Enabled,
+    Enabled = 1,
 
     /// <summary>
     /// Limit is not currently in effect.

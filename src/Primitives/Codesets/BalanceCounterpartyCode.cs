@@ -26,7 +26,7 @@ public enum BalanceCounterpartyCode
     [EnumMember(Value = "BILA")]
     [IsoId("_bkBa1tp-Ed-ak6NoX_4Aeg_678189972")]
     [Description(@"Balance calculated regarding one member in the system.")]
-    Bilateral,
+    Bilateral = 1,
 
     /// <summary>
     /// Balance calculated regarding all members in the system.

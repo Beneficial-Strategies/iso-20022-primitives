@@ -26,7 +26,7 @@ public enum ElectionMovementTypeCode
     [Description(
         @"Election results in a change of balance type that transfers control of the securities rather than the securities themselves."
     )]
-    Restricted,
+    Restricted = 1,
 
     /// <summary>
     /// Direct movement of resource, that is, cash or security that is directly credited to the paying agent account.

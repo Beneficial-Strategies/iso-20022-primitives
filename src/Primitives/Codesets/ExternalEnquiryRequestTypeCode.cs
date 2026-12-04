@@ -28,7 +28,7 @@ public enum ExternalEnquiryRequestTypeCode
     [EnumMember(Value = "RT11")]
     [IsoId("_ud444PRYEeuLhpyIdtJzwg")]
     [Description(@"Type is an enquiry on the bank's position.")]
-    BankPositionEnquiry,
+    BankPositionEnquiry = 1,
 
     /// <summary>
     /// Type is an enquiry on a specific transaction.

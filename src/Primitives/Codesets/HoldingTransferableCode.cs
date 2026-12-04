@@ -26,7 +26,7 @@ public enum HoldingTransferableCode
     [EnumMember(Value = "TRAL")]
     [IsoId("_aV8eJNp-Ed-ak6NoX_4Aeg_1901341697")]
     [Description(@"Transfer is allowed.")]
-    TransferAllowed,
+    TransferAllowed = 1,
 
     /// <summary>
     /// Transfer is not allowed.

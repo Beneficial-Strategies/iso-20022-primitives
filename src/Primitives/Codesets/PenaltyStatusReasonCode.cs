@@ -24,7 +24,7 @@ public enum PenaltyStatusReasonCode
     [EnumMember(Value = "CORP")]
     [IsoId("_FCpQBx-JEeuwwezkzufkMw")]
     [Description(@"Specifies that due to a specific corporate action, the security does no longer exists.")]
-    CorporateAction,
+    CorporateAction = 1,
 
     /// <summary>
     /// Penalty was removed because insolvency proceedings are opened against the failing participant.

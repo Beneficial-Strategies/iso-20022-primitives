@@ -24,7 +24,7 @@ public enum ReportPeriodActivityCode
     [EnumMember(Value = "NOTX")]
     [IsoId("_hNRosJfnEeSfnc-VXAEapg")]
     [Description(@"No transaction has been identified during the period.")]
-    NoTransaction,
+    NoTransaction = 1,
 
     /// <summary>
     /// No report has been received from reporting agent.

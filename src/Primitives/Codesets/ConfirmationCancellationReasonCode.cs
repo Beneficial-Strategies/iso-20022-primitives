@@ -24,7 +24,7 @@ public enum ConfirmationCancellationReasonCode
     [EnumMember(Value = "BENA")]
     [IsoId("_kXaoIFM6EeaOrcVOcDJQkA")]
     [Description(@"Confirmation is cancelled because the back end load amount is incorrect.")]
-    IncorrectBackEndLoadAmount,
+    IncorrectBackEndLoadAmount = 1,
 
     /// <summary>
     /// Confirmation is cancelled because it will be replaced.

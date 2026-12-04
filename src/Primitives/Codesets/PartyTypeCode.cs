@@ -53,7 +53,7 @@ public enum PartyTypeCode
     [EnumMember(Value = "SALE")]
     [IsoId("_sSrgkL4pEeKkGaJ0UrThyA_-1476346300")]
     [Description(@"Party selling goods and services.")]
-    SaleSystem,
+    SaleSystem = 1,
 
     /// <summary>
     /// Party component of a POI system or POI terminal (Point of Interaction).

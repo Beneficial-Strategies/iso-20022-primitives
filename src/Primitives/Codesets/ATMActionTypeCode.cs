@@ -23,7 +23,7 @@ public enum ATMActionTypeCode
     [EnumMember(Value = "APLY")]
     [IsoId("_ATMActionTypeCode_Apply")]
     [Description(@"The received configuration must be applied.")]
-    Apply,
+    Apply = 1,
 
     /// <summary>
     /// There is no specific action required with the received configuration.

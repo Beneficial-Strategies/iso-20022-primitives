@@ -24,7 +24,7 @@ public enum StorageLocationCode
     [EnumMember(Value = "DVCE")]
     [IsoId("_k3ZUMJx-EeuwYeL1lHu9zw")]
     [Description(@"Stored in device.")]
-    Device,
+    Device = 1,
 
     /// <summary>
     /// Storage is on file.

@@ -30,7 +30,7 @@ public enum CashAccountTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_a3ed59p-Ed-ak6NoX_4Aeg_-1801743163")]
     [Description(@"Account used for the payment of cash.")]
-    CashPayment,
+    CashPayment = 1,
 
     /// <summary>
     /// Account used for charges if different from the account for payment.

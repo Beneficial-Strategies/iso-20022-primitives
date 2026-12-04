@@ -23,7 +23,7 @@ public enum ActivationStatusCode
     [EnumMember(Value = "ACTI")]
     [IsoId("_ActivationStatusCode_Activated")]
     [Description(@"MIRS is activated.")]
-    Activated,
+    Activated = 1,
 
     /// <summary>
     /// MIRS is deactivated.

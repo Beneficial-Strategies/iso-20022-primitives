@@ -24,7 +24,7 @@ public enum GracePeriodUnitTypeCode
     [EnumMember(Value = "MNTH")]
     [IsoId("_s_4u-duVEei2qvU6FBLZYA")]
     [Description(@"Grace period months.")]
-    Months,
+    Months = 1,
 
     /// <summary>
     /// Grace period payments.

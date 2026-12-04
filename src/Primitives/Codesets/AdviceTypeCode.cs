@@ -24,7 +24,7 @@ public enum AdviceTypeCode
     [EnumMember(Value = "ADWD")]
     [IsoId("_FeuGANomEembTrt_WixjyQ")]
     [Description(@"Advice with transaction details is requested.")]
-    AdviceWithDetails,
+    AdviceWithDetails = 1,
 
     /// <summary>
     /// Advice without  transaction details is requested.

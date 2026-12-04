@@ -23,7 +23,7 @@ public enum DebitCreditCode
     [EnumMember(Value = "CRDT")]
     [IsoId("_Ieq6AVlcEeGqx4xQw6z6Ug_-1358749425")]
     [Description(@"Operation is an increase.")]
-    Credit,
+    Credit = 1,
 
     /// <summary>
     /// Operation is a decrease.

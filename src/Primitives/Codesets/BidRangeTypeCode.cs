@@ -26,7 +26,7 @@ public enum BidRangeTypeCode
     [Description(
         @"All values (including minimum and maximum prices) are divisible by the bid interval."
     )]
-    Divisible,
+    Divisible = 1,
 
     /// <summary>
     /// Minimum and maximum prices are not divisible by the bid interval.  All successive values between the minimum and maximum prices are in multiples of the bid interval.

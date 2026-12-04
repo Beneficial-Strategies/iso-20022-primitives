@@ -24,7 +24,7 @@ public enum CorporateActionChangeTypeCode
     [EnumMember(Value = "BERE")]
     [IsoId("_bDF4Btp-Ed-ak6NoX_4Aeg_-1431930828")]
     [Description(@"Change from bearer into registered form.")]
-    BearToRegistered,
+    BearToRegistered = 1,
 
     /// <summary>
     /// Change of all instruments into certificates.

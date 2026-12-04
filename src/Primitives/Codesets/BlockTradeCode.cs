@@ -24,7 +24,7 @@ public enum BlockTradeCode
     [EnumMember(Value = "BLPA")]
     [IsoId("_bU1IQ9p-Ed-ak6NoX_4Aeg_-1631812715")]
     [Description(@"Transaction is a block trade parent.")]
-    Parent,
+    Parent = 1,
 
     /// <summary>
     /// Transaction is a block trade child.

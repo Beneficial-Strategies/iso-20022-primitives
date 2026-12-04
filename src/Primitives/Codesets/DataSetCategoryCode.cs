@@ -43,7 +43,7 @@ public enum DataSetCategoryCode
     [EnumMember(Value = "SWPK")]
     [IsoId("_TWrsywEcEeCQm6a_G2yO_w_890065487")]
     [Description(@"Software module.")]
-    SoftwareModule,
+    SoftwareModule = 1,
 
     /// <summary>
     /// Point of interaction parameters defined by the manufacturer for instance the PIN verification capabilities.

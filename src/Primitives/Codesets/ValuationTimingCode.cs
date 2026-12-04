@@ -28,7 +28,7 @@ public enum ValuationTimingCode
     [Description(
         @"Price valuation is done exceptionally, outside the timeframe specified in the prospectus."
     )]
-    Exceptional,
+    Exceptional = 1,
 
     /// <summary>
     /// Price valuation is done within the timeframe specified in the prospectus.

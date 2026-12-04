@@ -24,7 +24,7 @@ public enum SecurityStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_ZKGWE9p-Ed-ak6NoX_4Aeg_875031399")]
     [Description(@"The status is active.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// The status is inactive.

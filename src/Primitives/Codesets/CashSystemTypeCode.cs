@@ -25,7 +25,7 @@ public enum CashSystemTypeCode
     [Description(
         @"Automated Clearing House. Payment system that clears cash transfers and settles the proceeds in a lump sum, usually on a multilateral netting basis."
     )]
-    ACH,
+    ACH = 1,
 
     /// <summary>
     /// Payment system that clears physical or truncated cheques and settles the proceeds in a lump sum, usually on a multilateral netting basis.

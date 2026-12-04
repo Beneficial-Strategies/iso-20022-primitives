@@ -23,7 +23,7 @@ public enum MergerTypeCode
     [EnumMember(Value = "MRGR")]
     [IsoId("_MvsxwFOzEeGs_NnqHXQZkw")]
     [Description(@"The type of merger is an ordinary merger.")]
-    OrdinaryMerger,
+    OrdinaryMerger = 1,
 
     /// <summary>
     /// The type of merger is an exchange of shares.

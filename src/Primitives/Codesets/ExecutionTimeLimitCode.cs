@@ -24,7 +24,7 @@ public enum ExecutionTimeLimitCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_alJXwNp-Ed-ak6NoX_4Aeg_1584923072")]
     [Description(@"A round lot order to be executed at the opening of the market.")]
-    AtTheOpening,
+    AtTheOpening = 1,
 
     /// <summary>
     /// An order to buy or sell at the closing price or an odd lot order to buy or sell to be filled at the closing of the round lot offer, plus a differential for a buy order or minus the differential on a sell order.

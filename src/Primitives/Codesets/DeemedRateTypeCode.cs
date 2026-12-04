@@ -24,7 +24,7 @@ public enum DeemedRateTypeCode
     [EnumMember(Value = "DEIT")]
     [IsoId("_LmfRwJSlEeeh5JjedkaA_g")]
     [Description(@"Deemed rate of interest proceeds attributed to the security holder.")]
-    DeemedInterestProceeds,
+    DeemedInterestProceeds = 1,
 
     /// <summary>
     /// Deemed rate of dividend proceeds attributed to the security holder.

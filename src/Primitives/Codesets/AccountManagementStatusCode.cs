@@ -24,7 +24,7 @@ public enum AccountManagementStatusCode
     [EnumMember(Value = "RECE")]
     [IsoId("_bqlV1Np-Ed-ak6NoX_4Aeg_1504294962")]
     [Description(@"The account management instruction has been received and is acknowledged.")]
-    Received,
+    Received = 1,
 
     /// <summary>
     /// The account management instruction has been validated and accepted.

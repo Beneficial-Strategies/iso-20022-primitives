@@ -24,7 +24,7 @@ public enum AmountTypeCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_be0Ktdp-Ed-ak6NoX_4Aeg_-1173408141")]
     [Description(@"The amount is open.")]
-    Open,
+    Open = 1,
 
     /// <summary>
     /// The amount is unkown.

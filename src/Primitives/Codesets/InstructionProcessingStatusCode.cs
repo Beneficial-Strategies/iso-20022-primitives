@@ -34,7 +34,7 @@ public enum InstructionProcessingStatusCode
     [Description(
         @"Pending cancellation; only one side has been input and a cancellation request has been sent."
     )]
-    Cancellation1,
+    Cancellation1 = 1,
 
     /// <summary>
     /// Pending cancellation; both sides have been input, the trade has not yet been matched, and one side has sent a cancellation request.

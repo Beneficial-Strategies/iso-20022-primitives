@@ -26,7 +26,7 @@ public enum CorporateActionNarrativeCode
     [Description(
         @"Provides taxation conditions that cannot be included within the structured fields of this message."
     )]
-    TaxationConditions,
+    TaxationConditions = 1,
 
     /// <summary>
     /// Provides information required for the registration.

@@ -24,7 +24,7 @@ public enum SettlementReportTypeCode
     [EnumMember(Value = "FIPO")]
     [IsoId("_cLDmAFdJEeeIAMBcVOw01w")]
     [Description(@"Final settlement position.")]
-    FinalPosition,
+    FinalPosition = 1,
 
     /// <summary>
     /// Interim settlement position.

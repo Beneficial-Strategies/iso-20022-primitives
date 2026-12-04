@@ -28,7 +28,7 @@ public enum ExternalMandateSuspensionReasonCode
     [EnumMember(Value = "CTAM")]
     [IsoId("_uY0ys_RYEeuLhpyIdtJzwg")]
     [Description(@"Mandate suspended due to amendment of the contract.")]
-    ContractAmended,
+    ContractAmended = 1,
 
     /// <summary>
     /// Mandate suspended due to cancellation of the contract, requested by the debtor.

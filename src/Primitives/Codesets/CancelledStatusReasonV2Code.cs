@@ -37,7 +37,7 @@ public enum CancelledStatusReasonV2Code
     [EnumMember(Value = "CANI")]
     [IsoId("_a1h9I9p-Ed-ak6NoX_4Aeg_1210390516")]
     [Description(@"Transaction is cancelled by yourself.")]
-    CancelledByYourself,
+    CancelledByYourself = 1,
 
     /// <summary>
     /// Transaction is cancelled by the system.

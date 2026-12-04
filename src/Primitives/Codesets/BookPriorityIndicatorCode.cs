@@ -25,7 +25,7 @@ public enum BookPriorityIndicatorCode
     [EnumMember(Value = "UNCH")]
     [IsoId("_bVIDM9p-Ed-ak6NoX_4Aeg_335335592")]
     [Description(@"Indicates that the book priority is unchanged.")]
-    Unchanged,
+    Unchanged = 1,
 
     /// <summary>
     /// Indicates that the book priority is lost as a result of an order change.

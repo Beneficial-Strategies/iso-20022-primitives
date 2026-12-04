@@ -24,7 +24,7 @@ public enum CollateralDirectionCode
     [EnumMember(Value = "CDPA")]
     [IsoId("_9_rGIAMxEeutW5-TpeYJhA")]
     [Description(@"Collateral is due to party A.|")]
-    CollateralDueToPartyA,
+    CollateralDueToPartyA = 1,
 
     /// <summary>
     /// Collateral is due to party B.

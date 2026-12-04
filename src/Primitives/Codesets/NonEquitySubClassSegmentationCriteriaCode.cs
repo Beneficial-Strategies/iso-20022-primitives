@@ -26,7 +26,7 @@ public enum NonEquitySubClassSegmentationCriteriaCode
     [EnumMember(Value = "SACL")]
     [IsoId("_9tdQMGkfEeqf6OGS6ti91w")]
     [Description(@"Sub-asset class.")]
-    SubAssetClass,
+    SubAssetClass = 1,
 
     /// <summary>
     /// Time to maturity bucket.

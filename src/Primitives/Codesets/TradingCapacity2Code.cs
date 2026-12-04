@@ -24,7 +24,7 @@ public enum TradingCapacity2Code
     [EnumMember(Value = "PRIN")]
     [IsoId("_YZOSydp-Ed-ak6NoX_4Aeg_936150344")]
     [Description(@"Broker is buying or selling securities for its own account.")]
-    TradingPrincipal,
+    TradingPrincipal = 1,
 
     /// <summary>
     /// Broker is trading on behalf of another party.

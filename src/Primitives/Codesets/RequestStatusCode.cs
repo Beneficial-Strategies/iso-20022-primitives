@@ -24,7 +24,7 @@ public enum RequestStatusCode
     [EnumMember(Value = "FNCD")]
     [IsoId("_ZUFYhNp-Ed-ak6NoX_4Aeg_1919546667")]
     [Description(@"Single Invoice/Instalment financing request has been financed.")]
-    Financed,
+    Financed = 1,
 
     /// <summary>
     /// Single Invoice/Instalment financing request is in a pending status and more checks are ongoing.

@@ -26,7 +26,7 @@ public enum TradeTypeCode
     [Description(
         @"A basket trade, i.e. a unit of 15 or more financial instruments used in program trading."
     )]
-    Basket,
+    Basket = 1,
 
     /// <summary>
     /// A trade of a predetermined set of financial instruments.

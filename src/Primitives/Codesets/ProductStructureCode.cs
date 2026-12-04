@@ -24,7 +24,7 @@ public enum ProductStructureCode
     [EnumMember(Value = "EXTC")]
     [IsoId("_tSn6R6DqEequlaOyi6MUhw")]
     [Description(@"Product is an exchange traded commodity.")]
-    ExchangeTradedCommodity,
+    ExchangeTradedCommodity = 1,
 
     /// <summary>
     /// Product is a not an Undertaking for Collective Investment in Transferable Securities (UCITS).

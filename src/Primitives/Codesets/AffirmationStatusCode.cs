@@ -24,7 +24,7 @@ public enum AffirmationStatusCode
     [EnumMember(Value = "AFFI")]
     [IsoId("_bndJU9p-Ed-ak6NoX_4Aeg_693549919")]
     [Description(@"Status of the transaction is affirmed.")]
-    Affirmed,
+    Affirmed = 1,
 
     /// <summary>
     /// Status of the transaction is unaffirmed.

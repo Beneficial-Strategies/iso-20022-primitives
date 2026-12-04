@@ -26,7 +26,7 @@ public enum ATMCustomerProfileCode
     [EnumMember(Value = "CRDF")]
     [IsoId("_T3rwcIoZEeSirOZJBRz_nA")]
     [Description(@"Customer profile is deduced from the card data and the local configuration.")]
-    CardInformation,
+    CardInformation = 1,
 
     /// <summary>
     /// Customer profile is built via a specific profile message exchange.

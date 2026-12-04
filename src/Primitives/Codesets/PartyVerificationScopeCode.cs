@@ -23,7 +23,7 @@ public enum PartyVerificationScopeCode
     [EnumMember(Value = "CRDT")]
     [IsoId("_QLqvAIVXEe-IQaB-yw3sIw")]
     [Description(@"Verification is in scope of a credit transfer process.")]
-    CreditTransfer,
+    CreditTransfer = 1,
 
     /// <summary>
     /// Verification is in scope of a direct debit process.

@@ -24,7 +24,7 @@ public enum DerivativeWorkflowStatusCode
     [EnumMember(Value = "PREL")]
     [IsoId("_12FflDL3EeKU9IrkkToqcw_1152575769")]
     [Description(@"Notice is an advance warning that an adjustment may be applied.")]
-    Preliminary,
+    Preliminary = 1,
 
     /// <summary>
     /// Notice confirms that an adjustment will be applied.

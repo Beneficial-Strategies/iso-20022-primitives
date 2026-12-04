@@ -24,7 +24,7 @@ public enum TerminationTypeCode
     [EnumMember(Value = "OVER")]
     [IsoId("_YlvExNp-Ed-ak6NoX_4Aeg_-2111318723")]
     [Description(@"Repo with a term of one day.")]
-    Overnight,
+    Overnight = 1,
 
     /// <summary>
     /// Repo with a term of more than one day.

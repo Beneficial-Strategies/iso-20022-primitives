@@ -26,7 +26,7 @@ public enum MoneyLaunderingCheckCode
     [Description(
         @"Money laundering identification procedures have been carried out by the intermediary."
     )]
-    Passed,
+    Passed = 1,
 
     /// <summary>
     /// Money laundering identification procedures have not been carried out.

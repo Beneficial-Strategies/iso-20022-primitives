@@ -30,7 +30,7 @@ public enum CancellationReasonCode
     [EnumMember(Value = "DUPL")]
     [IsoId("_bYaAstp-Ed-ak6NoX_4Aeg_870293849")]
     [Description(@"Payment is a duplicate of another payment.")]
-    DuplicatePayment,
+    DuplicatePayment = 1,
 
     /// <summary>
     /// Agent in the payment workflow is incorrect.

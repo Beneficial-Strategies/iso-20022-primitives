@@ -28,7 +28,7 @@ public enum ExposureConventionTypeCode
     [Description(
         @"Indicates that the exposed amount to party A and B will be netted together for the variation margin calculation, and then two separate variation margin requirements will be determined."
     )]
-    Gross,
+    Gross = 1,
 
     /// <summary>
     /// Indicates that the exposed amount to party A and B will be netted together for the variation margin calculation.

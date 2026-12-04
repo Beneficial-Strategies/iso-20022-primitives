@@ -24,7 +24,7 @@ public enum VoteTypeCode
     [EnumMember(Value = "BNDG")]
     [IsoId("_aq1OUK37EemG7MmivSuE5g")]
     [Description(@"Results of a vote on a proposal is binding.")]
-    Binding,
+    Binding = 1,
 
     /// <summary>
     /// Results of a vote on a proposal is for advice only.

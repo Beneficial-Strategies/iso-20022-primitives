@@ -24,7 +24,7 @@ public enum MeetingCancellationReasonCode
     [EnumMember(Value = "QORM")]
     [IsoId("_aVM3Rdp-Ed-ak6NoX_4Aeg_1851096275")]
     [Description(@"Cancellation due to insufficient participation to the vote.")]
-    Quorum,
+    Quorum = 1,
 
     /// <summary>
     /// Cancellation due to a processing error.

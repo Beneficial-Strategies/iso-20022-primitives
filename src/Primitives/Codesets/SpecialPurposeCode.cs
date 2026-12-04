@@ -31,7 +31,7 @@ public enum SpecialPurposeCode
     [EnumMember(Value = "BLNK")]
     [IsoId("_aerLQBvUEeWeg9zOuV6DZQ")]
     [Description(@"Blank value.")]
-    Blank,
+    Blank = 1,
 
     /// <summary>
     /// Not available (N/A).

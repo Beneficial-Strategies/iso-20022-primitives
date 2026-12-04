@@ -24,7 +24,7 @@ public enum CorporateActionInstructionProcessingStatusCode
     [EnumMember(Value = "CAND")]
     [IsoId("_bKjK4tp-Ed-ak6NoX_4Aeg_86891368")]
     [Description(@"Instruction has been cancelled.")]
-    Cancelled,
+    Cancelled = 1,
 
     /// <summary>
     /// Default action is taken.

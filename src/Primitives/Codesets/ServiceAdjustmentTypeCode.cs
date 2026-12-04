@@ -26,7 +26,7 @@ public enum ServiceAdjustmentTypeCode
     [Description(
         @"Adjustment applies to a service which is balance compensable. Earnings credits based on average balances maintained in the account can be used to offset the service charge."
     )]
-    Compensable,
+    Compensable = 1,
 
     /// <summary>
     /// Adjustment applies to a service which is not balance compensable. Balance based credits cannot be used to offset the service charge.

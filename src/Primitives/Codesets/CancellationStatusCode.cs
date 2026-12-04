@@ -33,7 +33,7 @@ public enum CancellationStatusCode
     [Description(
         @"Cancellation instruction/request has been sent to the next party, that is, the next intermediary."
     )]
-    SentToNextParty,
+    SentToNextParty = 1,
 
     /// <summary>
     /// Cancellation instruction / request has been received and has been acknowledged / accepted for further processing.

@@ -26,7 +26,7 @@ public enum ShortLongCode
     [EnumMember(Value = "SHOR")]
     [IsoId("_ZOtwVtp-Ed-ak6NoX_4Aeg_39564477")]
     [Description(@"Position is short, that is, the balance is negative.")]
-    Short,
+    Short = 1,
 
     /// <summary>
     /// Position is long, that is, the balance is positive.

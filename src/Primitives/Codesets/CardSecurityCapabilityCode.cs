@@ -24,7 +24,7 @@ public enum CardSecurityCapabilityCode
     [EnumMember(Value = "MSWS")]
     [IsoId("_5aLe8JitEeefZKJHxQTztg")]
     [Description(@"Card contains a card security code in the magstripe")]
-    MagneticStripeWithSecurityCode,
+    MagneticStripeWithSecurityCode = 1,
 
     /// <summary>
     /// Card does not contain a card security code in the magstripe

@@ -24,7 +24,7 @@ public enum TransparencyMethodologyCode
     [EnumMember(Value = "ESTM")]
     [IsoId("_p58NcNQCEeWBZtcpHyzahg")]
     [Description(@"Estimation for New Equity Instruments.")]
-    Estimated,
+    Estimated = 1,
 
     /// <summary>
     /// Calculation based on first Four Weeks of Trading for Equity Instruments.

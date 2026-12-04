@@ -29,7 +29,7 @@ public enum ExternalProxyAccountTypeCode
     [Description(
         @"A telephone number in the format specified by the 'The international public telecommunication numbering plan ITU-T E.164. "
     )]
-    TelephoneNumber,
+    TelephoneNumber = 1,
 
     /// <summary>
     /// Internationalised address of an electronic mail box for internet messages.

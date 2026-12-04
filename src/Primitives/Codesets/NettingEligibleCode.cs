@@ -24,7 +24,7 @@ public enum NettingEligibleCode
     [EnumMember(Value = "GROS")]
     [IsoId("_YZ0Iptp-Ed-ak6NoX_4Aeg_-104590487")]
     [Description(@"Indicates that the trade is not eligible for settlement netting.")]
-    Gross,
+    Gross = 1,
 
     /// <summary>
     /// Indicates that the trade is eligible for settlement netting.

@@ -24,7 +24,7 @@ public enum ModificationCode
     [EnumMember(Value = "ADDD")]
     [IsoId("_m-gDEA4SEeKGXqvMN6jpiw")]
     [Description(@"Specifies that the item is added.")]
-    Addition,
+    Addition = 1,
 
     /// <summary>
     /// Specifies that the item is deleted.

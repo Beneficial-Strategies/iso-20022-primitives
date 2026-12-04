@@ -47,7 +47,7 @@ public enum AssetClassDetailedSubProductTypeCode
     [EnumMember(Value = "FXCR")]
     [IsoId("_f0RbENDiEeSv_Pll20DdbA")]
     [Description(@"Commodity attribute of type foreign exchange cross rate.")]
-    ForeignExchangeCrossRate,
+    ForeignExchangeCrossRate = 1,
 
     /// <summary>
     /// Commodity attribute of type foreign exchange emerging markets.

@@ -24,7 +24,7 @@ public enum ATMNoteTypeCode
     [EnumMember(Value = "ALLT")]
     [IsoId("_GGMqMIqgEeS4a4abTJTSSw")]
     [Description(@"All fit bank note types.")]
-    All,
+    All = 1,
 
     /// <summary>
     /// Detected counterfeit notes.

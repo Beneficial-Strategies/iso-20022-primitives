@@ -30,7 +30,7 @@ public enum QuantityCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_ZXgf9Np-Ed-ak6NoX_4Aeg_746966356")]
     [Description(@"Quantity has not been established.")]
-    Open,
+    Open = 1,
 
     /// <summary>
     /// Quantity is unknown by the sender or has not been established.

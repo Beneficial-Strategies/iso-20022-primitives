@@ -26,7 +26,7 @@ public enum SettlingCapacityCode
     [Description(
         @"Settlement party is a custodian. It receives/delivers the securities and carries out custodial duties."
     )]
-    SettlingCustodian,
+    SettlingCustodian = 1,
 
     /// <summary>
     /// Settlement party is trading and settling transactions in financial instruments on behalf of its client(s).

@@ -24,7 +24,7 @@ public enum AdjustmentTypeCode
     [EnumMember(Value = "REBA")]
     [IsoId("_bnTYVNp-Ed-ak6NoX_4Aeg_-617298628")]
     [Description(@"Adjustment is a rebate.")]
-    Rebate,
+    Rebate = 1,
 
     /// <summary>
     /// Adjustment is a discount.

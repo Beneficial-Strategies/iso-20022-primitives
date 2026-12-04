@@ -29,7 +29,7 @@ public enum PriorityCode
     [EnumMember(Value = "URGT")]
     [IsoId("_aKUc9dp-Ed-ak6NoX_4Aeg_-940450716")]
     [Description(@"Priority level is urgent (highest priority possible).")]
-    Urgent,
+    Urgent = 1,
 
     /// <summary>
     /// Priority level is high.

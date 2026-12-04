@@ -32,7 +32,7 @@ public enum StatusCode
     [EnumMember(Value = "PPRC")]
     [IsoId("_YgOSoNp-Ed-ak6NoX_4Aeg_1500868011")]
     [Description(@"Processing of the instruction is pending.")]
-    PendingProcessing,
+    PendingProcessing = 1,
 
     /// <summary>
     /// Instruction has been acknowledged and accepted and is validated for further processing.

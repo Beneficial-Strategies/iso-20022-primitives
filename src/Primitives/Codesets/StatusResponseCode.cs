@@ -24,7 +24,7 @@ public enum StatusResponseCode
     [EnumMember(Value = "NRES")]
     [IsoId("_Oh2ljT2yEeGXQ7zxoAIFpQ")]
     [Description(@"Response not provided yet.")]
-    NoResponseYet,
+    NoResponseYet = 1,
 
     /// <summary>
     /// Response is partially provided.

@@ -24,7 +24,7 @@ public enum QuoteStatusCode
     [EnumMember(Value = "ACPT")]
     [IsoId("_ZYjBxtp-Ed-ak6NoX_4Aeg_336258616")]
     [Description(@"Indicates that the quote is accepted for further negotiation.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Indicates that all quotes are cancelled for a financial instrument&apos;s symbol.

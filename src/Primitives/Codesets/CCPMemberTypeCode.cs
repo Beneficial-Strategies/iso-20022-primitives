@@ -24,7 +24,7 @@ public enum CCPMemberTypeCode
     [EnumMember(Value = "FCMC")]
     [IsoId("_P0ZikAGeEeutW5-TpeYJhA")]
     [Description(@"Futures Commission Merchant.||")]
-    FuturesCommissionMerchant,
+    FuturesCommissionMerchant = 1,
 
     /// <summary>
     /// General Clearing Member.

@@ -28,7 +28,7 @@ public enum GlobalNoteCode
     [Description(
         @"Form of global certificate which refers to the books and records of the ICSDs to determine the Issue Outstanding Amount (IOA)."
     )]
-    NewGlobalNote,
+    NewGlobalNote = 1,
 
     /// <summary>
     /// Form of global certificate which requires physical annotation on the attached schedule to reflect changes in the Issue Outstanding Amount (IOA).

@@ -24,7 +24,7 @@ public enum IncomePreferenceCode
     [EnumMember(Value = "CASH")]
     [IsoId("_aWGPItp-Ed-ak6NoX_4Aeg_-238756116")]
     [Description(@"Distribution in cash.")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Reinvestment of proceeds into securities.

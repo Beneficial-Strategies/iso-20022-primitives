@@ -38,7 +38,7 @@ public enum CardDataReadingCode
     [EnumMember(Value = "TAGC")]
     [IsoId("_TWF24gEcEeCQm6a_G2yO_w_-1811496600")]
     [Description(@"Tag reading capabilities (RFID, etc.).")]
-    Tag,
+    Tag = 1,
 
     /// <summary>
     /// Keyboard entry or OCR reading of embossing or printed data, either at time of transaction or after the event.

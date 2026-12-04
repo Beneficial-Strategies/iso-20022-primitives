@@ -26,7 +26,7 @@ public enum StoredValueTransactionTypeCode
     [EnumMember(Value = "RESV")]
     [IsoId("_UaaHoNuNEeiB5uLfkg9ZJA")]
     [Description(@"Reserve the account (e.g. get an activation code).")]
-    Reserve,
+    Reserve = 1,
 
     /// <summary>
     /// Activate the account or the card.

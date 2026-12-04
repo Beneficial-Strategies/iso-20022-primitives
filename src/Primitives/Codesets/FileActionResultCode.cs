@@ -24,7 +24,7 @@ public enum FileActionResultCode
     [EnumMember(Value = "DUPR")]
     [IsoId("_Pt5CYFEBEee94_dUz-hvgw")]
     [Description(@"Identified record is already present in the file.")]
-    DuplicateRecord,
+    DuplicateRecord = 1,
 
     /// <summary>
     /// Invalid record field syntax.

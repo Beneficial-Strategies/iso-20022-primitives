@@ -26,7 +26,7 @@ public enum RequestTypeCode
     [EnumMember(Value = "RT01")]
     [IsoId("_ZUYTdNp-Ed-ak6NoX_4Aeg_175016931")]
     [Description(@"Type is a request to release the pending transactions.")]
-    ReleasePending,
+    ReleasePending = 1,
 
     /// <summary>
     /// Type is a request to hold normal transactions.

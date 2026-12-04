@@ -24,7 +24,7 @@ public enum DebitTypeCode
     [EnumMember(Value = "GLBL")]
     [IsoId("_NBtqsMmKEeWAGphE2LvqeA")]
     [Description(@"Debit is performed as a global debit for all instructions in the file.")]
-    Global,
+    Global = 1,
 
     /// <summary>
     /// Debit is performed as an individual single debit for each instruction in the file.

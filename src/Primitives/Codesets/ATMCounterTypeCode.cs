@@ -24,7 +24,7 @@ public enum ATMCounterTypeCode
     [EnumMember(Value = "CTOF")]
     [IsoId("_zjMhsIqiEeS4a4abTJTSSw")]
     [Description(@"Counters since the last cut-off.")]
-    CutOff,
+    CutOff = 1,
 
     /// <summary>
     /// Counters since the last update by an operator on the ATM.

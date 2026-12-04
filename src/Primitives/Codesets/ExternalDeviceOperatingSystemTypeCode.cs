@@ -25,7 +25,7 @@ public enum ExternalDeviceOperatingSystemTypeCode
     [EnumMember(Value = "BLCK")]
     [IsoId("_ExternalDeviceOperatingSystemTypeCode_Blackberry")]
     [Description(@"Blackberry operating system.")]
-    Blackberry,
+    Blackberry = 1,
 
     /// <summary>
     /// Android operating system.

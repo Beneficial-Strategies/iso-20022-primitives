@@ -24,7 +24,7 @@ public enum SettlementInstructionReasonCode
     [EnumMember(Value = "SUBS")]
     [IsoId("_qkmRgCCsEeWJd9HF2tO7BA")]
     [Description(@"Settlement of subscriptions or subscription legs of a switch transaction.")]
-    Subscription,
+    Subscription = 1,
 
     /// <summary>
     /// Settlement of investments to a savings plan.

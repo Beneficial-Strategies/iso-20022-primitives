@@ -24,7 +24,7 @@ public enum TradingSystemStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_3aH2sIo-EfCtyJmOYds7PQ")]
     [Description(@"The trading system is active.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// The trading system is disrupted

@@ -26,7 +26,7 @@ public enum PoliticallyExposedPersonStatusCode
     [Description(
         @"Natural person who is or who has been entrusted with prominent public functions."
     )]
-    NaturalPersonEntrusted,
+    NaturalPersonEntrusted = 1,
 
     /// <summary>
     /// Family member of the politically exposed person. A family member includes:

@@ -24,7 +24,7 @@ public enum UnableToApplyMissingInfo1Code
     [EnumMember(Value = "MS01")]
     [IsoId("_Y1YqVdp-Ed-ak6NoX_4Aeg_-1626866520")]
     [Description(@"RemittanceInformation is missing.")]
-    MissingRemittanceInformation,
+    MissingRemittanceInformation = 1,
 
     /// <summary>
     /// SenderToReceiverInformation is missing.

@@ -40,7 +40,7 @@ public enum PendingFailingReasonV2Code
     [Description(
         @"Financial instruments are delivered, but still awaiting money from counterparty."
     )]
-    AwaitingMoney,
+    AwaitingMoney = 1,
 
     /// <summary>
     /// Instruction was received after the account servicer&apos;s deadline. Processed on best effort basis.

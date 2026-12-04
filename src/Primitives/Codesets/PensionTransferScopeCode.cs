@@ -24,7 +24,7 @@ public enum PensionTransferScopeCode
     [EnumMember(Value = "FULP")]
     [IsoId("_iTuBAE4YEeiQHa-q1Uephw")]
     [Description(@"Transfer is for the full pension.")]
-    FullPension,
+    FullPension = 1,
 
     /// <summary>
     /// Transfer is for the uncrystallised portion.

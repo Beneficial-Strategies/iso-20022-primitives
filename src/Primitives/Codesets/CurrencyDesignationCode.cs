@@ -24,7 +24,7 @@ public enum CurrencyDesignationCode
     [EnumMember(Value = "ONSH")]
     [IsoId("_6C154Ad1EeSPHJIdUs1USg")]
     [Description(@"Onshore.")]
-    Onshore,
+    Onshore = 1,
 
     /// <summary>
     /// Offshore.

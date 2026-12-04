@@ -32,7 +32,7 @@ public enum TransactionOperationTypeCode
     [EnumMember(Value = "NEWT")]
     [IsoId("_0tTn4ZfpEeSfnc-VXAEapg")]
     [Description(@"Transaction is a new transaction.")]
-    NewTransaction,
+    NewTransaction = 1,
 
     /// <summary>
     /// Transaction requests the deletion/cancellation of a previously sent transaction.

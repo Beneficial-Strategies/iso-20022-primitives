@@ -23,5 +23,5 @@ public enum EMTDataReportingVFMUKTypeCode
     [EnumMember(Value = "YSCO")]
     [IsoId("_EMTDataReportingVFMUKTypeCode_Yes")]
     [Description(@"Value for money data is being provided.")]
-    Yes,
+    Yes = 1,
 }

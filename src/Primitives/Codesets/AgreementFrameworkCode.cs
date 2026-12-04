@@ -24,7 +24,7 @@ public enum AgreementFrameworkCode
     [EnumMember(Value = "FBAA")]
     [IsoId("_YbdHZtp-Ed-ak6NoX_4Aeg_-475249815")]
     [Description(@"French Banker's Association Agreement.")]
-    FBAAgreement,
+    FBAAgreement = 1,
 
     /// <summary>
     /// British Banker&apos;s Association Agreement.

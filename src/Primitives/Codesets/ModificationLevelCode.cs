@@ -24,7 +24,7 @@ public enum ModificationLevelCode
     [EnumMember(Value = "PSTN")]
     [IsoId("_d8LDQA3mEeWc7_0KPiuk6w")]
     [Description(@"Modification applies to a position.")]
-    Position,
+    Position = 1,
 
     /// <summary>
     /// Modification applies to a transaction.

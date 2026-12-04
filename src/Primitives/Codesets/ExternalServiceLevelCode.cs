@@ -28,7 +28,7 @@ public enum ExternalServiceLevelCode
     [EnumMember(Value = "BKTR")]
     [IsoId("_t8zlFvRYEeuLhpyIdtJzwg")]
     [Description(@"Payment through internal book transfer.")]
-    BookTransaction,
+    BookTransaction = 1,
 
     /// <summary>
     /// Tracked Customer Credit Transfer.

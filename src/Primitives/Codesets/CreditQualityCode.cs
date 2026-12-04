@@ -26,7 +26,7 @@ public enum CreditQualityCode
     [Description(
         @"Credit rating that indicates a default or default-like process has begun, or the issuer is in standstill, or for a closed funding vehicle, payment capacity is irrevocably impaired."
     )]
-    DefaultImminent,
+    DefaultImminent = 1,
 
     /// <summary>
     /// Default of some kind appears probable.

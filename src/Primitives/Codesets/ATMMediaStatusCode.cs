@@ -23,7 +23,7 @@ public enum ATMMediaStatusCode
     [EnumMember(Value = "ACPT")]
     [IsoId("_ATMMediaStatusCode_Accepted")]
     [Description(@"Item (such as a check) has been accepted.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Item (such as a check) has been rejected.

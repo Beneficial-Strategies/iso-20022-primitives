@@ -26,7 +26,7 @@ public enum ContentTypeCode
     [Description(
         @"Generic, non cryptographic, or unqualified data content - (ASN.1 Object Identifier: id-data)."
     )]
-    PlainData,
+    PlainData = 1,
 
     /// <summary>
     /// Digital signature - (ASN.1 Object Identifier: id-signedData).

@@ -24,7 +24,7 @@ public enum TypeOfDateCode
     [EnumMember(Value = "ESTM")]
     [IsoId("_Oxs3zm-BEeKuY41pq1-dog")]
     [Description(@"Date/date and time is estimated.")]
-    Estimated,
+    Estimated = 1,
 
     /// <summary>
     /// Date / date and time is the actual date / date and time.

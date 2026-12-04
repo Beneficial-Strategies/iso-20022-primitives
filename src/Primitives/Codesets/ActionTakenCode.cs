@@ -24,7 +24,7 @@ public enum ActionTakenCode
     [EnumMember(Value = "ACCP")]
     [IsoId("_8QpIIHdjEeeKH6vrEwvLHA")]
     [Description(@"Reported fraud was accepted")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Reported fraud was rejected.

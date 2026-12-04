@@ -26,7 +26,7 @@ public enum EqualisationMethodologyTypeCode
     [Description(
         @"Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date."
     )]
-    ContingentLiquidation,
+    ContingentLiquidation = 1,
 
     /// <summary>
     /// Performance fee to be paid by the investor when the net asset value reaches the high-watermark if the net asset value was under the high-watermark on subscription date.

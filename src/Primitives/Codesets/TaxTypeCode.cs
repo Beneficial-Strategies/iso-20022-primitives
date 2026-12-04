@@ -40,7 +40,7 @@ public enum TaxTypeCode
     [EnumMember(Value = "VATB")]
     [IsoId("_TW-nsAEcEeCQm6a_G2yO_w_-1666564998")]
     [Description(@"Tax for which a zero rate applies.")]
-    ValueAddedTaxOfZeroRate,
+    ValueAddedTaxOfZeroRate = 1,
 
     /// <summary>
     /// Tax is a provincial tax.

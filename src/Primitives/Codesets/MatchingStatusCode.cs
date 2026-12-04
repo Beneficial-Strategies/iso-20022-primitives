@@ -26,7 +26,7 @@ public enum MatchingStatusCode
     [EnumMember(Value = "MACH")]
     [IsoId("_aVDGR9p-Ed-ak6NoX_4Aeg_162716174")]
     [Description(@"Instruction has been matched.")]
-    Matched,
+    Matched = 1,
 
     /// <summary>
     /// Instruction has not been matched.

@@ -26,7 +26,7 @@ public enum QueryTypeCode
     [EnumMember(Value = "ALLL")]
     [IsoId("_ZXza4tp-Ed-ak6NoX_4Aeg_1663250445")]
     [Description(@"Specifies that the query requests that all matching items be returned.")]
-    All,
+    All = 1,
 
     /// <summary>
     /// Specifies that the query requests that only new matching items since the last similar query be returned.

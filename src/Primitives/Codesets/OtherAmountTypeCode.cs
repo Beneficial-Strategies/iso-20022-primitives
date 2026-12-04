@@ -24,7 +24,7 @@ public enum OtherAmountTypeCode
     [EnumMember(Value = "SINT")]
     [IsoId("_r-7mIK53Eee6Q7mFsDuJBA")]
     [Description(@"Interest on the interest.")]
-    SettlementInterest,
+    SettlementInterest = 1,
 
     /// <summary>
     /// Interest that was pre-paid.

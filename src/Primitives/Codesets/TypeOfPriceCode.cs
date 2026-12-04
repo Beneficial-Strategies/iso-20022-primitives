@@ -42,7 +42,7 @@ public enum TypeOfPriceCode
     [EnumMember(Value = "AVER")]
     [IsoId("_YytJw9p-Ed-ak6NoX_4Aeg_890525492")]
     [Description(@"Price is an average execution price.")]
-    Average,
+    Average = 1,
 
     /// <summary>
     /// Price is an override of the average price.

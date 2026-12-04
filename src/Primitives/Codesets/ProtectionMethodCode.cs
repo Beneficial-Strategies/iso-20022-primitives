@@ -27,7 +27,7 @@ public enum ProtectionMethodCode
     [EnumMember(Value = "SOFT")]
     [IsoId("_ihY0MJyAEeuo7tDc4CDHXg")]
     [Description(@"Software protection method.")]
-    Software,
+    Software = 1,
 
     /// <summary>
     /// Trusted execution environment method.

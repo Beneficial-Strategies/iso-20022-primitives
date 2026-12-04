@@ -24,7 +24,7 @@ public enum RepoTerminationOptionCode
     [EnumMember(Value = "EGRN")]
     [IsoId("_4WluECyzEea35M2x2c9PXw")]
     [Description(@"Evergreen termination option.")]
-    Evergreen,
+    Evergreen = 1,
 
     /// <summary>
     /// Extendable termination option.

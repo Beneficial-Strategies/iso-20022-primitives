@@ -24,7 +24,7 @@ public enum EventConfirmationStatusCode
     [EnumMember(Value = "CONF")]
     [IsoId("_ajNeFdp-Ed-ak6NoX_4Aeg_-88336775")]
     [Description(@"Occurrence of the event has been confirmed.")]
-    Confirmed,
+    Confirmed = 1,
 
     /// <summary>
     /// Occurrence of the event has not been confirmed.

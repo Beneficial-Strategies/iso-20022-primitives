@@ -24,7 +24,7 @@ public enum WithdrawalReasonCode
     [EnumMember(Value = "RSCD")]
     [IsoId("_N4ADUJElEeKcLcxonNWTXg")]
     [Description(@"Alleged trade is rescinded.")]
-    Rescinded,
+    Rescinded = 1,
 
     /// <summary>
     /// Alleged trade is rejected.

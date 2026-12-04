@@ -24,7 +24,7 @@ public enum WorkflowStatusCode
     [EnumMember(Value = "COMP")]
     [IsoId("_1nx90zL3EeKU9IrkkToqcw_-1062462899")]
     [Description(@"Level details are complete. All required data is populated and verified.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Level details are incomplete due to conflicting details from 2 or more sources.

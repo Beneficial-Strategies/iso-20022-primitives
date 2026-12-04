@@ -29,7 +29,7 @@ public enum ExternalSystemMemberTypeCode
     [Description(
         @"Member has full rights in the system. In principle, this membership status entails financial responsibility for its own operations and sponsored members' operations submitted to the system."
     )]
-    Direct,
+    Direct = 1,
 
     /// <summary>
     /// Member has limited rights in the system specifications. In principle, this membership status entails no financial responsibility for its operations submitted to the system.

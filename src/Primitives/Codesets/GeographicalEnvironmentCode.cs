@@ -27,7 +27,7 @@ public enum GeographicalEnvironmentCode
     [Description(
         @"Transaction has an origin and a destination in the same country and is made in the currency of that country."
     )]
-    Domestic,
+    Domestic = 1,
 
     /// <summary>
     /// Transaction is a credit transfer in Euro with its country of origin and country of destination within the European Union. Origin and destination countries may be one and the same country.

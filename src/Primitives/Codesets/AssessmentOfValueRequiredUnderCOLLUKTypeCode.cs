@@ -26,7 +26,7 @@ public enum AssessmentOfValueRequiredUnderCOLLUKTypeCode
     [EnumMember(Value = "NSCO")]
     [IsoId("")]
     [Description(@"Assessement of value is not required.")]
-    No,
+    No = 1,
 
     /// <summary>
     /// Assessement of value is required.

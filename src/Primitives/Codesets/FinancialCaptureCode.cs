@@ -26,7 +26,7 @@ public enum FinancialCaptureCode
     [Description(
         @"Financial capture of the transaction is performed by the acquirer during the authorisation exchange."
     )]
-    Authorisation,
+    Authorisation = 1,
 
     /// <summary>
     /// Financial capture of the transaction is performed by the acquirer during the completion exchange.

@@ -24,7 +24,7 @@ public enum ResidentialStatusCode
     [EnumMember(Value = "RESI")]
     [IsoId("_ZU0_Ytp-Ed-ak6NoX_4Aeg_-1093909086")]
     [Description(@"Resident.")]
-    Resident,
+    Resident = 1,
 
     /// <summary>
     /// Permanent resident.

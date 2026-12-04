@@ -25,7 +25,7 @@ public enum DerivativeEventTypeCode
     [Description(
         @"Conclusion of a derivative or renegotiation of its terms that does not result in change of a counterparty."
     )]
-    Trade,
+    Trade = 1,
 
     /// <summary>
     /// The replacement of a party to a derivative contract with another party giving rise to a new derivative contract.

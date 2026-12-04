@@ -24,7 +24,7 @@ public enum DeliveryReturnCode
     [EnumMember(Value = "UNRE")]
     [IsoId("_azc5hNp-Ed-ak6NoX_4Aeg_-2045082220")]
     [Description(@"Original delivery is not recognized.")]
-    UnrecognisedDelivery,
+    UnrecognisedDelivery = 1,
 
     /// <summary>
     /// Wrong quantity delivered in the original instruction.

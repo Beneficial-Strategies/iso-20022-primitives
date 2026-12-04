@@ -24,7 +24,7 @@ public enum DurationTypeCode
     [EnumMember(Value = "YEAR")]
     [IsoId("_ZymlABVpEeWkV7eOBXXT7Q")]
     [Description(@"Duration is a year.")]
-    Year,
+    Year = 1,
 
     /// <summary>
     /// Duration is a day.

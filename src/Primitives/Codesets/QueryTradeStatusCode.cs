@@ -24,7 +24,7 @@ public enum QueryTradeStatusCode
     [EnumMember(Value = "QAST")]
     [IsoId("_kHkRwKacEeSR8qifggAitQ")]
     [Description(@"Query for all trades.")]
-    QueryAllStatus,
+    QueryAllStatus = 1,
 
     /// <summary>
     /// Query for new trades.

@@ -24,7 +24,7 @@ public enum BookingUnitCode
     [EnumMember(Value = "EACP")]
     [IsoId("_bU-SN9p-Ed-ak6NoX_4Aeg_335335557")]
     [Description(@"Each partial execution is a bookable unit.")]
-    EachPartial,
+    EachPartial = 1,
 
     /// <summary>
     /// Aggregate partial executions on this order, and book one trade per order.

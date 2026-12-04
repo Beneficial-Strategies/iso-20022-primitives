@@ -27,7 +27,7 @@ public enum UnableToApplyMissingInformationV2Code
     [EnumMember(Value = "MS01")]
     [IsoId("_Y11WSNp-Ed-ak6NoX_4Aeg_-490701802")]
     [Description(@"RemittanceInformation is missing.")]
-    MissingRemittanceInformation,
+    MissingRemittanceInformation = 1,
 
     /// <summary>
     /// Instruction for next agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information).

@@ -31,7 +31,7 @@ public enum RepoCallAcknowledgementReasonCode
     [Description(
         @"Received after the account servicer's deadline. Processed on best effort basis."
     )]
-    AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Repurchase agreement call is in process.

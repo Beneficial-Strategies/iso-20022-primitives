@@ -26,7 +26,7 @@ public enum DisputeResolutionTypeCode
     [Description(
         @"Indicates that the disputed collateral amount should be confirmed through reconciliation of the collateral."
     )]
-    ReconcileCollateral,
+    ReconcileCollateral = 1,
 
     /// <summary>
     /// Indicates that the disputed collateral amount should be confirmed through reconciliation of the exposure.

@@ -28,7 +28,7 @@ public enum PurchaseIdentifierTypeCode
     [EnumMember(Value = "OTHN")]
     [IsoId("_dsO7kfJOEeiJn9rM2Znz2w")]
     [Description(@"Other Purchase Identifier defined at a national level.")]
-    OtherNational,
+    OtherNational = 1,
 
     /// <summary>
     /// Other Purchase Identifier defined at a private level.

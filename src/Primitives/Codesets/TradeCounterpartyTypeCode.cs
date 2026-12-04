@@ -24,7 +24,7 @@ public enum TradeCounterpartyTypeCode
     [EnumMember(Value = "REPC")]
     [IsoId("_AgatECR8Ee2VuKUpJ7HXPg")]
     [Description(@"Specifies that party to the transaction is a Reporting Counterparty.")]
-    ReportingCounterparty,
+    ReportingCounterparty = 1,
 
     /// <summary>
     /// Specifies that party to the transaction is an Other Counterparty.

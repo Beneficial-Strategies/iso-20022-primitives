@@ -28,7 +28,7 @@ public enum EventWorkflowStatusCode
     [Description(
         @"All of the required data has been populated. Any conflicting data has been resolved. Either all information was in agreement (STP) or if manual validation was necessary authorised review and changes/updates were performed."
     )]
-    Approved,
+    Approved = 1,
 
     /// <summary>
     /// Announcement has been confirmed but not all of the required data is available. Event was validated or specific STP criteria was met, however data is still pending confirmation of the event.

@@ -28,7 +28,7 @@ public enum OtherReviewRelatedToValueAndOrChargesUKTypeCode
     [Description(
         @"In line with the ESMA supervisory briefing on the supervision of costs in UCITS and AIFs or relevant NCA supervisory activity."
     )]
-    ESMA,
+    ESMA = 1,
 
     /// <summary>
     /// In line with other local requirements or procedures.

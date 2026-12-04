@@ -34,7 +34,7 @@ public enum MarketTypeCode
     [EnumMember(Value = "PRIM")]
     [IsoId("_aUwLVNp-Ed-ak6NoX_4Aeg_1011156230")]
     [Description(@"The place is a primary market.")]
-    PrimaryMarket,
+    PrimaryMarket = 1,
 
     /// <summary>
     /// The place is a secondary market.

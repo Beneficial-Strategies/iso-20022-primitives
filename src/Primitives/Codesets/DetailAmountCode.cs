@@ -24,7 +24,7 @@ public enum DetailAmountCode
     [EnumMember(Value = "CSHB")]
     [IsoId("_FqYxwBbxEeit0dtP9bTmEg")]
     [Description(@"Cashback amount")]
-    Cashback,
+    Cashback = 1,
 
     /// <summary>
     /// Dynamic Currency Conversion type of amount

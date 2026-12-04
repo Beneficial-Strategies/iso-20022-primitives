@@ -24,7 +24,7 @@ public enum CustomerOrderRequestCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_J3KiMN6JEeiwsev40qZGEQ")]
     [Description(@"Customer order not completed.")]
-    Open,
+    Open = 1,
 
     /// <summary>
     /// Completed customer orders.

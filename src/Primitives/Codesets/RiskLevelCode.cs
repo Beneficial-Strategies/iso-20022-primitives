@@ -24,7 +24,7 @@ public enum RiskLevelCode
     [EnumMember(Value = "HIGH")]
     [IsoId("_1Fus0BdwEeKYM7Bc71nDlA")]
     [Description(@"High.")]
-    High,
+    High = 1,
 
     /// <summary>
     /// Medium.

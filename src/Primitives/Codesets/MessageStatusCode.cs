@@ -24,7 +24,7 @@ public enum MessageStatusCode
     [EnumMember(Value = "ACPT")]
     [IsoId("_n1aGgNHBEeaokquJJ-K6uA")]
     [Description(@"Whole message has been accepted.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Message has passed syntactical validation but further validations have not been completed yet.

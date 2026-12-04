@@ -24,7 +24,7 @@ public enum TradingSystemTypeCode
     [EnumMember(Value = "CLOB")]
     [IsoId("_ikTQYGFXEfC91ZUW7iS7ww")]
     [Description(@"Central limit order book.")]
-    CentralLimitOrderBook,
+    CentralLimitOrderBook = 1,
 
     /// <summary>
     /// Hybrid system

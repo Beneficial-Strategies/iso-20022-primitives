@@ -24,7 +24,7 @@ public enum AnnualChargePaymentTypeCode
     [EnumMember(Value = "CAPL")]
     [IsoId("_be9UoNp-Ed-ak6NoX_4Aeg_1016563741")]
     [Description(@"Annual charge is deducted from the fund capital.")]
-    Capital,
+    Capital = 1,
 
     /// <summary>
     /// Annual charge is deducted from the fund income.

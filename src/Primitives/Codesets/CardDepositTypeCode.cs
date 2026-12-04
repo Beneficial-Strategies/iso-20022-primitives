@@ -24,7 +24,7 @@ public enum CardDepositTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_nVa9cNCHEei_pMueJh_zOA")]
     [Description(@"Cash")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Cheque

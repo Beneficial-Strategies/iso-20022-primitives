@@ -25,7 +25,7 @@ public enum InstitutionalClassificationCode
     [Description(
         @"In the case of a merger, the Issuer or the Counterparty is the surviving company."
     )]
-    SurvivingCompany,
+    SurvivingCompany = 1,
 
     /// <summary>
     /// In the case of a merger, the Issuer or the Counterparty is the discontinued company.

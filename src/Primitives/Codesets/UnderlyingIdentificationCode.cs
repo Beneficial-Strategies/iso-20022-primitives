@@ -24,7 +24,7 @@ public enum UnderlyingIdentificationCode
     [EnumMember(Value = "UKWN")]
     [IsoId("_7440QHZVEeWM6LeFwEMTgg")]
     [Description(@"Unknown (not available) underlying identification code.")]
-    Unknown,
+    Unknown = 1,
 
     /// <summary>
     /// Basket of indexes identification code.

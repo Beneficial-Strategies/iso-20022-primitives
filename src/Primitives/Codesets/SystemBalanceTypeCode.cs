@@ -26,7 +26,7 @@ public enum SystemBalanceTypeCode
     [Description(
         @"Book balance of the account at the beginning of the account servicer's business day. It always equals the closing book balance from the previous business day. |Note: the available balance at the beginning of the account servicer's business day may be different from the closing book balance from the previous business day."
     )]
-    Opening,
+    Opening = 1,
 
     /// <summary>
     /// Balance calculated in the course of the account servicer&apos;s business day, at the time specified, and subject to further changes during the business day. The interim balance is calculated on the basis of booked credit and debit items during the calculation time/period specified.

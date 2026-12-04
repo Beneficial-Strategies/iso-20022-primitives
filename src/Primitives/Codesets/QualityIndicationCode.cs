@@ -24,7 +24,7 @@ public enum QualityIndicationCode
     [EnumMember(Value = "LOWE")]
     [IsoId("_ZXWu8dp-Ed-ak6NoX_4Aeg_336258089")]
     [Description(@"Low quality.")]
-    Low,
+    Low = 1,
 
     /// <summary>
     /// Medium quality.

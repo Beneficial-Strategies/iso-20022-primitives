@@ -24,7 +24,7 @@ public enum CorporateActionPendingStatusCode
     [EnumMember(Value = "ACCR")]
     [IsoId("_iQIFgKUWEfCIzrotrg4VRw")]
     [Description(@"Unable to calculate accrued interest. Missing payment details.")]
-    IncalculableInterest,
+    IncalculableInterest = 1,
 
     /// <summary>
     /// Concurrent full call event exists.

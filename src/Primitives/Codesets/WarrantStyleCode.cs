@@ -24,7 +24,7 @@ public enum WarrantStyleCode
     [EnumMember(Value = "EURO")]
     [IsoId("_Yg95gNp-Ed-ak6NoX_4Aeg_545175896")]
     [Description(@"Option that can be exercised on expiry date only.")]
-    European,
+    European = 1,
 
     /// <summary>
     /// Option can be exercised before or on expiry date.

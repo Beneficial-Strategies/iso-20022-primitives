@@ -24,7 +24,7 @@ public enum MessageClassCode
     [EnumMember(Value = "ADDE")]
     [IsoId("_5ZRNoBtAEeqrvK3udMUsNQ")]
     [Description(@"Addendum class of messages.")]
-    Addendum,
+    Addendum = 1,
 
     /// <summary>
     /// Amendment class of messages.

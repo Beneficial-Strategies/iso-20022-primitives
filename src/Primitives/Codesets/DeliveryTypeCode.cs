@@ -24,7 +24,7 @@ public enum DeliveryTypeCode
     [EnumMember(Value = "AGPM")]
     [IsoId("_azv0dNp-Ed-ak6NoX_4Aeg_-422136688")]
     [Description(@"Indicates that the delivery is against payment.")]
-    AgainstPayment,
+    AgainstPayment = 1,
 
     /// <summary>
     /// Indicates the delivery is free of payment.

@@ -26,7 +26,7 @@ public enum CertificationFormatTypeCode
     [EnumMember(Value = "ELEC")]
     [IsoId("_a78HJNp-Ed-ak6NoX_4Aeg_-1685487542")]
     [Description(@"Certification must be provided in electronic format.")]
-    Electronic,
+    Electronic = 1,
 
     /// <summary>
     /// Certification must be provided in physical format.

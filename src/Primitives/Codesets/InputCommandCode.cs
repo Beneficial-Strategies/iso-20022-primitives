@@ -26,7 +26,7 @@ public enum InputCommandCode
     [Description(
         @"Wait for a key pressed on the Terminal, to be able to read the message displayed on the Terminal."
     )]
-    GetAnyKey,
+    GetAnyKey = 1,
 
     /// <summary>
     /// Wait for a confirmation Yes (Y) or No (N) on the Sale System. Wait for a confirmation (Valid or Cancel button) on the POI Terminal. The result of the command is a Boolean: True or False.

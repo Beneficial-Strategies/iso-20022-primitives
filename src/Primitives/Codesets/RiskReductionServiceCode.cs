@@ -24,7 +24,7 @@ public enum RiskReductionServiceCode
     [EnumMember(Value = "PWOS")]
     [IsoId("_aTUiECi6EeuKKc2MztSwPw")]
     [Description(@"Portfolio Compression without a third-party service provider.")]
-    NoThirdPartyPortfolioCompression,
+    NoThirdPartyPortfolioCompression = 1,
 
     /// <summary>
     /// Portfolio Compression with a third-party service provider or CCP.

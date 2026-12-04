@@ -24,7 +24,7 @@ public enum BankRoleCode
     [EnumMember(Value = "BUYB")]
     [IsoId("_4OpbANNsEeKdOs2hjJ_3WQ")]
     [Description(@"Bank of the buyer.")]
-    BuyersBank,
+    BuyersBank = 1,
 
     /// <summary>
     /// Bank of the seller.

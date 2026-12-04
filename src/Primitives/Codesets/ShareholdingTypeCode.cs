@@ -27,7 +27,7 @@ public enum ShareholdingTypeCode
     [Description(
         @"Shares are held by the responding intermediary for its own account.|Usage: this type should only be used to report the intermediary’s own assets if and when the intermediary comingles them with the one of their clients.  Within jurisdictions where commingling is not allowed, this type should not be used."
     )]
-    OnOwnAccount,
+    OnOwnAccount = 1,
 
     /// <summary>
     /// Shares are held on behalf of an intermediary.

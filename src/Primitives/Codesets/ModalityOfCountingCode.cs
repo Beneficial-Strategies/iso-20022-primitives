@@ -24,7 +24,7 @@ public enum ModalityOfCountingCode
     [EnumMember(Value = "PVBM")]
     [IsoId("_fLXyoK-uEemJ1NnLPsTFaw")]
     [Description(@"Paper vote recorded and counted ahead of the meeting.")]
-    PaperBefore,
+    PaperBefore = 1,
 
     /// <summary>
     /// Electronic vote recorded and counted ahead of the meeting.

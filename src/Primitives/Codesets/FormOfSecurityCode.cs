@@ -26,7 +26,7 @@ public enum FormOfSecurityCode
     [Description(
         @"Shareholder name of the financial instrument appears in the corporation/funds books."
     )]
-    Registered,
+    Registered = 1,
 
     /// <summary>
     /// The financial instrument does not specify any registration of ownership, and is payable to whomever possesses the certificate.

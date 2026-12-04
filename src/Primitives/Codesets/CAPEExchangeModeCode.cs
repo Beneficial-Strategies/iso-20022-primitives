@@ -23,7 +23,7 @@ public enum CAPEExchangeModeCode
     [EnumMember(Value = "APIE")]
     [IsoId("_CAPEExchangeModeCode_ExchangeByAPI")]
     [Description(@"With this protocol, the communication is done through calls to API.")]
-    ExchangeByAPI,
+    ExchangeByAPI = 1,
 
     /// <summary>
     /// With this protocol, the communication is done through message exchanges.

@@ -27,7 +27,7 @@ public enum ExternalPaymentModificationRejectionCode
     [EnumMember(Value = "UM01")]
     [IsoId("_ucP6I_RYEeuLhpyIdtJzwg")]
     [Description(@"Related transaction reference cannot be modified.")]
-    UnableToModifyRelatedReference,
+    UnableToModifyRelatedReference = 1,
 
     /// <summary>
     /// Service level element of payment type cannot be modified(former UnableToModifyBankOperationCode).

@@ -24,7 +24,7 @@ public enum TradeCertificateTypeCode
     [EnumMember(Value = "ANLY")]
     [IsoId("_YmVhs9p-Ed-ak6NoX_4Aeg_563823531")]
     [Description(@"Certificate of analysis.")]
-    Analysis,
+    Analysis = 1,
 
     /// <summary>
     /// Certificate of quality.

@@ -24,7 +24,7 @@ public enum PairingStatusCode
     [EnumMember(Value = "PARD")]
     [IsoId("_sPf1Bl54Ee2a_-MvhEjKmA")]
     [Description(@"Transaction has been paired.")]
-    Paired,
+    Paired = 1,
 
     /// <summary>
     /// Transaction has not been paired.

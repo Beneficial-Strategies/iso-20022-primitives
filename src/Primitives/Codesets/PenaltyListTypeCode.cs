@@ -24,7 +24,7 @@ public enum PenaltyListTypeCode
     [EnumMember(Value = "CURR")]
     [IsoId("_dd7xYNfOEeiJ1vId85LeLw")]
     [Description(@"To report the new penalties and the modified penalties in one single message /report.")]
-    Current,
+    Current = 1,
 
     /// <summary>
     /// To report a penalty list that has been amended.

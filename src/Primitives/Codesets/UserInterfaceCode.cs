@@ -33,7 +33,7 @@ public enum UserInterfaceCode
     [EnumMember(Value = "CDSP")]
     [IsoId("_TVfaAAEcEeCQm6a_G2yO_w_-1891105555")]
     [Description(@"Cardholder display or interface.")]
-    CardholderDisplay,
+    CardholderDisplay = 1,
 
     /// <summary>
     /// Cardholder receipt.

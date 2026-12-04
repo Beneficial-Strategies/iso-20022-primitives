@@ -24,7 +24,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "INDA")]
     [IsoId("_fwbwwo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is IntraDay.")]
-    IntraDay = 0,
+    IntraDay = 1,
 
     /// <summary>
     /// Tenor is 1 month.
@@ -33,7 +33,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "MNTH")]
     [IsoId("_f5keoo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 1 month.")]
-    Month1 = 1,
+    Month1 = 2,
 
     /// <summary>
     /// Tenor is 12 months.
@@ -42,7 +42,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "YEAR")]
     [IsoId("_gA0WIo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 12 months.")]
-    Month12 = 2,
+    Month12 = 3,
 
     /// <summary>
     /// Tenor is 2 months.
@@ -51,7 +51,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "TOMN")]
     [IsoId("_gGHs4o9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 2 months.")]
-    Month2 = 3,
+    Month2 = 4,
 
     /// <summary>
     /// Tenor is 3 months.
@@ -60,7 +60,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "QUTR")]
     [IsoId("_gMgowo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 3 months.")]
-    Month3 = 4,
+    Month3 = 5,
 
     /// <summary>
     /// Tenor is 4 months.
@@ -69,7 +69,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "FOMN")]
     [IsoId("_gSt-cI9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 4 months.")]
-    Month4 = 5,
+    Month4 = 6,
 
     /// <summary>
     /// Tenor is 6 months.
@@ -78,7 +78,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "SEMI")]
     [IsoId("_ga2mwo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 6 months.")]
-    Month6 = 6,
+    Month6 = 7,
 
     /// <summary>
     /// Tenor is overnght.
@@ -87,7 +87,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "OVNG")]
     [IsoId("_grH3Yo9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is overnght.")]
-    Overnight = 7,
+    Overnight = 8,
 
     /// <summary>
     /// Tenor is 1 week.
@@ -96,7 +96,7 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "WEEK")]
     [IsoId("_gzVYMY9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 1 week.	")]
-    Week1 = 8,
+    Week1 = 9,
 
     /// <summary>
     /// Tenor is 2 weeks.
@@ -105,5 +105,5 @@ public enum InterestRateIndexTenor2Code
     [EnumMember(Value = "TOWK")]
     [IsoId("_g5Ok0Y9IEeqMo4JxiuZGSw")]
     [Description(@"Tenor is 2 weeks.")]
-    Week2 = 9,
+    Week2 = 10,
 }

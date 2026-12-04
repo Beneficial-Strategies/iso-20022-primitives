@@ -30,7 +30,7 @@ public enum InstructionCode
     [EnumMember(Value = "PBEN")]
     [IsoId("_aXlc4Np-Ed-ak6NoX_4Aeg_170415723")]
     [Description(@"(Ultimate) creditor to be paid only after verification of identity.")]
-    PayTheBeneficiary,
+    PayTheBeneficiary = 1,
 
     /// <summary>
     /// Payment instruction is valid and eligible for execution until the date and time stipulated. Otherwise, the payment instruction will be rejected.

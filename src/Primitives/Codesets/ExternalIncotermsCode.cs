@@ -27,7 +27,7 @@ public enum ExternalIncotermsCode
     [EnumMember(Value = "CFR")]
     [IsoId("_uH-6UPRYEeuLhpyIdtJzwg")]
     [Description(@"Cost and Freight (sea and inland waterway transport) - Incoterms 2010")]
-    CostAndFreight,
+    CostAndFreight = 1,
 
     /// <summary>
     /// Cost, Insurance and Freight (sea and inland waterway transport) - Incoterms 2010

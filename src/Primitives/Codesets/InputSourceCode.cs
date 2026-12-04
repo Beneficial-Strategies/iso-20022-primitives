@@ -24,7 +24,7 @@ public enum InputSourceCode
     [EnumMember(Value = "NCOD")]
     [IsoId("_alnpsMmMEeWAGphE2LvqeA")]
     [Description(@"File has been encoded.")]
-    Encoded,
+    Encoded = 1,
 
     /// <summary>
     /// File has been uploaded through the CIS (Customer Identification System) system.

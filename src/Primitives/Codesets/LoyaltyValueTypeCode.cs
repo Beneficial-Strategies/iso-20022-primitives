@@ -24,7 +24,7 @@ public enum LoyaltyValueTypeCode
     [EnumMember(Value = "POIN")]
     [IsoId("_xDNpgF_BEee_oqB7UglxLw")]
     [Description(@"Value expressed in points.")]
-    Points,
+    Points = 1,
 
     /// <summary>
     /// Value expressed in miles.

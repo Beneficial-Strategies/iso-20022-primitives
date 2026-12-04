@@ -34,7 +34,7 @@ public enum DocumentTypeCode
     [Description(
         @"Document is an invoice claiming payment for the supply of metered services, for example gas or electricity supplied to a fixed meter."
     )]
-    MeteredServiceInvoice,
+    MeteredServiceInvoice = 1,
 
     /// <summary>
     /// Document is a credit note for the final amount settled for a commercial transaction.

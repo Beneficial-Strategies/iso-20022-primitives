@@ -34,7 +34,7 @@ public enum BeneficiaryCertificationTypeCode
     [Description(
         @"The holder of the security has to irrevocably certify that it is an Accredited Investor as defined in US Securities and Exchange Commission Regulation D."
     )]
-    AccreditedInvestor,
+    AccreditedInvestor = 1,
 
     /// <summary>
     /// The holder of the security has to certify his domicile.

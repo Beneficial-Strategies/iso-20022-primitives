@@ -24,7 +24,7 @@ public enum LotteryFeatureTypeCode
     [EnumMember(Value = "OPTL")]
     [IsoId("_19eoYJSYEfCQbtmJ-bHX4Q")]
     [Description(@"Issuer has the right to redeem all or part of the bonds before their maturity dates.")]
-    Optional,
+    Optional = 1,
 
     /// <summary>
     /// Bond sinking fund.

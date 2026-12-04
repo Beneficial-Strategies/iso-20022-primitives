@@ -29,7 +29,7 @@ public enum PaymentTimeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_Z73xRNp-Ed-ak6NoX_4Aeg_-1967166215")]
     [Description(@"Code for payment on delivery.")]
-    PaymentOnDelivery,
+    PaymentOnDelivery = 1,
 
     /// <summary>
     /// Code for payment at end of month of delivery.

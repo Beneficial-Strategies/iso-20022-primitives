@@ -26,7 +26,7 @@ public enum ProcessingStatusCode
     [Description(
         @"Message contains complete details of the corporate action event at the time the event is communicated and the occurrence of the event has been confirmed by the account servicer's chosen official source. Further updates to the event are still possible."
     )]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Message may not contain complete details of the corporate action event,|however, the occurrence of the event is confirmed.

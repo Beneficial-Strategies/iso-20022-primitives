@@ -28,7 +28,7 @@ public enum ExternalServiceCategoryCode
     [EnumMember(Value = "ACMS")]
     [IsoId("_laiScJujEey__7eNd9lW5Q")]
     [Description(@"Agreement under which or rules under which the transaction should be processed expressed as a code.|This category encompasses the reporting of fees related to account management services including, inter alia, membership fees and minimum fees (i.e. fees added to small invoices in order to reach the minimum fees agreed for each participant).")]
-    AccountManagementServices,
+    AccountManagementServices = 1,
 
     /// <summary>
     /// This category encompasses the reporting of all fees related to the management of collateral subject to bilateral agreements (covering central bank financing for marketable and non-marketable assets, non-cleared OTC derivatives and securities financing).

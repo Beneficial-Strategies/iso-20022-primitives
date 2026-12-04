@@ -24,7 +24,7 @@ public enum ActionDestinationCode
     [EnumMember(Value = "PECR")]
     [IsoId("_JiPRYE0wEeea0Mdu1TOzDQ")]
     [Description(@"Personal computer.")]
-    PersonalComputer,
+    PersonalComputer = 1,
 
     /// <summary>
     /// Mobile telephone

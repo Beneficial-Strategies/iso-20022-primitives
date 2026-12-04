@@ -24,7 +24,7 @@ public enum BaselineStatusCode
     [EnumMember(Value = "PROP")]
     [IsoId("_bc3p9tp-Ed-ak6NoX_4Aeg_-1469298786")]
     [Description(@"Initial state of a baseline in the push-through model.")]
-    Proposed,
+    Proposed = 1,
 
     /// <summary>
     /// Final state of a baseline, in which only reporting is allowed.

@@ -24,7 +24,7 @@ public enum TypeOfRequestCode
     [EnumMember(Value = "STAT")]
     [IsoId("__q5pwNvdEeqxGfKJubfhIw")]
     [Description(@"Request for status.")]
-    Status,
+    Status = 1,
 
     /// <summary>
     /// Request for information.

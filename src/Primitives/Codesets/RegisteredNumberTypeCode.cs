@@ -26,7 +26,7 @@ public enum RegisteredNumberTypeCode
     [Description(
         @"Australian Business Number (ABN) is a single identifier for use in business dealings with the Australian Taxation Office (ATO) and with other government agencies."
     )]
-    AustralianBusinessNumber,
+    AustralianBusinessNumber = 1,
 
     /// <summary>
     /// Number identifying a company, issued by the Australian Securities &amp; Investments Commission (ASIC) upon registration.

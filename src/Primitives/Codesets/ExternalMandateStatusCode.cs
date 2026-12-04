@@ -28,7 +28,7 @@ public enum ExternalMandateStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_uYrBs_RYEeuLhpyIdtJzwg")]
     [Description(@"The mandate is active.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// The mandate is cancelled.

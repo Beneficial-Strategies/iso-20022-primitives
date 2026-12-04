@@ -30,7 +30,7 @@ public enum SideCode
     [EnumMember(Value = "BUYI")]
     [IsoId("_ZPArRdp-Ed-ak6NoX_4Aeg_336257609")]
     [Description(@"Order is buy driven.")]
-    Buy,
+    Buy = 1,
 
     /// <summary>
     /// Order is sell driven.

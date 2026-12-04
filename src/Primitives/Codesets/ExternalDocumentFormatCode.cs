@@ -27,7 +27,7 @@ public enum ExternalDocumentFormatCode
     [EnumMember(Value = "DPDF")]
     [IsoId("_uPIrM_RYEeuLhpyIdtJzwg")]
     [Description(@"Document format is PDF.")]
-    PDF,
+    PDF = 1,
 
     /// <summary>
     /// Document format is XML.

@@ -26,7 +26,7 @@ public enum SignatureTypeCode
     [Description(
         @"The investor's written signature is required. Can also be known as physical or wet signature."
     )]
-    Original,
+    Original = 1,
 
     /// <summary>
     /// A technical signature that includes algorithms and private key and public key information. Used to sign and verify the contents of a message.

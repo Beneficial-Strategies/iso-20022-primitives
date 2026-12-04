@@ -30,7 +30,7 @@ public enum ExternalOrganisationIdentificationCode
     [Description(
         @"Unique and unambiguous assignment made by a specific bank or similar financial institution to identify a relationship as defined between the bank and its client. "
     )]
-    BankPartyIdentification,
+    BankPartyIdentification = 1,
 
     /// <summary>
     /// A unique identification number assigned by a central bank to identify an organisation.

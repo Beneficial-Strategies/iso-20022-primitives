@@ -26,7 +26,7 @@ public enum MeetingTypeClassificationCode
     [Description(
         @"Meeting held periodically to approve the financial statements and to elect the board members and the auditors."
     )]
-    Annual,
+    Annual = 1,
 
     /// <summary>
     /// Meeting which is planned in the by-laws.

@@ -26,7 +26,7 @@ public enum ExoticOptionStyleCode
     [Description(
         @"Agreement under which a fixed amount is paid out if a specific condition is met at any time during the exercise period. The expiration style is European or American. The binary option has only ""payment triggers""."
     )]
-    BinaryOption,
+    BinaryOption = 1,
 
     /// <summary>
     /// Agreement under which a fixed amount is paid out if a specific condition is met on expiration date. The digital option has only &quot;payment triggers&quot; which may be single or double trigger level.

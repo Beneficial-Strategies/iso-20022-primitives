@@ -24,7 +24,7 @@ public enum ReconciliationMessageTypeCode
     [EnumMember(Value = "BATR")]
     [IsoId("_E0TvmMyyEeiqqJhU2tqK8A")]
     [Description(@"Batch Transfer Response")]
-    BatchTransferResponse,
+    BatchTransferResponse = 1,
 
     /// <summary>
     /// Card Management Response

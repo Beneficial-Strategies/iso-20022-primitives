@@ -27,7 +27,7 @@ public enum ExternalReturnReasonCode
     [EnumMember(Value = "AC01")]
     [IsoId("_t4yAufRYEeuLhpyIdtJzwg")]
     [Description(@"Format of the account number specified is not correct")]
-    IncorrectAccountNumber,
+    IncorrectAccountNumber = 1,
 
     /// <summary>
     /// Wrong IBAN in SCT

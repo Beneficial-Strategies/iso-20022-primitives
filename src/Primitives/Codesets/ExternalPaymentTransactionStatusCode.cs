@@ -27,7 +27,7 @@ public enum ExternalPaymentTransactionStatusCode
     [EnumMember(Value = "ACCC")]
     [IsoId("_uV_hKfRYEeuLhpyIdtJzwg")]
     [Description(@"Settlement on the creditor's account has been completed.")]
-    AcceptedSettlementCompletedCreditorAccount,
+    AcceptedSettlementCompletedCreditorAccount = 1,
 
     /// <summary>
     /// Preceding check of technical validation was successful. Customer profile check was also successful.

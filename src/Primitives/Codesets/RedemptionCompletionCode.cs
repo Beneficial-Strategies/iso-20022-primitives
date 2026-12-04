@@ -26,7 +26,7 @@ public enum RedemptionCompletionCode
     [Description(
         @"Additional redemption order instructions must be sent to the executing party order to have the rest of the redemption executed."
     )]
-    RedemptionYes,
+    RedemptionYes = 1,
 
     /// <summary>
     /// It is not necessary to send more redemption order instructions to the executing party to complete the redemption, the executing will generate redemption confirmations automatically.

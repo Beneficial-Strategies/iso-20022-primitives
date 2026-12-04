@@ -26,7 +26,7 @@ public enum SchemeIdentificationTypeCode
     [Description(
         @"Construct under a CCP rulebook where the losses of all positions registered to the account can be used to offset losses of any other position on that account upon the default of the clearing member guaranteeing the performance of such account."
     )]
-    Account,
+    Account = 1,
 
     /// <summary>
     /// Legal entity that is a participant in a clearing service of a central counterparty, that is the legal counterparty to all novated trades for all the accounts associated with such counterparty.

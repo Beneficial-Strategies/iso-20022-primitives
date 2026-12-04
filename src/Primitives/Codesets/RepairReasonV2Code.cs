@@ -29,7 +29,7 @@ public enum RepairReasonV2Code
     [EnumMember(Value = "CTRA")]
     [IsoId("__8M6kNojEeC60axPepSq7g_-1715904236")]
     [Description(@"Unrecognised or invalid closing transaction amount.")]
-    ClosingTransactionAmount,
+    ClosingTransactionAmount = 1,
 
     /// <summary>
     /// See narrative field for reason.

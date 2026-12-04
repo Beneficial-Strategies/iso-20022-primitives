@@ -24,7 +24,7 @@ public enum TR34CommandCode
     [EnumMember(Value = "BIND")]
     [IsoId("_0VRW4F2iEeekzJIz1JxYSQ")]
     [Description(@"TR34 bind operation.")]
-    Bind,
+    Bind = 1,
 
     /// <summary>
     /// TR34 unbind operation.

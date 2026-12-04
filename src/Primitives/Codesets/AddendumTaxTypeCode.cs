@@ -24,7 +24,7 @@ public enum AddendumTaxTypeCode
     [EnumMember(Value = "VATB")]
     [IsoId("_o7kBRPJ7EeiJn9rM2Znz2w")]
     [Description(@"Tax for which a zero rate applies.")]
-    ValueAddedTaxOfZeroRate,
+    ValueAddedTaxOfZeroRate = 1,
 
     /// <summary>
     /// Provincial tax

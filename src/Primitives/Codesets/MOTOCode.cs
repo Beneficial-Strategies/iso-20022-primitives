@@ -25,7 +25,7 @@ public enum MOTOCode
     [EnumMember(Value = "MAOR")]
     [IsoId("_QZrRMDHLEeyTT91yHXSlSQ")]
     [Description(@"Mail order.")]
-    MailOrder,
+    MailOrder = 1,
 
     /// <summary>
     /// Telephone order

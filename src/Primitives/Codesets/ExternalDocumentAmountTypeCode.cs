@@ -29,7 +29,7 @@ public enum ExternalDocumentAmountTypeCode
     [Description(
         @"Addition discount based on third-party agreed business promotional activity, for example, in-store, seasonal, promotional."
     )]
-    AdditionalPromotionalDiscount,
+    AdditionalPromotionalDiscount = 1,
 
     /// <summary>
     /// Amount is new charges, for example new charges on a credit card.

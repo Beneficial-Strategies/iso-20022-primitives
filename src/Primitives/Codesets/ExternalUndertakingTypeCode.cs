@@ -27,7 +27,7 @@ public enum ExternalUndertakingTypeCode
     [EnumMember(Value = "APAY")]
     [IsoId("_uR0LyfRYEeuLhpyIdtJzwg")]
     [Description(@"Undertaking in support of an advance payment obligation.")]
-    AdvancePayment,
+    AdvancePayment = 1,
 
     /// <summary>
     /// Undertaking in support of a commercial obligation.

@@ -28,7 +28,7 @@ public enum InstructionLockoutTypeCode
     [Description(
         @"Event is locked out systemically for instruction processing. This relates to conversion or warrant events due to an ""out of town"" record date on the disbursed security."
     )]
-    SystemicLocked,
+    SystemicLocked = 1,
 
     /// <summary>
     /// Event is locked out manually for instruction processing.  This relates to conversions, warrants and put events.

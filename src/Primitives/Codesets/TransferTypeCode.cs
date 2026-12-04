@@ -24,7 +24,7 @@ public enum TransferTypeCode
     [EnumMember(Value = "SECU")]
     [IsoId("_Yvk9Qtp-Ed-ak6NoX_4Aeg_-1137009131")]
     [Description(@"Transfer the security as an asset in specie, that is, 'in its actual form'.")]
-    InSpecie,
+    InSpecie = 1,
 
     /// <summary>
     /// Transfer as cash.

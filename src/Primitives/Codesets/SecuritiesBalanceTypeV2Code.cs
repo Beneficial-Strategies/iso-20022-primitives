@@ -33,7 +33,7 @@ public enum SecuritiesBalanceTypeV2Code
     [Description(
         @"Balance of financial instruments that are freely available with no specific additional status."
     )]
-    AvailableWithNoAdditionalStatus,
+    AvailableWithNoAdditionalStatus = 1,
 
     /// <summary>
     /// Balance of financial instruments that are blocked.

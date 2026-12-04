@@ -26,7 +26,7 @@ public enum CorporateActionReversalReasonV2Code
     [EnumMember(Value = "DCBD")]
     [IsoId("_DUt1SzQVEe2o-K1dwNg8Gg")]
     [Description(@"Difference in day count basis.")]
-    DayCountBasisDifference,
+    DayCountBasisDifference = 1,
 
     /// <summary>
     /// Value date is incorrect.

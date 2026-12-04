@@ -28,7 +28,7 @@ public enum TradeRepositoryReportingTypeCode
     [Description(
         @"Only one counterparty to the transaction has reported to the same trade repository."
     )]
-    SingleSided,
+    SingleSided = 1,
 
     /// <summary>
     ///  Both counterparties to the transaction have reported to the same trade repository.

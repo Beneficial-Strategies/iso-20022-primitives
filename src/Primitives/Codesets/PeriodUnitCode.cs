@@ -24,7 +24,7 @@ public enum PeriodUnitCode
     [EnumMember(Value = "DAYS")]
     [IsoId("_XFiY0BfkEeS1K9gYCN87fQ")]
     [Description(@"Counted in days.")]
-    Days,
+    Days = 1,
 
     /// <summary>
     /// Counted in weeks.

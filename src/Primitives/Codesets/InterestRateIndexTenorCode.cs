@@ -24,7 +24,7 @@ public enum InterestRateIndexTenorCode
     [EnumMember(Value = "DAIL")]
     [IsoId("_5t8F4CPWEemWEvsGXWJaQg")]
     [Description(@"Tenor is 1 day.")]
-    Day1,
+    Day1 = 1,
 
     /// <summary>
     /// Tenor is 4 months.

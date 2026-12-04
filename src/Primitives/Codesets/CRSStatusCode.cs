@@ -26,7 +26,7 @@ public enum CRSStatusCode
     [Description(
         @"Account holder type is a passive non-financial entity with one or more controlling persons that are foreign persons."
     )]
-    CRS101,
+    CRS101 = 1,
 
     /// <summary>
     /// Account holder type is a foreign person.

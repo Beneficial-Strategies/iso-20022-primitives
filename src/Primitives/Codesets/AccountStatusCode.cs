@@ -29,7 +29,7 @@ public enum AccountStatusCode
     [EnumMember(Value = "ENAB")]
     [IsoId("_brn3otp-Ed-ak6NoX_4Aeg_-1967705692")]
     [Description(@"Account can be used for its intended purpose.")]
-    Enabled,
+    Enabled = 1,
 
     /// <summary>
     /// Account cannot be used for its intended purpose, either temporarily or permanently.

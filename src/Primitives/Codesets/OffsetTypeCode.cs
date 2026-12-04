@@ -26,7 +26,7 @@ public enum OffsetTypeCode
     [EnumMember(Value = "PRIC")]
     [IsoId("_aOo8Rdp-Ed-ak6NoX_4Aeg_1091901412")]
     [Description(@"Indicates that range of peg order or discretion offset value is a price.")]
-    Price,
+    Price = 1,
 
     /// <summary>
     /// The range of peg order or discretion offset value is measured in basis points.

@@ -26,7 +26,7 @@ public enum OperatorCode
     [EnumMember(Value = "SMAL")]
     [IsoId("_aPPZMdp-Ed-ak6NoX_4Aeg_336257297")]
     [Description(@"Smaller than.")]
-    SmallerThan,
+    SmallerThan = 1,
 
     /// <summary>
     /// Smaller or equal to.

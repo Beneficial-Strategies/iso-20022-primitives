@@ -24,5 +24,5 @@ public enum AwaitingAffirmationReasonCode
     [EnumMember(Value = "WAFF")]
     [IsoId("__0Ti0NojEeC60axPepSq7g_-909160463")]
     [Description(@"Affirmation has not been received yet.")]
-    AwaitingAffirmation,
+    AwaitingAffirmation = 1,
 }

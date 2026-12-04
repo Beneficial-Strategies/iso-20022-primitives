@@ -24,7 +24,7 @@ public enum MarginProductCode
     [EnumMember(Value = "EQUI")]
     [IsoId("_YZq-uNp-Ed-ak6NoX_4Aeg_997889557")]
     [Description(@"Specifies that the margin is related to equities.")]
-    Equities,
+    Equities = 1,
 
     /// <summary>
     /// Specifies that the margin is related to fixed income.

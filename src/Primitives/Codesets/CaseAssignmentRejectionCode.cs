@@ -24,7 +24,7 @@ public enum CaseAssignmentRejectionCode
     [EnumMember(Value = "NFND")]
     [IsoId("_a2IaF9p-Ed-ak6NoX_4Aeg_-141872446")]
     [Description(@"Underlying instruction can not be found.")]
-    UnderlyingPaymentNotFound,
+    UnderlyingPaymentNotFound = 1,
 
     /// <summary>
     /// Case Assignee is not allowed to investigate on this instruction (eg. Case Assignee is not the next party in the payment chain).

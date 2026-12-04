@@ -24,7 +24,7 @@ public enum ValidityPeriodTypeCode
     [EnumMember(Value = "DAVY")]
     [IsoId("_nfnmEGscEe25qph5Y8_eYQ")]
     [Description(@"Order expiring at the end of the trading day on which it was entered in the order book.")]
-    GoodForDay,
+    GoodForDay = 1,
 
     /// <summary>
     /// Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).

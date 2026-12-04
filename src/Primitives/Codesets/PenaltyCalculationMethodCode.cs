@@ -29,7 +29,7 @@ public enum PenaltyCalculationMethodCode
     [Description(
         @"Sum of the penalty based on the quantity of securities failed to be delivered and penalty rate of the securities and the penalty based on the amount of cash failed to be delivered and the discount rate of the currency."
     )]
-    Both,
+    Both = 1,
 
     /// <summary>
     /// Penalty is based on the amount of cash failed to be delivered and the penalty rate is the discount rate of the relevant currency.

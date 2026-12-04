@@ -23,7 +23,7 @@ public enum DutchAuctionTypeCode
     [EnumMember(Value = "MDFD")]
     [IsoId("_DutchAuctionTypeCode_Modified")]
     [Description(@"All instructions are accepted at the same price (issuer bid).")]
-    Modified,
+    Modified = 1,
 
     /// <summary>
     /// All instructions are accepted at the instructed price (offering bid).

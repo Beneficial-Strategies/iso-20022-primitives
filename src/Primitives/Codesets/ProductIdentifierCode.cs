@@ -24,7 +24,7 @@ public enum ProductIdentifierCode
     [EnumMember(Value = "BINR")]
     [IsoId("_ZWBSMNp-Ed-ak6NoX_4Aeg_1324571761")]
     [Description(@"Product identifier assigned by the buyer.")]
-    BuyersItemNumber,
+    BuyersItemNumber = 1,
 
     /// <summary>
     /// A code to identify a product based on applicable commercial conditions.

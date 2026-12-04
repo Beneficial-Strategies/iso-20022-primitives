@@ -24,7 +24,7 @@ public enum QueryDataTypeCode
     [EnumMember(Value = "QFXT")]
     [IsoId("_n6_AkKa-EeSxuMLA5o46jQ")]
     [Description(@"Query for tading data of foreign exchange.")]
-    QueryForeignExchangeTradingData,
+    QueryForeignExchangeTradingData = 1,
 
     /// <summary>
     /// Query for tading data of option.

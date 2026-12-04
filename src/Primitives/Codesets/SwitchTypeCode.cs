@@ -24,7 +24,7 @@ public enum SwitchTypeCode
     [EnumMember(Value = "PART")]
     [IsoId("_Tt_zgA2XEeStB9HSJRk0Qw")]
     [Description(@"Indicates a partial switch for an account.")]
-    PartSwitch,
+    PartSwitch = 1,
 
     /// <summary>
     /// Indicates a full switch for an account.

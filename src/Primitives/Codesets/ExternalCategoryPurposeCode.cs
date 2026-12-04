@@ -27,7 +27,7 @@ public enum ExternalCategoryPurposeCode
     [EnumMember(Value = "BONU")]
     [IsoId("_tjxaAPRYEeuLhpyIdtJzwg")]
     [Description(@"Transaction is the payment of a bonus.")]
-    BonusPayment,
+    BonusPayment = 1,
 
     /// <summary>
     /// Transaction is a general cash management instruction.

@@ -24,7 +24,7 @@ public enum ForeignCurrencyPaymentElectionCode
     [EnumMember(Value = "OFFD")]
     [IsoId("_1zjwBTL3EeKU9IrkkToqcw_-225470944")]
     [Description(@"Foreign currency payment is offered.")]
-    Offered,
+    Offered = 1,
 
     /// <summary>
     /// Foreign currency payment is not offered.

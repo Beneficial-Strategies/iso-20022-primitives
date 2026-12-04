@@ -24,7 +24,7 @@ public enum StandingInstructionGrossNetCode
     [EnumMember(Value = "GROS")]
     [IsoId("_ZPw5Mtp-Ed-ak6NoX_4Aeg_-42230364")]
     [Description(@"Gross payment.")]
-    Gross,
+    Gross = 1,
 
     /// <summary>
     /// Net payment.

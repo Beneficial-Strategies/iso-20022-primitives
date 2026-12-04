@@ -26,7 +26,7 @@ public enum AccountOpeningTypeCode
     [EnumMember(Value = "NEWA")]
     [IsoId("_keyngLcYEeKuGrOch6U_ZQ_1594511368")]
     [Description(@"Account request is to open a new account.")]
-    NewAccountOpening,
+    NewAccountOpening = 1,
 
     /// <summary>
     /// Account request is to open a supplementary account, that is, based on an existing account.

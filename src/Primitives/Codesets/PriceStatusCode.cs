@@ -24,7 +24,7 @@ public enum PriceStatusCode
     [EnumMember(Value = "PNDG")]
     [IsoId("_KRC3kOzYEeSBf_ghFpb9rQ")]
     [Description(@"Price is pending.")]
-    Pending,
+    Pending = 1,
 
     /// <summary>
     /// No price for transaction (e.g. transfer between accounts).

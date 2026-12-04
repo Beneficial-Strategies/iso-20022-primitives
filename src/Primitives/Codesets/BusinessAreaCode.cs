@@ -24,7 +24,7 @@ public enum BusinessAreaCode
     [EnumMember(Value = "PPAY")]
     [IsoId("_uS3KUE4NEey_VecAUE-C9Q")]
     [Description(@"The card is used to perform a plain payment.")]
-    PlainPayment,
+    PlainPayment = 1,
 
     /// <summary>
     /// The card is used in a Transit business case where the fare amount is not known when the transaction is initiated.

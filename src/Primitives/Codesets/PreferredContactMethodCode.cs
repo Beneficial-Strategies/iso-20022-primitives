@@ -24,7 +24,7 @@ public enum PreferredContactMethodCode
     [EnumMember(Value = "LETT")]
     [IsoId("_6UHyCZqlEeGSON8vddiWzQ_-1387252991")]
     [Description(@"Preferred method used to reach the contact is per letter.")]
-    Letter,
+    Letter = 1,
 
     /// <summary>
     /// Preferred method used to reach the contact is per email.

@@ -24,7 +24,7 @@ public enum ReturnedStatusCode
     [EnumMember(Value = "NARR")]
     [IsoId("_2WsXYIZOEe-4Qrkp6i5eWQ")]
     [Description(@"See narrative field for reason.")]
-    NarrativeReason,
+    NarrativeReason = 1,
 
     /// <summary>
     /// Shares returned due to prorated acceptance.

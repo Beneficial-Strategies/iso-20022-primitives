@@ -26,7 +26,7 @@ public enum ModelTypeCode
     [Description(
         @"Margin model used to calculate collateral requirements to cover potential future exposures whereby the model estimates the expected loss of a portfolio over a given holding period, or margin period of risk, to a set confidence interval."
     )]
-    ExpectedShortfall,
+    ExpectedShortfall = 1,
 
     /// <summary>
     /// Margin model used to calculate collateral requirements to cover potential future exposure developed by CME in the 1980s, or other derivatives thereof.

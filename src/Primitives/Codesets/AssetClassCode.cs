@@ -24,7 +24,7 @@ public enum AssetClassCode
     [EnumMember(Value = "CRPB")]
     [IsoId("_1mSwFjL3EeKU9IrkkToqcw_-183212475")]
     [Description(@"Debt instrument issued by a corporation.")]
-    CorporateDebt,
+    CorporateDebt = 1,
 
     /// <summary>
     /// Equity issued by a corporation.

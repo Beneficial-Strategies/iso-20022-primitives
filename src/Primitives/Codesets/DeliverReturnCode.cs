@@ -24,7 +24,7 @@ public enum DeliverReturnCode
     [EnumMember(Value = "DELV")]
     [IsoId("_YcMuRtp-Ed-ak6NoX_4Aeg_-205401924")]
     [Description(@"Specifies that the collateral is to be delivered.")]
-    Deliver,
+    Deliver = 1,
 
     /// <summary>
     /// Specifies that the collateral is to be returned.

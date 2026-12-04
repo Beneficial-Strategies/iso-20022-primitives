@@ -24,7 +24,7 @@ public enum TimeFrameCode
     [EnumMember(Value = "VSHT")]
     [IsoId("_M-z3oDccEeidBoT_PugKiA")]
     [Description(@"Less than one year.")]
-    VeryShortTerm,
+    VeryShortTerm = 1,
 
     /// <summary>
     /// Greater than or equal to one year.

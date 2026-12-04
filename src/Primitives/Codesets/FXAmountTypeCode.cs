@@ -26,7 +26,7 @@ public enum FXAmountTypeCode
     [Description(
         @"Tax is on income deducted at source, which the paying agent is legally obliged to deduct from its payments of interest on deposits and other proceeds of a financial instrument."
     )]
-    WithholdingTax,
+    WithholdingTax = 1,
 
     /// <summary>
     /// Tax is on certain documents and transactions.

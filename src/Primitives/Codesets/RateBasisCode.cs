@@ -24,7 +24,7 @@ public enum RateBasisCode
     [EnumMember(Value = "YEAR")]
     [IsoId("_ro3AHc5IEeSc85GUbgBycw")]
     [Description(@"Rate is reported in years.")]
-    Years,
+    Years = 1,
 
     /// <summary>
     /// Rate is reported in months.

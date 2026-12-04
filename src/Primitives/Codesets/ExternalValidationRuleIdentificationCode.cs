@@ -30,7 +30,7 @@ public enum ExternalValidationRuleIdentificationCode
     [Description(
         @"Identifies the validation rules related to the Russian Cross-border Transactions Currency Control Reporting"
     )]
-    CrossborderTransactionsCurrencyControlReporting,
+    CrossborderTransactionsCurrencyControlReporting = 1,
 
     /// <summary>
     /// Identifies the validation rules related to the invoice tax reporting

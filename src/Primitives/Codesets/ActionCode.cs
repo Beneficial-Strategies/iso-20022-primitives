@@ -24,7 +24,7 @@ public enum ActionCode
     [EnumMember(Value = "SBTW")]
     [IsoId("_bp-449p-Ed-ak6NoX_4Aeg_-1863623745")]
     [Description(@"Request to submit a twin baseline.")]
-    SubmitTwin,
+    SubmitTwin = 1,
 
     /// <summary>
     /// Request to resubmit a twin baseline.

@@ -23,7 +23,7 @@ public enum ATMAccountUsageCode
     [EnumMember(Value = "BOTH")]
     [IsoId("_ATMAccountUsageCode_Both")]
     [Description(@"Can be both the source and the destination account.")]
-    Both,
+    Both = 1,
 
     /// <summary>
     /// Destination account.

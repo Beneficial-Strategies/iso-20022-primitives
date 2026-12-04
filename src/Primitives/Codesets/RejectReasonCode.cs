@@ -28,7 +28,7 @@ public enum RejectReasonCode
     [Description(
         @"Not possible to process the message, for instance the security module is unavailable, the hardware is unavailable, or there is a problem of resource."
     )]
-    UnableToProcess,
+    UnableToProcess = 1,
 
     /// <summary>
     /// Invalid envelope of the message.

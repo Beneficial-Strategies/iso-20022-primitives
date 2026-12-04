@@ -24,7 +24,7 @@ public enum ClearingExemptionExceptionCode
     [EnumMember(Value = "ENDU")]
     [IsoId("_xGxLIIJTEeuDe9SyRl5qeg")]
     [Description(@"End user exemption.")]
-    EndUserException,
+    EndUserException = 1,
 
     /// <summary>
     /// Inter affiliate exemption.

@@ -24,7 +24,7 @@ public enum UndertakingIssuanceNameCode
     [EnumMember(Value = "DGAR")]
     [IsoId("_-IZCEnltEeG7BsjMvd1mEw_443560113")]
     [Description(@"Demand guarantee.")]
-    Guarantee,
+    Guarantee = 1,
 
     /// <summary>
     /// Standby letter of credit.

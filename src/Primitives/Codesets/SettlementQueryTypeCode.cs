@@ -24,7 +24,7 @@ public enum SettlementQueryTypeCode
     [EnumMember(Value = "INST")]
     [IsoId("_j4JSUO5NEeCisYr99QEiWA_-2074590614")]
     [Description(@"Queries settlement instructions based on criteria excluding statuses.")]
-    Instruction,
+    Instruction = 1,
 
     /// <summary>
     /// Queries settlement instructions based on criteria that includes statuses.

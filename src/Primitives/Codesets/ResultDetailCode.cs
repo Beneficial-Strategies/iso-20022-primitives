@@ -30,7 +30,7 @@ public enum ResultDetailCode
     [EnumMember(Value = "CRDW")]
     [IsoId("_CxNnoHuHEeSZrqGdHyoIrw")]
     [Description(@"Other card used for the original transaction.")]
-    WrongCard,
+    WrongCard = 1,
 
     /// <summary>
     /// Number of withdrawal transactions exceeds card limit.

@@ -24,7 +24,7 @@ public enum EnergyQuantityUnitCode
     [EnumMember(Value = "KWHH")]
     [IsoId("_aTIUkBYsEeWK8am9Oj92Tg")]
     [Description(@"Kilo Watt hour per hour.")]
-    KWhPerHour,
+    KWhPerHour = 1,
 
     /// <summary>
     /// Kilo Watt.

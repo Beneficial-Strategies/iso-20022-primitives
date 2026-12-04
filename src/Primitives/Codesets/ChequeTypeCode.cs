@@ -26,7 +26,7 @@ public enum ChequeTypeCode
     [Description(
         @"Cheque that must be paid into an account and not cashed over the counter. There are two parallel lines across the face of a crossed cheque."
     )]
-    CrossedCheque,
+    CrossedCheque = 1,
 
     /// <summary>
     /// Cheque that may only be cashed at the bank of origin.

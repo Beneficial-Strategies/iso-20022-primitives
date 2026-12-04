@@ -24,7 +24,7 @@ public enum DisclosureRequestTypeCode
     [EnumMember(Value = "NEWM")]
     [IsoId("_-p6BIEV2EemRx7jyevcLwg")]
     [Description(@"New disclosure request.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Disclosure request replacing a previously sent request.

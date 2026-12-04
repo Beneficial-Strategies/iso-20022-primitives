@@ -24,7 +24,7 @@ public enum DTCMultiplyDivideCode
     [EnumMember(Value = "MULT")]
     [IsoId("_1p3ogDL3EeKU9IrkkToqcw_-1315111461")]
     [Description(@"Positions multiplied by rate.")]
-    Multiply,
+    Multiply = 1,
 
     /// <summary>
     /// Positions divided by rate.

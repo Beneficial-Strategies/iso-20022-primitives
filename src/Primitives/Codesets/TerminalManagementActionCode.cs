@@ -30,7 +30,7 @@ public enum TerminalManagementActionCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_KToctH1DEeCF8NjrBemJWQ_144688973")]
     [Description(@"Request to activate the element identified inside the message exchange.")]
-    Activate,
+    Activate = 1,
 
     /// <summary>
     /// Request to deactivate the element identified inside the message exchange.

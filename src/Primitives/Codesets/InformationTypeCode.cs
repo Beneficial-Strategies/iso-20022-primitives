@@ -24,7 +24,7 @@ public enum InformationTypeCode
     [EnumMember(Value = "INST")]
     [IsoId("_aWsFA9p-Ed-ak6NoX_4Aeg_1218573157")]
     [Description(@"Instructions used to ease automatic request processing.")]
-    ProcessingInstructions,
+    ProcessingInstructions = 1,
 
     /// <summary>
     /// Instructions used to ease automatic request relay.

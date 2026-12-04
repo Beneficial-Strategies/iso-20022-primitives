@@ -24,7 +24,7 @@ public enum BillingStatementStatusCode
     [EnumMember(Value = "ORGN")]
     [IsoId("_6VUE15qlEeGSON8vddiWzQ_25393892")]
     [Description(@"Statement is the original statement.")]
-    Original,
+    Original = 1,
 
     /// <summary>
     /// Statement replaces the original statement.

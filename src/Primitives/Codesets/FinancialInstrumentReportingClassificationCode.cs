@@ -29,7 +29,7 @@ public enum FinancialInstrumentReportingClassificationCode
     [EnumMember(Value = "SDRV")]
     [IsoId("_DSY2QPPREeS_qLctCs2aRQ")]
     [Description(@"Contract is of type securitised derivatives.")]
-    SecuritisedDerivative,
+    SecuritisedDerivative = 1,
 
     /// <summary>
     /// Contract is of type structured finance products (SFPs).

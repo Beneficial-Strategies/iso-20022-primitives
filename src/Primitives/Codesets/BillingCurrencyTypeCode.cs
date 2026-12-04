@@ -24,7 +24,7 @@ public enum BillingCurrencyTypeCode
     [EnumMember(Value = "ACCT")]
     [IsoId("_6WgXoJqlEeGSON8vddiWzQ_31738483")]
     [Description(@"Currency type used for the billing is the account currency.")]
-    Account,
+    Account = 1,
 
     /// <summary>
     /// Currency type used for the billing is the settlement currency.

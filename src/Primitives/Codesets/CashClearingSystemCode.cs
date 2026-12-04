@@ -30,7 +30,7 @@ public enum CashClearingSystemCode
     [EnumMember(Value = "ABE")]
     [IsoId("_a5tShNp-Ed-ak6NoX_4Aeg_381100633")]
     [Description(@"Scheme code for EBA Euro1/Step1.")]
-    EBAEuro1Step1,
+    EBAEuro1Step1 = 1,
 
     /// <summary>
     /// Scheme code for AT (Austria) - Austrian RTGS (ARTIS).

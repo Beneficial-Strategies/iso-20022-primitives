@@ -26,7 +26,7 @@ public enum DTCEntitlementCalculationMethodCode
     [Description(
         @"Per individual account X share holding per account X Cash Rate divided by the Stock Rate = Whole Shares + CIL of Fractions Example: 100 shares X.50 (Cash Rate) divided by $20.00 (Stock Rate)=2 whole shares and.500000 fractions Fractional Entitlement: If the price is $15.00 per share, you would calculate.500000 X $15.00 = $7.50 for CIL."
     )]
-    StockRateFC15,
+    StockRateFC15 = 1,
 
     /// <summary>
     /// Per individual account X share holding per account X Cash Rate = entitlement Example: 100 shares X.50 (Cash Rate) = $50.00 in cash.

@@ -26,7 +26,7 @@ public enum SecurityCharacteristicsCode
     [EnumMember(Value = "PRVN")]
     [IsoId("_g_y-cEqzEeenp6hmNprBHg")]
     [Description(@"Private network.")]
-    PrivateNetwork,
+    PrivateNetwork = 1,
 
     /// <summary>
     /// Open network

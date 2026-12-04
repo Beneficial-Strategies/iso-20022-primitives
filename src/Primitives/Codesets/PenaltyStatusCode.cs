@@ -24,7 +24,7 @@ public enum PenaltyStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_O4n-MDkQEem897H7zB2RJg")]
     [Description(@"Penalty is active for the party.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// Penalty could not be computed.

@@ -27,7 +27,7 @@ public enum ReconciliationCategoryCode
     [EnumMember(Value = "FNCL")]
     [IsoId("_tJKXpcyrEeiqqJhU2tqK8A")]
     [Description(@"Reconciliation category is financial.")]
-    Financial,
+    Financial = 1,
 
     /// <summary>
     /// Reconciliation category is reversal.

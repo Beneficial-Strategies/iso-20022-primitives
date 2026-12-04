@@ -26,7 +26,7 @@ public enum CollateralDeliveryMethodCode
     [EnumMember(Value = "TTCA")]
     [IsoId("_FZW7ACDmEeahCJeThTBhHA")]
     [Description(@"Title transfer collateral arrangement.")]
-    TitleTransferCollateralArrangement,
+    TitleTransferCollateralArrangement = 1,
 
     /// <summary>
     /// Securities interest collateral arrangement.

@@ -24,7 +24,7 @@ public enum TaxRateMarkerCode
     [EnumMember(Value = "GRSS")]
     [IsoId("_bBcL8A2XEeStB9HSJRk0Qw")]
     [Description(@"Specifies an amount before the deduction of tax.")]
-    GrossAmount,
+    GrossAmount = 1,
 
     /// <summary>
     /// Specifies the amount quoted less standard rate income tax.

@@ -28,7 +28,7 @@ public enum RepurchaseTypeV2Code
     [EnumMember(Value = "CADJ")]
     [IsoId("_oOW03o-QEeaVK-2bgpxeYw")]
     [Description(@"Relates to a swap/substitution.")]
-    Swap,
+    Swap = 1,
 
     /// <summary>
     /// Relates to the early closing/maturity date for a term repo or a termination date of an open repo with the underlying collateral.

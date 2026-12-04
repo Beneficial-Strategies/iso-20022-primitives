@@ -27,7 +27,7 @@ public enum ExternalDocumentTypeCode
     [EnumMember(Value = "CINV")]
     [IsoId("_uHPTc_RYEeuLhpyIdtJzwg")]
     [Description(@"Document is an invoice.")]
-    CommercialInvoice,
+    CommercialInvoice = 1,
 
     /// <summary>
     /// Document is a credit note for the final amount settled for a commercial transaction.

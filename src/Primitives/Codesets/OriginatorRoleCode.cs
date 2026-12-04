@@ -26,7 +26,7 @@ public enum OriginatorRoleCode
     [Description(
         @"Firms which, on an organised, frequent and systematic basis deal on their own account by executing client orders outside a regulated market or a Multilateral Trading Facility. SI's will have the obligation to provide, and make public, a definite bid and offer quote for liquid securities. They act as ""mini""exchanges."
     )]
-    SystematicInternaliser,
+    SystematicInternaliser = 1,
 
     /// <summary>
     /// Multilateral system which brings together multiple third-party buying and selling interests in financial instruments in a way that results in a contract.

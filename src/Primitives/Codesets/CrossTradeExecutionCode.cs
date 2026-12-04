@@ -25,7 +25,7 @@ public enum CrossTradeExecutionCode
     [Description(
         @"Identifies a cross trade which is executed completely or not. Both sides are treated in the same manner."
     )]
-    Executed,
+    Executed = 1,
 
     /// <summary>
     /// Identifies a cross trade which is executed partially and the rest is cancelled. One side is fully executed, the other side is partially executed with the remainder being cancelled. This is equivalent to an Immediate or Cancel on the other side.

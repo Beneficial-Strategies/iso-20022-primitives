@@ -24,7 +24,7 @@ public enum GovernanceProcessTypeCode
     [EnumMember(Value = "AMIF")]
     [IsoId("_RLTtAID5Eeiw-daIkkmMqQ")]
     [Description(@"Product governance procedure is pursuant to MiFID II.")]
-    PursuantMiFID,
+    PursuantMiFID = 1,
 
     /// <summary>
     /// Product governance procedure is comparable to MiFID II.

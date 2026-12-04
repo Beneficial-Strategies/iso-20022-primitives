@@ -31,7 +31,7 @@ public enum TradeStatusCode
     [EnumMember(Value = "VALI")]
     [IsoId("_YnFIktp-Ed-ak6NoX_4Aeg_668271251")]
     [Description(@"Trade is validated.")]
-    Validated,
+    Validated = 1,
 
     /// <summary>
     /// Trade passed regulatory check.

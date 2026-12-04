@@ -24,7 +24,7 @@ public enum CorporateActionEventProcessingTypeCode
     [EnumMember(Value = "GENL")]
     [IsoId("_bDij9tp-Ed-ak6NoX_4Aeg_-1333902672")]
     [Description(@"No debit or credit of resources.")]
-    General,
+    General = 1,
 
     /// <summary>
     /// Holder of the relevant security on a certain date, for example, the record date, will receive a benefit without giving up the underlying security.

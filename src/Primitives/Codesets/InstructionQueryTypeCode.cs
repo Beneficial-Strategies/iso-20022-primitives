@@ -24,7 +24,7 @@ public enum InstructionQueryTypeCode
     [EnumMember(Value = "SETT")]
     [IsoId("_jj4Sg-5NEeCisYr99QEiWA_-977223942")]
     [Description(@"Query is performed on settlement transactions.")]
-    SettlementInstruction,
+    SettlementInstruction = 1,
 
     /// <summary>
     /// Query is performed on intra-position movements.

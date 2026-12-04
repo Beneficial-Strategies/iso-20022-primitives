@@ -27,7 +27,7 @@ public enum ExternalVerificationReasonCode
     [EnumMember(Value = "AC01")]
     [IsoId("_uG8YjPRYEeuLhpyIdtJzwg")]
     [Description(@"Account number provided in the request is invalid or missing.")]
-    IncorrectAccountNumber,
+    IncorrectAccountNumber = 1,
 
     /// <summary>
     /// Agent identification provided in the request is incorrect

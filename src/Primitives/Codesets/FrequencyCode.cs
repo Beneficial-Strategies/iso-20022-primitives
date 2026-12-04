@@ -41,7 +41,7 @@ public enum FrequencyCode
     [EnumMember(Value = "YEAR")]
     [IsoId("_ascSkNp-Ed-ak6NoX_4Aeg_1955128933")]
     [Description(@"Event takes place every year or once a year.")]
-    Annual,
+    Annual = 1,
 
     /// <summary>
     /// Event takes place every month or once a month.

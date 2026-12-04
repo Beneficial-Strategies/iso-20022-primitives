@@ -24,7 +24,7 @@ public enum CarRentalActivityCode
     [EnumMember(Value = "CARS")]
     [IsoId("_cjkZ8FyqEeeve7Je9cXtkQ")]
     [Description(@"Company specialised in car sharing activities.")]
-    CarSharing,
+    CarSharing = 1,
 
     /// <summary>
     /// Global car rental activities.

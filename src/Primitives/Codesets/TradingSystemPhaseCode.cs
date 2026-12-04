@@ -24,7 +24,7 @@ public enum TradingSystemPhaseCode
     [EnumMember(Value = "COTR")]
     [IsoId("_Ro070GFZEfC91ZUW7iS7ww")]
     [Description(@"Phase in which the trading system is in")]
-    ContinuousTrading,
+    ContinuousTrading = 1,
 
     /// <summary>
     /// Phase in which the trading system is in

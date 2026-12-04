@@ -24,7 +24,7 @@ public enum NegotiatedTradeCode
     [EnumMember(Value = "NEGO")]
     [IsoId("_aNJuidp-Ed-ak6NoX_4Aeg_1435150328")]
     [Description(@"Trade is negotiated.")]
-    Negotiated,
+    Negotiated = 1,
 
     /// <summary>
     /// Trade is not negotiated.

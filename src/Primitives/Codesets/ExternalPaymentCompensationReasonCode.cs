@@ -27,5 +27,5 @@ public enum ExternalPaymentCompensationReasonCode
     [EnumMember(Value = "VADA")]
     [IsoId("_vvidwIjXEeeDW7_wB-eK_g")]
     [Description(@"Compensation requested for value date correction.")]
-    ValueDateAdjustment,
+    ValueDateAdjustment = 1,
 }

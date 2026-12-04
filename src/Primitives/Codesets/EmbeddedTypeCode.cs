@@ -24,7 +24,7 @@ public enum EmbeddedTypeCode
     [EnumMember(Value = "MDET")]
     [IsoId("_2RrmEIcPEeu4rpsqTt37Pg")]
     [Description(@"Option must be early terminated.")]
-    MandatoryEarlyTermination,
+    MandatoryEarlyTermination = 1,
 
     /// <summary>
     /// Option can be early terminated.

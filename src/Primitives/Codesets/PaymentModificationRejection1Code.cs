@@ -24,7 +24,7 @@ public enum PaymentModificationRejection1Code
     [EnumMember(Value = "UM01")]
     [IsoId("_Z0uAaNp-Ed-ak6NoX_4Aeg_-844026403")]
     [Description(@"RelatedReference cannot be modified.")]
-    UnableToModifyRelatedReference,
+    UnableToModifyRelatedReference = 1,
 
     /// <summary>
     /// BankOperationCode cannot be modified.

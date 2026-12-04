@@ -28,7 +28,7 @@ public enum TechnicalValidationStatusCode
     [Description(
         @"Indicates that the request has been correctly received and that the technical validation was successful."
     )]
-    ReceptionConfirmation,
+    ReceptionConfirmation = 1,
 
     /// <summary>
     /// Indicates there was an error in the reception of the request or that the technical validation was not successful.

@@ -24,7 +24,7 @@ public enum ResponseLevelCode
     [EnumMember(Value = "NACK")]
     [IsoId("_ZVH6Vtp-Ed-ak6NoX_4Aeg_336259037")]
     [Description(@"No acknowledgement is requested.")]
-    NoAcknowledgement,
+    NoAcknowledgement = 1,
 
     /// <summary>
     /// Acknowledgement of only negative or erroneous messages is requested.

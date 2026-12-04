@@ -30,7 +30,7 @@ public enum AccountManagementTypeCode
     [EnumMember(Value = "ACCO")]
     [IsoId("_bqvG19p-Ed-ak6NoX_4Aeg_-521166332")]
     [Description(@"Refers to an account opening instruction message.")]
-    AccountOpening,
+    AccountOpening = 1,
 
     /// <summary>
     /// Refers to an account modification instruction message.

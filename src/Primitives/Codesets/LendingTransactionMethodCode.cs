@@ -24,7 +24,7 @@ public enum LendingTransactionMethodCode
     [EnumMember(Value = "ODTR")]
     [IsoId("__2_DZNojEeC60axPepSq7g_-1747965958")]
     [Description(@"Contract applies to a specific security only.")]
-    OnDemandTrade,
+    OnDemandTrade = 1,
 
     /// <summary>
     /// Contract applies to a number of different securities within the same pool/fund.

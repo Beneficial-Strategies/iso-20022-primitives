@@ -26,7 +26,7 @@ public enum BatchManagementTypeCode
     [Description(
         @"Acknowledgement requested by the originator to the destination (used with a notification message exclusively)."
     )]
-    AcknowledgementRequest,
+    AcknowledgementRequest = 1,
 
     /// <summary>
     /// Acknowledgement response by the destination to the originator (used with a notification message exclusively).

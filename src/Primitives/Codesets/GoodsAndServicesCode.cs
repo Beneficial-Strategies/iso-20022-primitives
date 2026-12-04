@@ -24,7 +24,7 @@ public enum GoodsAndServicesCode
     [EnumMember(Value = "PHYS")]
     [IsoId("_49iw0FHhEeeJoafcMZup1w")]
     [Description(@"Physical goods or services.")]
-    Physical,
+    Physical = 1,
 
     /// <summary>
     /// Electronic goods and services.

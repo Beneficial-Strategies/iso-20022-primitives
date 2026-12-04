@@ -26,7 +26,7 @@ public enum SubscriptionChargeApplicationTypeCode
     [EnumMember(Value = "ACCU")]
     [IsoId("_10dH4zL3EeKU9IrkkToqcw_147562620")]
     [Description(@"Charges are accumulated and charged later.")]
-    Accumulated,
+    Accumulated = 1,
 
     /// <summary>
     /// Charges are charged when instructed.

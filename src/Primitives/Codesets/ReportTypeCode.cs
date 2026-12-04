@@ -26,7 +26,7 @@ public enum ReportTypeCode
     [Description(
         @"The report is precalculated. This type of report is sent when an amendment is proposed."
     )]
-    Precalculated,
+    Precalculated = 1,
 
     /// <summary>
     /// The report is calculated on the basis of a dataset matched with a baseline.

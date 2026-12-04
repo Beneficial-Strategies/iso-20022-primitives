@@ -24,7 +24,7 @@ public enum LanguageVersionCode
     [EnumMember(Value = "ORIG")]
     [IsoId("_XlstgNpPEe-dLoCRY6a1wQ")]
     [Description(@"Original language.")]
-    OriginalLanguage,
+    OriginalLanguage = 1,
 
     /// <summary>
     /// Translated version.

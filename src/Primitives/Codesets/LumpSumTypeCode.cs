@@ -24,7 +24,7 @@ public enum LumpSumTypeCode
     [EnumMember(Value = "DEAB")]
     [IsoId("_V_DSULKdEeiXL6Ccd-oU8g")]
     [Description(@"Lump sum is a death benefit lump sum.")]
-    DeathBenefit,
+    DeathBenefit = 1,
 
     /// <summary>
     /// Lump sum is a pension commencement lump sum.

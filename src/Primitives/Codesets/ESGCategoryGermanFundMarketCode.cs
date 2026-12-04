@@ -24,7 +24,7 @@ public enum ESGCategoryGermanFundMarketCode
     [EnumMember(Value = "NEUT")]
     [IsoId("_mxEYsM2sEeuAE-cYsQdwHQ")]
     [Description(@"Neutral or has no impact.")]
-    Neutral,
+    Neutral = 1,
 
     /// <summary>
     /// Product having environmental, social and corporate governance (ESG) characteristics, opportunities or risks according to the &quot;ESG integration enhanced&quot; criteria.

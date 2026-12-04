@@ -24,7 +24,7 @@ public enum ATMTransactionStatusCode
     [EnumMember(Value = "SCSS")]
     [IsoId("_H6TNcIqSEeSRT5rEzcAHEw")]
     [Description(@"Transaction was successfully completed.")]
-    Success,
+    Success = 1,
 
     /// <summary>
     /// Undetermined status, for instance possibly forgotten notes.

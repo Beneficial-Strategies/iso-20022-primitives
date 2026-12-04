@@ -24,7 +24,7 @@ public enum PaymentReceiptCode
     [EnumMember(Value = "PAYM")]
     [IsoId("_t7Wn8A5EEeenr-7g_0TYag")]
     [Description(@"Operation is a payment.")]
-    Payment,
+    Payment = 1,
 
     /// <summary>
     /// Operation is a receipt.

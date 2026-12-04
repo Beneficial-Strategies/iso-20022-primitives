@@ -33,7 +33,7 @@ public enum NewSecuritiesIssuanceTypeCode
     [EnumMember(Value = "EXIS")]
     [IsoId("_Firq4BH0EeKKuerhIbkpig")]
     [Description(@"Securities proceeds are not new issues.")]
-    ExistingIssue,
+    ExistingIssue = 1,
 
     /// <summary>
     /// Securities proceeds are newly issued.

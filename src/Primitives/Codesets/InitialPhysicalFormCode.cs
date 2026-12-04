@@ -24,7 +24,7 @@ public enum InitialPhysicalFormCode
     [EnumMember(Value = "GTGT")]
     [IsoId("_hblKmWliEeGaMcKyqKNRfQ_-939155429")]
     [Description(@"Initial Physical Form is GT.")]
-    GT,
+    GT = 1,
 
     /// <summary>
     /// Initial Physical Form is GP.

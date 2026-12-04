@@ -24,7 +24,7 @@ public enum ServiceTaxDesignationCode
     [EnumMember(Value = "XMPT")]
     [IsoId("_6WXNsJqlEeGSON8vddiWzQ_-1826168172")]
     [Description(@"No taxes are due.")]
-    Exempt,
+    Exempt = 1,
 
     /// <summary>
     /// Tax is due but at zero percent and a zero charge.

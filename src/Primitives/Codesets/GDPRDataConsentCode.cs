@@ -28,7 +28,7 @@ public enum GDPRDataConsentCode
     [Description(
         @"Consent to authorise the controller of personal data processing to process personal data for marketing purposes."
     )]
-    ConsentMarketing,
+    ConsentMarketing = 1,
 
     /// <summary>
     /// Consent to authorise the controller of personal data processing to transfer personal data to other companies belonging to the same group for independent processing for marketing purposes.

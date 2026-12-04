@@ -24,7 +24,7 @@ public enum CustomerDeviceTypeCode
     [EnumMember(Value = "SECR")]
     [IsoId("_YSJjAEesEee9r7QjOdsbFw")]
     [Description(@"Secure card reader attached to the customer device")]
-    SecureCardReader,
+    SecureCardReader = 1,
 
     /// <summary>
     /// Non-secure card reader attached to the customer device.

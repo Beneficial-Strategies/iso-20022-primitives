@@ -24,7 +24,7 @@ public enum ESGCategoryGermanStructuredSecuritiesMarketCode
     [EnumMember(Value = "NEUT")]
     [IsoId("_ysRxAM2tEeuAE-cYsQdwHQ")]
     [Description(@"Netural or has no impact.")]
-    Neutral,
+    Neutral = 1,
 
     /// <summary>
     /// Product manufacturer follows environmental, social and corporate governance (ESG) product and transparency standard.

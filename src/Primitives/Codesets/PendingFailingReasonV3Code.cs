@@ -26,7 +26,7 @@ public enum PendingFailingReasonV3Code
     [EnumMember(Value = "ACOP")]
     [IsoId("4e9c830b-e10d-4c1b-b970-be0d9901eac2")]
     [Description(@"Account must already be opened in order to process the transfer.")]
-    AccountNotOpen,
+    AccountNotOpen = 1,
 
     /// <summary>
     /// Instruction was received after the account servicer's deadline. It will be managed as per the bilateral service agreement between the account servicer and account owner.

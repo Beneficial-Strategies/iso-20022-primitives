@@ -29,7 +29,7 @@ public enum ExternalReservationTypeCode
     [Description(
         @"Amount blocked or frozen due to external circumstances such as a court order, death of beneficiary or account owner, or bankruptcy."
     )]
-    Blocked,
+    Blocked = 1,
 
     /// <summary>
     /// Amount set aside by a participant to reserve liquidity from its own account, exclusively or executing cash withdrawals.

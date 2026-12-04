@@ -28,7 +28,7 @@ public enum SettlementStandingInstructionDatabaseCode
     [Description(
         @"The settlement standing instruction database to be used is the receiver's internal database."
     )]
-    InternalDatabase,
+    InternalDatabase = 1,
 
     /// <summary>
     /// The settlement standing instruction database to be used is the broker&apos;s database.

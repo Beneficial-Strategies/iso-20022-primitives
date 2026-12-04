@@ -27,7 +27,7 @@ public enum ExternalDebtorActivationAmendmentReasonCode
     [EnumMember(Value = "AM05")]
     [IsoId("_uuSFWfRYEeuLhpyIdtJzwg")]
     [Description(@"Duplication.")]
-    Duplication,
+    Duplication = 1,
 
     /// <summary>
     /// Reference is not unique.

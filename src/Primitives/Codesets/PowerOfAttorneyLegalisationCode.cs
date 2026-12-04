@@ -24,7 +24,7 @@ public enum PowerOfAttorneyLegalisationCode
     [EnumMember(Value = "NOTA")]
     [IsoId("_aHytYtp-Ed-ak6NoX_4Aeg_-1070679660")]
     [Description(@"Indicates that the power of attorney must be legalised by a notary.")]
-    Notary,
+    Notary = 1,
 
     /// <summary>
     /// Indicates that the power of attorney must be legalised by a local authority.

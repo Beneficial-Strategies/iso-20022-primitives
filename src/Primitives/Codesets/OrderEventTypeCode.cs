@@ -26,7 +26,7 @@ public enum OrderEventTypeCode
     [Description(
         @"Member, participant or client decides upon its own initiative to cancel the order it has previously entered."
     )]
-    CancelledAtTheInitiativeOfTheMemberOrParticipantOfTheTradingVenue,
+    CancelledAtTheInitiativeOfTheMemberOrParticipantOfTheTradingVenue = 1,
 
     /// <summary>
     /// Includes a protection mechanism provided for investment firms carrying out a market-making activity.

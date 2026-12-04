@@ -24,7 +24,7 @@ public enum ProductCategoryCode
     [EnumMember(Value = "HRTR")]
     [IsoId("_ZVRrUdp-Ed-ak6NoX_4Aeg_-1389799071")]
     [Description(@"Classification of goods as developed by the Customs Cooperation council.")]
-    HarmonizedTariffCodeName,
+    HarmonizedTariffCodeName = 1,
 
     /// <summary>
     /// Product identifier used by the retail industry.

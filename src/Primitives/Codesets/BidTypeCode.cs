@@ -24,7 +24,7 @@ public enum BidTypeCode
     [EnumMember(Value = "NDIS")]
     [IsoId("_begosdp-Ed-ak6NoX_4Aeg_467216118")]
     [Description(@"Bid type is non disclosed.")]
-    NonDisclosed,
+    NonDisclosed = 1,
 
     /// <summary>
     /// Bid type is disclosed.

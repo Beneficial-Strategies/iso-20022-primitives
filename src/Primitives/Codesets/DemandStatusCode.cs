@@ -24,7 +24,7 @@ public enum DemandStatusCode
     [EnumMember(Value = "REFD")]
     [IsoId("_V0vHEHyZEeGWJuGCfvwOsQ")]
     [Description(@"Demand refused.")]
-    Refused,
+    Refused = 1,
 
     /// <summary>
     /// Extend undertaking expiry date.

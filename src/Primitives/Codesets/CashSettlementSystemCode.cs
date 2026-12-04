@@ -24,7 +24,7 @@ public enum CashSettlementSystemCode
     [EnumMember(Value = "BOKW")]
     [IsoId("_a7WRR9p-Ed-ak6NoX_4Aeg_-901576197")]
     [Description(@"Settle money through Bank of Korea Wire.")]
-    BankOfKoreaWire,
+    BankOfKoreaWire = 1,
 
     /// <summary>
     /// Settle money through cheque.

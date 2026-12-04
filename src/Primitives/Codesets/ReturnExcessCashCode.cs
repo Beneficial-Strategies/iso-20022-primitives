@@ -26,7 +26,7 @@ public enum ReturnExcessCashCode
     [EnumMember(Value = "RTND")]
     [IsoId("_3vlnwALnEeutW5-TpeYJhA")]
     [Description(@"Excess cash in the currency is returned.")]
-    AutomaticallyReturned,
+    AutomaticallyReturned = 1,
 
     /// <summary>
     /// Automatic return of excess cash has not been requested for the currency.

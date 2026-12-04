@@ -35,7 +35,7 @@ public enum FailureReasonCode
     [Description(
         @"Customer cancellation, for example removing the card before the end of the transaction."
     )]
-    CustomerCancel,
+    CustomerCancel = 1,
 
     /// <summary>
     /// Suspected malfunction.

@@ -30,7 +30,7 @@ public enum SecuritiesSettlementStatusCode
     [Description(
         @"Instruction is pending. Settlement at the instructed settlement date is still possible."
     )]
-    Pending,
+    Pending = 1,
 
     /// <summary>
     /// Instruction is failing. Settlement at the instructed settlement date is no longer possible.

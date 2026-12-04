@@ -23,7 +23,7 @@ public enum ATMCassetteStatusCode
     [EnumMember(Value = "CUFL")]
     [IsoId("_ATMCassetteStatusCode_Full")]
     [Description(@"The cash unit is full.")]
-    Full,
+    Full = 1,
 
     /// <summary>
     /// The cash unit is high, that is it has reached or exceeded the threshold defined for this cassette.

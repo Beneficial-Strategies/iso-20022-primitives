@@ -33,7 +33,7 @@ public enum PaymentMethodCode
     [Description(
         @"Written order to a bank to pay a certain amount of money from one person to another person."
     )]
-    Cheque,
+    Cheque = 1,
 
     /// <summary>
     /// Transfer of an amount of money in the books of the account servicer.

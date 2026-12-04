@@ -24,7 +24,7 @@ public enum BatchTransactionTypeCode
     [EnumMember(Value = "DTCT")]
     [IsoId("_KU0vgH1DEeCF8NjrBemJWQ_-2001317413")]
     [Description(@"Debit and credit transactions.")]
-    DebitCredit,
+    DebitCredit = 1,
 
     /// <summary>
     /// Cancellation of a previous transaction.

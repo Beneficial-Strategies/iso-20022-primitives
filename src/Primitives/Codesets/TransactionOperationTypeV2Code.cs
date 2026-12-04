@@ -28,7 +28,7 @@ public enum TransactionOperationTypeV2Code
     [EnumMember(Value = "AMND")]
     [IsoId("_Z2LEwE2XEe2bQ-Ksk8mwQg")]
     [Description(@"Transaction amends a previously sent transaction.")]
-    Amendment,
+    Amendment = 1,
 
     /// <summary>
     /// Transaction requests the deletion/cancellation of a previously sent transaction.

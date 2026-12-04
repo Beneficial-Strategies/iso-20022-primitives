@@ -37,7 +37,7 @@ public enum AcknowledgementReasonCode
     [Description(
         @"Received after the account servicer's deadline. Processed on best effort basis."
     )]
-    AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Instruction is accepted but does not comply with the market practice rule published for the concerned market or process.

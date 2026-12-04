@@ -26,7 +26,7 @@ public enum CollateralStatusCode
     [EnumMember(Value = "DEFI")]
     [IsoId("_HnIp4MUaEeiF-qqyf1JQhg")]
     [Description(@"Shortage of collateral.")]
-    CollateralShortage,
+    CollateralShortage = 1,
 
     /// <summary>
     /// Excess of collateral.

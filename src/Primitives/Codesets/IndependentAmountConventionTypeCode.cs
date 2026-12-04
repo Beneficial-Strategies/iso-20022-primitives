@@ -24,7 +24,7 @@ public enum IndependentAmountConventionTypeCode
     [EnumMember(Value = "NBTR")]
     [IsoId("_Yc8VI9p-Ed-ak6NoX_4Aeg_-1298205045")]
     [Description(@"Independent amount is an add on to exposure.")]
-    NettedBeforeThreshold,
+    NettedBeforeThreshold = 1,
 
     /// <summary>
     /// Independent amount is an add on to the credit support amount and forms part of the variation margin requirement.

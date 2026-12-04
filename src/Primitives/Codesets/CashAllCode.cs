@@ -24,7 +24,7 @@ public enum CashAllCode
     [EnumMember(Value = "LIQU")]
     [IsoId("_GH54Ys4FEeiAhd-njDxLnA")]
     [Description(@"All assets in a portfolio should be liquidated and transferred as cash.")]
-    LiquidatedTransferAsCash,
+    LiquidatedTransferAsCash = 1,
 
     /// <summary>
     /// All assets in a portfolio should not be liquidated and transferred as cash.

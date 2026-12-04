@@ -24,7 +24,7 @@ public enum RestrictionStatusCode
     [EnumMember(Value = "INAC")]
     [IsoId("_m71xICFnEeW9XJWqfgXIIA")]
     [Description(@"Status of the restriction is inactive.")]
-    Inactive,
+    Inactive = 1,
 
     /// <summary>
     /// Status of the restriction is active.

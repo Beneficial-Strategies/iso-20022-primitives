@@ -24,7 +24,7 @@ public enum DeliveryPlaceV2Code
     [EnumMember(Value = "EMPL")]
     [IsoId("_iSfctw1eEeu_4e16J8D_UA")]
     [Description(@"Card needs to be mailed to employer's address.")]
-    Employer,
+    Employer = 1,
 
     /// <summary>
     /// Card needs to be mailed to the individual specified in PersonDetail.

@@ -25,7 +25,7 @@ public enum DTCAdjustmentPaymentTypeCode
     [EnumMember(Value = "STOK")]
     [IsoId("_1596AzL3EeKU9IrkkToqcw_521941697")]
     [Description(@"Stock loan transaction.")]
-    StockLoanPayment,
+    StockLoanPayment = 1,
 
     /// <summary>
     /// REPO (repurchase agreement) transaction.

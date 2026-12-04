@@ -24,7 +24,7 @@ public enum LodgingActivityCode
     [EnumMember(Value = "APTM")]
     [IsoId("_ZdiY0GMbEeexSYCBvAp_qA")]
     [Description(@"Apartment residence.")]
-    Apartment,
+    Apartment = 1,
 
     /// <summary>
     /// Bed and breakfast or related lodging.

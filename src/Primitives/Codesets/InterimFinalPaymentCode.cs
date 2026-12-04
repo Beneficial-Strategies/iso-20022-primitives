@@ -24,7 +24,7 @@ public enum InterimFinalPaymentCode
     [EnumMember(Value = "INTE")]
     [IsoId("_1orVsjL3EeKU9IrkkToqcw_241333812")]
     [Description(@"Interim payment. Pending possible future payments.")]
-    Interim,
+    Interim = 1,
 
     /// <summary>
     /// Final payment positions will be debited.

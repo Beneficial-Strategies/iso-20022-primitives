@@ -26,5 +26,5 @@ public enum SafekeepingAccountIdentificationCode
     [Description(
         @"Announcement applies to all safekeeping accounts that own underlying financial instrument. (Used for general or preliminary announcements.)."
     )]
-    General,
+    General = 1,
 }

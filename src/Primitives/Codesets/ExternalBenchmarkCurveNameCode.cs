@@ -30,7 +30,7 @@ public enum ExternalBenchmarkCurveNameCode
     [Description(
         @"Benchmark curve used for municipals based on the best credit rating for municipal market debt."
     )]
-    MuniAAA,
+    MuniAAA = 1,
 
     /// <summary>
     /// Portion of a synthetic curve that is composed of Eurodollar or Treasury or similar Futures and Swap rates. The term usually begins at 3 months to 2 years for the futures strip component with the Swaps filling in the points to 10 years and beyond.

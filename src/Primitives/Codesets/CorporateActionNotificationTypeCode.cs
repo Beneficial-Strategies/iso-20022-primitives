@@ -29,7 +29,7 @@ public enum CorporateActionNotificationTypeCode
     [EnumMember(Value = "NEWM")]
     [IsoId("_bLJAxNp-Ed-ak6NoX_4Aeg_-464577409")]
     [Description(@"New notification.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Notification replacing a previously sent notification.

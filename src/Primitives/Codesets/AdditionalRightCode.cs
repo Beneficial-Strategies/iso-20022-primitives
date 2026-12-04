@@ -26,7 +26,7 @@ public enum AdditionalRightCode
     [EnumMember(Value = "WQPS")]
     [IsoId("_bmtictp-Ed-ak6NoX_4Aeg_49222869")]
     [Description(@"Defines a written question proposal.")]
-    WrittenQuestionProposal,
+    WrittenQuestionProposal = 1,
 
     /// <summary>
     /// Defines a resolution proposal.

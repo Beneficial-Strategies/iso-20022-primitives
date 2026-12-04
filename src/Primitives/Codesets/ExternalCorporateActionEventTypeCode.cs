@@ -27,7 +27,7 @@ public enum ExternalCorporateActionEventTypeCode
     [Description(
         @"Funds related event in which the income that accrues during an accounting period is retained within the fund instead of being paid away to investors."
     )]
-    Accumulation,
+    Accumulation = 1,
 
     /// <summary>
     /// Trading in the security has commenced or security has been re-activated after a suspension in trading.

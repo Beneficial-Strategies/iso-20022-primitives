@@ -26,7 +26,7 @@ public enum SequenceTypeCode
     [EnumMember(Value = "FRST")]
     [IsoId("_ZKZRAtp-Ed-ak6NoX_4Aeg_249427417")]
     [Description(@"First collection of a series of direct debit instructions.")]
-    First,
+    First = 1,
 
     /// <summary>
     /// Direct debit instruction where the debtor&apos;s authorisation is used for regular direct debit transactions initiated by the creditor.

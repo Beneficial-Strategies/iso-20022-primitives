@@ -42,7 +42,7 @@ public enum CorporateActionEventTypeV6Code
     [Description(
         @"Dividend payment where holders can keep cash or have the cash reinvested in the market by the issuer into additional shares in the issuing company. To be distinguished from DVOP as the company invests the dividend in the market rather than creating new share capital in exchange for the dividend."
     )]
-    DividendReinvestment,
+    DividendReinvestment = 1,
 
     /// <summary>
     /// Event is the distribution of profits resulting from the sale of securities. Shareholders of mutual funds, unit trusts, or SICAVs are recipients of capital gains distributions and are often reinvested in additional shares of the fund.

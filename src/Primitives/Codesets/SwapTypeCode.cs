@@ -26,7 +26,7 @@ public enum SwapTypeCode
     [EnumMember(Value = "FFMC")]
     [IsoId("_lG-OQCSpEeWsI5Sp3-B3zg")]
     [Description(@"Float to Float Multi Currency Swap.")]
-    FloatToFloatMultiCurrencySwap,
+    FloatToFloatMultiCurrencySwap = 1,
 
     /// <summary>
     /// Inflation Multi Currency Swap.

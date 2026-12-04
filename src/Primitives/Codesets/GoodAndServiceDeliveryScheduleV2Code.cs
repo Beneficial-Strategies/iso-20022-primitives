@@ -24,7 +24,7 @@ public enum GoodAndServiceDeliveryScheduleV2Code
     [EnumMember(Value = "ONDL")]
     [IsoId("_rEt8CI16EfC7DL86GVtK-Q")]
     [Description(@"Overnight delivery.")]
-    OvernightDelivery,
+    OvernightDelivery = 1,
 
     /// <summary>
     /// Other delivery schedule defined at national level.

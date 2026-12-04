@@ -24,7 +24,7 @@ public enum FraudReportingActionCode
     [EnumMember(Value = "NEWF")]
     [IsoId("_r0wFEHbBEeef9c2nwgY9Xw")]
     [Description(@"New fraud information not reported yet.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Fraud information already reported.

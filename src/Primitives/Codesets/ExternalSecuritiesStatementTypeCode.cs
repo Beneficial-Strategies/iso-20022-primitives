@@ -28,7 +28,7 @@ public enum ExternalSecuritiesStatementTypeCode
     [EnumMember(Value = "RGAD")]
     [IsoId("_pqqEgAJ4EfGAP_FOfstLIw")]
     [Description(@"Statement is a registered holder names(s) and address statement.")]
-    RegisteredHolderNamesAndAddress,
+    RegisteredHolderNamesAndAddress = 1,
 
     /// <summary>
     /// Statement is a security holder reference number and registration statement.

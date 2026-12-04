@@ -36,7 +36,7 @@ public enum DividendRateTypeCode
     [EnumMember(Value = "CAPO")]
     [IsoId("_axET59p-Ed-ak6NoX_4Aeg_-94999049")]
     [Description(@"Rate relating to the underlying security for which capital is distributed.")]
-    CapitalPortion,
+    CapitalPortion = 1,
 
     /// <summary>
     /// Rate resulting from a fully franked dividend paid by a company; the rate includes tax credit for companies that have made sufficient tax payments during the fiscal period.

@@ -25,7 +25,7 @@ public enum NetworkManagementTypeCode
     [EnumMember(Value = "DSFW")]
     [IsoId("_xhPBsFWOEeeiG_nL4vgKnQ")]
     [Description(@"Disable receipt of store and forward advice and notification messages.")]
-    DisableStoreAndForward,
+    DisableStoreAndForward = 1,
 
     /// <summary>
     /// Detects whether communication at application level is still active.

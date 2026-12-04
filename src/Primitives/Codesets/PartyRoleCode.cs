@@ -39,7 +39,7 @@ public enum PartyRoleCode
     [Description(
         @"Party in a financial institution responsible for the management of liquidity for the financial institution. This party has access to some functions available on the system, such as the liquidity transfers ormanagement of standing instructions for liquidity control."
     )]
-    LiquidityManager,
+    LiquidityManager = 1,
 
     /// <summary>
     /// Party in a financial institution responsible for the management of the limits. This party is responsible for fixing, modifying, or suspending limits as relevant for the management of counterpart risk or systemic risk containment.

@@ -24,7 +24,7 @@ public enum ConductClassificationCode
     [EnumMember(Value = "STAN")]
     [IsoId("_kd8QoBdvEeKYM7Bc71nDlA")]
     [Description(@"Standard.")]
-    Standard,
+    Standard = 1,
 
     /// <summary>
     /// Non standard or unusual.

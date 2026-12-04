@@ -25,7 +25,7 @@ public enum GoodAndServiceDeliveryScheduleCode
     [EnumMember(Value = "SDDL")]
     [IsoId("_qfb5gD5KEeyHI64WSlzTlg")]
     [Description(@"Same day delivery.|")]
-    SameDayDelivery,
+    SameDayDelivery = 1,
 
     /// <summary>
     /// Overnight delivery.

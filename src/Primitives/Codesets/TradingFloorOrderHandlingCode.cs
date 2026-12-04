@@ -26,7 +26,7 @@ public enum TradingFloorOrderHandlingCode
     [Description(
         @"Indicates that the order should be executed automatically, private initiative, no broker intervention. Its sales trading desk will not be informed of the order and trade."
     )]
-    AutomatedPrivate,
+    AutomatedPrivate = 1,
 
     /// <summary>
     /// Indicates that the order should be executed automatically, public initiative, broker intervention allowed.

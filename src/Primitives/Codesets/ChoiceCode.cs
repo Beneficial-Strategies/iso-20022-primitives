@@ -23,7 +23,7 @@ public enum ChoiceCode
     [EnumMember(Value = "OPTI")]
     [IsoId("_a_OEodp-Ed-ak6NoX_4Aeg_-736182104")]
     [Description(@"Separation is optional.")]
-    Optional,
+    Optional = 1,
 
     /// <summary>
     /// Separation is mandatory.

@@ -32,7 +32,7 @@ public enum OutputFormatCode
     [EnumMember(Value = "TEXT")]
     [IsoId("_yWkVMHr5EeSZrs_hiwNOWA")]
     [Description(@"Text without format attributes.")]
-    SimpleText,
+    SimpleText = 1,
 
     /// <summary>
     /// Predefined configured messages, identified by a reference.

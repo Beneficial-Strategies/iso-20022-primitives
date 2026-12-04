@@ -24,7 +24,7 @@ public enum AttestationValueCode
     [EnumMember(Value = "CLAI")]
     [IsoId("_tg4EUAMkEeujMs2LsB3mMw")]
     [Description(@"Attestation claimed.")]
-    Claimed,
+    Claimed = 1,
 
     /// <summary>
     /// Attestation not claimed.

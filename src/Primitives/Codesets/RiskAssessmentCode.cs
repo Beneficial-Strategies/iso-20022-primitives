@@ -24,7 +24,7 @@ public enum RiskAssessmentCode
     [EnumMember(Value = "APPU")]
     [IsoId("_FPaQgJliEeu76rs9yGlfEg")]
     [Description(@"Recommended to approve unconditionally.")]
-    ApproveUnconditionally,
+    ApproveUnconditionally = 1,
 
     /// <summary>
     /// Recommended to approve conditionally.

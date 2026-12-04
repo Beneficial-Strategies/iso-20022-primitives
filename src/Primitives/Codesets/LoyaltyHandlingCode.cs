@@ -26,7 +26,7 @@ public enum LoyaltyHandlingCode
     [Description(
         @"No loyalty card to read and loyalty transaction to process. 	Any attempt to enter a pure loyalty card is rejected."
     )]
-    Forbidden,
+    Forbidden = 1,
 
     /// <summary>
     /// The loyalty transaction is already processed, no loyalty card or loyalty transaction to process.

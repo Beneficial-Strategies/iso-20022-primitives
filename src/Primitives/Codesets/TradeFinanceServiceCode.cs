@@ -24,7 +24,7 @@ public enum TradeFinanceServiceCode
     [EnumMember(Value = "PORS")]
     [IsoId("_YmyNodp-Ed-ak6NoX_4Aeg_274027739")]
     [Description(@"Code for purchase order services.")]
-    PurchaseOrderServices,
+    PurchaseOrderServices = 1,
 
     /// <summary>
     /// Code for level 1 services.

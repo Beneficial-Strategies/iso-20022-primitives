@@ -30,7 +30,7 @@ public enum TerminalManagementActionResultCode
     [EnumMember(Value = "ACCD")]
     [IsoId("_KT7XqH1DEeCF8NjrBemJWQ_562595362")]
     [Description(@"Access is denied while performing the action.")]
-    AccessDenied,
+    AccessDenied = 1,
 
     /// <summary>
     /// Problem to connect while performing the action.

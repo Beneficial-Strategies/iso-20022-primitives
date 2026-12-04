@@ -24,7 +24,7 @@ public enum ATMCommandReasonCode
     [EnumMember(Value = "DIAG")]
     [IsoId("_vsp7cItGEeSxlKlAGYErFg")]
     [Description(@"Request the status of or action from the ATM to perform a diagnostic.")]
-    Diagnostic,
+    Diagnostic = 1,
 
     /// <summary>
     /// Supervise the ATM.

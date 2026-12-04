@@ -24,7 +24,7 @@ public enum InvestmentFundFeeCode
     [EnumMember(Value = "ACCT")]
     [IsoId("_SutpUziAEeaH-93K5JKmzw")]
     [Description(@"Fee paid for accounting services rendered.")]
-    AccountingFee,
+    AccountingFee = 1,
 
     /// <summary>
     /// Fee paid by the investor to the fund or fund management company when redeeming.

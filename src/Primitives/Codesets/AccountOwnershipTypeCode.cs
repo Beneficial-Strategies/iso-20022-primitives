@@ -31,7 +31,7 @@ public enum AccountOwnershipTypeCode
     [Description(
         @"Two or more individuals own shares of the same account. Upon the death of one of the account owners, the entire account ownership is passed onto the surviving owners."
     )]
-    JointAccountWithSurvivorshipRights,
+    JointAccountWithSurvivorshipRights = 1,
 
     /// <summary>
     /// Two or more individuals of legal age own shares of the same account. Upon the death of one of the account owners, the respective percentage of the ownership is transferred to the deceased&apos;s estate.

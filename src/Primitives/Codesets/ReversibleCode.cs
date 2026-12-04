@@ -28,7 +28,7 @@ public enum ReversibleCode
     [Description(
         @"Securities lending contract can be ended by the borrower before the expiration date."
     )]
-    Reversible,
+    Reversible = 1,
 
     /// <summary>
     /// Securities lending contract can not be ended by the borrower before the expiration date.

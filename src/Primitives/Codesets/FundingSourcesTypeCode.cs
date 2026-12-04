@@ -24,7 +24,7 @@ public enum FundingSourcesTypeCode
     [EnumMember(Value = "REPO")]
     [IsoId("_kDhdkFXJEeeUQbJN-rt4dg")]
     [Description(@"Type of a funding source is repo or buy sell back.")]
-    RepoOrBSB,
+    RepoOrBSB = 1,
 
     /// <summary>
     /// Type of a funding source is cash collateral from securities lending.

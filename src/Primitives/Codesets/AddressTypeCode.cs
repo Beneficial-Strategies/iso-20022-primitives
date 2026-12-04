@@ -24,7 +24,7 @@ public enum AddressTypeCode
     [EnumMember(Value = "HOME")]
     [IsoId("_bnAdYNp-Ed-ak6NoX_4Aeg_-921865024")]
     [Description(@"Address is the home address.")]
-    Residential,
+    Residential = 1,
 
     /// <summary>
     /// Address is the business address.

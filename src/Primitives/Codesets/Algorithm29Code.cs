@@ -26,7 +26,7 @@ public enum Algorithm29Code
     [Description(
         @"Edward Curve Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm."
     )]
-    EddsaSha256,
+    EddsaSha256 = 1,
 
     /// <summary>
     /// Edward Curve Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.

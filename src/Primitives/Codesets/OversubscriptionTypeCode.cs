@@ -24,7 +24,7 @@ public enum OversubscriptionTypeCode
     [EnumMember(Value = "UNLD")]
     [IsoId("_1puekDL3EeKU9IrkkToqcw_2035989338")]
     [Description(@"Unlimited oversubscription.")]
-    Unlimited,
+    Unlimited = 1,
 
     /// <summary>
     /// The subscription is limited by quantity or percentage.

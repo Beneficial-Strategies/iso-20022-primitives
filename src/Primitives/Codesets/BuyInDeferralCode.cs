@@ -24,7 +24,7 @@ public enum BuyInDeferralCode
     [EnumMember(Value = "DEFN")]
     [IsoId("_4hbCEJwVEeqtp-LOti013g")]
     [Description(@"Buy-in is not deferred.")]
-    BuyInNotDeferred,
+    BuyInNotDeferred = 1,
 
     /// <summary>
     /// Buy-in is deferred.

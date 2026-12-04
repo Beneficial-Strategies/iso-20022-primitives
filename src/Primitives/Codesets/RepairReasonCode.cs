@@ -26,7 +26,7 @@ public enum RepairReasonCode
     [Description(
         @"Unrecognised or invalid processing batch, that is, daytime/realtime while only possible to settle in overnight batch."
     )]
-    ProcessingBatch,
+    ProcessingBatch = 1,
 
     /// <summary>
     /// Unrecognised or invalid transaction call delay.

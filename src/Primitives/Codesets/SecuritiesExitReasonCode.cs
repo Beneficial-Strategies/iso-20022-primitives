@@ -24,7 +24,7 @@ public enum SecuritiesExitReasonCode
     [EnumMember(Value = "REST")]
     [IsoId("_10TW4TL3EeKU9IrkkToqcw_-297324899")]
     [Description(@"Shares are restricted.")]
-    Restricted,
+    Restricted = 1,
 
     /// <summary>
     /// Shares are non transferable.

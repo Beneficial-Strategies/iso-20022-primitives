@@ -27,7 +27,7 @@ public enum ExternalAuthorityExchangeReasonCode
     [EnumMember(Value = "ADHR")]
     [IsoId("_uzf8g_RYEeuLhpyIdtJzwg")]
     [Description(@"Ad hoc request.")]
-    AdHocRequest,
+    AdHocRequest = 1,
 
     /// <summary>
     /// Competent Authority for Buyer Branch.

@@ -24,7 +24,7 @@ public enum VerificationCode
     [EnumMember(Value = "ERRR")]
     [IsoId("_XGJrIGjpEeSDR-pyia6Xtg")]
     [Description(@"Device or entity to perform the verification was unavailable.")]
-    TechnicalError,
+    TechnicalError = 1,
 
     /// <summary>
     /// Verification was successful.

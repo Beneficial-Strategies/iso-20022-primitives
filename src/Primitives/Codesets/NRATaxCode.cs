@@ -24,7 +24,7 @@ public enum NRATaxCode
     [EnumMember(Value = "T011")]
     [IsoId("_1yqYIDL3EeKU9IrkkToqcw_1138535937")]
     [Description(@"Tax category for domestic source income dividends.")]
-    DomesticIncomeDividend,
+    DomesticIncomeDividend = 1,
 
     /// <summary>
     /// Tax category for foreign source income dividends.

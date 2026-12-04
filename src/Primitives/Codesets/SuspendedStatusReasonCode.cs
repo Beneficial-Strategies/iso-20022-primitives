@@ -30,7 +30,7 @@ public enum SuspendedStatusReasonCode
     [Description(
         @"There is a suspension of pricing. The order will stay on the books until the next pricing."
     )]
-    PriceSuspension,
+    PriceSuspension = 1,
 
     /// <summary>
     /// There is a fund overflow.

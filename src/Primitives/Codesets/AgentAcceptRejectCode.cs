@@ -26,7 +26,7 @@ public enum AgentAcceptRejectCode
     [EnumMember(Value = "ACPT")]
     [IsoId("")]
     [Description(@"Offer approved by agent.")]
-    Accept,
+    Accept = 1,
 
     /// <summary>
     /// Offer rejected by agent.

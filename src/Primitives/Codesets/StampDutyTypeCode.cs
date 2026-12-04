@@ -24,7 +24,7 @@ public enum StampDutyTypeCode
     [EnumMember(Value = "SDRU")]
     [IsoId("_ZPdXONp-Ed-ak6NoX_4Aeg_999066501")]
     [Description(@"SDRT paid outside of CSD on corporate action.")]
-    OutsideCSD,
+    OutsideCSD = 1,
 
     /// <summary>
     /// SDRT paid on another transaction.

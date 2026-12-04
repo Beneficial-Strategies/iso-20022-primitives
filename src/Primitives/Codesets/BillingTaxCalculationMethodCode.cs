@@ -24,7 +24,7 @@ public enum BillingTaxCalculationMethodCode
     [EnumMember(Value = "NTAX")]
     [IsoId("_6Vm_wZqlEeGSON8vddiWzQ_-275092404")]
     [Description(@"No taxes are calculated or due on this account.")]
-    NoTaxes,
+    NoTaxes = 1,
 
     /// <summary>
     /// Line-by-line per service calculation and settlement currency translation.

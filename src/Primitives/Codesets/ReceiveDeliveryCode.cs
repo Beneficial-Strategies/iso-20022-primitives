@@ -24,7 +24,7 @@ public enum ReceiveDeliveryCode
     [EnumMember(Value = "DELI")]
     [IsoId("_ZafiiNp-Ed-ak6NoX_4Aeg_448211319")]
     [Description(@"Financial instruments will be debited from the safekeeping account.")]
-    Delivery,
+    Delivery = 1,
 
     /// <summary>
     /// Financial instruments will be credited to the safekeeping account.

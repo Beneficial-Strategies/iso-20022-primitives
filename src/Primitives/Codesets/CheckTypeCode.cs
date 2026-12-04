@@ -24,7 +24,7 @@ public enum CheckTypeCode
     [EnumMember(Value = "PERS")]
     [IsoId("_OZCGwNtbEeipuvJHTHIw9A")]
     [Description(@"The check belongs to an individual.")]
-    PersonalCheck,
+    PersonalCheck = 1,
 
     /// <summary>
     /// The check belongs to a Company or a professional entity.

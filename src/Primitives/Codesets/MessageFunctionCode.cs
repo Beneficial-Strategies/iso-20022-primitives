@@ -59,7 +59,7 @@ public enum MessageFunctionCode
     [Description(
         @"The initiator requests an authorisation without financial impact to complete the transaction."
     )]
-    AuthorisationRequest,
+    AuthorisationRequest = 1,
 
     /// <summary>
     /// Response for authorisation without financial capture.

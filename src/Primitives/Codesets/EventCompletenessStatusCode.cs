@@ -24,7 +24,7 @@ public enum EventCompletenessStatusCode
     [EnumMember(Value = "COMP")]
     [IsoId("_ajDtGNp-Ed-ak6NoX_4Aeg_1323729253")]
     [Description(@"Event details are complete.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Event details are not complete.

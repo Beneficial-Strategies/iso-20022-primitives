@@ -24,7 +24,7 @@ public enum CustomerTypeCode
     [EnumMember(Value = "INPE")]
     [IsoId("_s5GxEFzCEeeDqe2giKl0eQ")]
     [Description(@"Customer acting on his own as an individual.")]
-    IndividualPerson,
+    IndividualPerson = 1,
 
     /// <summary>
     /// Customer acting on behalf of a corporation  (e.g. in the framework of an employment contract).

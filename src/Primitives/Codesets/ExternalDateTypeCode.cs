@@ -23,7 +23,7 @@ public enum ExternalDateTypeCode
     [EnumMember(Value = "INDA")]
     [IsoId("_ExternalDateTypeCode_InvoiceDate")]
     [Description(@"Relates to the invoice date.")]
-    InvoiceDate,
+    InvoiceDate = 1,
 
     /// <summary>
     /// Date type is not available.

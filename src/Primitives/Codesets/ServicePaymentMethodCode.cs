@@ -26,7 +26,7 @@ public enum ServicePaymentMethodCode
     [Description(
         @"Allows the bank to offset a service charge with interest earned on the deposit account balance. The actual charges arising from balance compensable services are always calculated and charged at month end. Used in the USA."
     )]
-    BalanceCompensable,
+    BalanceCompensable = 1,
 
     /// <summary>
     /// Charge is not balance compensable and is due. In the absence of balance compensable charges in Europe, this would be the most commonly used code for services that are billed at month end.

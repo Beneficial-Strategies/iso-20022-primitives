@@ -24,7 +24,7 @@ public enum CollateralQualityTypeCode
     [EnumMember(Value = "INVG")]
     [IsoId("_TmHhcC7YEea1cMkrGwA6Gg")]
     [Description(@"Security that is classified as investment grade according to external ratings.")]
-    InvestmentGrade,
+    InvestmentGrade = 1,
 
     /// <summary>
     /// Security with a rating different than investment grade.

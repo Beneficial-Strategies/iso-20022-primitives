@@ -25,7 +25,7 @@ public enum PairedReconciledCode
     [EnumMember(Value = "RECO")]
     [IsoId("_AjtvICmtEeerta_tWXAsWQ")]
     [Description(@"Reconciled.")]
-    Reconciled,
+    Reconciled = 1,
 
     /// <summary>
     /// Paired.

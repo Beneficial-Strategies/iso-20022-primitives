@@ -24,7 +24,7 @@ public enum PartyExceptionTypeCode
     [EnumMember(Value = "AGGR")]
     [IsoId("_Y_OwoGveEe2Re-GccwOX8g")]
     [Description(@"Aggregated orders")]
-    AggregatedOrders,
+    AggregatedOrders = 1,
 
     /// <summary>
     /// Aggregated orders.

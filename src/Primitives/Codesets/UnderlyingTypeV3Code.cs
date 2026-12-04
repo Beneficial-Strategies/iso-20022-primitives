@@ -29,7 +29,7 @@ public enum UnderlyingTypeV3Code
     [EnumMember(Value = "BSKT")]
     [IsoId("_JuMQjn50EeasY4u9QTizPQ")]
     [Description(@"Underlying is a basket.")]
-    Basket,
+    Basket = 1,
 
     /// <summary>
     /// Underlying is a bond.

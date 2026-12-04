@@ -26,7 +26,7 @@ public enum PersonIdentificationTypeV2Code
     [EnumMember(Value = "CCPT")]
     [IsoId("_aHCfd9p-Ed-ak6NoX_4Aeg_-1026529330")]
     [Description(@"Number assigned by a passport authority to a passport.")]
-    PassportNumber,
+    PassportNumber = 1,
 
     /// <summary>
     /// Account issued by the Central Provident Fund Board (Singapore).

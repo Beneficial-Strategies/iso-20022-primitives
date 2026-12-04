@@ -27,7 +27,7 @@ public enum FileActionTypeCode
     [EnumMember(Value = "ADDD")]
     [IsoId("_r5DkgFDpEee94_dUz-hvgw")]
     [Description(@"Add a new record or file.")]
-    Add,
+    Add = 1,
 
     /// <summary>
     /// Update an existing record or file.

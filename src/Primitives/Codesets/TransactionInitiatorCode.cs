@@ -24,7 +24,7 @@ public enum TransactionInitiatorCode
     [EnumMember(Value = "MERC")]
     [IsoId("_jfoDt2zfEemD24gVaMSpeA")]
     [Description(@"Merchant initiated transaction.")]
-    Merchant,
+    Merchant = 1,
 
     /// <summary>
     /// Customer initiated transaction.

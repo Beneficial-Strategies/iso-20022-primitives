@@ -26,7 +26,7 @@ public enum CollateralRoleCode
     [EnumMember(Value = "TAKE")]
     [IsoId("_jS1PgCDCEeaned5xL18mUQ")]
     [Description(@"Collateral taker. ")]
-    CollateralTaker,
+    CollateralTaker = 1,
 
     /// <summary>
     /// Collateral giver.

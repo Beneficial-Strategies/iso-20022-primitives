@@ -28,7 +28,7 @@ public enum ExternalPersonIdentificationCode
     [EnumMember(Value = "ARNU")]
     [IsoId("_tsaYpvRYEeuLhpyIdtJzwg")]
     [Description(@"Number assigned by a social security agency to identify a non-resident person.")]
-    AlienRegistrationNumber,
+    AlienRegistrationNumber = 1,
 
     /// <summary>
     /// Number assigned by an authority to identify the passport number of a person.

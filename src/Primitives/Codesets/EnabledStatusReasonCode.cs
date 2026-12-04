@@ -24,5 +24,5 @@ public enum EnabledStatusReasonCode
     [EnumMember(Value = "MODI")]
     [IsoId("_Cny84GBhEeaR1OOiVxm3Gg")]
     [Description(@"Modification to the account data is in process.")]
-    Modified,
+    Modified = 1,
 }

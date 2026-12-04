@@ -26,7 +26,7 @@ public enum TradingVenueCode
     [Description(
         @"Organization that has the legally delegated or invested authority, capacity, or power to perform a designated function."
     )]
-    NationalCompetentAuthority,
+    NationalCompetentAuthority = 1,
 
     /// <summary>
     /// Person authorised under the provisions established in the regulation to provide the service of publishing trade reports on behalf of investment firms.

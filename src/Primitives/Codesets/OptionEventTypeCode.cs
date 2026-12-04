@@ -24,7 +24,7 @@ public enum OptionEventTypeCode
     [EnumMember(Value = "CLST")]
     [IsoId("_Vg3rEMR0EeOg-a7zWL_U0A")]
     [Description(@"Notice of a close out of the position.")]
-    CloseOut,
+    CloseOut = 1,
 
     /// <summary>
     /// First confirmation.

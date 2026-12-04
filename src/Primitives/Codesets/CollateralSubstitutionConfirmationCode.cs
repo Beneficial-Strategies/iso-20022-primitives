@@ -26,7 +26,7 @@ public enum CollateralSubstitutionConfirmationCode
     [Description(
         @"Notification that the collateral substitution, that is new piece(s) of collateral, have been released."
     )]
-    CollateralSubstitutionReleased,
+    CollateralSubstitutionReleased = 1,
 
     /// <summary>
     /// Confirmation that the collateral substitution, that is new piece(s) of collateral, have been received.

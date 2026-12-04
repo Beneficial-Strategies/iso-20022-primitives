@@ -26,7 +26,7 @@ public enum FATCASourceStatusCode
     [Description(
         @"Source of the Foreign Account Tax Compliance Act (FATCA) status is as declared by the investor."
     )]
-    Declared,
+    Declared = 1,
 
     /// <summary>
     /// Source of the Foreign Account Tax Compliance Act (FATCA) status calculated.

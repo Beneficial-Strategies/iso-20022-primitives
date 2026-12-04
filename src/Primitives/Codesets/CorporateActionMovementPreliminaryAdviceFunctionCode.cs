@@ -26,7 +26,7 @@ public enum CorporateActionMovementPreliminaryAdviceFunctionCode
     [EnumMember(Value = "ENTL")]
     [IsoId("_u2ONQDQTEe2o-K1dwNg8Gg")]
     [Description(@"Message is an entitlement.")]
-    Entitlement,
+    Entitlement = 1,
 
     /// <summary>
     /// Message is a preadvice of movement.

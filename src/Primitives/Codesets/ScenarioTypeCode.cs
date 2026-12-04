@@ -28,7 +28,7 @@ public enum ScenarioTypeCode
     [Description(
         @"Scenario that replays an event that occurred in the past, including antithetic historical scenarios."
     )]
-    Historical,
+    Historical = 1,
 
     /// <summary>
     /// Scenario that is defined by a hypothetical or theoretical event that may happen in the future.

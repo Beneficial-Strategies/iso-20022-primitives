@@ -26,7 +26,7 @@ public enum AmountDirectionCode
     [EnumMember(Value = "DBIT")]
     [IsoId("_boymFtp-Ed-ak6NoX_4Aeg_-1454013233")]
     [Description(@"Operation is a decrease.")]
-    Debit,
+    Debit = 1,
 
     /// <summary>
     /// Operation is an increase.

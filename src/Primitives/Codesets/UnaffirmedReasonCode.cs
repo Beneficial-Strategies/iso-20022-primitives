@@ -26,5 +26,5 @@ public enum UnaffirmedReasonCode
     [EnumMember(Value = "NAFF")]
     [IsoId("__q6WQNojEeC60axPepSq7g_1606974359")]
     [Description(@"Specifies the reason the counterparty has not affirmed.")]
-    CounterpartyNotAffirmed,
+    CounterpartyNotAffirmed = 1,
 }

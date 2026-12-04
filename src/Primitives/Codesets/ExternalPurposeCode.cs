@@ -30,7 +30,7 @@ public enum ExternalPurposeCode
     [Description(
         @"Delayed draw funding. Certain issuers may utilize delayed draw loans whereby the lender is committed to fund cash|within a specified period once a call is made by the issuer. The lender receives a fee for entering into such a|commitment"
     )]
-    BankLoanDelayedDrawFunding,
+    BankLoanDelayedDrawFunding = 1,
 
     /// <summary>
     /// Bank loan fees. Cash activity related to specific bank loan fees, including (a) agent / assignment fees; (b) amendment fees; (c) commitment fees; (d) consent fees; (e) cost of carry fees; (f) delayed compensation fees; (g)|facility fees; (h) fronting fees; (i) funding fees; (j) letter of credit assignment fees

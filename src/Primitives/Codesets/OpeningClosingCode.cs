@@ -24,7 +24,7 @@ public enum OpeningClosingCode
     [EnumMember(Value = "CLOP")]
     [IsoId("_aO8eQdp-Ed-ak6NoX_4Aeg_-1120350445")]
     [Description(@"Indicates that the trade is to close a position.")]
-    ClosePosition,
+    ClosePosition = 1,
 
     /// <summary>
     /// Indicates that the trade is to open a position.

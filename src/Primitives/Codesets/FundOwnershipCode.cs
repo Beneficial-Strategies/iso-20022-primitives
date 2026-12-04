@@ -24,7 +24,7 @@ public enum FundOwnershipCode
     [EnumMember(Value = "YALL")]
     [IsoId("_bNgkMCDXEeWCLu74WLgP4w")]
     [Description(@"All shares owned.")]
-    AllOwned,
+    AllOwned = 1,
 
     /// <summary>
     /// Not all shares owned.

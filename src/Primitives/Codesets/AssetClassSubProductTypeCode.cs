@@ -72,7 +72,7 @@ public enum AssetClassSubProductTypeCode
     [EnumMember(Value = "DIRY")]
     [IsoId("_SMFEsM49EeSc85GUbgBycw")]
     [Description(@"Commodity of type dairy.")]
-    Dairy,
+    Dairy = 1,
 
     /// <summary>
     /// Commodity of type forestry.

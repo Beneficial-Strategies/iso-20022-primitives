@@ -27,7 +27,7 @@ public enum ExternalNarrativeTypeCode
     [EnumMember(Value = "ADDI")]
     [IsoId("_uPvII_RYEeuLhpyIdtJzwg")]
     [Description(@"Narrative text describing the additional terms and conditions.")]
-    AdditionalTermsAndConditions,
+    AdditionalTermsAndConditions = 1,
 
     /// <summary>
     /// Narrative text describing the charge details.

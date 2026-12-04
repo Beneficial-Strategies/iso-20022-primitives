@@ -27,7 +27,7 @@ public enum ExternalContractBalanceTypeCode
     [EnumMember(Value = "EXPC")]
     [IsoId("_uUDnc_RYEeuLhpyIdtJzwg")]
     [Description(@"Revolver loan current utilisation (applicable on loan contracts types)")]
-    CurrentUtilisation,
+    CurrentUtilisation = 1,
 
     /// <summary>
     /// Total loan utilisation for loans with total loan limit  (applicable on loan contracts types)

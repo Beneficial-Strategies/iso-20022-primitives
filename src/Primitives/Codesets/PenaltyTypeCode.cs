@@ -26,7 +26,7 @@ public enum PenaltyTypeCode
     [Description(
         @"Applies from the intended settlement date until the matching date. The penalty is charged to the participant who was last to enter or modify the relevant settlement instruction."
     )]
-    LateMatchingFailedPenalty,
+    LateMatchingFailedPenalty = 1,
 
     /// <summary>
     /// Penalties apply to instructions that fail to settle on the intended settlement date.

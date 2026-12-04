@@ -27,7 +27,7 @@ public enum ExternalTypeOfPartyCode
     [EnumMember(Value = "ADVP")]
     [IsoId("_uQCDGfRYEeuLhpyIdtJzwg")]
     [Description(@"Party advising the undertaking.")]
-    AdvisingParty,
+    AdvisingParty = 1,
 
     /// <summary>
     /// Any bank.

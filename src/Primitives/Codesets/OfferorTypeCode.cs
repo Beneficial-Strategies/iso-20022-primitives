@@ -26,7 +26,7 @@ public enum OfferorTypeCode
     [EnumMember(Value = "SELF")]
     [IsoId("_1oYawTL3EeKU9IrkkToqcw_-1991997331")]
     [Description(@"Offeror is the issuing company.")]
-    Self,
+    Self = 1,
 
     /// <summary>
     /// Offer is made by the third party.

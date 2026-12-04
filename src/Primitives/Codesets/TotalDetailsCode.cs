@@ -26,7 +26,7 @@ public enum TotalDetailsCode
     [EnumMember(Value = "PIID")]
     [IsoId("_2UMGQN6SEeiwsev40qZGEQ")]
     [Description(@"Give the totals result per POI Identification value.")]
-    PerPOIIdentification,
+    PerPOIIdentification = 1,
 
     /// <summary>
     /// Give the totals result per Sale Identification value.

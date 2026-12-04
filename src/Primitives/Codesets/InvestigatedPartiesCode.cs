@@ -26,7 +26,7 @@ public enum InvestigatedPartiesCode
     [Description(
         @"Investigated parties are all parties playig a role matching the search criteria."
     )]
-    AllParties,
+    AllParties = 1,
 
     /// <summary>
     /// Investigated party is the owner.

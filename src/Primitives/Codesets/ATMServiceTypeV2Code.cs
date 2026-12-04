@@ -23,7 +23,7 @@ public enum ATMServiceTypeV2Code
     [EnumMember(Value = "ACCD")]
     [IsoId("_ATMServiceTypeV2Code_AccountDownload")]
     [Description(@"Download accounts associated to the customer card.")]
-    AccountDownload,
+    AccountDownload = 1,
 
     /// <summary>
     /// Request a full statement (that is a legal statement) related to a customer account.

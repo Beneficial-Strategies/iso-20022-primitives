@@ -24,7 +24,7 @@ public enum AdditionalServiceResultCode
     [EnumMember(Value = "PERF")]
     [IsoId("_2ed0UJ1JEeublrfU-wN95w")]
     [Description(@"The service was performed.")]
-    Performed,
+    Performed = 1,
 
     /// <summary>
     /// The service was not performed.

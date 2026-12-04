@@ -28,7 +28,7 @@ public enum CustomerHandlingInstructionsCode
     [Description(
         @"Market or limit order that is to be executed in its entirety as soon as it is submitted; if not so executed, the order is to be cancelled."
     )]
-    FillOrKill,
+    FillOrKill = 1,
 
     /// <summary>
     /// Market or limit order to be executed in whole or in part as soon as it is submitted; any portion not so executed is to be cancelled.

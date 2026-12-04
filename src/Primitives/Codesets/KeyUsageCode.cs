@@ -24,7 +24,7 @@ public enum KeyUsageCode
     [EnumMember(Value = "ENCR")]
     [IsoId("_KSSY6X1DEeCF8NjrBemJWQ_-430910960")]
     [Description(@"Key may encrypt.")]
-    Encryption,
+    Encryption = 1,
 
     /// <summary>
     /// Key may decrypt.

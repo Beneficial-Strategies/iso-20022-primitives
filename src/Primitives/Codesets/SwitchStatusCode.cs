@@ -27,7 +27,7 @@ public enum SwitchStatusCode
     [Description(
         @"Account switch is terminated. ||Usage: Terminated status should be used when the account switch service receives and validates a terminate switch request."
     )]
-    Termination,
+    Termination = 1,
 
     /// <summary>
     /// Information is requested for the account switch.

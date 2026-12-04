@@ -26,5 +26,5 @@ public enum InRepairStatusReasonCode
     [Description(
         @"Order has been accepted and centralised before the cut off, but with different sales agreement than the one provided in the order."
     )]
-    CommercialAgreement,
+    CommercialAgreement = 1,
 }

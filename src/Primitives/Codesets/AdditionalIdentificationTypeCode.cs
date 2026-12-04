@@ -24,7 +24,7 @@ public enum AdditionalIdentificationTypeCode
     [EnumMember(Value = "ATNU")]
     [IsoId("_AEXInfJXEeiJn9rM2Znz2w")]
     [Description(@"Contains the Austin-Tetra Number assigned to the card acceptor.")]
-    AustinTetra,
+    AustinTetra = 1,
 
     /// <summary>
     /// Contains the North American Industry Classification System (NAICS) code assigned to the card acceptor.

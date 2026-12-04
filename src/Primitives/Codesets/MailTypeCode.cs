@@ -24,7 +24,7 @@ public enum MailTypeCode
     [EnumMember(Value = "AIRM")]
     [IsoId("_TWh08CCXEeWJd9HF2tO7BA")]
     [Description(@"Air mail.")]
-    AirMail,
+    AirMail = 1,
 
     /// <summary>
     /// Ordinary mail.

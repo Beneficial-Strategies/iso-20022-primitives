@@ -24,7 +24,7 @@ public enum MaturityRedemptionTypeCode
     [EnumMember(Value = "FRED")]
     [IsoId("_Ygq-kNp-Ed-ak6NoX_4Aeg_-429554626")]
     [Description(@"Indicates that the type of redemption at maturity is final.")]
-    FinalRedemption,
+    FinalRedemption = 1,
 
     /// <summary>
     /// Indicates that the type of redemption at maturity is partial without reduction.

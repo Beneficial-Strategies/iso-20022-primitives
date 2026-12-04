@@ -24,7 +24,7 @@ public enum IntermediateSecurityDistributionTypeV2Code
     [EnumMember(Value = "BIDS")]
     [IsoId("_ChNbm6Q4EfCieoAD4BflNw")]
     [Description(@"Offer to existing holders by the issuing company to repurchase its own securities. The objective of the offer is to reduce the number of outstanding securities.")]
-    ReverseRights,
+    ReverseRights = 1,
 
     /// <summary>
     /// Bonus or capitalisation issue.

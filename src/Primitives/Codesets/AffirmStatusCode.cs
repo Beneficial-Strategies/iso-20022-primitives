@@ -24,7 +24,7 @@ public enum AffirmStatusCode
     [EnumMember(Value = "COMP")]
     [IsoId("_HDYCEEStEeSTS-T7FO4CUQ")]
     [Description(@"Data was successfully matched.")]
-    Compared,
+    Compared = 1,
 
     /// <summary>
     /// Format of upload data was right, and system receives successfully.

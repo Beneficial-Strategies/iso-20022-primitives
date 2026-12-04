@@ -26,7 +26,7 @@ public enum SaleCapabilitiesCode
     [Description(
         @"To display to the Cashier a new state on which the POI is entering. 	For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer."
     )]
-    CashierStatus,
+    CashierStatus = 1,
 
     /// <summary>
     /// To display to the Cashier information related to an error situation occurring on the POI.

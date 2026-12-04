@@ -30,7 +30,7 @@ public enum DeniedReasonCode
     [EnumMember(Value = "ADEA")]
     [IsoId("_avuQENp-Ed-ak6NoX_4Aeg_-249519437")]
     [Description(@"Received after the account servicer's deadline.")]
-    AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Repo call request was denied since another call already applies.

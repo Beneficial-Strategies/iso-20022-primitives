@@ -26,7 +26,7 @@ public enum EUDividendStatusCode
     [EnumMember(Value = "DIVI")]
     [IsoId("_aiUGMNp-Ed-ak6NoX_4Aeg_-1873978987")]
     [Description(@"Dividend is in the scope of the directive.")]
-    DividendInScope,
+    DividendInScope = 1,
 
     /// <summary>
     /// Dividend is out of the scope of the directive.

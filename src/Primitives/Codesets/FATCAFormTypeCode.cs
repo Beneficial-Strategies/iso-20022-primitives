@@ -26,7 +26,7 @@ public enum FATCAFormTypeCode
     [Description(
         @"Certificate of foreign status of beneficial owner (also known as IRS form W-8BEN)."
     )]
-    CertificateForeignStatusBeneficialOwner,
+    CertificateForeignStatusBeneficialOwner = 1,
 
     /// <summary>
     /// Certificate of loss of nationality.

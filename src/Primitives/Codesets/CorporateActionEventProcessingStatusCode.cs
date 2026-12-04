@@ -24,7 +24,7 @@ public enum CorporateActionEventProcessingStatusCode
     [EnumMember(Value = "COMP")]
     [IsoId("_bDZaB9p-Ed-ak6NoX_4Aeg_428864814")]
     [Description(@"Specifies that a corporate action event processing has been completed.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Specifies that a corporate action event processing has not been completed.

@@ -24,7 +24,7 @@ public enum InvestmentNeedCode
     [EnumMember(Value = "NSPE")]
     [IsoId("_gMLO8DcdEeidBoT_PugKiA")]
     [Description(@"No specific need.")]
-    None,
+    None = 1,
 
     /// <summary>
     /// Investment need is for green investment.

@@ -24,7 +24,7 @@ public enum FeeCollectionInitiatorCode
     [EnumMember(Value = "ACQR")]
     [IsoId("_JLz8kCxKEeyg-aG5nXcnfg")]
     [Description(@"Entity acquiring card transaction.")]
-    Acquirer,
+    Acquirer = 1,
 
     /// <summary>
     /// Entity issuing card.

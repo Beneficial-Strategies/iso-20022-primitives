@@ -24,7 +24,7 @@ public enum CertificateTypeCode
     [EnumMember(Value = "DFOR")]
     [IsoId("_a7y9Mdp-Ed-ak6NoX_4Aeg_309481135")]
     [Description(@"Certification of due formation and organisation.")]
-    DueFormationAndOrganisation,
+    DueFormationAndOrganisation = 1,
 
     /// <summary>
     /// Certificate of good standing.

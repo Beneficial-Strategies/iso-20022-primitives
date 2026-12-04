@@ -26,5 +26,5 @@ public enum OptionNumberCode
     [Description(
         @"The corporate action instruction is unsolicited, that is, the instruction has not been preceded by a corporate action notification."
     )]
-    Unsolicited,
+    Unsolicited = 1,
 }

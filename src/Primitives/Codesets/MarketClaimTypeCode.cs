@@ -28,7 +28,7 @@ public enum MarketClaimTypeCode
     [Description(
         @"Market claim that has been created due to a pending/failing settlement transaction, to ensure the event proceeds are delivered from the seller to the buyer."
     )]
-    MarketClaim,
+    MarketClaim = 1,
 
     /// <summary>
     /// Market claim that has been created due to a settled settlement transaction, to ensure the event proceeds are delivered from the buyer to the seller.

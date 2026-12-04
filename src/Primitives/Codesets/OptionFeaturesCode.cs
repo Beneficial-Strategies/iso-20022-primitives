@@ -41,7 +41,7 @@ public enum OptionFeaturesCode
     [Description(
         @"Feature whereby the holder must elect directly to the issuer's agent (issuer only supported option)."
     )]
-    NoServiceOffered,
+    NoServiceOffered = 1,
 
     /// <summary>
     /// Option applicability is not subject to the account owner decision but depends on the terms defined by the issuer, for example in the case of equity linked notes or warrants.

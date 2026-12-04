@@ -24,7 +24,7 @@ public enum SecuritiesTransactionReasonCode
     [EnumMember(Value = "CAND")]
     [IsoId("_ZGOisdp-Ed-ak6NoX_4Aeg_-1565978521")]
     [Description(@"Specifies the reason why the instruction is cancelled.")]
-    Cancellation,
+    Cancellation = 1,
 
     /// <summary>
     /// Specifies the reason why a cancellation request sent for the related instruction is pending.

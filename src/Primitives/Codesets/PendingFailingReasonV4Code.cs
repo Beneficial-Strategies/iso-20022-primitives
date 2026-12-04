@@ -39,7 +39,7 @@ public enum PendingFailingReasonV4Code
     [EnumMember(Value = "ACOP")]
     [IsoId("_fsokp7MUEfCEXew4g5B5oA")]
     [Description(@"Account must already be opened in order to process the transfer.")]
-    AccountNotOpen,
+    AccountNotOpen = 1,
 
     /// <summary>
     /// Additional documents requested missing.

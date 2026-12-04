@@ -32,7 +32,7 @@ public enum SettlementDateV2Code
     [EnumMember(Value = "ASAP")]
     [IsoId("_CFRxhUWrEe6RZYUnHXjemQ")]
     [Description(@"Transfer is to be effected as soon as possible.")]
-    AsSoonAsPossible,
+    AsSoonAsPossible = 1,
 
     /// <summary>
     /// Settlement takes place on the trade date.

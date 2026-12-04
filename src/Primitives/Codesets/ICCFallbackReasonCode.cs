@@ -24,7 +24,7 @@ public enum ICCFallbackReasonCode
     [EnumMember(Value = "CIIA")]
     [IsoId("_UmgI4DHJEeyTT91yHXSlSQ")]
     [Description(@"Choosing incorrect IC application.")]
-    ChoosingIncorrectICApplication,
+    ChoosingIncorrectICApplication = 1,
 
     /// <summary>
     /// Error during IC app processing.

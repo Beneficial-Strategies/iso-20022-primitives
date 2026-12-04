@@ -24,7 +24,7 @@ public enum ProductCodeTypeCode
     [EnumMember(Value = "UPCA")]
     [IsoId("_LTcIQErKEeenp6hmNprBHg")]
     [Description(@"Uniform Product Code - A-type")]
-    UniformProductCodeA,
+    UniformProductCodeA = 1,
 
     /// <summary>
     /// Uniform Product Code E-Type

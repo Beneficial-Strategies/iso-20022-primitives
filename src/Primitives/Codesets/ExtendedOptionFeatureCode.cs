@@ -26,7 +26,7 @@ public enum ExtendedOptionFeatureCode
     [Description(
         @"DTC (The Depository Trust Company) only option. The event and security are eligible for the Foreign Tax Relief service at DTC. Option to select unfavourable tax rate. The Foreign Tax Unfavourable option is the default option."
     )]
-    ForeignTaxUnfavorable,
+    ForeignTaxUnfavorable = 1,
 
     /// <summary>
     /// DTC (The Depository Trust Company) only option. The event and security are eligible for the Foreign Tax Relief service at DTC. An election into this option ensures the participant receives their payment at a favourable tax withholding rate.

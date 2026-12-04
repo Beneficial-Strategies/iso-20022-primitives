@@ -26,7 +26,7 @@ public enum AccrualPeriodTypeCode
     [EnumMember(Value = "LONG")]
     [IsoId("_1z2q8DL3EeKU9IrkkToqcw_1530482558")]
     [Description(@"Long first payment period is applicable.")]
-    LongFirstPaymentPeriod,
+    LongFirstPaymentPeriod = 1,
 
     /// <summary>
     /// Regular first payment period is applicable.

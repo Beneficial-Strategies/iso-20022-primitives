@@ -24,7 +24,7 @@ public enum VerificationEntityCode
     [EnumMember(Value = "ACQR")]
     [IsoId("_eMluyBZNEeiXa46FI4OtcQ")]
     [Description(@"Acquirer of the transaction.")]
-    Acquirer,
+    Acquirer = 1,
 
     /// <summary>
     /// Entity providing card payment processing services acting as an intermediary between (or on behalf of) an acquirer and an issuer.

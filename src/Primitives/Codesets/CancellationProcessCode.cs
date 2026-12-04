@@ -26,7 +26,7 @@ public enum CancellationProcessCode
     [EnumMember(Value = "NALW")]
     [IsoId("_DapQ4B3oEeKWfegf-2AeBQ")]
     [Description(@"Card payment transaction cannot be cancelled by the acquirer.")]
-    NotAllowed,
+    NotAllowed = 1,
 
     /// <summary>
     /// Card payment transaction may be cancelled by an advice only before closure of the reconciliation period or before the capture by batch.

@@ -24,7 +24,7 @@ public enum CallInCode
     [EnumMember(Value = "CFAV")]
     [IsoId("_bXW309p-Ed-ak6NoX_4Aeg_-299796204")]
     [Description(@"Pay-in call is for account value.")]
-    CallForAccountValue,
+    CallForAccountValue = 1,
 
     /// <summary>
     /// Pay-in call is for settlement.

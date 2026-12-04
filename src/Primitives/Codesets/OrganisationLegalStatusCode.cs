@@ -24,7 +24,7 @@ public enum OrganisationLegalStatusCode
     [EnumMember(Value = "UNLT")]
     [IsoId("_T3gXkBE4EeafpqhYGpTDnw")]
     [Description(@"Unlimited trust")]
-    UnlimitedTrust,
+    UnlimitedTrust = 1,
 
     /// <summary>
     /// Unlimited company

@@ -24,7 +24,7 @@ public enum FinancialInstrumentIdentificationTypeCode
     [EnumMember(Value = "BELC")]
     [IsoId("fdf84ef5-4131-4224-8bff-1bdcd98bc383")]
     [Description(@"National securities identification number for BE issued by the National Numbering Association SIX Telekurs Belgium.")]
-    CodeSRWSecretariaatVoorRoerendeWaardenOrSVMSecrétariatDesValeursMobilières,
+    CodeSRWSecretariaatVoorRoerendeWaardenOrSVMSecrétariatDesValeursMobilières = 1,
 
     /// <summary>
     /// Ticker-like code assigned by Bloomberg to identify financial instruments.

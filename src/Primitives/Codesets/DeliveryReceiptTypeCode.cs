@@ -24,7 +24,7 @@ public enum DeliveryReceiptTypeCode
     [EnumMember(Value = "FREE")]
     [IsoId("_azTIgdp-Ed-ak6NoX_4Aeg_84863839")]
     [Description(@"Settlement of the financial instrument and cash is separate.")]
-    SeparateSettlement,
+    SeparateSettlement = 1,
 
     /// <summary>
     /// Settlement of the financial instrument and cash takes place in a delivery versus payment (DVP) environment, that is, through an International Central Securities Depository (ICSD) or Central Securities Depository (CSD).

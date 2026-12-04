@@ -28,7 +28,7 @@ public enum ExternalSecuritiesPurposeCode
     [EnumMember(Value = "COLL")]
     [IsoId("_5eZzrPomEe2ClqPWkEN24A")]
     [Description(@"Relates to collateral management.")]
-    CollateralManagement,
+    CollateralManagement = 1,
 
     /// <summary>
     /// Relates to securities lending.

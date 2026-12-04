@@ -24,7 +24,7 @@ public enum MoveTypeCode
     [EnumMember(Value = "STAT")]
     [IsoId("_aM2zktp-Ed-ak6NoX_4Aeg_1710334276")]
     [Description(@"Indicates that the peg is static/fixed.")]
-    Static,
+    Static = 1,
 
     /// <summary>
     /// Indicates that peg floats.

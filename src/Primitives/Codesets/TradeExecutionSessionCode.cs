@@ -27,7 +27,7 @@ public enum TradeExecutionSessionCode
     [Description(
         @"Opening Session. 8: 00 AM - 9: 30 AM Eastern of the Archipelago Exchange (Pacific Stock Exchange)."
     )]
-    ArchipelagoOpeningSession,
+    ArchipelagoOpeningSession = 1,
 
     /// <summary>
     /// Core Trading Session. 9: 30 AM - 4: 00 PM Eastern of the Archipelago Exchange (Pacific Stock Exchange).

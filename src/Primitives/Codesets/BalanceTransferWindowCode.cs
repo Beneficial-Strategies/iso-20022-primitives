@@ -26,7 +26,7 @@ public enum BalanceTransferWindowCode
     [EnumMember(Value = "EARL")]
     [IsoId("_zy5yoBE3EeafpqhYGpTDnw")]
     [Description(@"Indicates out of business hours processing.")]
-    OutOfHours,
+    OutOfHours = 1,
 
     /// <summary>
     /// Indicates in business hours processing.

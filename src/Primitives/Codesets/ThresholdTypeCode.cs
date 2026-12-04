@@ -26,7 +26,7 @@ public enum ThresholdTypeCode
     [Description(
         @"Means that once the threshold is breached, collateral must be posted to cover the full exposure."
     )]
-    Secured,
+    Secured = 1,
 
     /// <summary>
     /// Means that the threshold provides a predetermined level of free trading. Once the threshold is breached, collateral must be posted to cover the exposure over and above the threshold level.

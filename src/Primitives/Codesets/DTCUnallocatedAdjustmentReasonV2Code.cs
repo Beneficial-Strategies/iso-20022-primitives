@@ -24,7 +24,7 @@ public enum DTCUnallocatedAdjustmentReasonV2Code
     [EnumMember(Value = "SAGA")]
     [IsoId("_n3w1i8MQEee-Vv_OVx0uAQ")]
     [Description(@"Company is taking a 30 day grace period.")]
-    GracePeriod,
+    GracePeriod = 1,
 
     /// <summary>
     /// Rate is not final. Rate is approximate.

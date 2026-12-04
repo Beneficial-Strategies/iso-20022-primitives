@@ -26,7 +26,7 @@ public enum OutcomeOfPRINValueAssessmentOrReviewUKTypeCode
     [EnumMember(Value = "PRI1")]
     [IsoId("")]
     [Description(@"Product expected to provide fair value for a reasonably foreseeable period.")]
-    FairValue,
+    FairValue = 1,
 
     /// <summary>
     /// Review indicates significant changes are required in order to provide fair value.

@@ -24,7 +24,7 @@ public enum MemoryUnitCode
     [EnumMember(Value = "EXAB")]
     [IsoId("_Hr9EwAxzEeKa_56Jbsi1RQ")]
     [Description(@"Exa byte.")]
-    ExaByte,
+    ExaByte = 1,
 
     /// <summary>
     /// Peta byte.

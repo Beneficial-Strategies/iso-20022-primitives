@@ -32,7 +32,7 @@ public enum CorporateActionEventTypeV3Code
     [Description(
         @"Event is a dividend payment type where cash dividend is rolled over into additional shares in the issuing company."
     )]
-    DividendReinvestment,
+    DividendReinvestment = 1,
 
     /// <summary>
     /// Event is the distribution of profits resulting from the sale of securities. Shareholders of mutual funds, unit trusts, or Sicavs are recipients of capital gains distributions and are often reinvested in additional shares of the fund.

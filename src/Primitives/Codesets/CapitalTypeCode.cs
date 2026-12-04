@@ -23,7 +23,7 @@ public enum CapitalTypeCode
     [EnumMember(Value = "APPD")]
     [IsoId("_a11fItp-Ed-ak6NoX_4Aeg_545560156")]
     [Description(@"Approved capital.")]
-    Approved,
+    Approved = 1,
 
     /// <summary>
     /// Issued voting rights.

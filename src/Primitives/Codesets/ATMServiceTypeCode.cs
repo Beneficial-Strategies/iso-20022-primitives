@@ -35,7 +35,7 @@ public enum ATMServiceTypeCode
     [EnumMember(Value = "CHSN")]
     [IsoId("_fd3FMIogEeSirOZJBRz_nA")]
     [Description(@"Amount and notes values are chosen by the customer.")]
-    ChosenWithdrawal,
+    ChosenWithdrawal = 1,
 
     /// <summary>
     /// Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message.

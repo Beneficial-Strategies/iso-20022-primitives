@@ -27,7 +27,7 @@ public enum ExternalSystemErrorHandlingCode
     [EnumMember(Value = "X020")]
     [IsoId("_uhBFY_RYEeuLhpyIdtJzwg")]
     [Description(@"Specifies the error code when the data requested are not yet available.")]
-    DataNotYetAvailable,
+    DataNotYetAvailable = 1,
 
     /// <summary>
     /// Specifies the error code when the data requested generates a message size that exceed the processing capacity.

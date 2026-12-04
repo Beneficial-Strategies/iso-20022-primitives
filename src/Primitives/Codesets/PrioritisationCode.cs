@@ -24,7 +24,7 @@ public enum PrioritisationCode
     [EnumMember(Value = "NONE")]
     [IsoId("_aKBiBdp-Ed-ak6NoX_4Aeg_335004688")]
     [Description(@"None of the sides should be prioritised.")]
-    None,
+    None = 1,
 
     /// <summary>
     /// Buy side is prioritized.

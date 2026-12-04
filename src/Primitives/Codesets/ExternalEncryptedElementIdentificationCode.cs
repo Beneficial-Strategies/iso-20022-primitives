@@ -28,7 +28,7 @@ public enum ExternalEncryptedElementIdentificationCode
     [EnumMember(Value = "8A")]
     [IsoId("_upNYFvRYEeuLhpyIdtJzwg")]
     [Description(@"Primary Account Number")]
-    PAN,
+    PAN = 1,
 
     /// <summary>
     /// Track1

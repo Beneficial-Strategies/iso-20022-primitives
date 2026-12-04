@@ -24,7 +24,7 @@ public enum TaxRecordCode
     [EnumMember(Value = "WHTX")]
     [IsoId("_YiKMV9p-Ed-ak6NoX_4Aeg_-1037908174")]
     [Description(@"Tax record is related to the withholding tax.")]
-    WithholdingTax,
+    WithholdingTax = 1,
 
     /// <summary>
     /// Tax record is related to the value added tax.

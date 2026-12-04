@@ -38,7 +38,7 @@ public enum CardPaymentServiceTypeCode
     [EnumMember(Value = "CAFT")]
     [IsoId("_TWYx0AEcEeCQm6a_G2yO_w_-888323146")]
     [Description(@"Transfer of funds to and/or from a card account.")]
-    CardsFundTransfer,
+    CardsFundTransfer = 1,
 
     /// <summary>
     /// Original credit.

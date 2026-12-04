@@ -30,7 +30,7 @@ public enum CryptographicKeyTypeCode
     [EnumMember(Value = "DESC")]
     [IsoId("_KU95cH1DEeCF8NjrBemJWQ_84198797")]
     [Description(@"Data encryption standard.")]
-    DES,
+    DES = 1,
 
     /// <summary>
     /// Advanced encryption standard.

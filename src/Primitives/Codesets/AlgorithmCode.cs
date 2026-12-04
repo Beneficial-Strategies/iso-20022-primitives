@@ -50,7 +50,7 @@ public enum AlgorithmCode
     [Description(
         @"Retail CBC (Chaining Block Cypher) MAC (Message Authentication Code) (cf. ISO 9807, ANSI X9.19) - (ASN.1 Object Identifier: id-retail-cbc-mac)."
     )]
-    RetailCBCMAC,
+    RetailCBCMAC = 1,
 
     /// <summary>
     /// Retail-CBC-MAC with SHA-256 (Secure HAsh standard) - (ASN.1 Object Identifier: id-retail-cbc-mac-sha-256).

@@ -28,7 +28,7 @@ public enum LiquidityIndicatorTypeCode
     [Description(
         @"Computation is on the average value of the price of a security over a period of five days."
     )]
-    FiveDayMovingAverage,
+    FiveDayMovingAverage = 1,
 
     /// <summary>
     /// Computation is on the average value of the price of a security over a period of 20 days.

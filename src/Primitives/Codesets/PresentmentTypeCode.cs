@@ -24,7 +24,7 @@ public enum PresentmentTypeCode
     [EnumMember(Value = "FULL")]
     [IsoId("_bca4gEWeEempSe_3C1a9EQ")]
     [Description(@"Full information of the presented e-invoice should be presented to the debtor.")]
-    Full,
+    Full = 1,
 
     /// <summary>
     /// Only information necessary to initiate the payment should be presented to the debtor.

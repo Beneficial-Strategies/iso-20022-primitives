@@ -28,7 +28,7 @@ public enum PendingFailingSettlementCode
     [Description(
         @"Securities have been delivered, but the money is still expected from the counterparty."
     )]
-    AwaitingMoney,
+    AwaitingMoney = 1,
 
     /// <summary>
     /// Securities have not yet been received from the counterparty. If the settlement instruction was a received against payment, the cash has been delivered.

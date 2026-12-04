@@ -24,7 +24,7 @@ public enum NetworkTypeCode
     [EnumMember(Value = "IPNW")]
     [IsoId("_bOwI0GpVEeSR-ZWLvO-1dg")]
     [Description(@"Protocol of an IP network.")]
-    InternetProtocol,
+    InternetProtocol = 1,
 
     /// <summary>
     /// Protocol of a Public Switched Telephone Network (PSTN).

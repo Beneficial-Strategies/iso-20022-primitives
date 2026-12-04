@@ -26,7 +26,7 @@ public enum POICommunicationTypeCode
     [EnumMember(Value = "USBH")]
     [IsoId("_a0S8sAx1EeKa_56Jbsi1RQ")]
     [Description(@"Communication with a host from an USB port.")]
-    USBHost,
+    USBHost = 1,
 
     /// <summary>
     /// Communication with a USB stick or any USB device.

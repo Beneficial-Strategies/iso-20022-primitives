@@ -26,7 +26,7 @@ public enum SustainabilityPreferencesCode
     [EnumMember(Value = "NEUT")]
     [IsoId("_oUmkEM0UEeuAE-cYsQdwHQ")]
     [Description(@"Neutral or has no impact.")]
-    Neutral,
+    Neutral = 1,
 
     /// <summary>
     /// Preference for products having environmental, social and corporate governance (ESG) characteristics.

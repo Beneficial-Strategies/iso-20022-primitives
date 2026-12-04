@@ -28,7 +28,7 @@ public enum ExternalAuthorityIdentificationCode
     [EnumMember(Value = "AUAS")]
     [IsoId("_um-jc_RYEeuLhpyIdtJzwg")]
     [Description(@"Australian Securities and Investments Commission (ASIC)")]
-    AustralianSecuritiesAndInvestmentsCommissionASIC,
+    AustralianSecuritiesAndInvestmentsCommissionASIC = 1,
 
     /// <summary>
     /// Austrian Financial Market Authority (FMA)

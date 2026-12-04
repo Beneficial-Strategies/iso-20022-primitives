@@ -24,7 +24,7 @@ public enum PaymentScheduleTypeCode
     [EnumMember(Value = "CNTR")]
     [IsoId("_bA1MAAqPEeWqX7rjSIiMuQ")]
     [Description(@"Payment schedule is defined as per contract.")]
-    Contract,
+    Contract = 1,
 
     /// <summary>
     /// Payment schedule is estimated.

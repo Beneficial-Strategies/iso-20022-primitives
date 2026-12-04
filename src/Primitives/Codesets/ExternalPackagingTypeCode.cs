@@ -27,7 +27,7 @@ public enum ExternalPackagingTypeCode
     [EnumMember(Value = "HDPE")]
     [IsoId("_uIlXSfRYEeuLhpyIdtJzwg")]
     [Description(@"Packaging is high density polyethylene.")]
-    HighDensityPolyethylene,
+    HighDensityPolyethylene = 1,
 
     /// <summary>
     /// Packaging is low density polyethylene.

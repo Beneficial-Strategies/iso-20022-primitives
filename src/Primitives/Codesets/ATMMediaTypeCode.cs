@@ -24,7 +24,7 @@ public enum ATMMediaTypeCode
     [EnumMember(Value = "CARD")]
     [IsoId("_n4p_cIqdEeS4a4abTJTSSw")]
     [Description(@"Card media.")]
-    Cards,
+    Cards = 1,
 
     /// <summary>
     /// Coin media.

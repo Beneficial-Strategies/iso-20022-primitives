@@ -26,7 +26,7 @@ public enum RoundingMethodCode
     [EnumMember(Value = "DRDW")]
     [IsoId("_YgFIsdp-Ed-ak6NoX_4Aeg_643313436")]
     [Description(@"Rounds the amount down.")]
-    Down,
+    Down = 1,
 
     /// <summary>
     /// Rounds the amount up.

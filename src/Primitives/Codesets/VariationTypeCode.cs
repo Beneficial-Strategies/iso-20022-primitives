@@ -24,7 +24,7 @@ public enum VariationTypeCode
     [EnumMember(Value = "INCR")]
     [IsoId("_t2XLsHynEeGWJuGCfvwOsQ")]
     [Description(@"Increase to undertaking amount.")]
-    Increase,
+    Increase = 1,
 
     /// <summary>
     /// Decrease to undertaking amount.

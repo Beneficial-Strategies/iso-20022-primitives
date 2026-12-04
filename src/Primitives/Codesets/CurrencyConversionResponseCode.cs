@@ -28,7 +28,7 @@ public enum CurrencyConversionResponseCode
     [EnumMember(Value = "IMER")]
     [IsoId("_zUhj4EerEeODR7vDcYOqmg")]
     [Description(@"The card acceptor has not been recognised.")]
-    InvalidMerchant,
+    InvalidMerchant = 1,
 
     /// <summary>
     /// The card is not valid for dynamic currency conversion.

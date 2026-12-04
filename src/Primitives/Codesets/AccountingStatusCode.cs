@@ -24,7 +24,7 @@ public enum AccountingStatusCode
     [EnumMember(Value = "YDOM")]
     [IsoId("_RfFRsCDEEeWPMvNwVtiMsA")]
     [Description(@"Account or party is regarded as domestic for reporting purposes.")]
-    Domestic,
+    Domestic = 1,
 
     /// <summary>
     /// Account or party is not regarded as domestic for reporting purposes.

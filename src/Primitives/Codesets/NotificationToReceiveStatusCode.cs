@@ -28,7 +28,7 @@ public enum NotificationToReceiveStatusCode
     [Description(
         @"Event(s) as described in the notification to receive occurred but details are different."
     )]
-    ReceivedButDifferent,
+    ReceivedButDifferent = 1,
 
     /// <summary>
     /// Event(s) as described in the notification to receive occurred.

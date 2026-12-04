@@ -24,7 +24,7 @@ public enum CaseStatusCode
     [EnumMember(Value = "CLSD")]
     [IsoId("_a2uP9dp-Ed-ak6NoX_4Aeg_-1002966531")]
     [Description(@"Case has been closed.")]
-    Closed,
+    Closed = 1,
 
     /// <summary>
     /// Case has been assigned to another party.

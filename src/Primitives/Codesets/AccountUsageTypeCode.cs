@@ -24,7 +24,7 @@ public enum AccountUsageTypeCode
     [EnumMember(Value = "INVE")]
     [IsoId("_Tv_toBKCEeKj15WxqwlXPw")]
     [Description(@"Investor.")]
-    Investor,
+    Investor = 1,
 
     /// <summary>
     /// Settlement participant.

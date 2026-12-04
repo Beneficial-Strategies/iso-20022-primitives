@@ -24,7 +24,7 @@ public enum CardIdentificationTypeCode
     [EnumMember(Value = "CPAN")]
     [IsoId("_hi4dwNthEeipuvJHTHIw9A")]
     [Description(@"Standard card identification (card number).")]
-    PrimaryAccountNumber,
+    PrimaryAccountNumber = 1,
 
     /// <summary>
     /// ISO Track 2 including identification.

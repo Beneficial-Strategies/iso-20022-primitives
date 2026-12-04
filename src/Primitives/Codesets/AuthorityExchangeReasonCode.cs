@@ -24,7 +24,7 @@ public enum AuthorityExchangeReasonCode
     [EnumMember(Value = "CAFI")]
     [IsoId("_bi05cB5REeWc9bJOIIhUUw")]
     [Description(@"Competent Authority for Instrument.")]
-    CompetentAuthorityForInstrument,
+    CompetentAuthorityForInstrument = 1,
 
     /// <summary>
     /// Competent Authority for Headquarter.

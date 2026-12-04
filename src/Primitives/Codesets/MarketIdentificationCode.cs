@@ -24,7 +24,7 @@ public enum MarketIdentificationCode
     [EnumMember(Value = "SGMT")]
     [IsoId("_rMH-EMObEeWiEtRBUJSIaA")]
     [Description(@"Market segment code.")]
-    Segment,
+    Segment = 1,
 
     /// <summary>
     /// Market operating code.

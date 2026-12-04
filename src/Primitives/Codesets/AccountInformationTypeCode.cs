@@ -24,7 +24,7 @@ public enum AccountInformationTypeCode
     [EnumMember(Value = "SCAN")]
     [IsoId("_GecKoEa-EeSm2psHh_KSCw")]
     [Description(@"Account number of securities custodians.")]
-    SecuritiesCustodianAccountNumber,
+    SecuritiesCustodianAccountNumber = 1,
 
     /// <summary>
     /// Account name of securities custodians.

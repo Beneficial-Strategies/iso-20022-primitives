@@ -26,7 +26,7 @@ public enum TriggerTypeCode
     [EnumMember(Value = "PAEX")]
     [IsoId("_YwUkItp-Ed-ak6NoX_4Aeg_45075403")]
     [Description(@"Trigger Instructions come into effect in case of partial execution.")]
-    PartialExecution,
+    PartialExecution = 1,
 
     /// <summary>
     /// Trigger Instructions come into effect at specified trading session.

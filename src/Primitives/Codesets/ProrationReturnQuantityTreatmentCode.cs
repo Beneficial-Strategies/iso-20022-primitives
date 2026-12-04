@@ -28,7 +28,7 @@ public enum ProrationReturnQuantityTreatmentCode
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be accepted in full."
     )]
-    Accept,
+    Accept = 1,
 
     /// <summary>
     /// Prorated instructions which result in less than the minimum denominations will be adjusted up.

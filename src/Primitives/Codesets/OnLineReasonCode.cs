@@ -24,7 +24,7 @@ public enum OnLineReasonCode
     [EnumMember(Value = "RNDM")]
     [IsoId("_TU5kIQEcEeCQm6a_G2yO_w_1923311799")]
     [Description(@"Transaction random selection to go online.")]
-    RandomSelection,
+    RandomSelection = 1,
 
     /// <summary>
     /// Payment application in the Integrated Circuit Card forces to go on-line.

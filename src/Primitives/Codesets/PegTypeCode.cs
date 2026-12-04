@@ -28,7 +28,7 @@ public enum PegTypeCode
     [Description(
         @"Order pegged against a fixed amount (local best bid or offer, at time of order)."
     )]
-    Fixed,
+    Fixed = 1,
 
     /// <summary>
     /// Order pegged against the last price.

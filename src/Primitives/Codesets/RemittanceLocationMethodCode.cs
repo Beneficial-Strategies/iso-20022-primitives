@@ -24,7 +24,7 @@ public enum RemittanceLocationMethodCode
     [EnumMember(Value = "FAXI")]
     [IsoId("_ZshGotp-Ed-ak6NoX_4Aeg_-652459149")]
     [Description(@"Remittance advice information must be faxed.")]
-    Fax,
+    Fax = 1,
 
     /// <summary>
     /// Remittance advice information must be sent through Electronic Data Interchange (EDI).

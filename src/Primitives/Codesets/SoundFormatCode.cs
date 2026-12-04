@@ -24,7 +24,7 @@ public enum SoundFormatCode
     [EnumMember(Value = "SNDR")]
     [IsoId("_Dn7JMN6_Eeiwsev40qZGEQ")]
     [Description(@"Preloaded sound File.")]
-    SoundRef,
+    SoundRef = 1,
 
     /// <summary>
     /// Reference of a preloaded text to play.

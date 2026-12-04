@@ -24,7 +24,7 @@ public enum CashPaymentStatusCode
     [EnumMember(Value = "PDNG")]
     [IsoId("_a7MgQdp-Ed-ak6NoX_4Aeg_1461915359")]
     [Description(@"The payment is awaiting settlement.")]
-    Pending,
+    Pending = 1,
 
     /// <summary>
     /// The payment has been settled or stopped.

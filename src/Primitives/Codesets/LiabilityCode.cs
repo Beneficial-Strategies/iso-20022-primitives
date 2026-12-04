@@ -24,7 +24,7 @@ public enum LiabilityCode
     [EnumMember(Value = "INVE")]
     [IsoId("_1MIqYCDMEeWPMvNwVtiMsA")]
     [Description(@"Investor is responsible.")]
-    Investor,
+    Investor = 1,
 
     /// <summary>
     /// Investor is not assumed responsibile.

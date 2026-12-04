@@ -24,7 +24,7 @@ public enum CustodianActionCode
     [EnumMember(Value = "RSCH")]
     [IsoId("_14eFMjL3EeKU9IrkkToqcw_-1836075387")]
     [Description(@"Custodian is researching pending issues raised by the validation service.")]
-    Research,
+    Research = 1,
 
     /// <summary>
     /// Custodian is expected to send updated information.

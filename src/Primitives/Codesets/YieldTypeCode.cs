@@ -25,7 +25,7 @@ public enum YieldTypeCode
     [Description(
         @"The yield on the bond net of any tax consequences from holding the bond. The discount on municipal securities can be subject to both capital gains taxes and ordinary income taxes. Calculated from dollar price."
     )]
-    AfterTax,
+    AfterTax = 1,
 
     /// <summary>
     /// The annual interest or dividend income an investment earns, expressed as a percentage of the investment&apos;s total value.

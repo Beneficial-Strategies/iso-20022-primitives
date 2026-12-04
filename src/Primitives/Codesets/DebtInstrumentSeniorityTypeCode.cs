@@ -26,7 +26,7 @@ public enum DebtInstrumentSeniorityTypeCode
     [Description(
         @"Debt that takes priority over other unsecured or otherwise more junior debt owed by the issuer."
     )]
-    SeniorDebt,
+    SeniorDebt = 1,
 
     /// <summary>
     /// Subordinated debt or preferred equity instrument that represents a claim on a company&apos;s assets which is senior only to that of the common shares.

@@ -24,7 +24,7 @@ public enum PensionOrderTypeCode
     [EnumMember(Value = "EARM")]
     [IsoId("_W4DWsLTpEeiENt6AoDfPXg")]
     [Description(@"Pension policy, plan or scheme has been earmarked (set aside.)")]
-    Earmark,
+    Earmark = 1,
 
     /// <summary>
     /// Sharing order for the pension policy, plan or scheme has been issued by a court.

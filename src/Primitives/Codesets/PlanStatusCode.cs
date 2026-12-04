@@ -24,7 +24,7 @@ public enum PlanStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_F5AH4AjcEeS5F6qHcKOrew")]
     [Description(@"Plan is active.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// Plan is suspended.

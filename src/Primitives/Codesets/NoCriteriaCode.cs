@@ -24,5 +24,5 @@ public enum NoCriteriaCode
     [EnumMember(Value = "NOCR")]
     [IsoId("_aNcpddp-Ed-ak6NoX_4Aeg_-365356859")]
     [Description(@"No criteria.")]
-    NoCriteria,
+    NoCriteria = 1,
 }

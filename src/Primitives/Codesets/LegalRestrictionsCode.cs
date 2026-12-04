@@ -26,7 +26,7 @@ public enum LegalRestrictionsCode
     [Description(
         @"Investors outside this jurisdiction can purchase this security, for example, a Reg S security can only be held by an investor outside the US."
     )]
-    JurisdictionOwnership,
+    JurisdictionOwnership = 1,
 
     /// <summary>
     /// Only investors qualified by the issuer in this jurisdiction may purchase this security.

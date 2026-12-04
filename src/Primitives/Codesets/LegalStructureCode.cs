@@ -24,7 +24,7 @@ public enum LegalStructureCode
     [EnumMember(Value = "CORR")]
     [IsoId("_aeIw0dp-Ed-ak6NoX_4Aeg_-657457370")]
     [Description(@"Legal structure is a corporation.")]
-    Corporation,
+    Corporation = 1,
 
     /// <summary>
     /// Legal structure is an individual.

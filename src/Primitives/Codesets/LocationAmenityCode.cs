@@ -26,7 +26,7 @@ public enum LocationAmenityCode
     [EnumMember(Value = "TSSA")]
     [IsoId("_F9xlIfi8EeiJaN6-Lf-c_w")]
     [Description(@"Truck stop with showers available")]
-    TruckStopWithShowersAvailable,
+    TruckStopWithShowersAvailable = 1,
 
     /// <summary>
     /// Truck Stop Hotel Available

@@ -24,7 +24,7 @@ public enum ChargeTaxBasisCode
     [EnumMember(Value = "FLAT")]
     [IsoId("__1DJstojEeC60axPepSq7g_303938455")]
     [Description(@"Charges/tax basis is flat or absolute for the trade being allocated.")]
-    FlatOrAbsolute,
+    FlatOrAbsolute = 1,
 
     /// <summary>
     /// Charge/tax basis is per unit of financial instrument.

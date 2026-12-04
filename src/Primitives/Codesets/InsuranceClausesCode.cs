@@ -28,7 +28,7 @@ public enum InsuranceClausesCode
     [Description(
         @"Institute Cargo Clause A (standard policy wordings issued by the Institute of London Underwriters or the American Institute of Marine Underwriters)."
     )]
-    InstituteCargoClauseA,
+    InstituteCargoClauseA = 1,
 
     /// <summary>
     /// Institute Cargo Clause B (standard policy wordings issued by the Institute of London Underwriters or the American Institute of Marine Underwriters).

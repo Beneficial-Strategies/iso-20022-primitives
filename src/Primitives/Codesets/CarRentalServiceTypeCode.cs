@@ -24,7 +24,7 @@ public enum CarRentalServiceTypeCode
     [EnumMember(Value = "BAST")]
     [IsoId("_xFrrsF1xEeeu75xdwwAXQw")]
     [Description(@"Baby seat.")]
-    BabySeat,
+    BabySeat = 1,
 
     /// <summary>
     /// Global Positioning System (GPS)

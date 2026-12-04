@@ -26,7 +26,7 @@ public enum ExternalGarnishmentTypeCode
     [EnumMember(Value = "GNCS")]
     [IsoId("_uTKPk_RYEeuLhpyIdtJzwg")]
     [Description(@"Garnishment from a third party payer for Child Support")]
-    GarnishmentForChildSupport,
+    GarnishmentForChildSupport = 1,
 
     /// <summary>
     /// Garnishment from a direct payer for Child Support

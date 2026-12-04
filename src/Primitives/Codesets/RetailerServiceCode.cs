@@ -36,7 +36,7 @@ public enum RetailerServiceCode
     [Description(
         @"The Sale System requests to the POI System to perform a payment(Purchase/Refund/PWCB/MOTO Payment/...)."
     )]
-    FinancialPaymentRequest,
+    FinancialPaymentRequest = 1,
 
     /// <summary>
     /// The Sale System requests to the POI System to perform a reversal partial or complete to cancel a former payment service.

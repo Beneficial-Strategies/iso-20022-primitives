@@ -24,7 +24,7 @@ public enum FileActionScopeCode
     [EnumMember(Value = "FILE")]
     [IsoId("_NFffsN0mEeil7LQldntseg")]
     [Description(@"Action applies to a file")]
-    File,
+    File = 1,
 
     /// <summary>
     /// Action applies to a record

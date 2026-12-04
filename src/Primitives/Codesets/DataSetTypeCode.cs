@@ -24,7 +24,7 @@ public enum DataSetTypeCode
     [EnumMember(Value = "BASE")]
     [IsoId("_ayQmsdp-Ed-ak6NoX_4Aeg_1355767413")]
     [Description(@"Data set is a baseline.")]
-    Baseline,
+    Baseline = 1,
 
     /// <summary>
     /// Data set is a transport data set.

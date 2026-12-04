@@ -26,7 +26,7 @@ public enum ClearingFeeTypeCode
     [EnumMember(Value = "CBOE")]
     [IsoId("_a_qwkdp-Ed-ak6NoX_4Aeg_335335695")]
     [Description(@"Member of the Chicago Board Of Exchange.")]
-    CBOEMember,
+    CBOEMember = 1,
 
     /// <summary>
     /// Non-member and customer.

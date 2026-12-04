@@ -24,7 +24,7 @@ public enum StatementStatusTypeCode
     [EnumMember(Value = "CONF")]
     [IsoId("_DQH18NBVEeiirviLm7P0IA")]
     [Description(@"Transactions reported are confirmed.")]
-    Confirmed,
+    Confirmed = 1,
 
     /// <summary>
     /// Instructions or transactions  reported are pending.

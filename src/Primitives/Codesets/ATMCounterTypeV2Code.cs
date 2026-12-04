@@ -23,7 +23,7 @@ public enum ATMCounterTypeV2Code
     [EnumMember(Value = "BDAY")]
     [IsoId("_ATMCounterTypeV2Code_BusinessDay")]
     [Description(@"Counters since the beginning of the business day.")]
-    BusinessDay,
+    BusinessDay = 1,
 
     /// <summary>
     /// Counters since the last cut-off.

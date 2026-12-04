@@ -24,7 +24,7 @@ public enum MOTOV2Code
     [EnumMember(Value = "MAOR")]
     [IsoId("_Y8Y9iDVlEe-9laP_EysMaA")]
     [Description(@"Mail order.")]
-    MailOrder,
+    MailOrder = 1,
 
     /// <summary>
     /// Mail order or telephone order.

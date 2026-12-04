@@ -24,7 +24,7 @@ public enum InvestorClassificationTypeCode
     [EnumMember(Value = "ELIG")]
     [IsoId("_paBAIK5oEfCUHaCK5HWOhg")]
     [Description(@"Investors eligible for participation in the event.")]
-    Eligible,
+    Eligible = 1,
 
     /// <summary>
     /// Investors not eligible for participation in the event.

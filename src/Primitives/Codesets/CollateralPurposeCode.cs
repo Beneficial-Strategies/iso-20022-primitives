@@ -26,7 +26,7 @@ public enum CollateralPurposeCode
     [EnumMember(Value = "VAMA")]
     [IsoId("_YZXcudp-Ed-ak6NoX_4Aeg_-2132642673")]
     [Description(@"Collateral has been posted against the variation margin.")]
-    VariationMargin,
+    VariationMargin = 1,
 
     /// <summary>
     /// Collateral has been posted against the segregated independent amount.

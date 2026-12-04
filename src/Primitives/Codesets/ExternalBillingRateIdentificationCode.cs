@@ -29,7 +29,7 @@ public enum ExternalBillingRateIdentificationCode
     [Description(
         @"Per annum earnings rate, adjusted for reserves, applied to the current analysis period’s investable balance for calculation of the earnings allowance credit.  The ECR, Net of Reserves, is calculated as:    ECR, Net of Reserves  =  ECR, Not Net (00 01 22) * (1 – Reserve Rate)"
     )]
-    AdjustedEarningsAllowanceRate,
+    AdjustedEarningsAllowanceRate = 1,
 
     /// <summary>
     /// The anticpated earnings allowance rate, as adjusted, to be used next month in the calculation of the earnings allowance. See AEAR AdjustedEarningsAllowance Rate

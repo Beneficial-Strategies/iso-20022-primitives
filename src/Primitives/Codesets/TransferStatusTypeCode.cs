@@ -24,7 +24,7 @@ public enum TransferStatusTypeCode
     [EnumMember(Value = "S019")]
     [IsoId("_WVIYYFNYEeijdq8ilaxyOA")]
     [Description(@"Status report is sent in response to an account holding information request.")]
-    AccountHoldingInformationRequest,
+    AccountHoldingInformationRequest = 1,
 
     /// <summary>
     /// Status report is sent in response to a portfolio transfer instruction.

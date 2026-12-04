@@ -23,7 +23,7 @@ public enum GuarantyTypeCode
     [EnumMember(Value = "SIMP")]
     [IsoId("_au04ONp-Ed-ak6NoX_4Aeg_1429387658")]
     [Description(@"Simple guaranty.")]
-    Simple,
+    Simple = 1,
 
     /// <summary>
     /// Joint guaranty.

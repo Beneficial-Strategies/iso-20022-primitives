@@ -24,7 +24,7 @@ public enum TaxLiabilityCode
     [EnumMember(Value = "PRIN")]
     [IsoId("_YiBCZdp-Ed-ak6NoX_4Aeg_-98912178")]
     [Description(@"Settlement party is acting as a principal for tax liability.")]
-    TaxPrincipal,
+    TaxPrincipal = 1,
 
     /// <summary>
     /// Settlement party is acting as an agent for tax liability.

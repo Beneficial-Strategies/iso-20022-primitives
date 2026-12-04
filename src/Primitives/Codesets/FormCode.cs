@@ -24,7 +24,7 @@ public enum FormCode
     [EnumMember(Value = "REQU")]
     [IsoId("_VsEwAtp-Ed-ak6NoX_4Aeg_-1436042438")]
     [Description(@"A phsyical form is required through the main fund order desk.")]
-    Required,
+    Required = 1,
 
     /// <summary>
     /// A phsyical form is not required through the main fund order desk.

@@ -26,7 +26,7 @@ public enum OptionAvailabilityStatusCode
     [Description(
         @"Option is not active and can no longer be responded to. Any responses already processed against this option will remain valid, for example, expired option."
     )]
-    Inactive,
+    Inactive = 1,
 
     /// <summary>
     /// Option is not valid; it has been cancelled by the market or service provider, and cannot be responded to. Any responses already processed against this option are considered void and new responses will be required.

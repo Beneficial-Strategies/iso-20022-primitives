@@ -67,7 +67,7 @@ public enum RejectionReasonV3Code
     [EnumMember(Value = "MONY")]
     [IsoId("__98hKYl5EeavwKddCbm3hg")]
     [Description(@"Insufficient money in your account.")]
-    InsufficientMoney,
+    InsufficientMoney = 1,
 
     /// <summary>
     /// Linked reference is unknown.

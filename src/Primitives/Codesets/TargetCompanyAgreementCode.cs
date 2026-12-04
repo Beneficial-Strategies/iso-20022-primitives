@@ -23,7 +23,7 @@ public enum TargetCompanyAgreementCode
     [EnumMember(Value = "AGNO")]
     [IsoId("_rXO_wDFZEeGpgKb_ecoJPw")]
     [Description(@"No agreement of the target company.")]
-    No,
+    No = 1,
 
     /// <summary>
     /// Agreement of the target company.

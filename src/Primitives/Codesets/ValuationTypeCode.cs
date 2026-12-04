@@ -24,7 +24,7 @@ public enum ValuationTypeCode
     [EnumMember(Value = "MTMA")]
     [IsoId("_dEVfoPP4EeS_qLctCs2aRQ")]
     [Description(@"Mark to market valuation.||")]
-    MarkToMarket,
+    MarkToMarket = 1,
 
     /// <summary>
     /// Mark to model valuation.

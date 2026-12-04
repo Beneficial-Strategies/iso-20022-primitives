@@ -24,7 +24,7 @@ public enum MultilegReportTypeCode
     [EnumMember(Value = "BYSE")]
     [IsoId("_aM_9gdp-Ed-ak6NoX_4Aeg_1999620439")]
     [Description(@"Report by multileg security only (do not report legs).")]
-    BySecurity,
+    BySecurity = 1,
 
     /// <summary>
     /// Report by multileg security and by instrument legs belonging to the multileg security.

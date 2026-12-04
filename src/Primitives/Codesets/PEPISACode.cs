@@ -24,7 +24,7 @@ public enum PEPISACode
     [EnumMember(Value = "PEPT")]
     [IsoId("_aGcpktp-Ed-ak6NoX_4Aeg_-1535050554")]
     [Description(@"Personal equity plan.")]
-    PEP,
+    PEP = 1,
 
     /// <summary>
     /// Individual savings account.

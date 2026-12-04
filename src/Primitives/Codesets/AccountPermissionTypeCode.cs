@@ -24,7 +24,7 @@ public enum AccountPermissionTypeCode
     [EnumMember(Value = "NORI")]
     [IsoId("_lCwnoJiuEeO4o528ngEXuw")]
     [Description(@"No right to use the account.")]
-    NoRight,
+    NoRight = 1,
 
     /// <summary>
     /// Right to use the account alone.

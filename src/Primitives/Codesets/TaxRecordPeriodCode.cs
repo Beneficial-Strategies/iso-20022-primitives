@@ -24,7 +24,7 @@ public enum TaxRecordPeriodCode
     [EnumMember(Value = "MM01")]
     [IsoId("_Yim4Rdp-Ed-ak6NoX_4Aeg_738019644")]
     [Description(@"Tax is related to the second month of the period.")]
-    FirstMonth,
+    FirstMonth = 1,
 
     /// <summary>
     /// Tax is related to the first month of the period.

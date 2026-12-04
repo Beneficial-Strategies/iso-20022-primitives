@@ -24,7 +24,7 @@ public enum SoftwareTypeCode
     [EnumMember(Value = "APSW")]
     [IsoId("_4K74UG6gEe6DxcrvCrq6hQ")]
     [Description(@"Application Software.")]
-    ApplicationSoftware,
+    ApplicationSoftware = 1,
 
     /// <summary>
     /// Manufacturer Firmware.

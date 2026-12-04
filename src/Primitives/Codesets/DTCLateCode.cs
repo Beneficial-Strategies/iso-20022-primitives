@@ -28,7 +28,7 @@ public enum DTCLateCode
     [Description(
         @"Informs both internal and external users that the announcement was added after the position capture date."
     )]
-    LateAnnouncement,
+    LateAnnouncement = 1,
 
     /// <summary>
     /// Informs both internal and external users that the announcement is late, however, it has not gone through the position capture stage.

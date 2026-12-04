@@ -28,7 +28,7 @@ public enum OutcomeOfCOLLAssessmentOfValueUKTypeCode
     [Description(
         @"Charges are justified based on assessment and any action identified or, where the first assessment is not yet due, based on initial product design."
     )]
-    ChargesJustified,
+    ChargesJustified = 1,
 
     /// <summary>
     /// Charges are not justified, significant action is required.

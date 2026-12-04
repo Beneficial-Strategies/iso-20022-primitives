@@ -26,7 +26,7 @@ public enum WithholdingTaxRateTypeCode
     [Description(
         @"Withholding tax related to income subject to FATCA (Foreign Account Tax Compliance Act)."
     )]
-    FATCATax,
+    FATCATax = 1,
 
     /// <summary>
     /// Withholding tax related to income subject to NRA (Non Resident Alien).

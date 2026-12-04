@@ -24,7 +24,7 @@ public enum FraudTypeCode
     [EnumMember(Value = "CRDL")]
     [IsoId("_fRdAwHa6Eeef9c2nwgY9Xw")]
     [Description(@"Fraudulent transaction with a card that has been reported as lost")]
-    LostCard,
+    LostCard = 1,
 
     /// <summary>
     /// Fraudulent transaction with a card that has been reported as stolen.

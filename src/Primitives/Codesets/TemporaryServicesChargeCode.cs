@@ -24,7 +24,7 @@ public enum TemporaryServicesChargeCode
     [EnumMember(Value = "HOLI")]
     [IsoId("_OwYzuvffEei89sMSHxl1ew")]
     [Description(@"Holiday")]
-    Holiday,
+    Holiday = 1,
 
     /// <summary>
     /// On call

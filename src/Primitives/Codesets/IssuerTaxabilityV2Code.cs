@@ -24,5 +24,5 @@ public enum IssuerTaxabilityV2Code
     [EnumMember(Value = "TXBL")]
     [IsoId("_gBpAo4lyEeavwKddCbm3hg")]
     [Description(@"The relevant proceeds are taxable.")]
-    Taxable,
+    Taxable = 1,
 }

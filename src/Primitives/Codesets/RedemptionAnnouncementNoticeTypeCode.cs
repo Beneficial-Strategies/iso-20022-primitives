@@ -24,7 +24,7 @@ public enum RedemptionAnnouncementNoticeTypeCode
     [EnumMember(Value = "DEPT")]
     [IsoId("_Q04cUKD8Ee-4O7NbwmwJkQ")]
     [Description(@"Notice is sent by the depository.")]
-    Depository,
+    Depository = 1,
 
     /// <summary>
     /// Notice is universal.

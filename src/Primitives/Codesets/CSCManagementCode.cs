@@ -24,7 +24,7 @@ public enum CSCManagementCode
     [EnumMember(Value = "PRST")]
     [IsoId("_TWii4gEcEeCQm6a_G2yO_w_-86583445")]
     [Description(@"Card security code present.")]
-    CSCPresent,
+    CSCPresent = 1,
 
     /// <summary>
     /// Card security code by-passed or not provided by the merchant.

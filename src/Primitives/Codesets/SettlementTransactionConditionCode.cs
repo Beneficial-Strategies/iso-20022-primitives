@@ -46,7 +46,7 @@ public enum SettlementTransactionConditionCode
     [EnumMember(Value = "PART")]
     [IsoId("_ZM7nodp-Ed-ak6NoX_4Aeg_-423758793")]
     [Description(@"Partial settlement is allowed.")]
-    PartialAllowed,
+    PartialAllowed = 1,
 
     /// <summary>
     /// Partial settlement is not allowed.

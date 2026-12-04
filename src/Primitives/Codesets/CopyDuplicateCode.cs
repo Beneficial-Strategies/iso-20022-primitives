@@ -26,7 +26,7 @@ public enum CopyDuplicateCode
     [Description(
         @"Message is being sent as a copy to a party other than the account owner, for information purposes and the message is a duplicate of a message previously sent."
     )]
-    CopyDuplicate,
+    CopyDuplicate = 1,
 
     /// <summary>
     /// Message is being sent as a copy to a party other than the account owner, for information purposes.

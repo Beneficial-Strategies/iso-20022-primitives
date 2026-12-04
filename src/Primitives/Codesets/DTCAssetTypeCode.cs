@@ -25,7 +25,7 @@ public enum DTCAssetTypeCode
     [EnumMember(Value = "S005")]
     [IsoId("_1tmR8TL3EeKU9IrkkToqcw_-1469443667")]
     [Description(@"Equity.")]
-    Equity,
+    Equity = 1,
 
     /// <summary>
     /// Common Stock.

@@ -39,7 +39,7 @@ public enum ChargeTypeCode
     [EnumMember(Value = "BRKF")]
     [IsoId("_a9u24Np-Ed-ak6NoX_4Aeg_1216745738")]
     [Description(@"Fee paid to a broker for services provided.")]
-    BrokerageFee,
+    BrokerageFee = 1,
 
     /// <summary>
     /// Fee paid for services provided.

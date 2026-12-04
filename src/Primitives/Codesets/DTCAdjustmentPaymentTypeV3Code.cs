@@ -24,7 +24,7 @@ public enum DTCAdjustmentPaymentTypeV3Code
     [EnumMember(Value = "RRRA")]
     [IsoId("_vYdjjsMMEee-Vv_OVx0uAQ")]
     [Description(@"Adjusted for rights subscription related adjustment.")]
-    AdjustedForRightsSubscription,
+    AdjustedForRightsSubscription = 1,
 
     /// <summary>
     /// American Depository Receipt issue fee charge adjustment.

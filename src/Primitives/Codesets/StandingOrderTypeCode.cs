@@ -26,7 +26,7 @@ public enum StandingOrderTypeCode
     [Description(
         @"Liquidity transfer standing order type, that has been customised or defined to the specific need of the user."
     )]
-    UserDefinedStandingOrder,
+    UserDefinedStandingOrder = 1,
 
     /// <summary>
     /// Liquidity transfer standing order type, as predefined in the system.

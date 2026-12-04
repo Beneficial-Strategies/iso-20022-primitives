@@ -42,7 +42,7 @@ public enum TypeOfAmountCode
     [EnumMember(Value = "CSHB")]
     [IsoId("_TVfZ8AEcEeCQm6a_G2yO_w_-1930184107")]
     [Description(@"Cash-back amount.")]
-    Cashback,
+    Cashback = 1,
 
     /// <summary>
     /// Gratuity amount.

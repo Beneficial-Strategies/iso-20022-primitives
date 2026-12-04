@@ -28,7 +28,7 @@ public enum PrePaymentSpeedCode
     [Description(
         @"Prepayment speed schedule is Single Monthly Mortality, ie, the percentage of outstanding mortgage loan principal prepays in one month."
     )]
-    SingleMonthlyMortality,
+    SingleMonthlyMortality = 1,
 
     /// <summary>
     /// Measure of prepayment as a percentage of the current outstanding loan balance, expressed as a compound annual rate.

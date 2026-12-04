@@ -27,7 +27,7 @@ public enum ExternalPaymentCancellationRejectionCode
     [EnumMember(Value = "AC04")]
     [IsoId("_ubqEQPRYEeuLhpyIdtJzwg")]
     [Description(@"Account number specified has been closed on the receiver’s books.")]
-    ClosedAccountNumber,
+    ClosedAccountNumber = 1,
 
     /// <summary>
     /// Reported when the cancellation request cannot be processed because customer has not yet provided the debit authority on its account.

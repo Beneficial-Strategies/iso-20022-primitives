@@ -24,7 +24,7 @@ public enum PaymentTypeCode
     [EnumMember(Value = "CSH")]
     [IsoId("_Z8dnINp-Ed-ak6NoX_4Aeg_-1926468611")]
     [Description(@"Transaction is a withdrawal/deposit of cash.")]
-    CashTransaction,
+    CashTransaction = 1,
 
     /// <summary>
     /// Payment has an origin and a destination in the same country, and is made in the currency of that country.

@@ -25,7 +25,7 @@ public enum EventClassificationCode
     [Description(
         @"Specifies that the event will occur without the beneficial owner or agent taking any action."
     )]
-    Mandatory,
+    Mandatory = 1,
 
     /// <summary>
     /// Specifies that the event will occur but the beneficial owner or agent has a choice as to the action taken against the holdings.

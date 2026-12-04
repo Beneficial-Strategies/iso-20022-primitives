@@ -32,7 +32,7 @@ public enum CardholderVerificationCapabilityCode
     [EnumMember(Value = "MNSG")]
     [IsoId("_TWPA1QEcEeCQm6a_G2yO_w_1195784045")]
     [Description(@"Manual signature verification.")]
-    ManualSignature,
+    ManualSignature = 1,
 
     /// <summary>
     /// Online PIN (Personal Identification Number).

@@ -24,7 +24,7 @@ public enum DeviceIdentificationTypeCode
     [EnumMember(Value = "IMEI")]
     [IsoId("_VFsVMJfMEeuqNYk2TG3bTg")]
     [Description(@"International Mobile Equipment Identity.")]
-    IMEI,
+    IMEI = 1,
 
     /// <summary>
     /// Device serial number.

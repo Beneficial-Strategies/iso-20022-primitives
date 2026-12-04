@@ -24,7 +24,7 @@ public enum TransactionRequestTypeCode
     [EnumMember(Value = "OREC")]
     [IsoId("_890bXWKCEeGByYwyG-c4ow")]
     [Description(@"Request is the original receipt.")]
-    OriginalReceipt,
+    OriginalReceipt = 1,
 
     /// <summary>
     /// Request is the date and time related to the original transaction numlber.

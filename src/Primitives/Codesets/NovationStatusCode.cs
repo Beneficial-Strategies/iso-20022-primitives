@@ -24,7 +24,7 @@ public enum NovationStatusCode
     [EnumMember(Value = "NOVA")]
     [IsoId("_Zd1zUMETEea7jLfvGi1PDw")]
     [Description(@"Transaction is a novation.")]
-    Novation,
+    Novation = 1,
 
     /// <summary>
     /// Transaction is not a novation.

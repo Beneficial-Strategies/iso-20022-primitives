@@ -24,7 +24,7 @@ public enum CutOffCode
     [EnumMember(Value = "AERL")]
     [IsoId("_1oYaxDL3EeKU9IrkkToqcw_-1262434567")]
     [Description(@"Cut-off may change to early.")]
-    AnticipatedEarlyCutoff,
+    AnticipatedEarlyCutoff = 1,
 
     /// <summary>
     /// Cut-off occurs before the DTCC (The Depository Trust and Clearing Corporation) standard settlement cut-off. Early cut-off usually 1: 30 Eastern Standard Time.

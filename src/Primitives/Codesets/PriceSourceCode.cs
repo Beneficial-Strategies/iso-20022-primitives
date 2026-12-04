@@ -24,7 +24,7 @@ public enum PriceSourceCode
     [EnumMember(Value = "FUND")]
     [IsoId("_aJIKJNp-Ed-ak6NoX_4Aeg_-1823324851")]
     [Description(@"Source of price quotation is a fund, eg, transfer agent, fund itself.")]
-    Fund,
+    Fund = 1,
 
     /// <summary>
     /// Source of price quotation is a theoretical value based on the market yield.

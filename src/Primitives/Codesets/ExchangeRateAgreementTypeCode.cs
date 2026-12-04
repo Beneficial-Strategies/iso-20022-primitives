@@ -24,7 +24,7 @@ public enum ExchangeRateAgreementTypeCode
     [EnumMember(Value = "NORM")]
     [IsoId("_qOpjMIZ5EeuSbct6WWD-Ng")]
     [Description(@"Normal exchange rate agreement type.")]
-    Normal,
+    Normal = 1,
 
     /// <summary>
     /// Spot agreement exchange rate type.

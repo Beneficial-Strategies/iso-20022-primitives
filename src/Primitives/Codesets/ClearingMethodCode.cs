@@ -26,7 +26,7 @@ public enum ClearingMethodCode
     [Description(
         @"Settlement done by netting amounts (for trades in the same currency and for the same value date)."
     )]
-    NetNegotiation,
+    NetNegotiation = 1,
 
     /// <summary>
     /// Each trade is settled by a single entry to the account of the beneficiary.

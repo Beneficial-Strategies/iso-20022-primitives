@@ -24,7 +24,7 @@ public enum GoodsAndServicesSubTypeCode
     [EnumMember(Value = "SECS")]
     [IsoId("_Ltug8OkDEemeDPHh-U9b6w")]
     [Description(@"Sub type applied is securities.")]
-    Securities,
+    Securities = 1,
 
     /// <summary>
     /// Sub type applied is foreign exchange.

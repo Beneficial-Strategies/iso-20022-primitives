@@ -26,7 +26,7 @@ public enum CollateralTransactionTypeCode
     [Description(
         @"Automatic/manual settlement adjustment to change the allocation mode from manual to automatic or vice  versa."
     )]
-    AllocationModeAdjustment,
+    AllocationModeAdjustment = 1,
 
     /// <summary>
     /// Change to collateral. Used  when collateral giver manually allocates the securities to the transaction.

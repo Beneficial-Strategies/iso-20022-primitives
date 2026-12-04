@@ -26,7 +26,7 @@ public enum GroupingCode
     [Description(
         @"Indicates that for each occurrences of the payment information block, exactly one occurrence of the payment transaction block is present."
     )]
-    Single,
+    Single = 1,
 
     /// <summary>
     /// Indicates that there is only one occurrence of the payment information block and several occurrences of the payment transaction block.

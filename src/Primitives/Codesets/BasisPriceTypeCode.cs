@@ -24,7 +24,7 @@ public enum BasisPriceTypeCode
     [EnumMember(Value = "MSCP")]
     [IsoId("_bdUV4Np-Ed-ak6NoX_4Aeg_335335189")]
     [Description(@"Closing price at morning session.")]
-    MorningSessionClosePrice,
+    MorningSessionClosePrice = 1,
 
     /// <summary>
     /// Closing price.

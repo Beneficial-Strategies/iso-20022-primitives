@@ -26,7 +26,7 @@ public enum OfferTypeV2Code
     [Description(
         @"Event will be paid in a particular priority stated in the offering documentation. Higher tiers of securities will be paid ahead of lower tiers of securities."
     )]
-    AcceptancePriority,
+    AcceptancePriority = 1,
 
     /// <summary>
     /// Securities holder has the right to disagree with a mandatory event. This right is not inherent in all offers and therefore must be noted in announcements only when applicable.

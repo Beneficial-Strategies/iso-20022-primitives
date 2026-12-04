@@ -24,7 +24,7 @@ public enum DTCCashRoundingTypeCode
     [EnumMember(Value = "RDNC")]
     [IsoId("_1sZ_IDL3EeKU9IrkkToqcw_-232119891")]
     [Description(@"Round down to the nearest cent.")]
-    RoundDownToTheNearestCent,
+    RoundDownToTheNearestCent = 1,
 
     /// <summary>
     /// Round down to the nearest dollar.

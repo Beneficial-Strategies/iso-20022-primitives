@@ -28,7 +28,7 @@ public enum VotingParticipationMethodCode
     [Description(
         @"Vote participation is through virtual meeting attendance method like multimedia and web based video or audio conferencing. "
     )]
-    Virtual,
+    Virtual = 1,
 
     /// <summary>
     /// Vote participation is through physical attendance.

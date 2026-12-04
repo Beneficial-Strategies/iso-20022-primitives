@@ -31,7 +31,7 @@ public enum TradingCapacityCode
     [EnumMember(Value = "PRIN")]
     [IsoId("_YqqBB9p-Ed-ak6NoX_4Aeg_-1235714544")]
     [Description(@"Trading as Principal.")]
-    Principal,
+    Principal = 1,
 
     /// <summary>
     /// Crossing as a principal.

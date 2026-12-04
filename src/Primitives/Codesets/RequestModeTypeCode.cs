@@ -24,7 +24,7 @@ public enum RequestModeTypeCode
     [EnumMember(Value = "ONDD")]
     [IsoId("_Maj4YMm8EeWAGphE2LvqeA")]
     [Description(@"Day information query type, in on-demand mode.")]
-    OnDemandDayInformation,
+    OnDemandDayInformation = 1,
 
     /// <summary>
     /// Future information query type, in on-demand mode.

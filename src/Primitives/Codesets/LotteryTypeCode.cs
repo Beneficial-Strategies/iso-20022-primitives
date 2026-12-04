@@ -24,7 +24,7 @@ public enum LotteryTypeCode
     [EnumMember(Value = "ORIG")]
     [IsoId("_afolpdp-Ed-ak6NoX_4Aeg_2038993840")]
     [Description(@"Original lottery that has been announced for a specific amount and date.")]
-    OriginalLotteryNotification,
+    OriginalLotteryNotification = 1,
 
     /// <summary>
     /// Supplemental or additional quantity called on a previously announced original lottery.

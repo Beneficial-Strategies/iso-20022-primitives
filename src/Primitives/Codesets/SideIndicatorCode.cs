@@ -26,7 +26,7 @@ public enum SideIndicatorCode
     [EnumMember(Value = "CLNT")]
     [IsoId("_7nCd0C5SEeK7-OZOLIksSw")]
     [Description(@"Clearing broker identification is for the client leg.")]
-    ClientLeg,
+    ClientLeg = 1,
 
     /// <summary>
     /// Clearing broker identification is for the Central Counterparty (CCP) leg.

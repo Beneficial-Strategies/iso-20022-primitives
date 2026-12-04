@@ -26,7 +26,7 @@ public enum LifeCycleSupportCode
     [EnumMember(Value = "AUTH")]
     [IsoId("_88m9QFJ3EeeHVODnW-1ONQ")]
     [Description(@"Assigned at authorisation time.")]
-    Authorisation,
+    Authorisation = 1,
 
     /// <summary>
     /// Assigned at financial time.

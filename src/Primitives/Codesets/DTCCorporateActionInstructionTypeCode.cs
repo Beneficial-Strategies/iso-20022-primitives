@@ -27,7 +27,7 @@ public enum DTCCorporateActionInstructionTypeCode
     [EnumMember(Value = "ELCT")]
     [IsoId("_12ZBkzL3EeKU9IrkkToqcw_-1001370478")]
     [Description(@"Instruction on a option in corporate action.")]
-    ElectionInstruction,
+    ElectionInstruction = 1,
 
     /// <summary>
     /// Instruction for a protect on a corporate action.

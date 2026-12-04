@@ -26,7 +26,7 @@ public enum CorporateActionStatementReportingTypeCode
     [EnumMember(Value = "MASE")]
     [IsoId("_bTMJgNp-Ed-ak6NoX_4Aeg_358501091")]
     [Description(@"The reporting is for a single event and for multiple accounts.")]
-    MultipleAccounts,
+    MultipleAccounts = 1,
 
     /// <summary>
     /// The reporting is for multiple events for a single account.

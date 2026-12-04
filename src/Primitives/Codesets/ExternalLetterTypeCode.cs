@@ -27,7 +27,7 @@ public enum ExternalLetterTypeCode
     [EnumMember(Value = "LFBK")]
     [IsoId("_BdblcyqmEeyXnMF3dld6dw")]
     [Description(@"Document is a letter from the bank.")]
-    LetterFromBank,
+    LetterFromBank = 1,
 
     /// <summary>
     /// Document is a letter to the bank.

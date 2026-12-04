@@ -24,7 +24,7 @@ public enum ReconciliationV2Code
     [EnumMember(Value = "NORE")]
     [IsoId("_FZQwYnhCEeu3kecHd7QKUQ")]
     [Description(@"Trade was not required to be submitted for reconciliation.")]
-    NotSubmittedToReconciliation,
+    NotSubmittedToReconciliation = 1,
 
     /// <summary>
     /// Trade repository has one side of the trade, knows that the other side is EEA counterparty and does not know which TR holds the other side of the trade.

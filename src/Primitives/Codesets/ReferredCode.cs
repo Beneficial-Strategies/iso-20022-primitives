@@ -24,7 +24,7 @@ public enum ReferredCode
     [EnumMember(Value = "REFR")]
     [IsoId("_ZaydcNp-Ed-ak6NoX_4Aeg_-1409726701")]
     [Description(@"The investor was referred to the fund by a placement agent.")]
-    Referred,
+    Referred = 1,
 
     /// <summary>
     /// The investor was not referred to the fund by a placement agent.

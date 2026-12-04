@@ -24,7 +24,7 @@ public enum GenderCode
     [EnumMember(Value = "MALE")]
     [IsoId("_atyWaNp-Ed-ak6NoX_4Aeg_319238514")]
     [Description(@"Individual is a male.")]
-    Male,
+    Male = 1,
 
     /// <summary>
     /// Individual is a female.

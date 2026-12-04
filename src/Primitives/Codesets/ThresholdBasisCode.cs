@@ -26,7 +26,7 @@ public enum ThresholdBasisCode
     [EnumMember(Value = "ALSH")]
     [IsoId("_pkdE8BuNEeyhRdHRjakS2w")]
     [Description(@"Basis is the total number of shares issued.")]
-    AllIssuedShares,
+    AllIssuedShares = 1,
 
     /// <summary>
     /// Basis is the total number of shares represented at the meeting by attendees.

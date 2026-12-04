@@ -31,7 +31,7 @@ public enum StatisticalReportingStatusCode
     [EnumMember(Value = "ACTC")]
     [IsoId("_WxrMTNjEEeSdIOSPwTkydQ")]
     [Description(@"Transaction or report has passed syntactical and semantical validation.")]
-    AcceptedTechnicalValidation,
+    AcceptedTechnicalValidation = 1,
 
     /// <summary>
     /// Report has been received.

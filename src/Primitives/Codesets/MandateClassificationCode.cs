@@ -24,7 +24,7 @@ public enum MandateClassificationCode
     [EnumMember(Value = "FIXE")]
     [IsoId("_zmsM2GVQEeacpJ-gG9kyUQ")]
     [Description(@"Direct debit amount is fixed.")]
-    Fixed,
+    Fixed = 1,
 
     /// <summary>
     /// Direct debit amount is variable.

@@ -24,7 +24,7 @@ public enum IssuerAgentRejectionCode
     [EnumMember(Value = "ACRU")]
     [IsoId("_uFAt6qnBEfC5VNwixU6YfQ")]
     [Description(@"Accrued interest is not applicable for this type of security.")]
-    UnexpectedAccruedInterest,
+    UnexpectedAccruedInterest = 1,
 
     /// <summary>
     /// Party is not defined as an agent.

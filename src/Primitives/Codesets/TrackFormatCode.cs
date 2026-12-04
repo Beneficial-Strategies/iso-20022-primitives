@@ -24,7 +24,7 @@ public enum TrackFormatCode
     [EnumMember(Value = "ISOF")]
     [IsoId("_ZVIj8NkWEeiojJsa6FYyew")]
     [Description(@"ISO card track format - ISO 7813 - ISO 4909.")]
-    ISOFormat,
+    ISOFormat = 1,
 
     /// <summary>
     /// Japanese track format I.

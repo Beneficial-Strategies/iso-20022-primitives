@@ -26,7 +26,7 @@ public enum OrderCancellationStatusCode
     [Description(
         @"Order cancellation request has been sent to the next party, eg, the next intermediary."
     )]
-    SentToNextParty,
+    SentToNextParty = 1,
 
     /// <summary>
     /// Order cancellation request is pending, The order cancellation request has been received but this does not indicate the order has been cancelled.

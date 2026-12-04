@@ -23,7 +23,7 @@ public enum CAPEEncodingModeCode
     [EnumMember(Value = "JSON")]
     [IsoId("_CAPEEncodingModeCode_JSONEncoding")]
     [Description(@"Data exchanged with the protocol between both parties are encoded in JSON.")]
-    JSONEncoding,
+    JSONEncoding = 1,
 
     /// <summary>
     /// Data exchanged with the protocol between both parties are encoded in XML.

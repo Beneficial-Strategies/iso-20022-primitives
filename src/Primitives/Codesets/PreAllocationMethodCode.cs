@@ -24,7 +24,7 @@ public enum PreAllocationMethodCode
     [EnumMember(Value = "PROR")]
     [IsoId("_aIFoUNp-Ed-ak6NoX_4Aeg_643714948")]
     [Description(@"Preallocation is proratised.")]
-    Prorata,
+    Prorata = 1,
 
     /// <summary>
     /// No prorata, discuss first.

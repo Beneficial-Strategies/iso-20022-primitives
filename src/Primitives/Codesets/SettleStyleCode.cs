@@ -24,7 +24,7 @@ public enum SettleStyleCode
     [EnumMember(Value = "SETO")]
     [IsoId("_ZOa1Y9p-Ed-ak6NoX_4Aeg_1626303304")]
     [Description(@"Settlement is only allowed on the opening of the future contract.")]
-    SettleOnOpen,
+    SettleOnOpen = 1,
 
     /// <summary>
     /// Settlement is only allowed on the closing of the future contract.

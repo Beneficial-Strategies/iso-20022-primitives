@@ -32,7 +32,7 @@ public enum SecuritiesTransactionTypeV4Code
     [EnumMember(Value = "BSBK")]
     [IsoId("_XodBcNEZEeiO-eodGv5iKQ")]
     [Description(@"Relates to a buy sell back transaction.")]
-    BuySellBack,
+    BuySellBack = 1,
 
     /// <summary>
     /// Relates to a buy-in by the market following a delivery transaction failure.

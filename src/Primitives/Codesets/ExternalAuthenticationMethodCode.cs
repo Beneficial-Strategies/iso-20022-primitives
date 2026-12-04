@@ -25,7 +25,7 @@ public enum ExternalAuthenticationMethodCode
     [EnumMember(Value = "ACSN")]
     [IsoId("_ExternalAuthenticationMethodCode_AcceptorCertificateSerialNumber")]
     [Description(@"Serial Number of the acceptor’s certificate.")]
-    AcceptorCertificateSerialNumber,
+    AcceptorCertificateSerialNumber = 1,
 
     /// <summary>
     /// Cardholder billing address.

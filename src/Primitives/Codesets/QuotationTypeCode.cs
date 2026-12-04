@@ -24,7 +24,7 @@ public enum QuotationTypeCode
     [EnumMember(Value = "PRCT")]
     [IsoId("_p8ndQNK4EeihtcVwfFPNlg")]
     [Description(@"Quotation is expressed as percentage.")]
-    Percentage,
+    Percentage = 1,
 
     /// <summary>
     /// Quotation expressed as a currency and amount.

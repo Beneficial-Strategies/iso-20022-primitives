@@ -28,7 +28,7 @@ public enum MarginTypeCode
     [Description(
         @"Margin required to cover the risk of non settlement of the underlying. Also used to cover the risk linked to the non settlement on payment platforms (for example TARGET2 vs CLS)."
     )]
-    SettlementRiskMargin,
+    SettlementRiskMargin = 1,
 
     /// <summary>
     /// Additional margin required to cover the daily risk encountered by the central counterparty before the clearing member is actually called to cover the default fund. Indeed, central counterparty calculates the margin on the default fund on a daily basis but only calls the clearing member at the end of the month.

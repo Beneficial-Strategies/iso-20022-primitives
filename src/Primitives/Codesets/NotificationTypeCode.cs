@@ -24,7 +24,7 @@ public enum NotificationTypeCode
     [EnumMember(Value = "MWFT")]
     [IsoId("_aOMQUdp-Ed-ak6NoX_4Aeg_537011134")]
     [Description(@"User must withdraw from transaction because of Force Majeure.")]
-    MustWithdrawFromTransaction,
+    MustWithdrawFromTransaction = 1,
 
     /// <summary>
     /// User is unable to submit data set(s).

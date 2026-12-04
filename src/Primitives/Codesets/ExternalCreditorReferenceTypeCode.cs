@@ -25,7 +25,7 @@ public enum ExternalCreditorReferenceTypeCode
     [EnumMember(Value = "DISP")]
     [IsoId("_ExternalCreditorReferenceTypeCode_DispatchAdvice")]
     [Description(@"Document is a dispatch advice.")]
-    DispatchAdvice,
+    DispatchAdvice = 1,
 
     /// <summary>
     /// Document is a pre-agreed or pre-arranged foreign exchange transaction to which the payment transaction refers.

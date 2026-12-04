@@ -32,7 +32,7 @@ public enum DTCCPayoutTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_1o-QozL3EeKU9IrkkToqcw_-834385062")]
     [Description(@"Payout consisting of cash.")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Payout consisting of securities.

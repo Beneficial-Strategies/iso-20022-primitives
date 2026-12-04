@@ -24,7 +24,7 @@ public enum AttendanceContextCode
     [EnumMember(Value = "ATTD")]
     [IsoId("_TVyU4wEcEeCQm6a_G2yO_w_446638178")]
     [Description(@"Attended payment, with an attendant.")]
-    Attended,
+    Attended = 1,
 
     /// <summary>
     /// Semi-attended, including self checkout. An attendant supervises several payment, and could be called to help the cardholder.

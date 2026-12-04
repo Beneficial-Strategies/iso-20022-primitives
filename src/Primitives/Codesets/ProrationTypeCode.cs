@@ -24,7 +24,7 @@ public enum ProrationTypeCode
     [EnumMember(Value = "PRND")]
     [IsoId("_330GQDFrEeGKkIZzgd38VA")]
     [Description(@"Pro ration is not decided.")]
-    NotDecided,
+    NotDecided = 1,
 
     /// <summary>
     /// Pro ration is not established.

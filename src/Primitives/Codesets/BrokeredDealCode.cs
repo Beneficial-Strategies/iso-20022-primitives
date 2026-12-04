@@ -24,7 +24,7 @@ public enum BrokeredDealCode
     [EnumMember(Value = "BROK")]
     [IsoId("_WQ54UHvREeWrWYBng3OpVw")]
     [Description(@"Transaction was arranged by a third party broking agent.||")]
-    BrokeredTransaction,
+    BrokeredTransaction = 1,
 
     /// <summary>
     /// Transaction was arranged directly by the reporting agent.

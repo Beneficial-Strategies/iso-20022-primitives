@@ -24,7 +24,7 @@ public enum TMSContactLevelCode
     [EnumMember(Value = "CRIT")]
     [IsoId("_TVWQAwEcEeCQm6a_G2yO_w_59106587")]
     [Description(@"Terminal management system has to be contacted before the next transaction.")]
-    Critical,
+    Critical = 1,
 
     /// <summary>
     /// Terminal management system has to be contacted as soon as possible (for example after reconciliation).

@@ -24,7 +24,7 @@ public enum PartiallySettledStatusReasonCode
     [EnumMember(Value = "UPST")]
     [IsoId("_ZxcC5Np-Ed-ak6NoX_4Aeg_-536158421")]
     [Description(@"Units are partially settled.")]
-    UnitsPartiallySettled,
+    UnitsPartiallySettled = 1,
 
     /// <summary>
     /// Cash is partially settled.

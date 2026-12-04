@@ -26,7 +26,7 @@ public enum ReconciliationStatusCode
     [Description(
         @"Indicator of reconciliation of derivatives for which all the reconcilable fields are within the allowed tolerances."
     )]
-    Reconciled,
+    Reconciled = 1,
 
     /// <summary>
     /// Indicator of reconciliation of derivatives for which all the reconcilable fields are not within the allowed tolerances.

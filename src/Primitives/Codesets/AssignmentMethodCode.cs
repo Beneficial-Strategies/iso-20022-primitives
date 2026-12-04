@@ -24,7 +24,7 @@ public enum AssignmentMethodCode
     [EnumMember(Value = "RAND")]
     [IsoId("_bfaAldp-Ed-ak6NoX_4Aeg_-1677400986")]
     [Description(@"Assignment was conducted randomly.")]
-    Random,
+    Random = 1,
 
     /// <summary>
     /// Assignment was conducted on a prorata basis.

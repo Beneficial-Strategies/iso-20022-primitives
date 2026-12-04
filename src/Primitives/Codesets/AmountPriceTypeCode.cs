@@ -28,7 +28,7 @@ public enum AmountPriceTypeCode
     [EnumMember(Value = "ACTU")]
     [IsoId("_beqZttp-Ed-ak6NoX_4Aeg_907150846")]
     [Description(@"Price expressed as a currency and amount per unit or per share.")]
-    ActualAmount,
+    ActualAmount = 1,
 
     /// <summary>
     /// Price expressed as a discount amount.

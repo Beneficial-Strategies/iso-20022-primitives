@@ -26,7 +26,7 @@ public enum LegalStructureFinancialInstrumentCode
     [EnumMember(Value = "SSEC")]
     [IsoId("_N2fzMDQfEeifw8iDiyZLmQ")]
     [Description(@"Legal structure is a structured security.")]
-    StructuredSecurity,
+    StructuredSecurity = 1,
 
     /// <summary>
     /// Legal structure is a structured fund.

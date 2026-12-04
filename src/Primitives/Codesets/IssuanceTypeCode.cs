@@ -24,7 +24,7 @@ public enum IssuanceTypeCode
     [EnumMember(Value = "ISSU")]
     [IsoId("_okhB0H4LEeG05p8M2uqofg")]
     [Description(@"Undertaking issued direct to the beneficiary.")]
-    UndertakingIssuedDirect,
+    UndertakingIssuedDirect = 1,
 
     /// <summary>
     /// Undertaking issued to the beneficiary via an advising party.

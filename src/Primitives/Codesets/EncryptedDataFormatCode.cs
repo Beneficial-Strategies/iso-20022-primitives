@@ -24,7 +24,7 @@ public enum EncryptedDataFormatCode
     [EnumMember(Value = "ASCI")]
     [IsoId("_xUSBIAHwEeiJObvChJn-OA")]
     [Description(@"ASCII Format.")]
-    ASCII,
+    ASCII = 1,
 
     /// <summary>
     /// HEX Format.

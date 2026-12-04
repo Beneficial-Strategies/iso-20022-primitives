@@ -24,7 +24,7 @@ public enum PassiveOrAgressiveTypeCode
     [EnumMember(Value = "AGRE")]
     [IsoId("_HbEf4GvqEe2Re-GccwOX8g")]
     [Description(@"Order initiated the trade and thus took liquidity.")]
-    Aggresive,
+    Aggresive = 1,
 
     /// <summary>
     /// Order was already resting on the order book and providing liquidity.

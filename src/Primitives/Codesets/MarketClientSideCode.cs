@@ -24,7 +24,7 @@ public enum MarketClientSideCode
     [EnumMember(Value = "MAKT")]
     [IsoId("_aUTfYtp-Ed-ak6NoX_4Aeg_263219665")]
     [Description(@"Instruction is for a market side transaction.")]
-    MarketSide,
+    MarketSide = 1,
 
     /// <summary>
     /// Instruction is for a client side transaction.

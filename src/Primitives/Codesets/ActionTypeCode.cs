@@ -39,7 +39,7 @@ public enum ActionTypeCode
     [EnumMember(Value = "DISP")]
     [IsoId("_TVpK8wEcEeCQm6a_G2yO_w_58711460")]
     [Description(@"Message to display, print or log.")]
-    DisplayMessage,
+    DisplayMessage = 1,
 
     /// <summary>
     /// Print a message.

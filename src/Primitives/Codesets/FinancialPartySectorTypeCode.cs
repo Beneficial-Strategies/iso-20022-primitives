@@ -28,7 +28,7 @@ public enum FinancialPartySectorTypeCode
     [EnumMember(Value = "ASSU")]
     [IsoId("_QvpuYBQXEeWSI-Fz8Zwg6g")]
     [Description(@"Assurance undertaking.|")]
-    AssuranceUndertaking,
+    AssuranceUndertaking = 1,
 
     /// <summary>
     /// Credit institution that takes deposits or other repayable funds from the public and grants credits for its own account.

@@ -28,7 +28,7 @@ public enum ClearingObligationTypeCode
     [Description(
         @"Reported contract does not belong to a class of OTC derivatives that has been declared subject to the clearing obligation."
     )]
-    No,
+    No = 1,
 
     /// <summary>
     /// Reported contract belongs to a class of OTC derivatives that has been declared subject to the clearing obligation.

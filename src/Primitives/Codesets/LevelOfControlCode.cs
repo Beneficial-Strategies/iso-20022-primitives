@@ -24,7 +24,7 @@ public enum LevelOfControlCode
     [EnumMember(Value = "VIEW")]
     [IsoId("_dyic0CDDEeWPMvNwVtiMsA")]
     [Description(@"Account may be viewed only.")]
-    View,
+    View = 1,
 
     /// <summary>
     /// Transactions are permitted on the account.

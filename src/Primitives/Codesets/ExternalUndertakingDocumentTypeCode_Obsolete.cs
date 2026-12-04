@@ -28,7 +28,7 @@ public enum ExternalUndertakingDocumentTypeCode_Obsolete
     [EnumMember(Value = "BENS")]
     [IsoId("_rJUs53CcEe2v-4Te0Ownww")]
     [Description(@"Document is a beneficiary statement.")]
-    BeneficiaryStatement,
+    BeneficiaryStatement = 1,
 
     /// <summary>
     /// Document is an invoice.

@@ -23,7 +23,7 @@ public enum DividendTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_axXO0Np-Ed-ak6NoX_4Aeg_-789142502")]
     [Description(@"Dividend is paid in cash.")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Dividend is paid in units.

@@ -28,7 +28,7 @@ public enum StandardisationCode
     [Description(
         @"The underlying instruments, expiration date and contract size of the derivatives are standardised."
     )]
-    Standardised,
+    Standardised = 1,
 
     /// <summary>
     /// Custom-made instrument between two parties. Underlying|instruments, expiration date and contract size of the derivatives are not standardised.

@@ -28,7 +28,7 @@ public enum AuthorisationCode
     [Description(
         @"Indicates a file has been pre authorised or approved within the originating customer environment and no further approval is required."
     )]
-    PreAuthorisedFile,
+    PreAuthorisedFile = 1,
 
     /// <summary>
     /// Indicates that a file requires additional file level approval, with the ability to view both the payment information block and supporting customer credit transaction detail.

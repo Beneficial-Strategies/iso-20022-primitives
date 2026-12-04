@@ -27,7 +27,7 @@ public enum InstructionCancellationReasonCode
     [EnumMember(Value = "CANI")]
     [IsoId("_aXSh-Np-Ed-ak6NoX_4Aeg_-771235883")]
     [Description(@"Instruction has been cancelled as per your request.")]
-    CancelledByYourselves,
+    CancelledByYourselves = 1,
 
     /// <summary>
     /// Instruction has been cancelled by the settlement system.

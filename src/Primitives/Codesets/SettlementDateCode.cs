@@ -34,7 +34,7 @@ public enum SettlementDateCode
     [Description(
         @"Settlement takes place under the standard rules applicable to the market and instrument."
     )]
-    Regular,
+    Regular = 1,
 
     /// <summary>
     /// Settlement takes place on the trade date.

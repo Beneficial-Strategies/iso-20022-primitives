@@ -30,7 +30,7 @@ public enum VoteInstructionCode
     [EnumMember(Value = "CFOR")]
     [IsoId("_Y9bzEtp-Ed-ak6NoX_4Aeg_1363718364")]
     [Description(@"Vote in favour of a meeting resolution.")]
-    For,
+    For = 1,
 
     /// <summary>
     /// Vote against a meeting resolution.

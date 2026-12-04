@@ -26,7 +26,7 @@ public enum PreConfirmationCode
     [Description(
         @"Pre-confirmation of the movement of the cash, pending the movement of securities."
     )]
-    PreConfirmCash,
+    PreConfirmCash = 1,
 
     /// <summary>
     /// Pre-confirmation of the movement of the securities, pending the movement of cash.

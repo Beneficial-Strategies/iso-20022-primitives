@@ -26,5 +26,5 @@ public enum BestExecutionCode
     [EnumMember(Value = "BTEX")]
     [IsoId("_beXew9p-Ed-ak6NoX_4Aeg_146193560")]
     [Description(@"Best execution rules were followed.")]
-    Best,
+    Best = 1,
 }

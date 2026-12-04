@@ -31,7 +31,7 @@ public enum ExternalObligationSettlementMethodCode
     [EnumMember(Value = "BILA")]
     [IsoId("_3aEDQIQSEfCu2585jRNU3Q")]
     [Description(@"Settled bilaterally.")]
-    Bilateral,
+    Bilateral = 1,
 
     /// <summary>
     /// Settled multilaterally.

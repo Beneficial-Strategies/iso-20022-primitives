@@ -24,7 +24,7 @@ public enum TransactionAttributeCode
     [EnumMember(Value = "RCPT")]
     [IsoId("_1wqzABYfEeiXa46FI4OtcQ")]
     [Description(@"An occurrence of a recurring payment..")]
-    RecurringPayment,
+    RecurringPayment = 1,
 
     /// <summary>
     /// Payment is an instalment one.

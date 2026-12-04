@@ -24,7 +24,7 @@ public enum ReservationStatusCode
     [EnumMember(Value = "ENAB")]
     [IsoId("_8J5r96MgEeCJ6YNENx4h-w_-144867037")]
     [Description(@"Reservation is currently in effect.")]
-    Enabled,
+    Enabled = 1,
 
     /// <summary>
     /// Reservation is not currently in effect.|.

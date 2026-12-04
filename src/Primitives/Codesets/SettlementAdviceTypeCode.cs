@@ -24,7 +24,7 @@ public enum SettlementAdviceTypeCode
     [EnumMember(Value = "ISSU")]
     [IsoId("_3zXEgHygEeGWJuGCfvwOsQ")]
     [Description(@"Settlement advice related to an undertaking issuance.")]
-    UndertakingIssuance,
+    UndertakingIssuance = 1,
 
     /// <summary>
     /// Settlement advice related to a claim for payment.

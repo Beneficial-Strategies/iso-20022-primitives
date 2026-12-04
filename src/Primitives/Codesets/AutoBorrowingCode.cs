@@ -24,7 +24,7 @@ public enum AutoBorrowingCode
     [EnumMember(Value = "LAMI")]
     [IsoId("_bjuf5tp-Ed-ak6NoX_4Aeg_1205177795")]
     [Description(@"Only last resort borrowing should be considered to make settlement occur.")]
-    LastResort,
+    LastResort = 1,
 
     /// <summary>
     /// No automatic borrowing should take place.

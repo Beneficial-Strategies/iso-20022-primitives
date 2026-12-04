@@ -24,7 +24,7 @@ public enum ShareRankingCode
     [EnumMember(Value = "DIVI")]
     [IsoId("_ZOtwUNp-Ed-ak6NoX_4Aeg_1834017233")]
     [Description(@"Payable on the date specified.")]
-    Dividend,
+    Dividend = 1,
 
     /// <summary>
     /// Pari Passu. With equal rights as other shares of the company.

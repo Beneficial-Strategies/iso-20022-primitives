@@ -23,7 +23,7 @@ public enum ATMPropertyTypeCode
     [EnumMember(Value = "BOOL")]
     [IsoId("_ATMPropertyTypeCode_Boolean")]
     [Description(@"The property is encoded as a Boolean.")]
-    Boolean,
+    Boolean = 1,
 
     /// <summary>
     /// The property is a CSV string representing a table of data.

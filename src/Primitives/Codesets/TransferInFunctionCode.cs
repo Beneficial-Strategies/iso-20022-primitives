@@ -26,7 +26,7 @@ public enum TransferInFunctionCode
     [Description(
         @"The transfer-in is an advice and request, that is, the message is used to inform the receiver to expect an unsolicited transfer in confirmation and to request account information for the transfer."
     )]
-    AdviceAndRequest,
+    AdviceAndRequest = 1,
 
     /// <summary>
     /// The transfer-in is an instruction.

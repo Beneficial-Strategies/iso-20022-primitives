@@ -24,7 +24,7 @@ public enum InstructionTypeCode
     [EnumMember(Value = "LODG")]
     [IsoId("_aYxvs9p-Ed-ak6NoX_4Aeg_-145895778")]
     [Description(@"Instruction to lodge a baseline.")]
-    Lodge,
+    Lodge = 1,
 
     /// <summary>
     /// Instruction to push full baseline information to the correspondent.

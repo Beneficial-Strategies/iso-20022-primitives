@@ -26,7 +26,7 @@ public enum TerminalTypeCode
     [EnumMember(Value = "ATMT")]
     [IsoId("_CyLEgECHEeeXpbqDpLawug")]
     [Description(@"Automated Teller Machine")]
-    ATM,
+    ATM = 1,
 
     /// <summary>
     /// Point of Sale terminal.

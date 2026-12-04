@@ -24,7 +24,7 @@ public enum AdditionalServiceTypeCode
     [EnumMember(Value = "CACT")]
     [IsoId("_3fUg0BZZEeiwvuY-sPnsNg")]
     [Description(@"Card activation")]
-    CardActivation,
+    CardActivation = 1,
 
     /// <summary>
     /// Purchase of goods or services with cashback

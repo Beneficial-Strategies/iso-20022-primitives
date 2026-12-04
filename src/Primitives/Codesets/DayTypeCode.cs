@@ -24,7 +24,7 @@ public enum DayTypeCode
     [EnumMember(Value = "ACTU")]
     [IsoId("_ay2cltp-Ed-ak6NoX_4Aeg_1179808198")]
     [Description(@"Elapsed calendar days.")]
-    ElapsedCalendarDays,
+    ElapsedCalendarDays = 1,
 
     /// <summary>
     /// Elapsed business days.

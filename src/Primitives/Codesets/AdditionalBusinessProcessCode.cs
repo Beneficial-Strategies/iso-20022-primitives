@@ -40,7 +40,7 @@ public enum AdditionalBusinessProcessCode
     [Description(
         @"Will automatically give rise to market claims by the account servicer, for example, a Central Securities Depository (CSD)."
     )]
-    AutomaticMarketClaim,
+    AutomaticMarketClaim = 1,
 
     /// <summary>
     /// As a result of the corporate action, all transactions in the underlying security will be cancelled by the system and replaced with transactions in the outturn resource(s).

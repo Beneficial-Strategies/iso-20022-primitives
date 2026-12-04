@@ -24,7 +24,7 @@ public enum MeetingDateStatusCode
     [EnumMember(Value = "TNTA")]
     [IsoId("_aVWBN9p-Ed-ak6NoX_4Aeg_-471354872")]
     [Description(@"Meeting date is tentative.")]
-    Tentative,
+    Tentative = 1,
 
     /// <summary>
     /// Meeting date is confirmed.

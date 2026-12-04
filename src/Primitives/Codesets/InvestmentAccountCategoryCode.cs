@@ -26,7 +26,7 @@ public enum InvestmentAccountCategoryCode
     [Description(
         @"Account is a standard account managed by the investor. The investor issues instructions for the account to the financial institution."
     )]
-    RetailAccount,
+    RetailAccount = 1,
 
     /// <summary>
     /// Account is fully managed by the financial institution, that is, an investor gives a &apos;mandate&apos; to the financial institution to execute a mutually agreed investment strategy on its behalf.

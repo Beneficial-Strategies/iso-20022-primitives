@@ -24,7 +24,7 @@ public enum LodgingServiceCode
     [EnumMember(Value = "ACCO")]
     [IsoId("_yTjc4GMrEeexSYCBvAp_qA")]
     [Description(@"Room accommodation")]
-    Accommodation,
+    Accommodation = 1,
 
     /// <summary>
     /// Audio visual lodging service.

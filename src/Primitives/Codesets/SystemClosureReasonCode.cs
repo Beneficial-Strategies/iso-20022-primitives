@@ -24,7 +24,7 @@ public enum SystemClosureReasonCode
     [EnumMember(Value = "BHOL")]
     [IsoId("_ZRZQ4Np-Ed-ak6NoX_4Aeg_2007403379")]
     [Description(@"System is closed due to a bank holiday.")]
-    BankingHoliday,
+    BankingHoliday = 1,
 
     /// <summary>
     /// System is closed for maintenance reasons.

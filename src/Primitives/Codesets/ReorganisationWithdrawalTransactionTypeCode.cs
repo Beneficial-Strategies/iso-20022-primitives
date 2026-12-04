@@ -29,7 +29,7 @@ public enum ReorganisationWithdrawalTransactionTypeCode
     [Description(
         @"The reorganisation instruction cancellation is a protect withdrawal transaction."
     )]
-    ProtectWithdrawalTransaction,
+    ProtectWithdrawalTransaction = 1,
 
     /// <summary>
     /// The reorganisation instruction cancellation is a withdrawal protect transaction on behalf of another participant.

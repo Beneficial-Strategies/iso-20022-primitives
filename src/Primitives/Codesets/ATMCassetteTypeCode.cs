@@ -24,7 +24,7 @@ public enum ATMCassetteTypeCode
     [EnumMember(Value = "DPST")]
     [IsoId("_ZQDFYIqfEeS4a4abTJTSSw")]
     [Description(@"Cassette for deposits.")]
-    In,
+    In = 1,
 
     /// <summary>
     /// Cassette for dispense.

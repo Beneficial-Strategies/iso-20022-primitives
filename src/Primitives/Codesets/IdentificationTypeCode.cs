@@ -26,7 +26,7 @@ public enum IdentificationTypeCode
     [Description(
         @"BIC code defines as a standard format of business identifier code. It is a unique identification code for both financial and non-financial institutions."
     )]
-    BIC,
+    BIC = 1,
 
     /// <summary>
     /// Specified source is bank.

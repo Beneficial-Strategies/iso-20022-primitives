@@ -31,7 +31,7 @@ public enum LocationCategoryCode
     [EnumMember(Value = "FIXD")]
     [IsoId("_TUvzEQEcEeCQm6a_G2yO_w_-2072023787")]
     [Description(@"Fixed location, for example in a shop.")]
-    Fixed,
+    Fixed = 1,
 
     /// <summary>
     /// Aboard a bus, train, ship, airplane, taxi, etc.

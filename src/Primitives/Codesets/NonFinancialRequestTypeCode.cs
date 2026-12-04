@@ -28,7 +28,7 @@ public enum NonFinancialRequestTypeCode
     [Description(
         @"According to several parameters of a transaction, an Intermediary Agent helps an Acceptor to identify the more relevant Acquirer to process the transaction."
     )]
-    AcquirerSelection,
+    AcquirerSelection = 1,
 
     /// <summary>
     /// The Intermediary Agent or Acquirer helps the Acceptor to assess the risk management of the transaction.

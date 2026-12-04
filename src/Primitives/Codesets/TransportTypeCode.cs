@@ -24,7 +24,7 @@ public enum TransportTypeCode
     [EnumMember(Value = "RAIL")]
     [IsoId("_sf5qiPQDEeihCvvpsmGI2w")]
     [Description(@"Rail")]
-    Rail,
+    Rail = 1,
 
     /// <summary>
     /// Ship

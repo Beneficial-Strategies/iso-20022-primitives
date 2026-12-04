@@ -40,7 +40,7 @@ public enum AssetClassProductTypeCode
     [EnumMember(Value = "AGRI")]
     [IsoId("_eSXiYAnYEeWa7rBfPECYsw")]
     [Description(@"Commodity of type agricultural.")]
-    Agricultural,
+    Agricultural = 1,
 
     /// <summary>
     /// Commodity of type energy.

@@ -24,7 +24,7 @@ public enum PledgeeTypeCode
     [EnumMember(Value = "REGB")]
     [IsoId("_J-JKME9aEeSn2-3swbRbzg")]
     [Description(@"Financial instruments are pledged to a regulatory body.")]
-    RegulatoryBody,
+    RegulatoryBody = 1,
 
     /// <summary>
     /// Financial instruments are pledged to a counterparty.

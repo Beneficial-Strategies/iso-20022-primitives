@@ -24,7 +24,7 @@ public enum QueryOrderStatusCode
     [EnumMember(Value = "QUCO")]
     [IsoId("_HiymcA2NEeSwB74WgTbh4Q")]
     [Description(@"Query for orders which are not confirmed by a party.")]
-    QueryUnconfirmedOrder,
+    QueryUnconfirmedOrder = 1,
 
     /// <summary>
     /// Query for all orders.

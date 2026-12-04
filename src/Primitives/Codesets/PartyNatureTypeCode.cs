@@ -24,7 +24,7 @@ public enum PartyNatureTypeCode
     [EnumMember(Value = "FIIN")]
     [IsoId("_gkuAcM2IEeS6sY79p-9Zxw")]
     [Description(@"Issuer is a financial institution.")]
-    FinancialInstitution,
+    FinancialInstitution = 1,
 
     /// <summary>
     /// Issuer is a non-financial institution.

@@ -24,7 +24,7 @@ public enum TimeOutCode
     [EnumMember(Value = "LSDD")]
     [IsoId("_Vr6_Atp-Ed-ak6NoX_4Aeg_1039902628")]
     [Description(@"Reason for time-out is the reaching of latest shipment date.")]
-    LatestShipmentDateDue,
+    LatestShipmentDateDue = 1,
 
     /// <summary>
     /// Reason for time-out is the lack of action from the user side.

@@ -29,7 +29,7 @@ public enum InvestigationExecutionConfirmationCode
     [EnumMember(Value = "CNCL")]
     [IsoId("_abdQQ9p-Ed-ak6NoX_4Aeg_1725755237")]
     [Description(@"Used when a requested cancellation is successful.")]
-    CancelledAsPerRequest,
+    CancelledAsPerRequest = 1,
 
     /// <summary>
     /// Used when a requested modification is successful.

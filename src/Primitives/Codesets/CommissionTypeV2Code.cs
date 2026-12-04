@@ -29,7 +29,7 @@ public enum CommissionTypeV2Code
     [EnumMember(Value = "CLDI")]
     [IsoId("_bAQmcNp-Ed-ak6NoX_4Aeg_-1399219470")]
     [Description(@"Commission is as per client agreement.")]
-    ClientDirected,
+    ClientDirected = 1,
 
     /// <summary>
     /// Commission for a step-out trade, charged by the step-out broker.

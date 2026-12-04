@@ -43,7 +43,7 @@ public enum UnmatchedReasonCode
     [EnumMember(Value = "OTHI")]
     [IsoId("__5-F8NojEeC60axPepSq7g_-304664773")]
     [Description(@"OtherIdentification of financial instrument identification does not match.")]
-    OtherFinancialInstrumentIdentification,
+    OtherFinancialInstrumentIdentification = 1,
 
     /// <summary>
     /// LendingWithCollateral does not match.

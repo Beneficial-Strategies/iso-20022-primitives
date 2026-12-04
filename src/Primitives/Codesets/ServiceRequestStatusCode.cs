@@ -24,7 +24,7 @@ public enum ServiceRequestStatusCode
     [EnumMember(Value = "ACTC")]
     [IsoId("_eXhhefF5EemQ7oqCO5NTQw")]
     [Description(@"Authentication, syntactical and semantical validation are successful.")]
-    AcceptedTechnicalValidation,
+    AcceptedTechnicalValidation = 1,
 
     /// <summary>
     /// Service request has been rejected.

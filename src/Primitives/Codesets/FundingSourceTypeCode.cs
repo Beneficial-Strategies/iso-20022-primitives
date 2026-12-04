@@ -24,7 +24,7 @@ public enum FundingSourceTypeCode
     [EnumMember(Value = "DFLT")]
     [IsoId("_LeQrP9woEeeiWo5KG3eipw")]
     [Description(@"Default account.")]
-    Default,
+    Default = 1,
 
     /// <summary>
     /// Savings account.

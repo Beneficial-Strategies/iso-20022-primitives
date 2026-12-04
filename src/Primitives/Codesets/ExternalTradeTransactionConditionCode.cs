@@ -28,7 +28,7 @@ public enum ExternalTradeTransactionConditionCode
     [EnumMember(Value = "BCBL")]
     [IsoId("_uJn5HPRYEeuLhpyIdtJzwg")]
     [Description(@"Board lots, not set for odd lots (UK specific).")]
-    BoardLot,
+    BoardLot = 1,
 
     /// <summary>
     /// Bad names, not set for good names (UK specific).

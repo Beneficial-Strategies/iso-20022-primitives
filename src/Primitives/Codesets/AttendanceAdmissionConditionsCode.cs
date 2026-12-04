@@ -29,7 +29,7 @@ public enum AttendanceAdmissionConditionsCode
     [Description(
         @"Attendees will be placed on a attendee list or issued with a letter of representation, and must bring photographic identification with them."
     )]
-    AllowedWithLetterOfRepresentation,
+    AllowedWithLetterOfRepresentation = 1,
 
     /// <summary>
     /// Attendees will be placed on a attendee list and must bring photographic identification with them.

@@ -24,7 +24,7 @@ public enum SecuritiesAccountPurposeTypeCode
     [EnumMember(Value = "MARG")]
     [IsoId("_Y_Ex0tp-Ed-ak6NoX_4Aeg_1289715496")]
     [Description(@"Account is used when financing is done by the broker.")]
-    Margin,
+    Margin = 1,
 
     /// <summary>
     /// Account is used for short sale orders.

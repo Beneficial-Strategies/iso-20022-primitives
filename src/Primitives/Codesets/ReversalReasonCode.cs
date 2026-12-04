@@ -24,7 +24,7 @@ public enum ReversalReasonCode
     [EnumMember(Value = "CUSC")]
     [IsoId("_vzKFoNuGEeiB5uLfkg9ZJA")]
     [Description(@"Customer cancels the transaction.")]
-    CustomerCancellation,
+    CustomerCancellation = 1,
 
     /// <summary>
     /// Merchant or Cashier cancels the transaction.

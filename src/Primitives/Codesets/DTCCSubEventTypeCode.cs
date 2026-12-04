@@ -38,7 +38,7 @@ public enum DTCCSubEventTypeCode
     [Description(
         @"Identifies an event (for example Cash Dividend) where DTC (the Depository Trust Company) offers a DRIP option as a default option (holder must opt out of the DRIP Option)."
     )]
-    OptOut,
+    OptOut = 1,
 
     /// <summary>
     /// Identifies an event where the Issue is eligible for a Dividend Reinvestment program at DTCC (The Depository Trust and Clearing Corporation).

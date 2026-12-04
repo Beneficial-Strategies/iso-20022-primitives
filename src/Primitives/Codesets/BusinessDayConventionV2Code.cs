@@ -24,7 +24,7 @@ public enum BusinessDayConventionV2Code
     [EnumMember(Value = "FRNC")]
     [IsoId("_4DkfJxfvEeSBdtDwJiNe1g")]
     [Description(@"Floating rate note convention.")]
-    FloatingRateNoteConvention,
+    FloatingRateNoteConvention = 1,
 
     /// <summary>
     /// Date will be the first following day that is a business day.

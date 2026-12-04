@@ -30,5 +30,5 @@ public enum ExternalReceivedReasonCode
     [Description(
         @"Instruction was not straight through processing and had to be processed manually"
     )]
-    NotStraightThroughProcessing,
+    NotStraightThroughProcessing = 1,
 }

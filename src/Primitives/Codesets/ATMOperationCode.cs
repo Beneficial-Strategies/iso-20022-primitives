@@ -24,7 +24,7 @@ public enum ATMOperationCode
     [EnumMember(Value = "ADJU")]
     [IsoId("_csAXYOhAEeSbwP3G-MV9YA")]
     [Description(@"Adjust logical counters of the cassette.")]
-    Adjust,
+    Adjust = 1,
 
     /// <summary>
     /// Add physically media to cassette.

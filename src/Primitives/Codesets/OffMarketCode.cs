@@ -24,7 +24,7 @@ public enum OffMarketCode
     [EnumMember(Value = "XOFF")]
     [IsoId("_aOfyVdp-Ed-ak6NoX_4Aeg_-2107206762")]
     [Description(@"Trade was executed off-market.")]
-    OffMarket,
+    OffMarket = 1,
 
     /// <summary>
     /// Trade was executed off-exchange because the instrument is not admitted to trade on an exchange.

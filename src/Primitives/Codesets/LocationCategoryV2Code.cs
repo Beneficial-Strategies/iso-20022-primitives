@@ -29,7 +29,7 @@ public enum LocationCategoryV2Code
     [Description(
         @"Aboard is used when the sale is done in a vehicle (e.g a bus, train, ship, airplane,|taxi, etc)."
     )]
-    Aboard,
+    Aboard = 1,
 
     /// <summary>
     /// Customer home.

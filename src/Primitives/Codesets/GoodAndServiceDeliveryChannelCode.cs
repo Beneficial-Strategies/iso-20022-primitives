@@ -24,7 +24,7 @@ public enum GoodAndServiceDeliveryChannelCode
     [EnumMember(Value = "PULC")]
     [IsoId("_Kg6EMD5GEeyHI64WSlzTlg")]
     [Description(@"Pick up locally")]
-    LocalPickUp,
+    LocalPickUp = 1,
 
     /// <summary>
     /// Shipping to cardholder billing address

@@ -32,7 +32,7 @@ public enum POIComponentTypeCode
     [EnumMember(Value = "SOFT")]
     [IsoId("_TVCuEQEcEeCQm6a_G2yO_w_-1995847219")]
     [Description(@"Payment or other software application.")]
-    Soft,
+    Soft = 1,
 
     /// <summary>
     /// EMV application kernel (EMV is the chip card specifications initially defined by Eurocard, Mastercard and Visa).

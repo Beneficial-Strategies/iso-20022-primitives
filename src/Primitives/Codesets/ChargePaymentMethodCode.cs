@@ -24,7 +24,7 @@ public enum ChargePaymentMethodCode
     [EnumMember(Value = "CASH")]
     [IsoId("_N9CzIBXyEeOBE-jZfcm4KQ")]
     [Description(@"Payment is with cash.")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Units are redeemed to cover payment.

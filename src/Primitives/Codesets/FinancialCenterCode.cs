@@ -23,7 +23,7 @@ public enum FinancialCenterCode
     [EnumMember(Value = "BEBR")]
     [IsoId("_aoHzQdp-Ed-ak6NoX_4Aeg_627416510")]
     [Description(@"Code for Brussels.")]
-    Brussels,
+    Brussels = 1,
 
     /// <summary>
     /// Code for Buenos Aires.

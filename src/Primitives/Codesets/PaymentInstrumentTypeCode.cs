@@ -27,7 +27,7 @@ public enum PaymentInstrumentTypeCode
     [EnumMember(Value = "CARD")]
     [IsoId("_SadrQNxgEeioifFt1dhnJA")]
     [Description(@"Payment card (credit or debit).")]
-    Card,
+    Card = 1,
 
     /// <summary>
     /// Paper check.
