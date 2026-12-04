@@ -13,11 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TxnhUE2XEe2bQ-Ksk8mwQg")]
 [Description(@"Specifies the type of process related to a specific transaction.")]
-[Derivations(
-    typeof(TransactionOperationType8Code),
-    typeof(TransactionOperationType10Code),
-    typeof(TransactionOperationType11Code)
-)]
+[Derivations(typeof(TransactionOperationType10Code), typeof(TransactionOperationType11Code), typeof(TransactionOperationType13Code), typeof(TransactionOperationType8Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TransactionOperationTypeV2Code>))]
 public enum TransactionOperationTypeV2Code
 {

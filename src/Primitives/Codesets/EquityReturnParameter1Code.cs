@@ -51,6 +51,5 @@ public enum EquityReturnParameter1Code
     [EnumMember(Value = "PRBP")]
     [IsoId("_fD4QIQneEeWa7rBfPECYsw")]
     [Description(@"Equity derivative parameter Price Return Basis Performance.")]
-    PriceReturnBasicPerformanceParameter =
-        EquityReturnParameterCode.PriceReturnBasicPerformanceParameter, // same ordinal as derivation source for type conversions
+    PriceReturnBasicPerformanceParameter = EquityReturnParameterCode.PriceReturnBasicPerformanceParameter, // same ordinal as derivation source for type conversions
 }

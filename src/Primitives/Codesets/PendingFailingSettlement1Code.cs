@@ -39,8 +39,7 @@ public enum PendingFailingSettlement1Code
     [Description(
         @"Securities have not yet been received from the counterparty. If the settlement instruction was a received against payment, the cash has been delivered."
     )]
-    AwaitingSecuritiesFromCounterparty =
-        PendingFailingSettlementCode.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingSecuritiesFromCounterparty = PendingFailingSettlementCode.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting settlement of a linked &apos;buy&apos;.
@@ -58,8 +57,7 @@ public enum PendingFailingSettlement1Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_zcaFkQ93EeGeV5vP7Mvdig_-600143987")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingFailingSettlementCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingFailingSettlementCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counterparty&apos;s instruction was too late for settlement, (that is, received too late, matching, or settlement problems were solved too late).
@@ -70,8 +68,7 @@ public enum PendingFailingSettlement1Code
     [Description(
         @"Counterparty's instruction was too late for settlement, (that is, received too late, matching, or settlement problems were solved too late)."
     )]
-    CounterpartyTooLateForSettlement =
-        PendingFailingSettlementCode.CounterpartyTooLateForSettlement, // same ordinal as derivation source for type conversions
+    CounterpartyTooLateForSettlement = PendingFailingSettlementCode.CounterpartyTooLateForSettlement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Certificate number error.
@@ -200,8 +197,7 @@ public enum PendingFailingSettlement1Code
     [EnumMember(Value = "DOCC")]
     [IsoId("_zctAgw93EeGeV5vP7Mvdig_-160034632")]
     [Description(@"Awaiting documents or endorsements from the counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty =
-        PendingFailingSettlementCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromCounterparty = PendingFailingSettlementCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is blocked, so no instruction can settle.
@@ -239,8 +235,7 @@ public enum PendingFailingSettlement1Code
     [Description(
         @"Insufficient deliverable securities in the counterparty's account, or counterparty does not hold the securities."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingFailingSettlementCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingFailingSettlementCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade will settle in partials.
@@ -278,8 +273,7 @@ public enum PendingFailingSettlement1Code
     [Description(
         @"Deposit of shares for the issuance of a depositary receipt has been refused. The allotment for depositary receipts granted by the issuer would be exceeded by the transaction."
     )]
-    RefusedDepositForIssueOfDepositaryReceipts =
-        PendingFailingSettlementCode.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
+    RefusedDepositForIssueOfDepositaryReceipts = PendingFailingSettlementCode.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient deliverable securities in your account, as maximum foreign limit has been reached.
@@ -428,8 +422,7 @@ public enum PendingFailingSettlement1Code
     [EnumMember(Value = "GUAD")]
     [IsoId("_zdJsdQ93EeGeV5vP7Mvdig_-131996815")]
     [Description(@"Guaranteed delivery indicator differs in the counterparty's instruction.")]
-    GuaranteedDeliveryIndicatorDifference =
-        PendingFailingSettlementCode.GuaranteedDeliveryIndicatorDifference, // same ordinal as derivation source for type conversions
+    GuaranteedDeliveryIndicatorDifference = PendingFailingSettlementCode.GuaranteedDeliveryIndicatorDifference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction is a preadvice, that is, matching only.

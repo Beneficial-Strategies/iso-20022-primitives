@@ -26,8 +26,7 @@ public enum SettlementTransactionCondition14Code
     [Description(
         @"Settlement is on a bilaterally accepted transaction that is to be accepted beyond the regular settlement deadline."
     )]
-    AcceptAfterRegularSettlementDeadline =
-        SettlementTransactionConditionCode.AcceptAfterRegularSettlementDeadline, // same ordinal as derivation source for type conversions
+    AcceptAfterRegularSettlementDeadline = SettlementTransactionConditionCode.AcceptAfterRegularSettlementDeadline, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transfer of ownership of the asset to another party during the closing of an option.

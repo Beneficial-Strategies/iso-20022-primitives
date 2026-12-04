@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason why the instruction/cancellation request has a rejected status."
 )]
-[DerivedFrom(typeof(RejectionReasonV2Code))]
+[DerivedFrom(typeof(RejectionReasonV3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RejectionReason35Code>))]
 public enum RejectionReason35Code
 {
@@ -24,83 +24,83 @@ public enum RejectionReason35Code
     /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
     [EnumMember(Value = "CASH")]
-    [IsoId("_jWeIou5NEeCisYr99QEiWA_732299625")]
+    [IsoId("_QVFroYkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid cash account.")]
-    CashAccount = RejectionReasonV2Code.CashAccount, // same ordinal as derivation source for type conversions
+    CashAccount = RejectionReasonV3Code.CashAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction/instruction received after the account servicer&apos;s specified deadline.
     /// Encoded/decoded by serializers as &quot;ADEA&quot;.
     /// </summary>
     [EnumMember(Value = "ADEA")]
-    [IsoId("_jWeIo-5NEeCisYr99QEiWA_-329052334")]
+    [IsoId("_QVFro4kuEe64YtiuxmT1NA")]
     [Description(
         @"Transaction/instruction received after the account servicer's specified deadline."
     )]
-    AccountServicerDeadlineMissed = RejectionReasonV2Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
+    AccountServicerDeadlineMissed = RejectionReasonV3Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has a reference identical to another previously received instruction.
     /// Encoded/decoded by serializers as &quot;REFE&quot;.
     /// </summary>
     [EnumMember(Value = "REFE")]
-    [IsoId("_jWeIpO5NEeCisYr99QEiWA_-150933662")]
+    [IsoId("_QVFrpYkuEe64YtiuxmT1NA")]
     [Description(
         @"Instruction has a reference identical to another previously received instruction."
     )]
-    ReferenceRejection = RejectionReasonV2Code.ReferenceRejection, // same ordinal as derivation source for type conversions
+    ReferenceRejection = RejectionReasonV3Code.ReferenceRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Received after market deadline.
     /// Encoded/decoded by serializers as &quot;LATE&quot;.
     /// </summary>
     [EnumMember(Value = "LATE")]
-    [IsoId("_jWnSkO5NEeCisYr99QEiWA_-442891400")]
+    [IsoId("_QVFrp4kuEe64YtiuxmT1NA")]
     [Description(@"Received after market deadline.")]
-    MarketDeadlineMissed = RejectionReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
+    MarketDeadlineMissed = RejectionReasonV3Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement date.
     /// Encoded/decoded by serializers as &quot;DDAT&quot;.
     /// </summary>
     [EnumMember(Value = "DDAT")]
-    [IsoId("_jWnSke5NEeCisYr99QEiWA_-264772728")]
+    [IsoId("_QVFrqYkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid settlement date.")]
-    SettlementDateRejection = RejectionReasonV2Code.SettlementDateRejection, // same ordinal as derivation source for type conversions
+    SettlementDateRejection = RejectionReasonV3Code.SettlementDateRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction could not be found.
     /// Encoded/decoded by serializers as &quot;NRGN&quot;.
     /// </summary>
     [EnumMember(Value = "NRGN")]
-    [IsoId("_jWnSku5NEeCisYr99QEiWA_1213359397")]
+    [IsoId("_QVGSsYkuEe64YtiuxmT1NA")]
     [Description(@"Instruction could not be found.")]
-    NotFoundRejection = RejectionReasonV2Code.NotFoundRejection, // same ordinal as derivation source for type conversions
+    NotFoundRejection = RejectionReasonV3Code.NotFoundRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
     [EnumMember(Value = "OTHR")]
-    [IsoId("_jWnSk-5NEeCisYr99QEiWA_-1326124687")]
+    [IsoId("_QVGSs4kuEe64YtiuxmT1NA")]
     [Description(@"Other. See Narrative.")]
-    Other = RejectionReasonV2Code.Other, // same ordinal as derivation source for type conversions
+    Other = RejectionReasonV3Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Invalid or unrecognized modification request.
     /// Encoded/decoded by serializers as &quot;INVM&quot;.
     /// </summary>
     [EnumMember(Value = "INVM")]
-    [IsoId("_AzkQYnglEeGqN5NokjUPnw_-1651616515")]
+    [IsoId("_QVGStYkuEe64YtiuxmT1NA")]
     [Description(@"Invalid or unrecognized modification request.")]
-    InvalidModificationRequest = RejectionReasonV2Code.InvalidModificationRequest, // same ordinal as derivation source for type conversions
+    InvalidModificationRequest = RejectionReasonV3Code.InvalidModificationRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Invalid or unrecognized link.
     /// Encoded/decoded by serializers as &quot;INVL&quot;.
     /// </summary>
     [EnumMember(Value = "INVL")]
-    [IsoId("_AzkQY3glEeGqN5NokjUPnw_-2048316852")]
+    [IsoId("_QVGSt4kuEe64YtiuxmT1NA")]
     [Description(@"Invalid or unrecognized link.")]
-    InvalidLink = RejectionReasonV2Code.InvalidLink, // same ordinal as derivation source for type conversions
+    InvalidLink = RejectionReasonV3Code.InvalidLink, // same ordinal as derivation source for type conversions
 }

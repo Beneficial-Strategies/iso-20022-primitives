@@ -73,8 +73,7 @@ public enum RetailerService8Code
     [Description(
         @"Service to send parameters to use when card reader initializes a new communication with the card."
     )]
-    DeviceInitialisationCardReaderRequest =
-        RetailerServiceCode.DeviceInitialisationCardReaderRequest, // same ordinal as derivation source for type conversions
+    DeviceInitialisationCardReaderRequest = RetailerServiceCode.DeviceInitialisationCardReaderRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A service to send commands to a card.
@@ -83,8 +82,7 @@ public enum RetailerService8Code
     [EnumMember(Value = "DCAQ")]
     [IsoId("_jc7Ksd6lEeiwsev40qZGEQ")]
     [Description(@"A service to send commands to a card.")]
-    DeviceSendApplicationProtocolDataUnitCardReaderRequest =
-        RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderRequest, // same ordinal as derivation source for type conversions
+    DeviceSendApplicationProtocolDataUnitCardReaderRequest = RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale system requests to the POI System to power off the card reader.

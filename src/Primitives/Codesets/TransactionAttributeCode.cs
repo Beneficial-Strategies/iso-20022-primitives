@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_vCRBUBYfEeiXa46FI4OtcQ")]
 [Description(@"Attribute related to the transaction")]
-[Derivations(typeof(TransactionAttribute1Code), typeof(TransactionAttribute2Code))]
+[Derivations(typeof(TransactionAttribute1Code), typeof(TransactionAttribute2Code), typeof(TransactionAttribute3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TransactionAttributeCode>))]
 public enum TransactionAttributeCode
 {

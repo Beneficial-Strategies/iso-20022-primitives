@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_vSNNoIqiEeS4a4abTJTSSw")]
 [Description(@"Type of ATM cassette counters.")]
-[Derivations(typeof(ATMCounterType1Code), typeof(ATMCounterType2Code))]
+[Derivations(typeof(ATMCounterType1Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMCounterTypeCode>))]
 public enum ATMCounterTypeCode
 {
@@ -70,4 +70,13 @@ public enum ATMCounterTypeCode
     [IsoId("_uJyBYOg2EeSbwP3G-MV9YA")]
     [Description(@"Counters for an operation performed by an operator on the ATM.")]
     Operation,
+
+    /// <summary>
+    /// Counters since last replenishment point.
+    /// Encoded/decoded by serializers as &quot;SLRP&quot;.
+    /// </summary>
+    [EnumMember(Value = "SLRP")]
+    [IsoId("__I9VsJwwEe--557UVrMuSQ")]
+    [Description(@"Counters since last replenishment point.")]
+    SinceLastReplenishmentPoint,
 }

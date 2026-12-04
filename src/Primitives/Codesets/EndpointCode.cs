@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_znpagINmEeuHqfO1LgkE9Q")]
 [Description(@"Defines the type of endpoint.")]
-[Derivations(typeof(Endpoint1Code))]
+[Derivations(typeof(Endpoint1Code), typeof(Endpoint2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<EndpointCode>))]
 public enum EndpointCode
 {

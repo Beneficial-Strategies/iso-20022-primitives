@@ -24,7 +24,7 @@ public enum SecurityStatus3Code
     [EnumMember(Value = "ACTV")]
     [IsoId("_I7M3gWezEfCydp-m0gJhgA")]
     [Description(@"The status is active.")]
-    Active = SecurityStatusCode.Active,
+    Active = SecurityStatusCode.Active, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The status is subject to a trading halt.
@@ -33,7 +33,7 @@ public enum SecurityStatus3Code
     [EnumMember(Value = "HALT")]
     [IsoId("_I-v6wWezEfCydp-m0gJhgA")]
     [Description(@"The status is subject to a trading halt.")]
-    Halted = SecurityStatusCode.Halted,
+    Halted = SecurityStatusCode.Halted, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The status is removed
@@ -42,7 +42,7 @@ public enum SecurityStatus3Code
     [EnumMember(Value = "RMOV")]
     [IsoId("_JHm70WezEfCydp-m0gJhgA")]
     [Description(@"The status is removed")]
-    Removed = SecurityStatusCode.Removed,
+    Removed = SecurityStatusCode.Removed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The status is suspended.
@@ -51,5 +51,5 @@ public enum SecurityStatus3Code
     [EnumMember(Value = "SUSP")]
     [IsoId("_JLL0QWezEfCydp-m0gJhgA")]
     [Description(@"The status is suspended.")]
-    Suspended = SecurityStatusCode.Suspended,
+    Suspended = SecurityStatusCode.Suspended, // same ordinal as derivation source for type conversions
 }

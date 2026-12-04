@@ -24,7 +24,7 @@ public enum CorporateActionAcceptedWithWarningStatus1Code
     [EnumMember(Value = "SCAL")]
     [IsoId("_OyvmIaUeEfCnE_wCEfCqTA")]
     [Description(@"Invalid Security Called Amount.")]
-    InvalidSecurityCalledAmount = CorporateActionAcceptedWithWarningStatusCode.InvalidSecurityCalledAmount,
+    InvalidSecurityCalledAmount = CorporateActionAcceptedWithWarningStatusCode.InvalidSecurityCalledAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payable Date outside of applicable date range.
@@ -33,5 +33,5 @@ public enum CorporateActionAcceptedWithWarningStatus1Code
     [EnumMember(Value = "PAYD")]
     [IsoId("_O3ZcoaUeEfCnE_wCEfCqTA")]
     [Description(@"Payable Date outside of applicable date range.")]
-    PayableDateOutsideRange = CorporateActionAcceptedWithWarningStatusCode.PayableDateOutsideRange,
+    PayableDateOutsideRange = CorporateActionAcceptedWithWarningStatusCode.PayableDateOutsideRange, // same ordinal as derivation source for type conversions
 }

@@ -42,8 +42,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CABC")]
     [IsoId("_0HVJUTCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Basket Constituent.")]
-    CompetentAuthorityForBasketConstituent =
-        AuthorityExchangeReasonCode.CompetentAuthorityForBasketConstituent, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForBasketConstituent = AuthorityExchangeReasonCode.CompetentAuthorityForBasketConstituent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Buyer Branch.
@@ -61,8 +60,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CADB")]
     [IsoId("_0UjtATCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Decision Making Branch.")]
-    CompetentAuthorityForDecisionMakingBranch =
-        AuthorityExchangeReasonCode.CompetentAuthorityForDecisionMakingBranch, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForDecisionMakingBranch = AuthorityExchangeReasonCode.CompetentAuthorityForDecisionMakingBranch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Direct Underlying.
@@ -71,8 +69,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CADU")]
     [IsoId("_0Z4R4TCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Direct Underlying.")]
-    CompetentAuthorityForDirectUnderlying =
-        AuthorityExchangeReasonCode.CompetentAuthorityForDirectUnderlying, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForDirectUnderlying = AuthorityExchangeReasonCode.CompetentAuthorityForDirectUnderlying, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Executing Branch.
@@ -81,8 +78,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CAEB")]
     [IsoId("_0eg6QTCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Executing Branch.")]
-    CompetentAuthorityForExecutingBranch =
-        AuthorityExchangeReasonCode.CompetentAuthorityForExecutingBranch, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForExecutingBranch = AuthorityExchangeReasonCode.CompetentAuthorityForExecutingBranch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Index.
@@ -100,8 +96,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CAMB")]
     [IsoId("_1I3e0TCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Membership Branch.")]
-    CompetentAuthorityForMembershipBranch =
-        AuthorityExchangeReasonCode.CompetentAuthorityForMembershipBranch, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForMembershipBranch = AuthorityExchangeReasonCode.CompetentAuthorityForMembershipBranch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Seller Branch.
@@ -110,8 +105,7 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CASB")]
     [IsoId("_1NgHMTCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Seller Branch.")]
-    CompetentAuthorityForSellerBranch =
-        AuthorityExchangeReasonCode.CompetentAuthorityForSellerBranch, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForSellerBranch = AuthorityExchangeReasonCode.CompetentAuthorityForSellerBranch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Competent Authority for Trading Venue.
@@ -120,6 +114,5 @@ public enum AuthorityExchangeReason1Code
     [EnumMember(Value = "CATV")]
     [IsoId("_1UxM0TCBEeWCk5pWnqPoYw")]
     [Description(@"Competent Authority for Trading Venue.")]
-    CompetentAuthorityForTradingVenue =
-        AuthorityExchangeReasonCode.CompetentAuthorityForTradingVenue, // same ordinal as derivation source for type conversions
+    CompetentAuthorityForTradingVenue = AuthorityExchangeReasonCode.CompetentAuthorityForTradingVenue, // same ordinal as derivation source for type conversions
 }

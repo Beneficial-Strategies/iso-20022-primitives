@@ -48,8 +48,7 @@ public enum PendingProcessingReason4Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_BYbMkApKEeup4r-PFG2T5Q")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingFailingReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingFailingReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A foreign exchange instruction from you is missing.
@@ -183,8 +182,7 @@ public enum PendingProcessingReason4Code
     [Description(
         @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
     )]
-    UnavailableDeliverableDenominatedQuantity =
-        PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
+    UnavailableDeliverableDenominatedQuantity = PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Central bank liquidity is insufficient.
@@ -246,8 +244,7 @@ public enum PendingProcessingReason4Code
     [Description(
         @"Instruction is in a hold/frozen/preadvice mode. Market infrastructure platform is awaiting release."
     )]
-    ConditionalDeliveryAwaitingRelease =
-        PendingFailingReasonCode.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
+    ConditionalDeliveryAwaitingRelease = PendingFailingReasonCode.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting cancellation of one of the party.
@@ -256,8 +253,7 @@ public enum PendingProcessingReason4Code
     [EnumMember(Value = "CDAC")]
     [IsoId("_BYbMmgpKEeup4r-PFG2T5Q")]
     [Description(@"Awaiting cancellation of one of the party.")]
-    ConditionalDeliveryAwaitingCancellation =
-        PendingFailingReasonCode.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
+    ConditionalDeliveryAwaitingCancellation = PendingFailingReasonCode.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Not all the instructions part of a pool have been received.

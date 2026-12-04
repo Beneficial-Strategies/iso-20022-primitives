@@ -102,8 +102,7 @@ public enum TransferReason1Code
     [Description(
         @"Transfer between different beneficiaries with taxation to be applied (accounts with different owner)."
     )]
-    TransferBetweenDifferentBeneficiaries =
-        TransferReasonCode.TransferBetweenDifferentBeneficiaries, // same ordinal as derivation source for type conversions
+    TransferBetweenDifferentBeneficiaries = TransferReasonCode.TransferBetweenDifferentBeneficiaries, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transfer is the result of a demerger or division.

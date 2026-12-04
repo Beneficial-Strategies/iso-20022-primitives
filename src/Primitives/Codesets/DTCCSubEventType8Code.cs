@@ -452,6 +452,5 @@ public enum DTCCSubEventType8Code
     [EnumMember(Value = "CUPR")]
     [IsoId("_RwXK8QB_EeqouY-yI_q3qQ")]
     [Description(@"Name change with both CUSIP change and presentation required.")]
-    NameAndCUSIPChangeAndPresentationRequired =
-        DTCCSubEventTypeCode.NameAndCUSIPChangeAndPresentationRequired, // same ordinal as derivation source for type conversions
+    NameAndCUSIPChangeAndPresentationRequired = DTCCSubEventTypeCode.NameAndCUSIPChangeAndPresentationRequired, // same ordinal as derivation source for type conversions
 }

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_azv0c9p-Ed-ak6NoX_4Aeg_-799855242")]
 [Description(@"Describes the delivery or custody arrangement for the underlying securities.")]
-[Derivations(typeof(DeliveryType1Code))]
+[Derivations(typeof(DeliveryType1Code), typeof(DeliveryType4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<DeliveryTypeCode>))]
 public enum DeliveryTypeCode
 {
@@ -56,4 +56,13 @@ public enum DeliveryTypeCode
         @"Indicates that the collateral pledged by the (cash) borrower is not actually delivered to the cash lender. Rather, it is placed in an internal account (""held in custody"") by the borrower, for the lender, throughout the duration of the trade."
     )]
     HoldInCustody,
+
+    /// <summary>
+    /// Indicates that the delivery is a Payment versus Payment.
+    /// Encoded/decoded by serializers as &quot;PVSP&quot;.
+    /// </summary>
+    [EnumMember(Value = "PVSP")]
+    [IsoId("_7bQcIO3tEe6nAu63uIo75Q")]
+    [Description(@"Indicates that the delivery is a Payment versus Payment.")]
+    PaymentVsPayment,
 }

@@ -66,6 +66,5 @@ public enum AmountConsistencyType1Code
     [Description(
         @"Interbank settlement amount information does not match the reference data record."
     )]
-    InconsistentInterbankSettlementAmount =
-        AmountConsistencyTypeCode.InconsistentInterbankSettlementAmount, // same ordinal as derivation source for type conversions
+    InconsistentInterbankSettlementAmount = AmountConsistencyTypeCode.InconsistentInterbankSettlementAmount, // same ordinal as derivation source for type conversions
 }

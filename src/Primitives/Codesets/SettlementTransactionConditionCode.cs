@@ -351,7 +351,7 @@ public enum SettlementTransactionConditionCode
     /// Encoded/decoded by serializers as &quot;GATE&quot;.
     /// </summary>
     [EnumMember(Value = "GATE")]
-    [IsoId("_H0KYAfINEfCMaqDZ_tShqQ")]
+    [IsoId("_mj8UgPIMEfCMaqDZ_tShqQ")]
     [Description(@"Gating event participation. Hold until event start time.")]
     GatingEventParticipation,
 }

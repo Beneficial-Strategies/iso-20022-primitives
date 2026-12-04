@@ -22,7 +22,7 @@ public enum TransactionOperationType13Code
     /// Encoded/decoded by serializers as &quot;CORR&quot;.
     /// </summary>
     [EnumMember(Value = "CORR")]
-    [IsoId("")]
+    [IsoId("_STllI-IaEe-eFYnrXcX-mQ")]
     [Description(@"Transaction corrects errors in a previously sent transaction.")]
     Correction = TransactionOperationTypeV2Code.Correction, // same ordinal as derivation source for type conversions
 
@@ -31,7 +31,7 @@ public enum TransactionOperationType13Code
     /// Encoded/decoded by serializers as &quot;EROR&quot;.
     /// </summary>
     [EnumMember(Value = "EROR")]
-    [IsoId("")]
+    [IsoId("_STmMMeIaEe-eFYnrXcX-mQ")]
     [Description(
         @"Cancellation of a wrongly submitted entire report in case the contract never came into existence or was not subject to regulatory reporting requirements but was reported to a regulatory authority by mistake or a cancellation of duplicate report."
     )]
@@ -42,7 +42,7 @@ public enum TransactionOperationType13Code
     /// Encoded/decoded by serializers as &quot;MODI&quot;.
     /// </summary>
     [EnumMember(Value = "MODI")]
-    [IsoId("")]
+    [IsoId("_STmMM-IaEe-eFYnrXcX-mQ")]
     [Description(@"Transaction modifies in a previously sent transaction.")]
     Modification = TransactionOperationTypeV2Code.Modification, // same ordinal as derivation source for type conversions
 
@@ -51,7 +51,7 @@ public enum TransactionOperationType13Code
     /// Encoded/decoded by serializers as &quot;NEWT&quot;.
     /// </summary>
     [EnumMember(Value = "NEWT")]
-    [IsoId("")]
+    [IsoId("_STmMNeIaEe-eFYnrXcX-mQ")]
     [Description(@"Transaction is a new transaction.")]
     NewTransaction = TransactionOperationTypeV2Code.NewTransaction, // same ordinal as derivation source for type conversions
 }

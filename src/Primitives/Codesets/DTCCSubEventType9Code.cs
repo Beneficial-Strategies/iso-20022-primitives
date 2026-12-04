@@ -452,8 +452,7 @@ public enum DTCCSubEventType9Code
     [EnumMember(Value = "CUPR")]
     [IsoId("_XI7eBTDqEey2N-DB7H7A5A")]
     [Description(@"Name change with both CUSIP change and presentation required.")]
-    NameAndCUSIPChangeAndPresentationRequired =
-        DTCCSubEventTypeCode.NameAndCUSIPChangeAndPresentationRequired, // same ordinal as derivation source for type conversions
+    NameAndCUSIPChangeAndPresentationRequired = DTCCSubEventTypeCode.NameAndCUSIPChangeAndPresentationRequired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Identifies distributions that have multiple components for tax withholding and 1042-S reporting purposes.
@@ -497,8 +496,7 @@ public enum DTCCSubEventType9Code
     [Description(
         @"Identifies when a publicly traded partnership identifies the amount realised on such portion of the distribution as an amount in excess of cumulative net income under IRS regulation 1.1446(f)-4(c)(2)(iii)."
     )]
-    AmountsInExcessOfCumulativeNetIncome =
-        DTCCSubEventTypeCode.AmountsInExcessOfCumulativeNetIncome, // same ordinal as derivation source for type conversions
+    AmountsInExcessOfCumulativeNetIncome = DTCCSubEventTypeCode.AmountsInExcessOfCumulativeNetIncome, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Specified purpose acquisition companies (SPACs) are public companies comprised of cash available to investors in financial markets. The sole purpose of SPACs is to use the proceeds to finance a future acquisition. SPACs generally commit to identify a target operating company and complete a business combination transaction within a specified timeframe. SPACS have a feature where funds are put into a trust account and when the target investment is identified the investor can have their proceeds returned or participate in the business combination.

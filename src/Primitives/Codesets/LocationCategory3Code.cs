@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_0dI9wJX5EeWMQt4mOczoDw")]
 [Description(@"Indicates the type of integration of the POI terminal in the sale environment.")]
-[DerivedFrom(typeof(LocationCategoryCode))]
+[DerivedFrom(typeof(LocationCategoryV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<LocationCategory3Code>))]
 public enum LocationCategory3Code
 {
@@ -22,61 +22,61 @@ public enum LocationCategory3Code
     /// Encoded/decoded by serializers as &quot;INDR&quot;.
     /// </summary>
     [EnumMember(Value = "INDR")]
-    [IsoId("_3wtnUZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c0kIdSZEe6Zr5qdudbTCQ")]
     [Description(@"Indoor terminal.")]
-    Indoor = LocationCategoryCode.Indoor, // same ordinal as derivation source for type conversions
+    Indoor = LocationCategoryV2Code.Indoor, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Terminal incorporated in the pump dispensing petrol.
     /// Encoded/decoded by serializers as &quot;IPMP&quot;.
     /// </summary>
     [EnumMember(Value = "IPMP")]
-    [IsoId("_34m_EZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LMdSZEe6Zr5qdudbTCQ")]
     [Description(@"Terminal incorporated in the pump dispensing petrol.")]
-    InsidePump = LocationCategoryCode.InsidePump, // same ordinal as derivation source for type conversions
+    InsidePump = LocationCategoryV2Code.InsidePump, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Multiple terminals linked to a unique sale terminal.
     /// Encoded/decoded by serializers as &quot;MPOI&quot;.
     /// </summary>
     [EnumMember(Value = "MPOI")]
-    [IsoId("_4HaQEZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LM9SZEe6Zr5qdudbTCQ")]
     [Description(@"Multiple terminals linked to a unique sale terminal.")]
-    MultiplePOITerminal = LocationCategoryCode.MultiplePOITerminal, // same ordinal as derivation source for type conversions
+    MultiplePOITerminal = LocationCategoryV2Code.MultiplePOITerminal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Outdoor terminal serving several petrol pumps.
     /// Encoded/decoded by serializers as &quot;MPMP&quot;.
     /// </summary>
     [EnumMember(Value = "MPMP")]
-    [IsoId("_4QWwsZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LNdSZEe6Zr5qdudbTCQ")]
     [Description(@"Outdoor terminal serving several petrol pumps.")]
-    MultiplePump = LocationCategoryCode.MultiplePump, // same ordinal as derivation source for type conversions
+    MultiplePump = LocationCategoryV2Code.MultiplePump, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Terminal serving multiple sale terminals.
     /// Encoded/decoded by serializers as &quot;MSLE&quot;.
     /// </summary>
     [EnumMember(Value = "MSLE")]
-    [IsoId("_4ZllMZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LN9SZEe6Zr5qdudbTCQ")]
     [Description(@"Terminal serving multiple sale terminals.")]
-    MultipleSaleTerminal = LocationCategoryCode.MultipleSaleTerminal, // same ordinal as derivation source for type conversions
+    MultipleSaleTerminal = LocationCategoryV2Code.MultipleSaleTerminal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Terminal linked to a unique sale terminal.
     /// Encoded/decoded by serializers as &quot;SSLE&quot;.
     /// </summary>
     [EnumMember(Value = "SSLE")]
-    [IsoId("_4oC38ZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LOdSZEe6Zr5qdudbTCQ")]
     [Description(@"Terminal linked to a unique sale terminal.")]
-    SingleSaleTerminal = LocationCategoryCode.SingleSaleTerminal, // same ordinal as derivation source for type conversions
+    SingleSaleTerminal = LocationCategoryV2Code.SingleSaleTerminal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Terminal integrated in a vending machine.
     /// Encoded/decoded by serializers as &quot;VNDG&quot;.
     /// </summary>
     [EnumMember(Value = "VNDG")]
-    [IsoId("_4up2QZX5EeWMQt4mOczoDw")]
+    [IsoId("_1c1LO9SZEe6Zr5qdudbTCQ")]
     [Description(@"Terminal integrated in a vending machine.")]
-    VendingMachine = LocationCategoryCode.VendingMachine, // same ordinal as derivation source for type conversions
+    VendingMachine = LocationCategoryV2Code.VendingMachine, // same ordinal as derivation source for type conversions
 }

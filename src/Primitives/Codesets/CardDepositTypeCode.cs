@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_nVXTF9CHEei_pMueJh_zOA")]
 [Description(@"Contains the type of deposit")]
-[Derivations(typeof(CardDepositType1Code))]
+[Derivations(typeof(CardDepositType1Code), typeof(CardDepositType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardDepositTypeCode>))]
 public enum CardDepositTypeCode
 {

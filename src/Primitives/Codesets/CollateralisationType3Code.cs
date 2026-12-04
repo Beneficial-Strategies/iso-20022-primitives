@@ -70,8 +70,7 @@ public enum CollateralisationType3Code
     [Description(
         @"The collateral agreement between the counterparties stipulates that the reporting counterparty posts the initial margin and regularly posts variation margin and that the other counterparty regularly posts only variation margin. "
     )]
-    OneWayPartiallyCollateralisedCounterparty1 =
-        CollateralisationTypeCode.OneWayPartiallyCollateralisedCounterparty1, // same ordinal as derivation source for type conversions
+    OneWayPartiallyCollateralisedCounterparty1 = CollateralisationTypeCode.OneWayPartiallyCollateralisedCounterparty1, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The collateral agreement between the counterparties stipulates that the other counterparty posts the initial margin and regularly posts variation margin and that the reporting counterparty regularly posts only variation margin.
@@ -82,8 +81,7 @@ public enum CollateralisationType3Code
     [Description(
         @"The collateral agreement between the counterparties stipulates that the other counterparty posts the initial margin and regularly posts variation margin and that the reporting counterparty regularly posts only variation margin."
     )]
-    OneWayPartiallyCollateralisedCounterparty2 =
-        CollateralisationTypeCode.OneWayPartiallyCollateralisedCounterparty2, // same ordinal as derivation source for type conversions
+    OneWayPartiallyCollateralisedCounterparty2 = CollateralisationTypeCode.OneWayPartiallyCollateralisedCounterparty2, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The collateral agreement between the counterparties stipulates that both counterparties regularly post only variation margin with respect to the derivative transaction.
@@ -105,8 +103,7 @@ public enum CollateralisationType3Code
     [Description(
         @"The collateral agreement between the counterparties stipulates that the reporting counterparty regularly  posts only variation margin and that the other counterparty does not post any margin with respect to the derivative transaction."
     )]
-    PartiallyCollateralisedCounterparty1 =
-        CollateralisationTypeCode.PartiallyCollateralisedCounterparty1, // same ordinal as derivation source for type conversions
+    PartiallyCollateralisedCounterparty1 = CollateralisationTypeCode.PartiallyCollateralisedCounterparty1, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The collateral agreement between the counterparties stipulates that the other counterparty regularly posts only variation margin and that the reporting counterparty does not post any margin with respect to the derivative transaction.
@@ -117,8 +114,7 @@ public enum CollateralisationType3Code
     [Description(
         @"The collateral agreement between the counterparties stipulates that the other counterparty regularly posts only variation margin and that the reporting counterparty does not post any margin with respect to the derivative transaction."
     )]
-    PartiallyCollateralisedCounterparty2 =
-        CollateralisationTypeCode.PartiallyCollateralisedCounterparty2, // same ordinal as derivation source for type conversions
+    PartiallyCollateralisedCounterparty2 = CollateralisationTypeCode.PartiallyCollateralisedCounterparty2, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// There is no collateral agreement between the counterparties or the collateral agreement between the counterparties stipulates that no collateral (neither initial margin nor variation margin) has to be posted with respect to the derivative transaction.

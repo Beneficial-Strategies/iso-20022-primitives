@@ -24,7 +24,7 @@ public enum CashSettlementSystem3Code
     [EnumMember(Value = "DCSS")]
     [IsoId("_AS2qgSm3EfGfZ9PfK70MMg")]
     [Description(@"Digital cash settlement system used for the payment.")]
-    DigitalCashSettlementSystem = CashSettlementSystemCode.DigitalCashSettlementSystem,
+    DigitalCashSettlementSystem = CashSettlementSystemCode.DigitalCashSettlementSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settle money through gross settlement system.
@@ -33,7 +33,7 @@ public enum CashSettlementSystem3Code
     [EnumMember(Value = "GROS")]
     [IsoId("_AS2qgym3EfGfZ9PfK70MMg")]
     [Description(@"Settle money through gross settlement system.")]
-    GrossSettlementSystem = CashSettlementSystemCode.GrossSettlementSystem,
+    GrossSettlementSystem = CashSettlementSystemCode.GrossSettlementSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settle money through net settlement system.
@@ -42,5 +42,5 @@ public enum CashSettlementSystem3Code
     [EnumMember(Value = "NETS")]
     [IsoId("_AS2qhSm3EfGfZ9PfK70MMg")]
     [Description(@"Settle money through net settlement system.")]
-    NetSettlementSystem = CashSettlementSystemCode.NetSettlementSystem,
+    NetSettlementSystem = CashSettlementSystemCode.NetSettlementSystem, // same ordinal as derivation source for type conversions
 }

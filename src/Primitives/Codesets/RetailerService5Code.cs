@@ -24,8 +24,7 @@ public enum RetailerService5Code
     [EnumMember(Value = "SMIP")]
     [IsoId("_fuo54d6LEeiwsev40qZGEQ")]
     [Description(@"The POI System responds to a login request.")]
-    AdministrativeSessionManagementLoginResponse =
-        RetailerServiceCode.AdministrativeSessionManagementLoginResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLoginResponse = RetailerServiceCode.AdministrativeSessionManagementLoginResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a logout request.
@@ -34,8 +33,7 @@ public enum RetailerService5Code
     [EnumMember(Value = "SMOP")]
     [IsoId("_gFTtcd6LEeiwsev40qZGEQ")]
     [Description(@"The POI System responds to a logout request.")]
-    AdministrativeSessionManagementLogoutResponse =
-        RetailerServiceCode.AdministrativeSessionManagementLogoutResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLogoutResponse = RetailerServiceCode.AdministrativeSessionManagementLogoutResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a diagnosis request.
@@ -44,6 +42,5 @@ public enum RetailerService5Code
     [EnumMember(Value = "SMDP")]
     [IsoId("_guks4d6LEeiwsev40qZGEQ")]
     [Description(@"The POI System responds to a diagnosis request.")]
-    AdministrativeSessionManagementDiagnosisResponse =
-        RetailerServiceCode.AdministrativeSessionManagementDiagnosisResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementDiagnosisResponse = RetailerServiceCode.AdministrativeSessionManagementDiagnosisResponse, // same ordinal as derivation source for type conversions
 }

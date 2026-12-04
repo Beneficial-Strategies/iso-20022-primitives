@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_CorporateActionEventProcessingType2Code")]
+[IsoId("_W2UW4EmzEe-NocYul3BKXQ")]
 [Description(@"Specifies the type of event processing.")]
 [DerivedFrom(typeof(CorporateActionEventProcessingTypeCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CorporateActionEventProcessingType2Code>))]
@@ -22,40 +22,40 @@ public enum CorporateActionEventProcessingType2Code
     /// Encoded/decoded by serializers as &quot;DISN&quot;.
     /// </summary>
     [EnumMember(Value = "DISN")]
-    [IsoId("_CorporateActionEventProcessingType2Code_Distribution")]
+    [IsoId("_Za07AUmzEe-NocYul3BKXQ")]
     [Description(
         @"Holder of the relevant security on a certain date, for example, the record date, will receive a benefit without giving up the underlying security."
     )]
-    Distribution = CorporateActionEventProcessingTypeCode.Distribution,
+    Distribution = CorporateActionEventProcessingTypeCode.Distribution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// No debit or credit of resources.
     /// Encoded/decoded by serializers as &quot;GENL&quot;.
     /// </summary>
     [EnumMember(Value = "GENL")]
-    [IsoId("_CorporateActionEventProcessingType2Code_General")]
+    [IsoId("_ZjnqokmzEe-NocYul3BKXQ")]
     [Description(@"No debit or credit of resources.")]
-    General = CorporateActionEventProcessingTypeCode.General,
+    General = CorporateActionEventProcessingTypeCode.General, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Indicates that the announcement is for a redemption of securities for events including full and partial calls, maturities partial prerefunding and partial defeasance events.
     /// Encoded/decoded by serializers as &quot;REDM&quot;.
     /// </summary>
     [EnumMember(Value = "REDM")]
-    [IsoId("_CorporateActionEventProcessingType2Code_Redemption")]
+    [IsoId("_ZkNggUmzEe-NocYul3BKXQ")]
     [Description(
         @"Indicates that the announcement is for a redemption of securities for events including full and partial calls, maturities partial prerefunding and partial defeasance events."
     )]
-    Redemption,
+    Redemption = CorporateActionEventProcessingTypeCode.Redemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying security will be debited and may be replaced by another resource (or resources).
     /// Encoded/decoded by serializers as &quot;REOR&quot;.
     /// </summary>
     [EnumMember(Value = "REOR")]
-    [IsoId("_CorporateActionEventProcessingType2Code_Reorganisation")]
+    [IsoId("_ZrEWckmzEe-NocYul3BKXQ")]
     [Description(
         @"Underlying security will be debited and may be replaced by another resource (or resources)."
     )]
-    Reorganisation = CorporateActionEventProcessingTypeCode.Reorganisation,
+    Reorganisation = CorporateActionEventProcessingTypeCode.Reorganisation, // same ordinal as derivation source for type conversions
 }

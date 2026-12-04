@@ -13,14 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_YqqBBtp-Ed-ak6NoX_4Aeg_-1705783512")]
 [Description(@"Specifies the role of a trading party in a transaction.")]
-[Derivations(
-    typeof(TradingCapacity3Code),
-    typeof(TradingCapacity4Code),
-    typeof(TradingCapacity6Code),
-    typeof(TradingCapacity5Code),
-    typeof(TradingCapacity7Code),
-    typeof(TradingCapacity8Code)
-)]
+[Derivations(typeof(TradingCapacity10Code), typeof(TradingCapacity3Code), typeof(TradingCapacity4Code), typeof(TradingCapacity5Code), typeof(TradingCapacity6Code), typeof(TradingCapacity7Code), typeof(TradingCapacity8Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TradingCapacityCode>))]
 public enum TradingCapacityCode
 {
@@ -182,7 +175,7 @@ public enum TradingCapacityCode
     /// Encoded/decoded by serializers as &quot;BILA&quot;.
     /// </summary>
     [EnumMember(Value = "BILA")]
-    [IsoId("")]
+    [IsoId("_CyXQwOt2Ee6GDu6DljhDaQ")]
     [Description(
         @"Counterparties neogiate trading details to execute trades. Bilateral confirmation, that is, the Sender and the Receiver are the principals."
     )]
@@ -193,7 +186,7 @@ public enum TradingCapacityCode
     /// Encoded/decoded by serializers as &quot;BROK&quot;.
     /// </summary>
     [EnumMember(Value = "BROK")]
-    [IsoId("")]
+    [IsoId("_Ii6TEOt2Ee6GDu6DljhDaQ")]
     [Description(@"Trade executed through a broker. The confirmation is sent by a money broker.")]
     Broker,
 
@@ -202,7 +195,7 @@ public enum TradingCapacityCode
     /// Encoded/decoded by serializers as &quot;MIXC&quot;.
     /// </summary>
     [EnumMember(Value = "MIXC")]
-    [IsoId("88415639-013c-4783-9210-9224480d153b")]
+    [IsoId("8a0dea3f-72d9-4a6d-8bdb-177d879d751f")]
     [Description(@"Trading as an agent on behalf of the customer and as a principal.")]
     Mixed,
 }

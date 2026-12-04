@@ -24,7 +24,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "AES2")]
     [IsoId("_jCaJxaACEfC4Q_xhaK1hdQ")]
     [Description(@"AES (Advanced Encryption Standard) 128 bits cryptographic key as defined by the Federal Information Processing Standards (FIPS 197 - November 6, 2001 - Advanced Encryption Standard).")]
-    AES128 = CryptographicKeyTypeCode.AES128,
+    AES128 = CryptographicKeyTypeCode.AES128, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Data encryption standard key of 112 bits (without the parity bits).
@@ -33,7 +33,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "EDE3")]
     [IsoId("_jCaJx6ACEfC4Q_xhaK1hdQ")]
     [Description(@"Data encryption standard key of 112 bits (without the parity bits).")]
-    DES112 = CryptographicKeyTypeCode.DES112,
+    DES112 = CryptographicKeyTypeCode.DES112, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// DUKPT (Derived Unique Key Per Transaction) key, as specified in ANSI X9.24-2009 Annex A.
@@ -42,7 +42,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "DKP9")]
     [IsoId("_jCaJyaACEfC4Q_xhaK1hdQ")]
     [Description(@"DUKPT (Derived Unique Key Per Transaction) key, as specified in ANSI X9.24-2009 Annex A.")]
-    DUKPT2009 = CryptographicKeyTypeCode.DUKPT2009,
+    DUKPT2009 = CryptographicKeyTypeCode.DUKPT2009, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// AES (Advanced Encryption Standard) encryption with a 192 bits cryptographic key as defined by the Federal Information Processing Standards (FIPS 197 – November 6, 2001 - Advanced Encryption Standard).
@@ -51,7 +51,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "AES9")]
     [IsoId("_jCaJy6ACEfC4Q_xhaK1hdQ")]
     [Description(@"AES (Advanced Encryption Standard) encryption with a 192 bits cryptographic key as defined by the Federal Information Processing Standards (FIPS 197 – November 6, 2001 - Advanced Encryption Standard).")]
-    AES192 = CryptographicKeyTypeCode.AES192,
+    AES192 = CryptographicKeyTypeCode.AES192, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// AES (Advanced Encryption Standard) encryption with a 256 bits cryptographic key as defined by the Federal Information Processing Standards (FIPS 197 – November 6, 2001 - Advanced Encryption Standard).
@@ -60,7 +60,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "AES5")]
     [IsoId("_jCaJzaACEfC4Q_xhaK1hdQ")]
     [Description(@"AES (Advanced Encryption Standard) encryption with a 256 bits cryptographic key as defined by the Federal Information Processing Standards (FIPS 197 – November 6, 2001 - Advanced Encryption Standard).")]
-    AES256 = CryptographicKeyTypeCode.AES256,
+    AES256 = CryptographicKeyTypeCode.AES256, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Data encryption standard key of 168 bits (without the parity bits).
@@ -69,16 +69,16 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "EDE4")]
     [IsoId("_jCaJz6ACEfC4Q_xhaK1hdQ")]
     [Description(@"Data encryption standard key of 168 bits (without the parity bits).")]
-    DES168 = CryptographicKeyTypeCode.DES168,
+    DES168 = CryptographicKeyTypeCode.DES168, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standard.
+    /// UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standards (FIPS 197 - November 6, 2001 - Advanced Encryption Standard).
     /// Encoded/decoded by serializers as &quot;UKA2&quot;.
     /// </summary>
     [EnumMember(Value = "UKA2")]
     [IsoId("_9sNoAaAEEfC4Q_xhaK1hdQ")]
-    [Description(@"UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standard.")]
-    UKPTAES192 = CryptographicKeyTypeCode.UKPTAES192,
+    [Description(@"UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standards (FIPS 197 - November 6, 2001 - Advanced Encryption Standard).")]
+    UKPTAES192 = CryptographicKeyTypeCode.UKPTAES192, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// UKPT (Unique Key Per Transaction). Encryption key using AES (Advanced Encryption Standard) with a  256 bits length key. |FIPS 197 - 6 November 2001).
@@ -87,7 +87,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "UKA6")]
     [IsoId("__5vPgaAEEfC4Q_xhaK1hdQ")]
     [Description(@"UKPT (Unique Key Per Transaction). Encryption key using AES (Advanced Encryption Standard) with a  256 bits length key. |FIPS 197 - 6 November 2001).")]
-    UKPTAES256 = CryptographicKeyTypeCode.UKPTAES256,
+    UKPTAES256 = CryptographicKeyTypeCode.UKPTAES256, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Rivest, Shamir and Adleman.
@@ -96,7 +96,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "RSAC")]
     [IsoId("_A4U-saAFEfC4Q_xhaK1hdQ")]
     [Description(@"Rivest, Shamir and Adleman.")]
-    RSA = CryptographicKeyTypeCode.RSA,
+    RSA = CryptographicKeyTypeCode.RSA, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Elliptic-curve cryptography.
@@ -105,7 +105,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "ECCC")]
     [IsoId("_BKGrMaAFEfC4Q_xhaK1hdQ")]
     [Description(@"Elliptic-curve cryptography.")]
-    ECC = CryptographicKeyTypeCode.ECC,
+    ECC = CryptographicKeyTypeCode.ECC, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// DUKPT AES (Derived Unique Key Per Transaction) algorithm.
@@ -114,7 +114,7 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "DKAE")]
     [IsoId("_CGR_kaAFEfC4Q_xhaK1hdQ")]
     [Description(@"DUKPT AES (Derived Unique Key Per Transaction) algorithm.")]
-    DUKPTAES = CryptographicKeyTypeCode.DUKPTAES,
+    DUKPTAES = CryptographicKeyTypeCode.DUKPTAES, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// UKPT (Unique Key Per Transaction). Encryption key using AES (Advanced Encryption Standard) with a 128 bits length key. |FIPS 197 - 6 November 2001).
@@ -123,5 +123,5 @@ public enum CryptographicKeyType5Code
     [EnumMember(Value = "UKA8")]
     [IsoId("_GvfYMaB6EfC4Q_xhaK1hdQ")]
     [Description(@"UKPT (Unique Key Per Transaction). Encryption key using AES (Advanced Encryption Standard) with a 128 bits length key. |FIPS 197 - 6 November 2001).")]
-    UKPTAES128 = CryptographicKeyTypeCode.UKPTAES128,
+    UKPTAES128 = CryptographicKeyTypeCode.UKPTAES128, // same ordinal as derivation source for type conversions
 }

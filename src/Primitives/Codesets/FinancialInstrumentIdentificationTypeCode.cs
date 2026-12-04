@@ -45,15 +45,6 @@ public enum FinancialInstrumentIdentificationTypeCode
     OtherNationalSecuritiesIdentificationNumber,
 
     /// <summary>
-    /// National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY &amp; CLEARING CO., Limited.
-    /// Encoded/decoded by serializers as &quot;CCDC&quot;.
-    /// </summary>
-    [EnumMember(Value = "CCDC")]
-    [IsoId("c88d3ee5-0a2f-4b2f-a5e9-debdceadacc0")]
-    [Description(@"National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY & CLEARING CO., Limited.")]
-    BondIdentificationCodeListChina,
-
-    /// <summary>
     /// Ticker-like code assigned by the Chicago Mercantile Exchange to identify listed-derivatives instruments.
     /// Encoded/decoded by serializers as &quot;CMED&quot;.
     /// </summary>
@@ -90,30 +81,21 @@ public enum FinancialInstrumentIdentificationTypeCode
     CommitteeOnUniformSecurityIdentificationProceduresCUSIP,
 
     /// <summary>
-    /// Digital Token Identifier, as defined in ISO 24165.
-    /// Encoded/decoded by serializers as &quot;DTID&quot;.
-    /// </summary>
-    [EnumMember(Value = "DTID")]
-    [IsoId("c00bb642-e6d3-4ef4-ac27-e164a0e11183")]
-    [Description(@"Digital Token Identifier, as defined in ISO 24165.")]
-    DigitalTokenIdentifier,
-
-    /// <summary>
-    /// A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID's and a single Share Class level ID.
+    /// A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID’s and a single Share Class level ID.
     /// Encoded/decoded by serializers as &quot;FIGC&quot;.
     /// </summary>
     [EnumMember(Value = "FIGC")]
     [IsoId("6e85b427-ab49-418d-bc60-6c3ae35c1da3")]
-    [Description(@"A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID's and a single Share Class level ID.")]
+    [Description(@"A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID’s and a single Share Class level ID.")]
     FinancialInstrumentGlobalIdentifierComposite,
 
     /// <summary>
-    /// A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID's.
+    /// A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID’s.
     /// Encoded/decoded by serializers as &quot;FIGG&quot;.
     /// </summary>
     [EnumMember(Value = "FIGG")]
     [IsoId("f79a7d62-2e38-4289-8c3f-54ebe9744ec1")]
-    [Description(@"A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID's.")]
+    [Description(@"A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID’s.")]
     FinancialInstrumentGlobalIdentifierShareClass,
 
     /// <summary>
@@ -232,4 +214,22 @@ public enum FinancialInstrumentIdentificationTypeCode
     [IsoId("2e56a833-77ac-4d4f-8d25-7efacf17082e")]
     [Description(@"National securities identification number for DE issued by the National Numbering Association WM Datenservice.")]
     WertpapierkennummerWKN,
+
+    /// <summary>
+    /// National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY &amp; CLEARING CO., Limited.
+    /// Encoded/decoded by serializers as &quot;CCDC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CCDC")]
+    [IsoId("c88d3ee5-0a2f-4b2f-a5e9-debdceadacc0")]
+    [Description(@"National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY & CLEARING CO., Limited.")]
+    BondIdentificationCodeListChina,
+
+    /// <summary>
+    /// Digital Token Identifier, as defined in ISO 24165.
+    /// Encoded/decoded by serializers as &quot;DTID&quot;.
+    /// </summary>
+    [EnumMember(Value = "DTID")]
+    [IsoId("c00bb642-e6d3-4ef4-ac27-e164a0e11183")]
+    [Description(@"Digital Token Identifier, as defined in ISO 24165.")]
+    DigitalTokenIdentifier,
 }

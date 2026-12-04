@@ -60,6 +60,5 @@ public enum CorporateActionFrequencyType2Code
     [EnumMember(Value = "REIN")]
     [IsoId("_q3yFcWtdEeCY4-KZ9JEyUQ_-960271952")]
     [Description(@"Automatic Reinvestment of Cash distributed by accumulating funds.")]
-    FundCashDistributionReinvestment =
-        CorporateActionFrequencyTypeCode.FundCashDistributionReinvestment, // same ordinal as derivation source for type conversions
+    FundCashDistributionReinvestment = CorporateActionFrequencyTypeCode.FundCashDistributionReinvestment, // same ordinal as derivation source for type conversions
 }

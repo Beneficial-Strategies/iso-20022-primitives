@@ -24,8 +24,7 @@ public enum CorporateActionInstructionCancellationProcessingStatus1Code
     [EnumMember(Value = "CAND")]
     [IsoId("_bKPo4Np-Ed-ak6NoX_4Aeg_-711137955")]
     [Description(@"Cancellation request has been completed.")]
-    CancellationCompleted =
-        CorporateActionInstructionCancellationProcessingStatusCode.CancellationCompleted, // same ordinal as derivation source for type conversions
+    CancellationCompleted = CorporateActionInstructionCancellationProcessingStatusCode.CancellationCompleted, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cancellation request is pending. It is not known at this time whether cancellation can be affected.
@@ -36,8 +35,7 @@ public enum CorporateActionInstructionCancellationProcessingStatus1Code
     [Description(
         @"Cancellation request is pending. It is not known at this time whether cancellation can be affected."
     )]
-    PendingCancellation =
-        CorporateActionInstructionCancellationProcessingStatusCode.PendingCancellation, // same ordinal as derivation source for type conversions
+    PendingCancellation = CorporateActionInstructionCancellationProcessingStatusCode.PendingCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cancellation request has been accepted for further processing.

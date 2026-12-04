@@ -59,6 +59,5 @@ public enum RestrictionReference1Code
     [Description(
         @"Removal of a securities restriction reference, already present within the settlement instruction, representing a securities sub-position to be utilised within the settlement instruction for the delivery or receipt of securities. "
     )]
-    RemoveSecuritiesRestrictionReference =
-        RestrictionReferenceCode.RemoveSecuritiesRestrictionReference, // same ordinal as derivation source for type conversions
+    RemoveSecuritiesRestrictionReference = RestrictionReferenceCode.RemoveSecuritiesRestrictionReference, // same ordinal as derivation source for type conversions
 }

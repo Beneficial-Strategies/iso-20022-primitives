@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum SettlementTransactionCondition18Code
 {
     /// <summary>
-    /// Identification of settlement instructions created as a result of a partial successful buy-in.
-    /// Encoded/decoded by serializers as &quot;BPSS&quot;.
-    /// </summary>
-    [EnumMember(Value = "BPSS")]
-    [IsoId("_JoZ1cfIQEfCMaqDZ_tShqQ")]
-    [Description(@"Identification of settlement instructions created as a result of a partial successful buy-in.")]
-    PartialSuccessfulBuyIn = SettlementTransactionConditionCode.PartialSuccessfulBuyIn, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Tax-exempt financial instruments are to be settled.
     /// Encoded/decoded by serializers as &quot;CLEN&quot;.
     /// </summary>
@@ -36,15 +27,6 @@ public enum SettlementTransactionCondition18Code
     Clean = SettlementTransactionConditionCode.Clean, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Taxable financial instruments are to be settled.
-    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DIRT")]
-    [IsoId("_HvJNwfIQEfCMaqDZ_tShqQ")]
-    [Description(@"Taxable financial instruments are to be settled.")]
-    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Matching receipt instruction not required (only for concerned international or national central securities depositories).
     /// Encoded/decoded by serializers as &quot;DLWM&quot;.
     /// </summary>
@@ -52,6 +34,15 @@ public enum SettlementTransactionCondition18Code
     [IsoId("_Ho40wfIQEfCMaqDZ_tShqQ")]
     [Description(@"Matching receipt instruction not required (only for concerned international or national central securities depositories).")]
     DeliveryWithoutMatching = SettlementTransactionConditionCode.DeliveryWithoutMatching, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Taxable financial instruments are to be settled.
+    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIRT")]
+    [IsoId("_HvJNwfIQEfCMaqDZ_tShqQ")]
+    [Description(@"Taxable financial instruments are to be settled.")]
+    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Gating event participation. Hold until event start time.
@@ -70,6 +61,15 @@ public enum SettlementTransactionCondition18Code
     [IsoId("_ILHYEfIQEfCMaqDZ_tShqQ")]
     [Description(@"No market claim should be automatically generated.")]
     NoAutomaticMarketClaim = SettlementTransactionConditionCode.NoAutomaticMarketClaim, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Identification of settlement instructions created as a result of a partial successful buy-in.
+    /// Encoded/decoded by serializers as &quot;BPSS&quot;.
+    /// </summary>
+    [EnumMember(Value = "BPSS")]
+    [IsoId("_JoZ1cfIQEfCMaqDZ_tShqQ")]
+    [Description(@"Identification of settlement instructions created as a result of a partial successful buy-in.")]
+    PartialSuccessfulBuyIn = SettlementTransactionConditionCode.PartialSuccessfulBuyIn, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Securities are to be physically settled.

@@ -45,15 +45,6 @@ public enum FinancialInstrumentIdentificationType1Code
     OtherNationalSecuritiesIdentificationNumber = FinancialInstrumentIdentificationTypeCode.OtherNationalSecuritiesIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY &amp; CLEARING CO., Limited.
-    /// Encoded/decoded by serializers as &quot;CCDC&quot;.
-    /// </summary>
-    [EnumMember(Value = "CCDC")]
-    [IsoId("c3e2a817-b00e-46be-ae40-a23e013ec81d")]
-    [Description(@"National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY & CLEARING CO., Limited.")]
-    BondIdentificationCodeListChina = FinancialInstrumentIdentificationTypeCode.BondIdentificationCodeListChina, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Ticker-like code assigned by the Chicago Mercantile Exchange to identify listed-derivatives instruments.
     /// Encoded/decoded by serializers as &quot;CMED&quot;.
     /// </summary>
@@ -90,30 +81,21 @@ public enum FinancialInstrumentIdentificationType1Code
     CommitteeOnUniformSecurityIdentificationProceduresCUSIP = FinancialInstrumentIdentificationTypeCode.CommitteeOnUniformSecurityIdentificationProceduresCUSIP, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Digital Token Identifier, as defined in ISO 24165.
-    /// Encoded/decoded by serializers as &quot;DTID&quot;.
-    /// </summary>
-    [EnumMember(Value = "DTID")]
-    [IsoId("d76e5c87-735d-40e1-9cfd-dc4b1ab9544e")]
-    [Description(@"Digital Token Identifier, as defined in ISO 24165.")]
-    DigitalTokenIdentifier = FinancialInstrumentIdentificationTypeCode.DigitalTokenIdentifier, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level.
+    /// A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID’s and a single Share Class level ID.
     /// Encoded/decoded by serializers as &quot;FIGC&quot;.
     /// </summary>
     [EnumMember(Value = "FIGC")]
     [IsoId("e28d7350-4cb1-4cc8-a4b7-bc9dd096da03")]
-    [Description(@"A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID's and a single Share Class level ID.")]
+    [Description(@"A Financial Instrument Global Identifier Composite (FIGC) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the composite level, is associated with one or more FIGI venue level ID’s and a single Share Class level ID.")]
     FinancialInstrumentGlobalIdentifierComposite = FinancialInstrumentIdentificationTypeCode.FinancialInstrumentGlobalIdentifierComposite, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level.
+    /// A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID’s.
     /// Encoded/decoded by serializers as &quot;FIGG&quot;.
     /// </summary>
     [EnumMember(Value = "FIGG")]
     [IsoId("3349cc9b-79c5-46c8-a02d-8a5639ec2ae9")]
-    [Description(@"A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID's.")]
+    [Description(@"A Financial Instrument Global Identifier Share Class (FIGG) is a unique, persistent twelve character string that serves to identify financial instruments across asset classes at the global share class level, and is associated with one or more Composite level ID’s.")]
     FinancialInstrumentGlobalIdentifierShareClass = FinancialInstrumentIdentificationTypeCode.FinancialInstrumentGlobalIdentifierShareClass, // same ordinal as derivation source for type conversions
 
     /// <summary>
@@ -232,4 +214,22 @@ public enum FinancialInstrumentIdentificationType1Code
     [IsoId("f7bc3e32-bcb4-4786-b367-87d1314b720a")]
     [Description(@"National securities identification number for DE issued by the National Numbering Association WM Datenservice.")]
     WertpapierkennummerWKN = FinancialInstrumentIdentificationTypeCode.WertpapierkennummerWKN, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY &amp; CLEARING CO., Limited.
+    /// Encoded/decoded by serializers as &quot;CCDC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CCDC")]
+    [IsoId("c3e2a817-b00e-46be-ae40-a23e013ec81d")]
+    [Description(@"National Bond identification number for China issued by CHINA CENTRAL DEPOSITORY & CLEARING CO., Limited.")]
+    BondIdentificationCodeListChina = FinancialInstrumentIdentificationTypeCode.BondIdentificationCodeListChina, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Digital Token Identifier, as defined in ISO 24165.
+    /// Encoded/decoded by serializers as &quot;DTID&quot;.
+    /// </summary>
+    [EnumMember(Value = "DTID")]
+    [IsoId("d76e5c87-735d-40e1-9cfd-dc4b1ab9544e")]
+    [Description(@"Digital Token Identifier, as defined in ISO 24165.")]
+    DigitalTokenIdentifier = FinancialInstrumentIdentificationTypeCode.DigitalTokenIdentifier, // same ordinal as derivation source for type conversions
 }

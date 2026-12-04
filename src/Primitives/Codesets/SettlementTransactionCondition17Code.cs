@@ -126,15 +126,6 @@ public enum SettlementTransactionCondition17Code
     KnockedOut = SettlementTransactionConditionCode.KnockedOut, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Security transaction is not for accounting.
-    /// Encoded/decoded by serializers as &quot;NACT&quot;.
-    /// </summary>
-    [EnumMember(Value = "NACT")]
-    [IsoId("_RmneofIPEfCMaqDZ_tShqQ")]
-    [Description(@"Security transaction is not for accounting.")]
-    NotAccountingRelated = SettlementTransactionConditionCode.NotAccountingRelated, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// No market claim should be automatically generated.
     /// Encoded/decoded by serializers as &quot;NOMC&quot;.
     /// </summary>
@@ -142,6 +133,15 @@ public enum SettlementTransactionCondition17Code
     [IsoId("_Rg-wsfIPEfCMaqDZ_tShqQ")]
     [Description(@"No market claim should be automatically generated.")]
     NoAutomaticMarketClaim = SettlementTransactionConditionCode.NoAutomaticMarketClaim, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Security transaction is not for accounting.
+    /// Encoded/decoded by serializers as &quot;NACT&quot;.
+    /// </summary>
+    [EnumMember(Value = "NACT")]
+    [IsoId("_RmneofIPEfCMaqDZ_tShqQ")]
+    [Description(@"Security transaction is not for accounting.")]
+    NotAccountingRelated = SettlementTransactionConditionCode.NotAccountingRelated, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Position to cover the pending sale will be available by contractual settlement date (accounting information).
@@ -162,15 +162,6 @@ public enum SettlementTransactionCondition17Code
     Physical = SettlementTransactionConditionCode.Physical, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
-    /// Encoded/decoded by serializers as &quot;RESI&quot;.
-    /// </summary>
-    [EnumMember(Value = "RESI")]
-    [IsoId("_UJMJEfIPEfCMaqDZ_tShqQ")]
-    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
-    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Collateral position is available for other purposes (for example, onwards delivery).
     /// Encoded/decoded by serializers as &quot;RHYP&quot;.
     /// </summary>
@@ -187,6 +178,15 @@ public enum SettlementTransactionCondition17Code
     [IsoId("_UEvt8fIPEfCMaqDZ_tShqQ")]
     [Description(@"Relates to a transaction that is for reporting purposes only.")]
     Reporting = SettlementTransactionConditionCode.Reporting, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
+    /// Encoded/decoded by serializers as &quot;RESI&quot;.
+    /// </summary>
+    [EnumMember(Value = "RESI")]
+    [IsoId("_UJMJEfIPEfCMaqDZ_tShqQ")]
+    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
+    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is used for short sale orders.

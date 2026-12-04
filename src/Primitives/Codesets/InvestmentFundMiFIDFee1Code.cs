@@ -26,8 +26,7 @@ public enum InvestmentFundMiFIDFee1Code
     [Description(
         @"Gross one-off maximum entry cost not acquired to the fund. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07020 and is a percentage of the amount to be invested. This fee is paid by the investor to the fund or fund management company. This is indicative and should be adapted by the distributor according to the agreement with the asset manager. In the European MiFID Template (EMT) v1, this is known as ‘one-off entry cost’ and exchange traded funds are excluded.|"
     )]
-    GrossOneOffMaximumEntryCostNonAcquired =
-        InvestmentFundMiFIDFeeCode.GrossOneOffMaximumEntryCostNonAcquired, // same ordinal as derivation source for type conversions
+    GrossOneOffMaximumEntryCostNonAcquired = InvestmentFundMiFIDFeeCode.GrossOneOffMaximumEntryCostNonAcquired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Distribution fee. This fee is included in the total on going costs and is not included in the management fee. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07120 and 08060 and this a percentage of the NAV or the reference value, EMT reference 07150 and 08110, of the financial instrument expressed in annualised terms (rate of cost deduction to be applied).
@@ -72,8 +71,7 @@ public enum InvestmentFundMiFIDFee1Code
     [Description(
         @"Gross maximum one-off entry cost for a structured product. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07020 and is the 'ask price' or 'fair value'. It may be specified as an actual amount or a percentage of the reference value, EMT reference 07150, and should only incorporate manufacturer costs (that is, the cost of the financial instrument) and distributor costs upfront when known by the manufacturer. It should, however, not include distribution fees added on top of the product price by distributors that are out of control of the manufacturer. |In EMT v1, this is known as ‘one-off entry cost’ and should only incorporate manufacturer costs, that is the cost of the financial instrument, and not a distribution fee taken upfront ."
     )]
-    GrossOneOffMaximumEntryCostStructured =
-        InvestmentFundMiFIDFeeCode.GrossOneOffMaximumEntryCostStructured, // same ordinal as derivation source for type conversions
+    GrossOneOffMaximumEntryCostStructured = InvestmentFundMiFIDFeeCode.GrossOneOffMaximumEntryCostStructured, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Gross on-going costs. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07100 and 08030 and is a percentage of the NAV or the reference value, EMT reference 07150, of the financial product, expressed in annualised terms (rate of cost deduction to be applied). This includes management fees and distribution fees and is expressed as a percentage of the NAV of the financial instrument per annum.
@@ -194,8 +192,7 @@ public enum InvestmentFundMiFIDFee1Code
     [Description(
         @"Maximum one-off entry cost fixed amount. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07030 and is a flat fee defined by the fund or fund management company. This is indicative and should be adapted by the distributor according to the relationship been the fund and the distribution. This cost is not taken into account in the gross one-off maximum entry cost (FEND), EMT reference 07020."
     )]
-    OneOffMaximumEntryCostFixedAmountItaly =
-        InvestmentFundMiFIDFeeCode.OneOffMaximumEntryCostFixedAmountItaly, // same ordinal as derivation source for type conversions
+    OneOffMaximumEntryCostFixedAmountItaly = InvestmentFundMiFIDFeeCode.OneOffMaximumEntryCostFixedAmountItaly, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Maximum cost of the one-off exit fee not acquired to the fund that could happen at a certain time during the life of the product. This is a percentage of the NAV. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07050.
@@ -228,8 +225,7 @@ public enum InvestmentFundMiFIDFee1Code
     [Description(
         @"Maximum one-off exit cost, a maximum fixed amount per redemption. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07060 and is flat fee defined by the fund or fund management company. It is indicative and should be adapted distributor according to the relationship been the fund and the distribution. This cost is not taken in account in the one-off maximum exit cost EMT reference 07050."
     )]
-    OneOffMaximumExitCostFixedAmountItaly =
-        InvestmentFundMiFIDFeeCode.OneOffMaximumExitCostFixedAmountItaly, // same ordinal as derivation source for type conversions
+    OneOffMaximumExitCostFixedAmountItaly = InvestmentFundMiFIDFeeCode.OneOffMaximumExitCostFixedAmountItaly, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// One-off typical exit current exit cost linked to the recommended holding period (RHP) or time to maturity. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07080 and are the ‘normal’ fees if the client holds the product until maturity or during the RHP.
@@ -270,8 +266,7 @@ public enum InvestmentFundMiFIDFee1Code
     [Description(
         @"Sum of daily recurring product costs accumulated during the year until the ex post reference date. This is typically specified as an actual amount. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 08040."
     )]
-    OngoingCostsAccumulatedStructured =
-        InvestmentFundMiFIDFeeCode.OngoingCostsAccumulatedStructured, // same ordinal as derivation source for type conversions
+    OngoingCostsAccumulatedStructured = InvestmentFundMiFIDFeeCode.OngoingCostsAccumulatedStructured, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Performance fee. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 07145 and 08085 and is a percentage of the NAV or the reference value, EMT reference 07150 and 08110, of the financial instrument expressed in annualised terms (rate of cost deduction to be applied). This fee is included in the total incidental costs.

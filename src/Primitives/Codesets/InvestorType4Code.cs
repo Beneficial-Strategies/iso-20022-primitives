@@ -24,8 +24,7 @@ public enum InvestorType4Code
     [EnumMember(Value = "BOT3")]
     [IsoId("__1XaobVMEeqkjqDuFVh1-A")]
     [Description(@"Investor is both professional per se and elective professional.")]
-    BothProfessionalPerSeAndElectiveProfessional =
-        InvestorTypeV2Code.BothProfessionalPerSeAndElectiveProfessional, // same ordinal as derivation source for type conversions
+    BothProfessionalPerSeAndElectiveProfessional = InvestorTypeV2Code.BothProfessionalPerSeAndElectiveProfessional, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Investor is neither professional per se or elective professional.
@@ -34,8 +33,7 @@ public enum InvestorType4Code
     [EnumMember(Value = "NPRF")]
     [IsoId("_A9C0YbVNEeqkjqDuFVh1-A")]
     [Description(@"Investor is neither professional per se or elective professional.")]
-    NotProfessionalPerSeElectiveProfessional =
-        InvestorTypeV2Code.NotProfessionalPerSeElectiveProfessional, // same ordinal as derivation source for type conversions
+    NotProfessionalPerSeElectiveProfessional = InvestorTypeV2Code.NotProfessionalPerSeElectiveProfessional, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Investor is professional per se but not elective professional.
@@ -44,8 +42,7 @@ public enum InvestorType4Code
     [EnumMember(Value = "PRF3")]
     [IsoId("_BkOJIbVNEeqkjqDuFVh1-A")]
     [Description(@"Investor is professional per se but not elective professional.")]
-    ProfessionalPerSeNotElectiveProfessional =
-        InvestorTypeV2Code.ProfessionalPerSeNotElectiveProfessional, // same ordinal as derivation source for type conversions
+    ProfessionalPerSeNotElectiveProfessional = InvestorTypeV2Code.ProfessionalPerSeNotElectiveProfessional, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Investor is an elective professional but not professional per se.
@@ -54,6 +51,5 @@ public enum InvestorType4Code
     [EnumMember(Value = "PRF4")]
     [IsoId("_CeL3AbVNEeqkjqDuFVh1-A")]
     [Description(@"Investor is an elective professional but not professional per se.")]
-    ElectiveProfessionalNotProfessionalPerSe =
-        InvestorTypeV2Code.ElectiveProfessionalNotProfessionalPerSe, // same ordinal as derivation source for type conversions
+    ElectiveProfessionalNotProfessionalPerSe = InvestorTypeV2Code.ElectiveProfessionalNotProfessionalPerSe, // same ordinal as derivation source for type conversions
 }

@@ -46,8 +46,7 @@ public enum CorporateActionNarrative1Code
     [Description(
         @"Certification process for withholding tax reduction or exemption based on the tax status of the holder."
     )]
-    WithholdingTaxReliefCertification =
-        CorporateActionNarrativeCode.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
+    WithholdingTaxReliefCertification = CorporateActionNarrativeCode.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// In the context of a corporate action, an International Central Securities Depository (ICSD) refuses a mark-up/mark-down confirmation sent by the account servicer.
@@ -58,8 +57,7 @@ public enum CorporateActionNarrative1Code
     [Description(
         @"In the context of a corporate action, an International Central Securities Depository (ICSD) refuses a mark-up/mark-down confirmation sent by the account servicer."
     )]
-    ICSDRefusalOfMarkUpDownConfirmation =
-        CorporateActionNarrativeCode.ICSDRefusalOfMarkUpDownConfirmation, // same ordinal as derivation source for type conversions
+    ICSDRefusalOfMarkUpDownConfirmation = CorporateActionNarrativeCode.ICSDRefusalOfMarkUpDownConfirmation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// International Central Securities Depository (ICSD) chases the authorisation from the account servicer in order to process the exchange from global temporary to global permanent.

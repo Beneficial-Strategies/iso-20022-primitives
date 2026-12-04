@@ -17,4 +17,16 @@ public class CodeSetUnsetTests
         Assert.NotEmpty(codeSets);
         Assert.Empty(codeSets.Where(t => Enum.IsDefined(t, Activator.CreateInstance(t)!)).Select(t => t.Name));
     }
+
+    /// <summary>Two codes with one value would be read and written as each other.</summary>
+    [Fact]
+    public void NoTwoCodesOfACodeSetHaveTheSameValue()
+    {
+        var shared = typeof(CreditDebitCode).Assembly.GetExportedTypes()
+            .Where(t => t.IsEnum && t.Namespace == typeof(CreditDebitCode).Namespace)
+            .Where(t => Enum.GetNames(t).Select(n => Convert.ToInt64(Enum.Parse(t, n))).Distinct().Count() != Enum.GetNames(t).Length)
+            .Select(t => t.Name);
+
+        Assert.Empty(shared);
+    }
 }

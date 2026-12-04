@@ -34,4 +34,13 @@ public enum CollateralProposalResponseCode
     [IsoId("_YbwCWNp-Ed-ak6NoX_4Aeg_926407591")]
     [Description(@"Indicates that the collateral proposal response is a counter proposal.")]
     CounterProposal,
+
+    /// <summary>
+    /// To provide this service additional information needs to be provided by the customer.
+    /// Encoded/decoded by serializers as &quot;ASUP&quot;.
+    /// </summary>
+    [EnumMember(Value = "ASUP")]
+    [IsoId("_y_xkEJw1Ee--557UVrMuSQ")]
+    [Description(@"To provide this service additional information needs to be provided by the customer.")]
+    ApprovalSuspended,
 }

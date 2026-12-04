@@ -26,11 +26,11 @@ public enum AccountOwnerOrganisationTypeCode
     Organisation = 1,
 
     /// <summary>
-    /// A private person owns the account.
+    /// A private person owns the account
     /// Encoded/decoded by serializers as &quot;PRIV&quot;.
     /// </summary>
     [EnumMember(Value = "PRIV")]
     [IsoId("_zYajwYbPEe-t37QnP3-RAg")]
-    [Description(@"A private person owns the account.")]
+    [Description(@"A private person owns the account")]
     Private,
 }

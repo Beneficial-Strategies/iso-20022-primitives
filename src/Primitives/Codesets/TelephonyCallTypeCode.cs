@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("__R_VYPfFEei89sMSHxl1ew")]
 [Description(@"Indicates the call type")]
-[Derivations(typeof(TelephonyCallType1Code))]
+[Derivations(typeof(TelephonyCallType1Code), typeof(TelephonyCallType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TelephonyCallTypeCode>))]
 public enum TelephonyCallTypeCode
 {

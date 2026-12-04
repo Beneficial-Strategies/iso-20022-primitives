@@ -153,8 +153,7 @@ public enum PendingStatus4Code
     [Description(
         @"Transaction causes the 'Receiver multilateral limit' to be exceeded and cannot currently be processed."
     )]
-    ReceiverMultilateralLimitRelated =
-        PaymentInstructionStatusCode.ReceiverMultilateralLimitRelated, // same ordinal as derivation source for type conversions
+    ReceiverMultilateralLimitRelated = PaymentInstructionStatusCode.ReceiverMultilateralLimitRelated, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction causes the bilateral limit fixed between Sender and Receiver to be exceeded and cannot currently be processed.
@@ -165,8 +164,7 @@ public enum PendingStatus4Code
     [Description(
         @"Transaction causes the bilateral limit fixed between Sender and Receiver to be exceeded and cannot currently be processed."
     )]
-    SenderReceiverBilateralLimitRelated =
-        PaymentInstructionStatusCode.SenderReceiverBilateralLimitRelated, // same ordinal as derivation source for type conversions
+    SenderReceiverBilateralLimitRelated = PaymentInstructionStatusCode.SenderReceiverBilateralLimitRelated, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Specifies that the message is queued to the receiving payment system and is awaiting processing because the receiving payment system is not operational (open) at that point in time.
@@ -188,6 +186,5 @@ public enum PendingStatus4Code
     [Description(
         @"Transaction causes the multilateral limits fixed between Sender and Receiver to be exceeded by the total amount of submitted payments at the end of the day and cannot currently be processed."
     )]
-    SenderReceiverMultilateralLimitRelated =
-        PaymentInstructionStatusCode.SenderReceiverMultilateralLimitRelated, // same ordinal as derivation source for type conversions
+    SenderReceiverMultilateralLimitRelated = PaymentInstructionStatusCode.SenderReceiverMultilateralLimitRelated, // same ordinal as derivation source for type conversions
 }

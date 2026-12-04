@@ -53,8 +53,7 @@ public enum PartyIdentificationType1Code
     [EnumMember(Value = "IICS")]
     [IsoId("_2xOTQYA2EeSUJZYcWGKkkw")]
     [Description(@"Institution identification in com star system.")]
-    InstitutionIdentificationInComStarSystem =
-        PartyIdentificationTypeCode.InstitutionIdentificationInComStarSystem, // same ordinal as derivation source for type conversions
+    InstitutionIdentificationInComStarSystem = PartyIdentificationTypeCode.InstitutionIdentificationInComStarSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Internal team that traders belong.
@@ -252,8 +251,7 @@ public enum PartyIdentificationType1Code
     [EnumMember(Value = "COIN")]
     [IsoId("_5wEqAYA2EeSUJZYcWGKkkw")]
     [Description(@"Name of the collateral management institution.")]
-    CollateralManagementInstitutionName =
-        PartyIdentificationTypeCode.CollateralManagementInstitutionName, // same ordinal as derivation source for type conversions
+    CollateralManagementInstitutionName = PartyIdentificationTypeCode.CollateralManagementInstitutionName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Contact method of the traders.

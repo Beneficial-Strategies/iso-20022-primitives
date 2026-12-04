@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_-atfIK4sEeWLdt0vLARX2Q")]
 [Description(@"Describes the type of fund transfer selected by the customer or the ATM.")]
-[DerivedFrom(typeof(ATMServiceTypeCode))]
+[DerivedFrom(typeof(ATMServiceTypeV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMServiceType9Code>))]
 public enum ATMServiceType9Code
 {
@@ -24,7 +24,7 @@ public enum ATMServiceType9Code
     [EnumMember(Value = "TRFC")]
     [IsoId("_GTc9Aa4tEeWLdt0vLARX2Q")]
     [Description(@"Funds transfer between accounts belonging to the customer in the same bank.")]
-    CustomerTransfer = ATMServiceTypeCode.CustomerTransfer, // same ordinal as derivation source for type conversions
+    CustomerTransfer = ATMServiceTypeV2Code.CustomerTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Funds transfer to another customer.
@@ -33,7 +33,7 @@ public enum ATMServiceType9Code
     [EnumMember(Value = "TRFI")]
     [IsoId("_GkSOUa4tEeWLdt0vLARX2Q")]
     [Description(@"Funds transfer to another customer.")]
-    InterCustomerTransfer = ATMServiceTypeCode.InterCustomerTransfer, // same ordinal as derivation source for type conversions
+    InterCustomerTransfer = ATMServiceTypeV2Code.InterCustomerTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Funds transfer to pay a third party.
@@ -42,5 +42,5 @@ public enum ATMServiceType9Code
     [EnumMember(Value = "TRFP")]
     [IsoId("_PF0xka4tEeWLdt0vLARX2Q")]
     [Description(@"Funds transfer to pay a third party.")]
-    Payment = ATMServiceTypeCode.Payment, // same ordinal as derivation source for type conversions
+    Payment = ATMServiceTypeV2Code.Payment, // same ordinal as derivation source for type conversions
 }

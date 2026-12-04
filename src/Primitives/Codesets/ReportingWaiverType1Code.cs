@@ -26,8 +26,7 @@ public enum ReportingWaiverType1Code
     [Description(
         @"Pre-trade waiver was for a negotiated transaction in illiquid financial instruments. Applicable to equity instruments."
     )]
-    NegotiatedTransactionInIlliquidFinancialInstrument =
-        ReportingWaiverTypeCode.NegotiatedTransactionInIlliquidFinancialInstrument, // same ordinal as derivation source for type conversions
+    NegotiatedTransactionInIlliquidFinancialInstrument = ReportingWaiverTypeCode.NegotiatedTransactionInIlliquidFinancialInstrument, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pre-trade waiver was for a negotiated transaction in liquid financial instruments. Applicable to equity instruments.
@@ -38,8 +37,7 @@ public enum ReportingWaiverType1Code
     [Description(
         @"Pre-trade waiver was for a negotiated transaction in liquid financial instruments. Applicable to equity instruments."
     )]
-    NegotiatedTransactionInLiquidFinancialInstrument =
-        ReportingWaiverTypeCode.NegotiatedTransactionInLiquidFinancialInstrument, // same ordinal as derivation source for type conversions
+    NegotiatedTransactionInLiquidFinancialInstrument = ReportingWaiverTypeCode.NegotiatedTransactionInLiquidFinancialInstrument, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pre-trade waiver was for a negotiated transaction subject to conditions other than the current market price of that financial instruments. Applicable to equity instruments.
@@ -50,8 +48,7 @@ public enum ReportingWaiverType1Code
     [Description(
         @"Pre-trade waiver was for a negotiated transaction subject to conditions other than the current market price of that financial instruments. Applicable to equity instruments."
     )]
-    NegotiatedTransactionWithConditions =
-        ReportingWaiverTypeCode.NegotiatedTransactionWithConditions, // same ordinal as derivation source for type conversions
+    NegotiatedTransactionWithConditions = ReportingWaiverTypeCode.NegotiatedTransactionWithConditions, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pre-trade waiver was for an illiquid instrument transaction. Applicable to non-equity instruments.

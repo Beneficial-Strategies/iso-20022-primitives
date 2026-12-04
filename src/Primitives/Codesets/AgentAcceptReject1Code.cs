@@ -24,7 +24,7 @@ public enum AgentAcceptReject1Code
     /// Encoded/decoded by serializers as &quot;ACPT&quot;.
     /// </summary>
     [EnumMember(Value = "ACPT")]
-    [IsoId("")]
+    [IsoId("_MRqY8XG1Ee6S2Llv74R19w")]
     [Description(@"Offer approved by agent.")]
     Accept = AgentAcceptRejectCode.Accept, // same ordinal as derivation source for type conversions
 
@@ -33,7 +33,7 @@ public enum AgentAcceptReject1Code
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_MV1HQXG1Ee6S2Llv74R19w")]
     [Description(@"Offer rejected by agent.")]
     Reject = AgentAcceptRejectCode.Reject, // same ordinal as derivation source for type conversions
 }

@@ -11,8 +11,9 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ActivationStatusCode")]
+[IsoId("_Q5L702UbEeqD74HFvnU-AA")]
 [Description(@"Specifies an activation code.")]
+[Derivations(typeof(ActivationStatus2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ActivationStatusCode>))]
 public enum ActivationStatusCode
 {
@@ -21,7 +22,7 @@ public enum ActivationStatusCode
     /// Encoded/decoded by serializers as &quot;ACTI&quot;.
     /// </summary>
     [EnumMember(Value = "ACTI")]
-    [IsoId("_ActivationStatusCode_Activated")]
+    [IsoId("_Q5L71WUbEeqD74HFvnU-AA")]
     [Description(@"MIRS is activated.")]
     Activated = 1,
 
@@ -30,27 +31,27 @@ public enum ActivationStatusCode
     /// Encoded/decoded by serializers as &quot;DEAC&quot;.
     /// </summary>
     [EnumMember(Value = "DEAC")]
-    [IsoId("_ActivationStatusCode_Deactivated")]
+    [IsoId("_Q5L71GUbEeqD74HFvnU-AA")]
     [Description(@"MIRS is deactivated.")]
     Deactivated,
-
-    /// <summary>
-    /// The configuration update has failed.
-    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FAIL")]
-    [IsoId("_ActivationStatusCode_Fail")]
-    [Description(@"The configuration update has failed.")]
-    Fail,
 
     /// <summary>
     /// The configuration download was successful and is now awaiting a future activation date.
     /// Encoded/decoded by serializers as &quot;WACT&quot;.
     /// </summary>
     [EnumMember(Value = "WACT")]
-    [IsoId("_ActivationStatusCode_AwaitingActivation")]
+    [IsoId("_fjf6UsEQEe-MiKrW3VQ1Sg")]
     [Description(
         @"The configuration download was successful and is now awaiting a future activation date."
     )]
     AwaitingActivation,
+
+    /// <summary>
+    /// The configuration update has failed.
+    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FAIL")]
+    [IsoId("_fjf6U8EQEe-MiKrW3VQ1Sg")]
+    [Description(@"The configuration update has failed.")]
+    Fail,
 }

@@ -27,15 +27,6 @@ public enum Response12Code
     Approved = ResponseCode.Approved, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// To provide this service additional information needs to be provided by the customer.
-    /// Encoded/decoded by serializers as &quot;ASUP&quot;.
-    /// </summary>
-    [EnumMember(Value = "ASUP")]
-    [IsoId("_5Syp0aDhEe-MRKYsaX6JDg")]
-    [Description(@"To provide this service additional information needs to be provided by the customer.")]
-    ApprovalSuspended = ResponseCode.ApprovalSuspended, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Service is declined.
     /// Encoded/decoded by serializers as &quot;DECL&quot;.
     /// </summary>
@@ -52,4 +43,13 @@ public enum Response12Code
     [IsoId("_KpCkVZxKEe-Jl6tBAvMHqA")]
     [Description(@"Service has been partialy provided.")]
     PartialApproved = ResponseCode.PartialApproved, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// To provide this service additional information needs to be provided by the customer.
+    /// Encoded/decoded by serializers as &quot;ASUP&quot;.
+    /// </summary>
+    [EnumMember(Value = "ASUP")]
+    [IsoId("_5Syp0aDhEe-MRKYsaX6JDg")]
+    [Description(@"To provide this service additional information needs to be provided by the customer.")]
+    ApprovalSuspended = ResponseCode.ApprovalSuspended, // same ordinal as derivation source for type conversions
 }

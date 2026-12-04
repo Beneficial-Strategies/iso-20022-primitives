@@ -246,8 +246,7 @@ public enum AddendumTaxType1Code
     [Description(
         @"Tax levied by a state to recover the cost of providing enhanced telephone emergency assistance services (for example, 112, 911, 999) such as automatic call identification."
     )]
-    EnhancedEmergencyAssistanceStateExciseTax =
-        AddendumTaxTypeCode.EnhancedEmergencyAssistanceStateExciseTax, // same ordinal as derivation source for type conversions
+    EnhancedEmergencyAssistanceStateExciseTax = AddendumTaxTypeCode.EnhancedEmergencyAssistanceStateExciseTax, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Tax levied on activities which are considered to have negative impacts on an environment.

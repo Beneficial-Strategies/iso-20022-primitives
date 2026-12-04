@@ -145,8 +145,7 @@ public enum LimitType3Code
     [Description(
         @"Total daily payments limit for financial institutions direct debits not to be exceeded by the total of all direct debit transactions initiated by financial institutions."
     )]
-    TotalDailyFinancialInstitutionDirectDebit =
-        LimitTypeCode.TotalDailyFinancialInstitutionDirectDebit, // same ordinal as derivation source for type conversions
+    TotalDailyFinancialInstitutionDirectDebit = LimitTypeCode.TotalDailyFinancialInstitutionDirectDebit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Limit is related to a cap amount granted by a national central bank or a settlement bank, but generally unsecured outside of the market infrastructure.

@@ -24,7 +24,7 @@ public enum CardSecurityCapability2Code
     [EnumMember(Value = "ICCD")]
     [IsoId("__SyT4XR4EfC68Y4jZPNEug")]
     [Description(@"Card contains an integrated circuit card.")]
-    ICC = CardSecurityCapabilityCode.ICC,
+    ICC = CardSecurityCapabilityCode.ICC, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Card does not contain a card security code in the magstripe
@@ -33,7 +33,7 @@ public enum CardSecurityCapability2Code
     [EnumMember(Value = "MWOS")]
     [IsoId("__SyT43R4EfC68Y4jZPNEug")]
     [Description(@"Card does not contain a card security code in the magstripe")]
-    MagneticStripeWithoutSecurityCode = CardSecurityCapabilityCode.MagneticStripeWithoutSecurityCode,
+    MagneticStripeWithoutSecurityCode = CardSecurityCapabilityCode.MagneticStripeWithoutSecurityCode, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Card contains a card security code in the magstripe
@@ -42,7 +42,7 @@ public enum CardSecurityCapability2Code
     [EnumMember(Value = "MSWS")]
     [IsoId("__SyT5XR4EfC68Y4jZPNEug")]
     [Description(@"Card contains a card security code in the magstripe")]
-    MagneticStripeWithSecurityCode = CardSecurityCapabilityCode.MagneticStripeWithSecurityCode,
+    MagneticStripeWithSecurityCode = CardSecurityCapabilityCode.MagneticStripeWithSecurityCode, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Off line PIN card
@@ -51,5 +51,5 @@ public enum CardSecurityCapability2Code
     [EnumMember(Value = "OLPN")]
     [IsoId("__SyT63R4EfC68Y4jZPNEug")]
     [Description(@"Off line PIN card")]
-    OffLinePIN = CardSecurityCapabilityCode.OffLinePIN,
+    OffLinePIN = CardSecurityCapabilityCode.OffLinePIN, // same ordinal as derivation source for type conversions
 }

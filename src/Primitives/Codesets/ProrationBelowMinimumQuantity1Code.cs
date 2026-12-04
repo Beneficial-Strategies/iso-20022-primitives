@@ -22,7 +22,7 @@ public enum ProrationBelowMinimumQuantity1Code
     /// Encoded/decoded by serializers as &quot;FULL&quot;.
     /// </summary>
     [EnumMember(Value = "FULL")]
-    [IsoId("")]
+    [IsoId("_OSJ2wYDEEe-eGe8fbP3Zug")]
     [Description(
         @"Instructions will be accepted in full (with their original quantity of securities instructed)."
     )]
@@ -33,7 +33,7 @@ public enum ProrationBelowMinimumQuantity1Code
     /// Encoded/decoded by serializers as &quot;MIEX&quot;.
     /// </summary>
     [EnumMember(Value = "MIEX")]
-    [IsoId("")]
+    [IsoId("_OVrr4YDEEe-eGe8fbP3Zug")]
     [Description(
         @"Instructions will be accepted but prorated to the minimum quantity to instruct."
     )]
@@ -44,7 +44,7 @@ public enum ProrationBelowMinimumQuantity1Code
     /// Encoded/decoded by serializers as &quot;MILT&quot;.
     /// </summary>
     [EnumMember(Value = "MILT")]
-    [IsoId("")]
+    [IsoId("_OaM_gYDEEe-eGe8fbP3Zug")]
     [Description(
         @"Instructions will be accepted but rounded up or down to the specified minimum multiple quantity to instruct according to the value of the disposition of fraction indicator."
     )]
@@ -55,7 +55,7 @@ public enum ProrationBelowMinimumQuantity1Code
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_OeY78YDEEe-eGe8fbP3Zug")]
     [Description(@"Instructions will be rejected.")]
     Rejected = ProrationBelowMinimumQuantityCode.Rejected, // same ordinal as derivation source for type conversions
 
@@ -64,7 +64,7 @@ public enum ProrationBelowMinimumQuantity1Code
     /// Encoded/decoded by serializers as &quot;UKWN&quot;.
     /// </summary>
     [EnumMember(Value = "UKWN")]
-    [IsoId("")]
+    [IsoId("_OjrEkYDEEe-eGe8fbP3Zug")]
     [Description(
         @"Processing of instructions prorated below the minimum quantity to instruct is unknown."
     )]

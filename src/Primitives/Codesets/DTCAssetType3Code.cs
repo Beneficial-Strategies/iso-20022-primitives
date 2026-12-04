@@ -26,8 +26,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is an asset-backed security denomination in ""Units"" or ""Undivided Interest""."
     )]
-    ABSDenominationUnitsOrUndividedInterest =
-        DTCAssetTypeV2Code.ABSDenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
+    ABSDenominationUnitsOrUndividedInterest = DTCAssetTypeV2Code.ABSDenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is an American depositary receipt (ADR).
@@ -112,8 +111,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a collateralized mortgage obligation denomination in ""Units"" or ""Undivided Interest""."
     )]
-    CMODenominationUnitsOrUndividedInterest =
-        DTCAssetTypeV2Code.CMODenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
+    CMODenominationUnitsOrUndividedInterest = DTCAssetTypeV2Code.CMODenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a common stock.
@@ -223,8 +221,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a corporate variable rate demand obligation or a municipal variable rate demand obligation (MMD)."
     )]
-    CorporateOrMunicipalVariableRateDemandObligation =
-        DTCAssetTypeV2Code.CorporateOrMunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
+    CorporateOrMunicipalVariableRateDemandObligation = DTCAssetTypeV2Code.CorporateOrMunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a corporate insured custodial receipt.
@@ -280,8 +277,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a collateralized mortgage obligation or global collateralized mortgage obligation."
     )]
-    CollateralizedMortgageObligationOrGlobal =
-        DTCAssetTypeV2Code.CollateralizedMortgageObligationOrGlobal, // same ordinal as derivation source for type conversions
+    CollateralizedMortgageObligationOrGlobal = DTCAssetTypeV2Code.CollateralizedMortgageObligationOrGlobal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a custody user CUSIP.
@@ -373,8 +369,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a government national mortgage association real estate mortgage investment conduit security."
     )]
-    GNMARealEstateMortgageInvestmentConduit =
-        DTCAssetTypeV2Code.GNMARealEstateMortgageInvestmentConduit, // same ordinal as derivation source for type conversions
+    GNMARealEstateMortgageInvestmentConduit = DTCAssetTypeV2Code.GNMARealEstateMortgageInvestmentConduit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a government national mortgage association serial note security.
@@ -392,8 +387,7 @@ public enum DTCAssetType3Code
     [EnumMember(Value = "S650")]
     [IsoId("_u3TWQb_iEeeb2ZBoAlSG1Q")]
     [Description(@"Asset is a government national mortgage association (GNMA).")]
-    GovernmentNationallMortgageAssociation =
-        DTCAssetTypeV2Code.GovernmentNationallMortgageAssociation, // same ordinal as derivation source for type conversions
+    GovernmentNationallMortgageAssociation = DTCAssetTypeV2Code.GovernmentNationallMortgageAssociation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a government national mortgage association government security.
@@ -429,8 +423,7 @@ public enum DTCAssetType3Code
     [EnumMember(Value = "S042")]
     [IsoId("_vB3ngb_iEeeb2ZBoAlSG1Q")]
     [Description(@"Asset is an issue denomination in ""Units"" or ""Undivided Interest"".")]
-    IssueDenominationUnitsOrUndividedInterest =
-        DTCAssetTypeV2Code.IssueDenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
+    IssueDenominationUnitsOrUndividedInterest = DTCAssetTypeV2Code.IssueDenominationUnitsOrUndividedInterest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a junk and treasury growth receipt (JGR).
@@ -459,8 +452,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a money market instrument corporate variable rate demand obligation commercial paper."
     )]
-    MMICorporateVariableRateDemandObligation =
-        DTCAssetTypeV2Code.MMICorporateVariableRateDemandObligation, // same ordinal as derivation source for type conversions
+    MMICorporateVariableRateDemandObligation = DTCAssetTypeV2Code.MMICorporateVariableRateDemandObligation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a money market instrument deposit note.
@@ -532,8 +524,7 @@ public enum DTCAssetType3Code
     [EnumMember(Value = "S504")]
     [IsoId("_xDJiwb_iEeeb2ZBoAlSG1Q")]
     [Description(@"Asset is a money market instrument institutional certificates of deposit.")]
-    MMIInstitutionalCertificatesOfDeposit =
-        DTCAssetTypeV2Code.MMIInstitutionalCertificatesOfDeposit, // same ordinal as derivation source for type conversions
+    MMIInstitutionalCertificatesOfDeposit = DTCAssetTypeV2Code.MMIInstitutionalCertificatesOfDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a money market instrument medium term note.
@@ -553,8 +544,7 @@ public enum DTCAssetType3Code
     [Description(
         @"Asset is a money market instrument municipal variable rate demand obligation commercial paper."
     )]
-    MMIMunicipalVariableRateDemandObligation =
-        DTCAssetTypeV2Code.MMIMunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
+    MMIMunicipalVariableRateDemandObligation = DTCAssetTypeV2Code.MMIMunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a money market instrument preferred stock (in CP-like mode).
@@ -707,8 +697,7 @@ public enum DTCAssetType3Code
     [EnumMember(Value = "S314")]
     [IsoId("_z7x8wb_iEeeb2ZBoAlSG1Q")]
     [Description(@"Asset is a municipal variable rate demand obligation (VRDO).")]
-    MunicipalVariableRateDemandObligation =
-        DTCAssetTypeV2Code.MunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
+    MunicipalVariableRateDemandObligation = DTCAssetTypeV2Code.MunicipalVariableRateDemandObligation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a municipal variable mode obligation (VMO).
@@ -888,8 +877,7 @@ public enum DTCAssetType3Code
     [EnumMember(Value = "S551")]
     [IsoId("_3a8LQb_iEeeb2ZBoAlSG1Q")]
     [Description(@"Asset is a zero coupon denomination in initial principal amount.")]
-    ZCPNDenominationInitialPrincipalAmount =
-        DTCAssetTypeV2Code.ZCPNDenominationInitialPrincipalAmount, // same ordinal as derivation source for type conversions
+    ZCPNDenominationInitialPrincipalAmount = DTCAssetTypeV2Code.ZCPNDenominationInitialPrincipalAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset is a zero coupon bond.

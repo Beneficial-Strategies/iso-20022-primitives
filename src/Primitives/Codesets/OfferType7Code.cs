@@ -18,17 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum OfferType7Code
 {
     /// <summary>
-    /// Event will be paid in a particular priority stated in the offering documentation. Higher tiers of securities will be paid ahead of lower tiers of securities.
-    /// Encoded/decoded by serializers as &quot;ACPR&quot;.
-    /// </summary>
-    [EnumMember(Value = "ACPR")]
-    [IsoId("_9xlP4fH4EfCS-OXqezZQmw")]
-    [Description(
-        @"Event will be paid in a particular priority stated in the offering documentation. Higher tiers of securities will be paid ahead of lower tiers of securities."
-    )]
-    AcceptancePriority = OfferTypeV2Code.AcceptancePriority, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Securities holder has the right to disagree with a mandatory event. This right is not inherent in all offers and therefore must be noted in announcements only when applicable.
     /// Encoded/decoded by serializers as &quot;DISS&quot;.
     /// </summary>
@@ -60,15 +49,6 @@ public enum OfferType7Code
     FinalOffer = OfferTypeV2Code.FinalOffer, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Dissenter's rights are not applicable for this option of the offer.
-    /// Encoded/decoded by serializers as &quot;NDIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "NDIS")]
-    [IsoId("_7scva_H4EfCS-OXqezZQmw")]
-    [Description(@"Dissenter's rights are not applicable for this option of the offer.")]
-    DissenterRightsNotApplicable = OfferTypeV2Code.DissenterRightsNotApplicable, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Offer made by the offeror for a portion of the outstanding shares not already owned by the offeror.
     /// Encoded/decoded by serializers as &quot;PART&quot;.
     /// </summary>
@@ -89,4 +69,24 @@ public enum OfferType7Code
         @"Offer launched by a company, in possession of a large number of the shares (90% - 95%) of a company (generally as a result of a tender offer), in order to acquire the remaining shares of that company."
     )]
     SqueezeOutBid = OfferTypeV2Code.SqueezeOutBid, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Dissenter’s rights are not applicable for this option of the offer.
+    /// Encoded/decoded by serializers as &quot;NDIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "NDIS")]
+    [IsoId("_7scva_H4EfCS-OXqezZQmw")]
+    [Description(@"Dissenter’s rights are not applicable for this option of the offer.")]
+    DissenterRightsNotApplicable = OfferTypeV2Code.DissenterRightsNotApplicable, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Event will be paid in a particular priority stated in the offering documentation. Higher tiers of securities will be paid ahead of lower tiers of securities.
+    /// Encoded/decoded by serializers as &quot;ACPR&quot;.
+    /// </summary>
+    [EnumMember(Value = "ACPR")]
+    [IsoId("_9xlP4fH4EfCS-OXqezZQmw")]
+    [Description(
+        @"Event will be paid in a particular priority stated in the offering documentation. Higher tiers of securities will be paid ahead of lower tiers of securities."
+    )]
+    AcceptancePriority = OfferTypeV2Code.AcceptancePriority, // same ordinal as derivation source for type conversions
 }

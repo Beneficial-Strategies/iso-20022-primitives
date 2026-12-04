@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_Hq2KwDHJEeyTT91yHXSlSQ")]
 [Description(@"A code that provides the reason of ICC fallback.")]
-[Derivations(typeof(ICCFallbackReason1Code))]
+[Derivations(typeof(ICCFallbackReason1Code), typeof(ICCFallbackReason2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ICCFallbackReasonCode>))]
 public enum ICCFallbackReasonCode
 {

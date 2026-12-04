@@ -27,6 +27,33 @@ public enum TradingSystemTypeCode
     CentralLimitOrderBook = 1,
 
     /// <summary>
+    /// Quote driven market
+    /// Encoded/decoded by serializers as &quot;QDTS&quot;.
+    /// </summary>
+    [EnumMember(Value = "QDTS")]
+    [IsoId("_wYjqcGFXEfC91ZUW7iS7ww")]
+    [Description(@"Quote driven market")]
+    QuoteDrivenMarket,
+
+    /// <summary>
+    /// Periodic auction
+    /// Encoded/decoded by serializers as &quot;PATS&quot;.
+    /// </summary>
+    [EnumMember(Value = "PATS")]
+    [IsoId("_81hhcGFXEfC91ZUW7iS7ww")]
+    [Description(@"Periodic auction")]
+    PeriodicAuction,
+
+    /// <summary>
+    /// Request for quotes
+    /// Encoded/decoded by serializers as &quot;RFQT&quot;.
+    /// </summary>
+    [EnumMember(Value = "RFQT")]
+    [IsoId("__cY2AGFXEfC91ZUW7iS7ww")]
+    [Description(@"Request for quotes")]
+    RequestForQuotes,
+
+    /// <summary>
     /// Hybrid system
     /// Encoded/decoded by serializers as &quot;HYBR&quot;.
     /// </summary>
@@ -43,33 +70,6 @@ public enum TradingSystemTypeCode
     [IsoId("_NpCh8GFYEfC91ZUW7iS7ww")]
     [Description(@"Other trading system")]
     Other,
-
-    /// <summary>
-    /// Periodic auction
-    /// Encoded/decoded by serializers as &quot;PATS&quot;.
-    /// </summary>
-    [EnumMember(Value = "PATS")]
-    [IsoId("_81hhcGFXEfC91ZUW7iS7ww")]
-    [Description(@"Periodic auction")]
-    PeriodicAuction,
-
-    /// <summary>
-    /// Quote driven market
-    /// Encoded/decoded by serializers as &quot;QDTS&quot;.
-    /// </summary>
-    [EnumMember(Value = "QDTS")]
-    [IsoId("_wYjqcGFXEfC91ZUW7iS7ww")]
-    [Description(@"Quote driven market")]
-    QuoteDrivenMarket,
-
-    /// <summary>
-    /// Request for quotes
-    /// Encoded/decoded by serializers as &quot;RFQT&quot;.
-    /// </summary>
-    [EnumMember(Value = "RFQT")]
-    [IsoId("__cY2AGFXEfC91ZUW7iS7ww")]
-    [Description(@"Request for quotes")]
-    RequestForQuotes,
 
     /// <summary>
     /// Voice trading system

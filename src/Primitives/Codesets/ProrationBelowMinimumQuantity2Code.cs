@@ -18,12 +18,12 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ProrationBelowMinimumQuantity2Code
 {
     /// <summary>
-    /// Instructions will be accepted in full (with their original quantity of securities).
+    /// Instructions will be accepted in full (with their original quantity of securities instructed).
     /// Encoded/decoded by serializers as &quot;FULL&quot;.
     /// </summary>
     [EnumMember(Value = "FULL")]
     [IsoId("_KyqXYaj5EfCG_LQaXOxwew")]
-    [Description(@"Instructions will be accepted in full (with their original quantity of securities).")]
+    [Description(@"Instructions will be accepted in full (with their original quantity of securities instructed).")]
     AcceptedInFull = ProrationBelowMinimumQuantityCode.AcceptedInFull, // same ordinal as derivation source for type conversions
 
     /// <summary>
@@ -36,24 +36,6 @@ public enum ProrationBelowMinimumQuantity2Code
     MinimumQuantity = ProrationBelowMinimumQuantityCode.MinimumQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Instructions will be accepted but rounded down to the nearest minimum multiple quantity.
-    /// Encoded/decoded by serializers as &quot;MILD&quot;.
-    /// </summary>
-    [EnumMember(Value = "MILD")]
-    [IsoId("_LAGWcaj5EfCG_LQaXOxwew")]
-    [Description(@"Instructions will be accepted but rounded down to the nearest minimum multiple quantity.")]
-    RoundDown = ProrationBelowMinimumQuantityCode.RoundDown, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instructions will be accepted but rounded up to the nearest minimum multiple quantity.
-    /// Encoded/decoded by serializers as &quot;MILU&quot;.
-    /// </summary>
-    [EnumMember(Value = "MILU")]
-    [IsoId("_LCcf0aj5EfCG_LQaXOxwew")]
-    [Description(@"Instructions will be accepted but rounded up to the nearest minimum multiple quantity.")]
-    RoundUp = ProrationBelowMinimumQuantityCode.RoundUp, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Instructions will be rejected.
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
@@ -61,6 +43,24 @@ public enum ProrationBelowMinimumQuantity2Code
     [IsoId("_K9BNQaj5EfCG_LQaXOxwew")]
     [Description(@"Instructions will be rejected.")]
     Rejected = ProrationBelowMinimumQuantityCode.Rejected, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instructions will be accepted but rounded down to the specified minimum multiple quantity to instruct.
+    /// Encoded/decoded by serializers as &quot;MILD&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILD")]
+    [IsoId("_LAGWcaj5EfCG_LQaXOxwew")]
+    [Description(@"Instructions will be accepted but rounded down to the specified minimum multiple quantity to instruct.")]
+    RoundDown = ProrationBelowMinimumQuantityCode.RoundDown, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instructions will be accepted but rounded up to the specified minimum multiple quantity to instruct.
+    /// Encoded/decoded by serializers as &quot;MILU&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILU")]
+    [IsoId("_LCcf0aj5EfCG_LQaXOxwew")]
+    [Description(@"Instructions will be accepted but rounded up to the specified minimum multiple quantity to instruct.")]
+    RoundUp = ProrationBelowMinimumQuantityCode.RoundUp, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Processing of instructions prorated below the minimum quantity to instruct is unknown.

@@ -21,66 +21,40 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ProrationBelowMinimumQuantityCode
 {
     /// <summary>
-    /// Instructions will be accepted in full (with their original quantity of securities).
+    /// Instructions will be accepted in full (with their original quantity of securities instructed).
     /// Encoded/decoded by serializers as &quot;FULL&quot;.
     /// </summary>
     [EnumMember(Value = "FULL")]
-    [IsoId("")]
-    [Description(
-        @"Instructions will be accepted in full (with their original quantity of securities)."
-    )]
+    [IsoId("_t3fpoIDAEe-eGe8fbP3Zug")]
+    [Description(@"Instructions will be accepted in full (with their original quantity of securities instructed).")]
     AcceptedInFull = 1,
+
+    /// <summary>
+    /// Instructions will be accepted but rounded up or down to the specified minimum multiple quantity to instruct according to the value of the disposition of fraction indicator.
+    /// Encoded/decoded by serializers as &quot;MILT&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILT")]
+    [IsoId("_4RN2gIDAEe-eGe8fbP3Zug")]
+    [Description(@"Instructions will be accepted but rounded up or down to the specified minimum multiple quantity to instruct according to the value of the disposition of fraction indicator.")]
+    MultipleQuantity,
 
     /// <summary>
     /// Instructions will be accepted but prorated to the minimum quantity to instruct.
     /// Encoded/decoded by serializers as &quot;MIEX&quot;.
     /// </summary>
     [EnumMember(Value = "MIEX")]
-    [IsoId("")]
+    [IsoId("_9fM-UIDAEe-eGe8fbP3Zug")]
     [Description(
         @"Instructions will be accepted but prorated to the minimum quantity to instruct."
     )]
     MinimumQuantity,
 
     /// <summary>
-    /// Instructions will be accepted but rounded up or down to the specified minimum multiple quantity.
-    /// Encoded/decoded by serializers as &quot;MILT&quot;.
-    /// </summary>
-    [EnumMember(Value = "MILT")]
-    [IsoId("")]
-    [Description(
-        @"Instructions will be accepted but rounded up or down to the specified minimum multiple quantity."
-    )]
-    MultipleQuantity,
-
-    /// <summary>
-    /// Instructions will be accepted but rounded down to the nearest minimum multiple quantity.
-    /// Encoded/decoded by serializers as &quot;MILD&quot;.
-    /// </summary>
-    [EnumMember(Value = "MILD")]
-    [IsoId("")]
-    [Description(
-        @"Instructions will be accepted but rounded down to the nearest minimum multiple quantity."
-    )]
-    RoundDown,
-
-    /// <summary>
-    /// Instructions will be accepted but rounded up to the nearest minimum multiple quantity.
-    /// Encoded/decoded by serializers as &quot;MILU&quot;.
-    /// </summary>
-    [EnumMember(Value = "MILU")]
-    [IsoId("")]
-    [Description(
-        @"Instructions will be accepted but rounded up to the nearest minimum multiple quantity."
-    )]
-    RoundUp,
-
-    /// <summary>
     /// Instructions will be rejected.
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_AqVdkIDBEe-eGe8fbP3Zug")]
     [Description(@"Instructions will be rejected.")]
     Rejected,
 
@@ -89,9 +63,27 @@ public enum ProrationBelowMinimumQuantityCode
     /// Encoded/decoded by serializers as &quot;UKWN&quot;.
     /// </summary>
     [EnumMember(Value = "UKWN")]
-    [IsoId("")]
+    [IsoId("_Dg2XsIDBEe-eGe8fbP3Zug")]
     [Description(
         @"Processing of instructions prorated below the minimum quantity to instruct is unknown."
     )]
     Unknown,
+
+    /// <summary>
+    /// Instructions will be accepted but rounded down to the specified minimum multiple quantity to instruct.
+    /// Encoded/decoded by serializers as &quot;MILD&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILD")]
+    [IsoId("_4eeOUKj4EfCG_LQaXOxwew")]
+    [Description(@"Instructions will be accepted but rounded down to the specified minimum multiple quantity to instruct.")]
+    RoundDown,
+
+    /// <summary>
+    /// Instructions will be accepted but rounded up to the specified minimum multiple quantity to instruct.
+    /// Encoded/decoded by serializers as &quot;MILU&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILU")]
+    [IsoId("_8Zjj0Kj4EfCG_LQaXOxwew")]
+    [Description(@"Instructions will be accepted but rounded up to the specified minimum multiple quantity to instruct.")]
+    RoundUp,
 }

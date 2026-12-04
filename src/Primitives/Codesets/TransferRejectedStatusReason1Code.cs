@@ -116,8 +116,7 @@ public enum TransferRejectedStatusReason1Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_Vj32Q9p-Ed-ak6NoX_4Aeg_465253768")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order contains physical delivery details but the fund can not be physically delivered.

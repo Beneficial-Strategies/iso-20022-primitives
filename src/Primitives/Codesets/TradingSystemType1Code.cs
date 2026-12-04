@@ -24,7 +24,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "CLOB")]
     [IsoId("_pDrzsWevEfCqqP8BnNaHnA")]
     [Description(@"Central limit order book.")]
-    CentralLimitOrderBook = TradingSystemTypeCode.CentralLimitOrderBook,
+    CentralLimitOrderBook = TradingSystemTypeCode.CentralLimitOrderBook, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Hybrid system
@@ -33,7 +33,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "HYBR")]
     [IsoId("_pHn4gWevEfCqqP8BnNaHnA")]
     [Description(@"Hybrid system")]
-    HybridSystem = TradingSystemTypeCode.HybridSystem,
+    HybridSystem = TradingSystemTypeCode.HybridSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other trading system
@@ -42,7 +42,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "OTHR")]
     [IsoId("_pK09gWevEfCqqP8BnNaHnA")]
     [Description(@"Other trading system")]
-    Other = TradingSystemTypeCode.Other,
+    Other = TradingSystemTypeCode.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Periodic auction
@@ -51,7 +51,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "PATS")]
     [IsoId("_pN9KAWevEfCqqP8BnNaHnA")]
     [Description(@"Periodic auction")]
-    PeriodicAuction = TradingSystemTypeCode.PeriodicAuction,
+    PeriodicAuction = TradingSystemTypeCode.PeriodicAuction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quote driven market
@@ -60,7 +60,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "QDTS")]
     [IsoId("_pQoqkWevEfCqqP8BnNaHnA")]
     [Description(@"Quote driven market")]
-    QuoteDrivenMarket = TradingSystemTypeCode.QuoteDrivenMarket,
+    QuoteDrivenMarket = TradingSystemTypeCode.QuoteDrivenMarket, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Request for quotes
@@ -69,7 +69,7 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "RFQT")]
     [IsoId("_pXXksWevEfCqqP8BnNaHnA")]
     [Description(@"Request for quotes")]
-    RequestForQuotes = TradingSystemTypeCode.RequestForQuotes,
+    RequestForQuotes = TradingSystemTypeCode.RequestForQuotes, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Voice trading system
@@ -78,5 +78,5 @@ public enum TradingSystemType1Code
     [EnumMember(Value = "VOIC")]
     [IsoId("_oXwFUWewEfCqqP8BnNaHnA")]
     [Description(@"Voice trading system")]
-    VoiceTradingSystem = TradingSystemTypeCode.VoiceTradingSystem,
+    VoiceTradingSystem = TradingSystemTypeCode.VoiceTradingSystem, // same ordinal as derivation source for type conversions
 }

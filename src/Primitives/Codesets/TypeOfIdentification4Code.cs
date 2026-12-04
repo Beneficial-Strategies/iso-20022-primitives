@@ -75,8 +75,7 @@ public enum TypeOfIdentification4Code
     [Description(
         @"National registration identification number. In Singapore this is known as the NRIC."
     )]
-    NationalRegistrationIdentificationNumber =
-        TypeOfIdentificationCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
+    NationalRegistrationIdentificationNumber = TypeOfIdentificationCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number assigned by a passport authority.

@@ -24,8 +24,7 @@ public enum CollateralType8Code
     [EnumMember(Value = "COMO")]
     [IsoId("_bzLRIQLwEeutW5-TpeYJhA")]
     [Description(@"Total collateral affected to open market operations.")]
-    TotalCollateralAffectedToOpenMarketOperations =
-        CollateralTypeCode.TotalCollateralAffectedToOpenMarketOperations, // same ordinal as derivation source for type conversions
+    TotalCollateralAffectedToOpenMarketOperations = CollateralTypeCode.TotalCollateralAffectedToOpenMarketOperations, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total credit claims.
@@ -43,8 +42,7 @@ public enum CollateralType8Code
     [EnumMember(Value = "CEMC")]
     [IsoId("_cD_UUgLwEeutW5-TpeYJhA")]
     [Description(@"Total externally managed collateral apart from credit claims.|")]
-    TotalExternallyManagedCollateralApartFromCreditClaims =
-        CollateralTypeCode.TotalExternallyManagedCollateralApartFromCreditClaims, // same ordinal as derivation source for type conversions
+    TotalExternallyManagedCollateralApartFromCreditClaims = CollateralTypeCode.TotalExternallyManagedCollateralApartFromCreditClaims, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total externally managed collateral for credit claims.
@@ -53,8 +51,7 @@ public enum CollateralType8Code
     [EnumMember(Value = "CXCC")]
     [IsoId("_cMUw8gLwEeutW5-TpeYJhA")]
     [Description(@"Total externally managed collateral for credit claims.")]
-    TotalExternallyManagedCollateralForCreditClaim =
-        CollateralTypeCode.TotalExternallyManagedCollateralForCreditClaim, // same ordinal as derivation source for type conversions
+    TotalExternallyManagedCollateralForCreditClaim = CollateralTypeCode.TotalExternallyManagedCollateralForCreditClaim, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total fixed term deposit used as collateral.
@@ -137,6 +134,5 @@ public enum CollateralType8Code
     [EnumMember(Value = "CCVR")]
     [IsoId("_XR_IcgLxEeutW5-TpeYJhA")]
     [Description(@"Total collateral value after relative credit limit.")]
-    TotalCollateralValueAfterRelativeCreditLimit =
-        CollateralTypeCode.TotalCollateralValueAfterRelativeCreditLimit, // same ordinal as derivation source for type conversions
+    TotalCollateralValueAfterRelativeCreditLimit = CollateralTypeCode.TotalCollateralValueAfterRelativeCreditLimit, // same ordinal as derivation source for type conversions
 }

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_s_4u99uVEei2qvU6FBLZYA")]
 [Description(@"Contains the details of the grace period applicable to the instalment.")]
-[Derivations(typeof(GracePeriodUnitType1Code))]
+[Derivations(typeof(GracePeriodUnitType1Code), typeof(GracePeriodUnitType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<GracePeriodUnitTypeCode>))]
 public enum GracePeriodUnitTypeCode
 {

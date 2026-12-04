@@ -38,15 +38,6 @@ public enum PendingReason34Code
     AwaitingConfirmation = PendingFailingReasonV4Code.AwaitingConfirmation, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Quantity of financial instruments does not match.
-    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
-    /// </summary>
-    [EnumMember(Value = "DQUA")]
-    [IsoId("_HLVTVym5EfGfZ9PfK70MMg")]
-    [Description(@"Quantity of financial instruments does not match.")]
-    QuantityDisagreement = PendingFailingReasonV4Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
@@ -54,4 +45,13 @@ public enum PendingReason34Code
     [IsoId("_HLVTVSm5EfGfZ9PfK70MMg")]
     [Description(@"Other. See Narrative.")]
     Other = PendingFailingReasonV4Code.Other, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Quantity of financial instruments does not match.
+    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
+    /// </summary>
+    [EnumMember(Value = "DQUA")]
+    [IsoId("_HLVTVym5EfGfZ9PfK70MMg")]
+    [Description(@"Quantity of financial instruments does not match.")]
+    QuantityDisagreement = PendingFailingReasonV4Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
 }

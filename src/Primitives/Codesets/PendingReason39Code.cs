@@ -29,37 +29,6 @@ public enum PendingReason39Code
     AccountServicerDeadlineMissed = PendingFailingReasonV4Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Counterparty's instruction and your instruction are on hold/frozen/ in a preadvice mode.
-    /// Encoded/decoded by serializers as &quot;BOTH&quot;.
-    /// </summary>
-    [EnumMember(Value = "BOTH")]
-    [IsoId("791d32d3-c70c-4dc3-aa0b-4fe6fa455ebd")]
-    [Description(
-        @"Counterparty's instruction and your instruction are on hold/frozen/ in a preadvice mode."
-    )]
-    BothInstructionsOnHold = PendingFailingReasonV4Code.BothInstructionsOnHold, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments.
-    /// Encoded/decoded by serializers as &quot;CLAC&quot;.
-    /// </summary>
-    [EnumMember(Value = "CLAC")]
-    [IsoId("4d7bf533-714b-4506-9bcf-03fbf04c0bea")]
-    [Description(
-        @"Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments."
-    )]
-    CounterpartyInsufficientSecurities = PendingFailingReasonV4Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Insufficient money in counterparty's account.
-    /// Encoded/decoded by serializers as &quot;CMON&quot;.
-    /// </summary>
-    [EnumMember(Value = "CMON")]
-    [IsoId("bc322686-3b2b-4ffe-9957-b8e487ffa6ef")]
-    [Description(@"Insufficient money in counterparty's account.")]
-    CounterpartyInsufficientMoney = PendingFailingReasonV4Code.CounterpartyInsufficientMoney, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.
     /// Encoded/decoded by serializers as &quot;CYCL&quot;.
     /// </summary>
@@ -80,6 +49,55 @@ public enum PendingReason39Code
     AwaitingSettlementDate = PendingFailingReasonV4Code.AwaitingSettlementDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Counterparty's instruction and your instruction are on hold/frozen/ in a preadvice mode.
+    /// Encoded/decoded by serializers as &quot;BOTH&quot;.
+    /// </summary>
+    [EnumMember(Value = "BOTH")]
+    [IsoId("791d32d3-c70c-4dc3-aa0b-4fe6fa455ebd")]
+    [Description(
+        @"Counterparty's instruction and your instruction are on hold/frozen/ in a preadvice mode."
+    )]
+    BothInstructionsOnHold = PendingFailingReasonV4Code.BothInstructionsOnHold, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Counterparty's instruction is a preadvice, that is, for matching only.
+    /// Encoded/decoded by serializers as &quot;PRCY&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRCY")]
+    [IsoId("950fb58a-9f9d-4a5f-92ad-8bdaf0424baf")]
+    [Description(@"Counterparty's instruction is a preadvice, that is, for matching only.")]
+    CounterpartyInstructionOnHold = PendingFailingReasonV4Code.CounterpartyInstructionOnHold, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Insufficient money in counterparty's account.
+    /// Encoded/decoded by serializers as &quot;CMON&quot;.
+    /// </summary>
+    [EnumMember(Value = "CMON")]
+    [IsoId("bc322686-3b2b-4ffe-9957-b8e487ffa6ef")]
+    [Description(@"Insufficient money in counterparty's account.")]
+    CounterpartyInsufficientMoney = PendingFailingReasonV4Code.CounterpartyInsufficientMoney, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments.
+    /// Encoded/decoded by serializers as &quot;CLAC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLAC")]
+    [IsoId("4d7bf533-714b-4506-9bcf-03fbf04c0bea")]
+    [Description(
+        @"Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments."
+    )]
+    CounterpartyInsufficientSecurities = PendingFailingReasonV4Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Insufficient money in your account.
+    /// Encoded/decoded by serializers as &quot;MONY&quot;.
+    /// </summary>
+    [EnumMember(Value = "MONY")]
+    [IsoId("826761a0-1a42-4ed3-b841-0669904bd76d")]
+    [Description(@"Insufficient money in your account.")]
+    InsufficientMoney = PendingFailingReasonV4Code.InsufficientMoney, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Insufficient financial instruments in your account.
     /// Encoded/decoded by serializers as &quot;LACK&quot;.
     /// </summary>
@@ -98,26 +116,6 @@ public enum PendingReason39Code
     MarketDeadlineMissed = PendingFailingReasonV4Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Your instruction is pending settlement because the instruction linked to it is pending.
-    /// Encoded/decoded by serializers as &quot;LINK&quot;.
-    /// </summary>
-    [EnumMember(Value = "LINK")]
-    [IsoId("98fcfd09-f90f-42ea-86a6-a319ecf1d24f")]
-    [Description(
-        @"Your instruction is pending settlement because the instruction linked to it is pending."
-    )]
-    PendingLinkedInstruction = PendingFailingReasonV4Code.PendingLinkedInstruction, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Insufficient money in your account.
-    /// Encoded/decoded by serializers as &quot;MONY&quot;.
-    /// </summary>
-    [EnumMember(Value = "MONY")]
-    [IsoId("826761a0-1a42-4ed3-b841-0669904bd76d")]
-    [Description(@"Insufficient money in your account.")]
-    InsufficientMoney = PendingFailingReasonV4Code.InsufficientMoney, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
@@ -127,13 +125,15 @@ public enum PendingReason39Code
     Other = PendingFailingReasonV4Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Counterparty's instruction is a preadvice, that is, for matching only.
-    /// Encoded/decoded by serializers as &quot;PRCY&quot;.
+    /// Your instruction is pending settlement because the instruction linked to it is pending.
+    /// Encoded/decoded by serializers as &quot;LINK&quot;.
     /// </summary>
-    [EnumMember(Value = "PRCY")]
-    [IsoId("950fb58a-9f9d-4a5f-92ad-8bdaf0424baf")]
-    [Description(@"Counterparty's instruction is a preadvice, that is, for matching only.")]
-    CounterpartyInstructionOnHold = PendingFailingReasonV4Code.CounterpartyInstructionOnHold, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "LINK")]
+    [IsoId("98fcfd09-f90f-42ea-86a6-a319ecf1d24f")]
+    [Description(
+        @"Your instruction is pending settlement because the instruction linked to it is pending."
+    )]
+    PendingLinkedInstruction = PendingFailingReasonV4Code.PendingLinkedInstruction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your instruction is a preadvice, that is, for matching only.

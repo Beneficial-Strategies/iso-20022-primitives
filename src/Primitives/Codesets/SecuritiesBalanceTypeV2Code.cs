@@ -416,4 +416,13 @@ public enum SecuritiesBalanceTypeV2Code
         @"In issuer agent / depository communication, balance of issued financial instruments for which legal documentation has not yet been received."
     )]
     QuasiIssued,
+
+    /// <summary>
+    /// Balance of digital assets that are quarantined.
+    /// Encoded/decoded by serializers as &quot;BLOQ&quot;.
+    /// </summary>
+    [EnumMember(Value = "BLOQ")]
+    [IsoId("_Vm5X8Ha7EfGvZqF1W1pwNw")]
+    [Description(@"Balance of digital assets that are quarantined.")]
+    Quarantine,
 }

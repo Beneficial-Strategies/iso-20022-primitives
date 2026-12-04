@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_LeQrPNwoEeeiWo5KG3eipw")]
 [Description(@"Type of funding source used for a financial service")]
-[Derivations(typeof(FundingSourceType2Code))]
+[Derivations(typeof(FundingSourceType2Code), typeof(FundingSourceType3Code), typeof(FundingSourceType4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FundingSourceTypeCode>))]
 public enum FundingSourceTypeCode
 {

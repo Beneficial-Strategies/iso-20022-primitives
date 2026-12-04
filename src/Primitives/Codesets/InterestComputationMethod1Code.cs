@@ -26,8 +26,7 @@ public enum InterestComputationMethod1Code
     [Description(
         @"Method whereby interest is calculated based on a 30-day month and a 360-day year. Accrued interest to a value date on the last day of a month shall be the same as to the 30th calendar day of the same month, except for February, and provided that the interest period started on a 30th or a 31st. This means that a 31st is assumed to be a 30th if the period started on a 30th or a 31st and the 28 Feb (or 29 Feb for a leap year) is assumed to be the 28th (or 29th). This is the most commonly used 30/360 method for US straight and convertible bonds."
     )]
-    IC30360ISDAor30360AmericanBasicRule =
-        InterestComputationMethodCode.IC30360ISDAor30360AmericanBasicRule, // same ordinal as derivation source for type conversions
+    IC30360ISDAor30360AmericanBasicRule = InterestComputationMethodCode.IC30360ISDAor30360AmericanBasicRule, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Method whereby interest is calculated based on a 30-day month in a way similar to the 30/360 (basic rule) and a 365-day year. Accrued interest to a value date on the last day of a month shall be the same as to the 30th calendar day of the same month, except for February. This means that a 31st is assumed to be the 30th and the 28 Feb (or 29 Feb for a leap year) is assumed to be the 28th (or 29th).

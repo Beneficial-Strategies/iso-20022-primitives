@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_bDij9dp-Ed-ak6NoX_4Aeg_-1352374921")]
 [Description(@"Specifies the type of event processing.")]
-[Derivations(typeof(CorporateActionEventProcessingType1Code))]
+[Derivations(typeof(CorporateActionEventProcessingType1Code), typeof(CorporateActionEventProcessingType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CorporateActionEventProcessingTypeCode>))]
 public enum CorporateActionEventProcessingTypeCode
 {
@@ -47,4 +47,13 @@ public enum CorporateActionEventProcessingTypeCode
         @"Underlying security will be debited and may be replaced by another resource (or resources)."
     )]
     Reorganisation,
+
+    /// <summary>
+    /// Indicates that the announcement is for a redemption of securities for events including full and partial calls, maturities partial prerefunding and partial defeasance events.
+    /// Encoded/decoded by serializers as &quot;REDM&quot;.
+    /// </summary>
+    [EnumMember(Value = "REDM")]
+    [IsoId("_QNfBsEmzEe-NocYul3BKXQ")]
+    [Description(@"Indicates that the announcement is for a redemption of securities for events including full and partial calls, maturities partial prerefunding and partial defeasance events.")]
+    Redemption,
 }

@@ -22,111 +22,36 @@ public enum PendingReason27Code
     /// Encoded/decoded by serializers as &quot;ADEA&quot;.
     /// </summary>
     [EnumMember(Value = "ADEA")]
-    [IsoId("")]
+    [IsoId("_sepZUWIIEe6Vre0WuwPTOg")]
     [Description(
         @"Instruction was received after the account servicer's deadline. Processed on best effort basis."
     )]
     AccountServicerDeadlineMissed = PendingFailingReasonV2Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Instruction is submitted before instruction start date.
-    /// Encoded/decoded by serializers as &quot;BSTR&quot;.
+    /// Other. See Narrative.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
-    [EnumMember(Value = "BSTR")]
-    [IsoId("")]
-    [Description(@"Instruction is submitted before instruction start date.")]
-    BeforeInstructionPeriod = PendingFailingReasonV2Code.BeforeInstructionPeriod, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Certificate number error.
-    /// Encoded/decoded by serializers as &quot;CERT&quot;.
-    /// </summary>
-    [EnumMember(Value = "CERT")]
-    [IsoId("")]
-    [Description(@"Certificate number error.")]
-    WrongCertificatesNumbers = PendingFailingReasonV2Code.WrongCertificatesNumbers, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Unrecognised or invalid instructed cash amount.
-    /// Encoded/decoded by serializers as &quot;DQCS&quot;.
-    /// </summary>
-    [EnumMember(Value = "DQCS")]
-    [IsoId("")]
-    [Description(@"Unrecognised or invalid instructed cash amount.")]
-    DisagreementOnCashAmount = PendingFailingReasonV2Code.DisagreementOnCashAmount, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Quantity of financial instruments does not match.
-    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
-    /// </summary>
-    [EnumMember(Value = "DQUA")]
-    [IsoId("")]
-    [Description(@"Quantity of financial instruments does not match.")]
-    QuantityDisagreement = PendingFailingReasonV2Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_sepZU2IIEe6Vre0WuwPTOg")]
+    [Description(@"Other. See Narrative.")]
+    Other = PendingFailingReasonV2Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pending receipt of beneficiary owner details.
     /// Encoded/decoded by serializers as &quot;FULL&quot;.
     /// </summary>
     [EnumMember(Value = "FULL")]
-    [IsoId("")]
+    [IsoId("_sepZVWIIEe6Vre0WuwPTOg")]
     [Description(@"Pending receipt of beneficiary owner details.")]
     PendingBeneficiaryOwnerDetails = PendingFailingReasonV2Code.PendingBeneficiaryOwnerDetails, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Required paperwork is invalid, incomplete or missing.
-    /// Encoded/decoded by serializers as &quot;IPAW&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPAW")]
-    [IsoId("")]
-    [Description(@"Required paperwork is invalid, incomplete or missing.")]
-    InvalidPaperwork = PendingFailingReasonV2Code.InvalidPaperwork, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instruction was received prior to entitlement date.
-    /// Encoded/decoded by serializers as &quot;IPED&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPED")]
-    [IsoId("")]
-    [Description(@"Instruction was received prior to entitlement date.")]
-    InstructionPriorToEntitlementDate =
-        PendingFailingReasonV2Code.InstructionPriorToEntitlementDate, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Tax rate provided is incorrect. It falls outside the acceptable values for that investment country.
-    /// Encoded/decoded by serializers as &quot;ITAX&quot;.
-    /// </summary>
-    [EnumMember(Value = "ITAX")]
-    [IsoId("")]
-    [Description(
-        @"Tax rate provided is incorrect. It falls outside the acceptable values for that investment country."
-    )]
-    IncorrectTaxRate = PendingFailingReasonV2Code.IncorrectTaxRate, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Insufficient financial instruments in your account.
-    /// Encoded/decoded by serializers as &quot;LACK&quot;.
-    /// </summary>
-    [EnumMember(Value = "LACK")]
-    [IsoId("")]
-    [Description(@"Insufficient financial instruments in your account.")]
-    LackOfSecurities = PendingFailingReasonV2Code.LackOfSecurities, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instruction was received after market deadline.
-    /// Encoded/decoded by serializers as &quot;LATE&quot;.
-    /// </summary>
-    [EnumMember(Value = "LATE")]
-    [IsoId("")]
-    [Description(@"Instruction was received after market deadline.")]
-    MarketDeadlineMissed = PendingFailingReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting receipt of adequate certification.
     /// Encoded/decoded by serializers as &quot;MCER&quot;.
     /// </summary>
     [EnumMember(Value = "MCER")]
-    [IsoId("")]
+    [IsoId("_sepZV2IIEe6Vre0WuwPTOg")]
     [Description(@"Awaiting receipt of adequate certification.")]
     MissingCertification = PendingFailingReasonV2Code.MissingCertification, // same ordinal as derivation source for type conversions
 
@@ -135,54 +60,128 @@ public enum PendingReason27Code
     /// Encoded/decoded by serializers as &quot;MONY&quot;.
     /// </summary>
     [EnumMember(Value = "MONY")]
-    [IsoId("")]
+    [IsoId("_sepZWWIIEe6Vre0WuwPTOg")]
     [Description(@"Insufficient money in your account.")]
     InsufficientMoney = PendingFailingReasonV2Code.InsufficientMoney, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Tax rate is missing.
-    /// Encoded/decoded by serializers as &quot;MTAX&quot;.
+    /// Insufficient financial instruments in your account.
+    /// Encoded/decoded by serializers as &quot;LACK&quot;.
     /// </summary>
-    [EnumMember(Value = "MTAX")]
-    [IsoId("")]
-    [Description(@"Tax rate is missing.")]
-    MissingTaxRate = PendingFailingReasonV2Code.MissingTaxRate, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "LACK")]
+    [IsoId("_sepZW2IIEe6Vre0WuwPTOg")]
+    [Description(@"Insufficient financial instruments in your account.")]
+    LackOfSecurities = PendingFailingReasonV2Code.LackOfSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Tax rate is not consistent with the documentation in place.
-    /// Encoded/decoded by serializers as &quot;NTAX&quot;.
+    /// Instruction was received after market deadline.
+    /// Encoded/decoded by serializers as &quot;LATE&quot;.
     /// </summary>
-    [EnumMember(Value = "NTAX")]
-    [IsoId("")]
-    [Description(@"Tax rate is not consistent with the documentation in place.")]
-    InconsistentTaxRate = PendingFailingReasonV2Code.InconsistentTaxRate, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "LATE")]
+    [IsoId("_sepZXWIIEe6Vre0WuwPTOg")]
+    [Description(@"Instruction was received after market deadline.")]
+    MarketDeadlineMissed = PendingFailingReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Other. See Narrative.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// Quantity of financial instruments does not match.
+    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
     /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("")]
-    [Description(@"Other. See Narrative.")]
-    Other = PendingFailingReasonV2Code.Other, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DQUA")]
+    [IsoId("_sepZX2IIEe6Vre0WuwPTOg")]
+    [Description(@"Quantity of financial instruments does not match.")]
+    QuantityDisagreement = PendingFailingReasonV2Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The instruction is pending receipt of securities, for example, from a purchase or loan.
     /// Encoded/decoded by serializers as &quot;PENR&quot;.
     /// </summary>
     [EnumMember(Value = "PENR")]
-    [IsoId("")]
+    [IsoId("_sepZYWIIEe6Vre0WuwPTOg")]
     [Description(
         @"The instruction is pending receipt of securities, for example, from a purchase or loan."
     )]
     PendingReceipt = PendingFailingReasonV2Code.PendingReceipt, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Certificate number error.
+    /// Encoded/decoded by serializers as &quot;CERT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CERT")]
+    [IsoId("_sepZY2IIEe6Vre0WuwPTOg")]
+    [Description(@"Certificate number error.")]
+    WrongCertificatesNumbers = PendingFailingReasonV2Code.WrongCertificatesNumbers, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Unrecognised or invalid instructed cash amount.
+    /// Encoded/decoded by serializers as &quot;DQCS&quot;.
+    /// </summary>
+    [EnumMember(Value = "DQCS")]
+    [IsoId("_sepZZWIIEe6Vre0WuwPTOg")]
+    [Description(@"Unrecognised or invalid instructed cash amount.")]
+    DisagreementOnCashAmount = PendingFailingReasonV2Code.DisagreementOnCashAmount, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Tax rate provided is incorrect. It falls outside the acceptable values for that investment country.
+    /// Encoded/decoded by serializers as &quot;ITAX&quot;.
+    /// </summary>
+    [EnumMember(Value = "ITAX")]
+    [IsoId("_sepZZ2IIEe6Vre0WuwPTOg")]
+    [Description(
+        @"Tax rate provided is incorrect. It falls outside the acceptable values for that investment country."
+    )]
+    IncorrectTaxRate = PendingFailingReasonV2Code.IncorrectTaxRate, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Tax rate is not consistent with the documentation in place.
+    /// Encoded/decoded by serializers as &quot;NTAX&quot;.
+    /// </summary>
+    [EnumMember(Value = "NTAX")]
+    [IsoId("_sepZaWIIEe6Vre0WuwPTOg")]
+    [Description(@"Tax rate is not consistent with the documentation in place.")]
+    InconsistentTaxRate = PendingFailingReasonV2Code.InconsistentTaxRate, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Tax rate is missing.
+    /// Encoded/decoded by serializers as &quot;MTAX&quot;.
+    /// </summary>
+    [EnumMember(Value = "MTAX")]
+    [IsoId("_sepZa2IIEe6Vre0WuwPTOg")]
+    [Description(@"Tax rate is missing.")]
+    MissingTaxRate = PendingFailingReasonV2Code.MissingTaxRate, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// System is not available. Instruction is sent outside of business hours.
     /// Encoded/decoded by serializers as &quot;SNAV&quot;.
     /// </summary>
     [EnumMember(Value = "SNAV")]
-    [IsoId("")]
+    [IsoId("_sepZbWIIEe6Vre0WuwPTOg")]
     [Description(@"System is not available. Instruction is sent outside of business hours.")]
     SystemNotAvailable = PendingFailingReasonV2Code.SystemNotAvailable, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instruction is submitted before instruction start date.
+    /// Encoded/decoded by serializers as &quot;BSTR&quot;.
+    /// </summary>
+    [EnumMember(Value = "BSTR")]
+    [IsoId("_sepZb2IIEe6Vre0WuwPTOg")]
+    [Description(@"Instruction is submitted before instruction start date.")]
+    BeforeInstructionPeriod = PendingFailingReasonV2Code.BeforeInstructionPeriod, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Required paperwork is invalid, incomplete or missing.
+    /// Encoded/decoded by serializers as &quot;IPAW&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPAW")]
+    [IsoId("_sepZcWIIEe6Vre0WuwPTOg")]
+    [Description(@"Required paperwork is invalid, incomplete or missing.")]
+    InvalidPaperwork = PendingFailingReasonV2Code.InvalidPaperwork, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instruction was received prior to entitlement date.
+    /// Encoded/decoded by serializers as &quot;IPED&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPED")]
+    [IsoId("_vtes0WIIEe6Vre0WuwPTOg")]
+    [Description(@"Instruction was received prior to entitlement date.")]
+    InstructionPriorToEntitlementDate = PendingFailingReasonV2Code.InstructionPriorToEntitlementDate, // same ordinal as derivation source for type conversions
 }

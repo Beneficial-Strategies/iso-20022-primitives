@@ -15,15 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the type of place where a trade was executed, a price was sourced from, an instrument is listed."
 )]
-[Derivations(
-    typeof(MarketType2Code),
-    typeof(MarketType4Code),
-    typeof(MarketType5Code),
-    typeof(MarketType1Code),
-    typeof(MarketType3Code),
-    typeof(MarketType8Code),
-    typeof(MarketType6Code)
-)]
+[Derivations(typeof(MarketType1Code), typeof(MarketType2Code), typeof(MarketType3Code), typeof(MarketType4Code), typeof(MarketType5Code), typeof(MarketType6Code), typeof(MarketType8Code), typeof(MarketType9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<MarketTypeCode>))]
 public enum MarketTypeCode
 {
@@ -149,7 +141,7 @@ public enum MarketTypeCode
     /// Encoded/decoded by serializers as &quot;SCAS&quot;.
     /// </summary>
     [EnumMember(Value = "SCAS")]
-    [IsoId("")]
+    [IsoId("_Dk-e0IVYEe-Pv9KR9bv9IA")]
     [Description(@"Source of price quotation is a smart contract automated pricing system.")]
     SmartContractAutomatedPricingSystem,
 }

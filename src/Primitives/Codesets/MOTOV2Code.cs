@@ -27,15 +27,6 @@ public enum MOTOV2Code
     MailOrder = 1,
 
     /// <summary>
-    /// Mail order or telephone order.
-    /// Encoded/decoded by serializers as &quot;MOTO&quot;.
-    /// </summary>
-    [EnumMember(Value = "MOTO")]
-    [IsoId("_Y8Y9hzVlEe-9laP_EysMaA")]
-    [Description(@"Mail order or telephone order.")]
-    MailOrderOrTelephoneOrder,
-
-    /// <summary>
     /// Telephone order
     /// Encoded/decoded by serializers as &quot;TPOR&quot;.
     /// </summary>
@@ -43,4 +34,13 @@ public enum MOTOV2Code
     [IsoId("_Y8Y9hjVlEe-9laP_EysMaA")]
     [Description(@"Telephone order")]
     TelephoneOrder,
+
+    /// <summary>
+    /// Mail order or telephone order.
+    /// Encoded/decoded by serializers as &quot;MOTO&quot;.
+    /// </summary>
+    [EnumMember(Value = "MOTO")]
+    [IsoId("_Y8Y9hzVlEe-9laP_EysMaA")]
+    [Description(@"Mail order or telephone order.")]
+    MailOrderOrTelephoneOrder,
 }

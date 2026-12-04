@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_MhPq4K3_EeWL1uap3dNhCQ")]
 [Description(@"Describes the type of deposit service selected by the customer.")]
-[DerivedFrom(typeof(ATMServiceTypeCode))]
+[DerivedFrom(typeof(ATMServiceTypeV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMServiceType6Code>))]
 public enum ATMServiceType6Code
 {
@@ -24,7 +24,7 @@ public enum ATMServiceType6Code
     [EnumMember(Value = "MCHG")]
     [IsoId("_P5EiUa3_EeWL1uap3dNhCQ")]
     [Description(@"Making change between media types.")]
-    MakingChange = ATMServiceTypeCode.MakingChange, // same ordinal as derivation source for type conversions
+    MakingChange = ATMServiceTypeV2Code.MakingChange, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deposit of media items unverified by the ATM, for instance in an envelope.
@@ -33,7 +33,7 @@ public enum ATMServiceType6Code
     [EnumMember(Value = "DPSN")]
     [IsoId("_QHYEE63_EeWL1uap3dNhCQ")]
     [Description(@"Deposit of media items unverified by the ATM, for instance in an envelope.")]
-    NonVerifiedDeposit = ATMServiceTypeCode.NonVerifiedDeposit, // same ordinal as derivation source for type conversions
+    NonVerifiedDeposit = ATMServiceTypeV2Code.NonVerifiedDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deposit of media items verified by the ATM.
@@ -42,5 +42,5 @@ public enum ATMServiceType6Code
     [EnumMember(Value = "DPSV")]
     [IsoId("_QbvKg63_EeWL1uap3dNhCQ")]
     [Description(@"Deposit of media items verified by the ATM.")]
-    VerifiedDeposit = ATMServiceTypeCode.VerifiedDeposit, // same ordinal as derivation source for type conversions
+    VerifiedDeposit = ATMServiceTypeV2Code.VerifiedDeposit, // same ordinal as derivation source for type conversions
 }

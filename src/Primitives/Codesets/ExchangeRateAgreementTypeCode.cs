@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_c9M7QIZ5EeuSbct6WWD-Ng")]
 [Description(@"Type of Exchange Rate agreement.")]
-[Derivations(typeof(ExchangeRateAgreementType1Code))]
+[Derivations(typeof(ExchangeRateAgreementType1Code), typeof(ExchangeRateAgreementType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ExchangeRateAgreementTypeCode>))]
 public enum ExchangeRateAgreementTypeCode
 {

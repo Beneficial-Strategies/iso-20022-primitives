@@ -53,13 +53,4 @@ public enum DeliveryPlaceCode
     [IsoId("_azJXgNp-Ed-ak6NoX_4Aeg_-344048738")]
     [Description(@"Cards needs to be send to other specified address.")]
     OtherAddress,
-
-    /// <summary>
-    /// Card needs to be sent via e-mail.
-    /// Encoded/decoded by serializers as &quot;EMAL&quot;.
-    /// </summary>
-    [EnumMember(Value = "EMAL")]
-    [IsoId("_cWcAAPNqEeqRfth943bvEA")]
-    [Description(@"Card needs to be sent via e-mail.")]
-    Email,
 }

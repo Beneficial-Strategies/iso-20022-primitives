@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Security characteristics of the communication link between a cardholder and a card acceptor."
 )]
-[Derivations(typeof(SecurityCharacteristics1Code))]
+[Derivations(typeof(SecurityCharacteristics1Code), typeof(SecurityCharacteristics2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<SecurityCharacteristicsCode>))]
 public enum SecurityCharacteristicsCode
 {

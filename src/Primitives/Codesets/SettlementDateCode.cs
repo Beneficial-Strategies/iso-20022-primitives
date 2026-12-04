@@ -13,14 +13,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_ZLby19p-Ed-ak6NoX_4Aeg_336259131")]
 [Description(@"Specifies the date of settlement, in coded form.")]
-[Derivations(
-    typeof(SettlementDate5Code),
-    typeof(SettlementDate6Code),
-    typeof(SettlementDate4Code),
-    typeof(SettlementDate1Code),
-    typeof(SettlementDate2Code),
-    typeof(SettlementDate3Code)
-)]
 [Obsolete("Marked obsolete in the ISO 20022 2025-04-24 snapshot. No removal date recorded.")]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<SettlementDateCode>))]
 public enum SettlementDateCode
@@ -206,31 +198,4 @@ public enum SettlementDateCode
     [IsoId("_ZLvU2Np-Ed-ak6NoX_4Aeg_-1554460647")]
     [Description(@"Settlement is to be done when the security is issued.")]
     WhenIssued,
-
-    /// <summary>
-    /// Event occurs on the same day or at time T.
-    /// Encoded/decoded by serializers as &quot;SAMD&quot;.
-    /// </summary>
-    [EnumMember(Value = "SAMD")]
-    [IsoId("_glq90LbwEeaqL_M7XFD7PQ")]
-    [Description(@"Event occurs on the same day or at time T.")]
-    SameDay,
-
-    /// <summary>
-    /// Event occurs on the previous day.
-    /// Encoded/decoded by serializers as &quot;PRVD&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRVD")]
-    [IsoId("_dnAzIOobEeadseq5W5YLvQ")]
-    [Description(@"Event occurs on the previous day.")]
-    PreviousDay,
-
-    /// <summary>
-    /// Any other settlement date.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_I5zl8CkjEemdy87C5UYJ0g")]
-    [Description(@"Any other settlement date.")]
-    Other,
 }

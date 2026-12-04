@@ -70,8 +70,7 @@ public enum DTCEntitlementCalculationMethod1Code
     [Description(
         @"A) Per individual account X share holding per account X Stock Rate = Whole shares + CIL of Fractions (Note 1)Note 1- Then option is to buy fraction so as to round up to one (1) whole share B) Per individual account X (1 whole share-fractional issuable) = fractions to be bought X CIL Fraction Price= Cash to be charged to each individual account (Note 1) + 1 whole share to be added to the individual account (Note 2)Note 1- Appropriate cash adjustment decreasing a participants cash position will be transacted Note 2- Appropriate share adjustment increasing a participants share position will be transacted Special Note: The following two formulas relate to those situations whereby the option allows you to buy an additional fraction so as to round up to one (1) whole share. F/C 20-can be used for most fractions buy round ups. F/C 21-was once a mandatory fraction buy round up formula used by a agent. (The end result is the same if you use either F/C)."
     )]
-    StockRateEnableBuyUpToNextWholeShareFC20 =
-        DTCEntitlementCalculationMethodCode.StockRateEnableBuyUpToNextWholeShareFC20, // same ordinal as derivation source for type conversions
+    StockRateEnableBuyUpToNextWholeShareFC20 = DTCEntitlementCalculationMethodCode.StockRateEnableBuyUpToNextWholeShareFC20, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A) Per individual account X share holding per account X Stock Rate = Whole shares + Fractional Issuable Note: This is a Mandatory Agent calculation for fractional round-up B) Per individual account X (1 whole share X round out price (announce in Cash Rate)-(Fractional Issuable X Stock Rate) = Cash to be charged to each individual account + 1 whole share to be added to each individual account.

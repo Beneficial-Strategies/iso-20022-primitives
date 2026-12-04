@@ -22,7 +22,7 @@ public enum EqualisationMethodologyType1Code
     /// Encoded/decoded by serializers as &quot;COLI&quot;.
     /// </summary>
     [EnumMember(Value = "COLI")]
-    [IsoId("")]
+    [IsoId("__d4SIRv5Ee6BvtAMnhq3zw")]
     [Description(
         @"Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date."
     )]
@@ -33,7 +33,7 @@ public enum EqualisationMethodologyType1Code
     /// Encoded/decoded by serializers as &quot;DDEP&quot;.
     /// </summary>
     [EnumMember(Value = "DDEP")]
-    [IsoId("")]
+    [IsoId("__kScIRv5Ee6BvtAMnhq3zw")]
     [Description(
         @"Performance fee to be paid by the investor when the net asset value reaches the high-watermark if the net asset value was under the high-watermark on subscription date."
     )]
@@ -44,7 +44,7 @@ public enum EqualisationMethodologyType1Code
     /// Encoded/decoded by serializers as &quot;EQCR&quot;.
     /// </summary>
     [EnumMember(Value = "EQCR")]
-    [IsoId("")]
+    [IsoId("__qP6MRv5Ee6BvtAMnhq3zw")]
     [Description(
         @"Prepayment amount to be paid by the investor at the moment of the subscription.  The amount is based on the positive difference between the gross asset value at subscription and the high-watermark, when the investment fund units are subscribed to above their high-watermark."
     )]

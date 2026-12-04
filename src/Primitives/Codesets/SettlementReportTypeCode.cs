@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_OiEAwFdJEeeIAMBcVOw01w")]
 [Description(@"Type of settlement report.")]
-[Derivations(typeof(SettlementReportType1Code))]
+[Derivations(typeof(SettlementReportType1Code), typeof(SettlementReportType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<SettlementReportTypeCode>))]
 public enum SettlementReportTypeCode
 {

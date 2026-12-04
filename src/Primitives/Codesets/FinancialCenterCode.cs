@@ -530,15 +530,6 @@ public enum FinancialCenterCode
     Zurich,
 
     /// <summary>
-    /// European real-time gross settlement that replaced TARGET.
-    /// Encoded/decoded by serializers as &quot;TRG2&quot;.
-    /// </summary>
-    [EnumMember(Value = "TRG2")]
-    [IsoId("_EpyE8FBiEfCpNoeDQdjnVw")]
-    [Description(@"European real-time gross settlement that replaced TARGET.")]
-    TARGET2,
-
-    /// <summary>
     /// European real-time gross settlement.
     /// Encoded/decoded by serializers as &quot;TRGT&quot;.
     /// </summary>
@@ -546,4 +537,13 @@ public enum FinancialCenterCode
     [IsoId("_CaFTMFBiEfCpNoeDQdjnVw")]
     [Description(@"European real-time gross settlement.")]
     TARGET,
+
+    /// <summary>
+    /// European real-time gross settlement that replaced TARGET.
+    /// Encoded/decoded by serializers as &quot;TRG2&quot;.
+    /// </summary>
+    [EnumMember(Value = "TRG2")]
+    [IsoId("_EpyE8FBiEfCpNoeDQdjnVw")]
+    [Description(@"European real-time gross settlement that replaced TARGET.")]
+    TARGET2,
 }

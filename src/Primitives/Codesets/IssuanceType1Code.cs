@@ -26,8 +26,7 @@ public enum IssuanceType1Code
     [Description(
         @"Counter-undertaking issued to a correspondent with a request to issue a local undertaking."
     )]
-    CounterUndertakingRequestForLocalUndertaking =
-        IssuanceTypeCode.CounterUndertakingRequestForLocalUndertaking, // same ordinal as derivation source for type conversions
+    CounterUndertakingRequestForLocalUndertaking = IssuanceTypeCode.CounterUndertakingRequestForLocalUndertaking, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counter-undertaking issued to a correspondent with a request to issue another counter-undertaking.
@@ -38,8 +37,7 @@ public enum IssuanceType1Code
     [Description(
         @"Counter-undertaking issued to a correspondent with a request to issue another counter-undertaking."
     )]
-    CounterUndertakingRequestForCounterUndertaking =
-        IssuanceTypeCode.CounterUndertakingRequestForCounterUndertaking, // same ordinal as derivation source for type conversions
+    CounterUndertakingRequestForCounterUndertaking = IssuanceTypeCode.CounterUndertakingRequestForCounterUndertaking, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Undertaking issued direct to the beneficiary.

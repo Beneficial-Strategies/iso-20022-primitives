@@ -22,7 +22,7 @@ public enum PartyType34Code
     /// Encoded/decoded by serializers as &quot;ACCP&quot;.
     /// </summary>
     [EnumMember(Value = "ACCP")]
-    [IsoId("")]
+    [IsoId("_9WuJAXHHEe60F8I8TAMKmg")]
     [Description(
         @"Card acceptor, party accepting the card and presenting transaction data to the acquirer."
     )]
@@ -33,45 +33,45 @@ public enum PartyType34Code
     /// Encoded/decoded by serializers as &quot;ACQR&quot;.
     /// </summary>
     [EnumMember(Value = "ACQR")]
-    [IsoId("")]
+    [IsoId("_9WuJA3HHEe60F8I8TAMKmg")]
     [Description(@"Entity acquiring card transactions.")]
     Acquirer = PartyTypeCode.Acquirer, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Entity providing card payment processing services acting as an intermediary between an acquirer and an issuer.
-    /// Encoded/decoded by serializers as &quot;AGNT&quot;.
-    /// </summary>
-    [EnumMember(Value = "AGNT")]
-    [IsoId("")]
-    [Description(
-        @"Entity providing card payment processing services acting as an intermediary between an acquirer and an issuer."
-    )]
-    Agent = PartyTypeCode.Agent, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Party that issues cards.
-    /// Encoded/decoded by serializers as &quot;CISS&quot;.
-    /// </summary>
-    [EnumMember(Value = "CISS")]
-    [IsoId("")]
-    [Description(@"Party that issues cards.")]
-    CardIssuer = PartyTypeCode.CardIssuer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Holder of a payment card.
     /// Encoded/decoded by serializers as &quot;CRDH&quot;.
     /// </summary>
     [EnumMember(Value = "CRDH")]
-    [IsoId("")]
+    [IsoId("_9WuJBXHHEe60F8I8TAMKmg")]
     [Description(@"Holder of a payment card.")]
     Cardholder = PartyTypeCode.Cardholder, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Party that issues cards.
+    /// Encoded/decoded by serializers as &quot;CISS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CISS")]
+    [IsoId("_9WuJB3HHEe60F8I8TAMKmg")]
+    [Description(@"Party that issues cards.")]
+    CardIssuer = PartyTypeCode.CardIssuer, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Entity providing card payment processing services acting as an intermediary between an acquirer and an issuer.
+    /// Encoded/decoded by serializers as &quot;AGNT&quot;.
+    /// </summary>
+    [EnumMember(Value = "AGNT")]
+    [IsoId("_9WuJCXHHEe60F8I8TAMKmg")]
+    [Description(
+        @"Entity providing card payment processing services acting as an intermediary between an acquirer and an issuer."
+    )]
+    Agent = PartyTypeCode.Agent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other card payment entity type defined at national level
     /// Encoded/decoded by serializers as &quot;OTHN&quot;.
     /// </summary>
     [EnumMember(Value = "OTHN")]
-    [IsoId("")]
+    [IsoId("_QiVpUXHIEe60F8I8TAMKmg")]
     [Description(@"Other card payment entity type defined at national level")]
     OtherNational = PartyTypeCode.OtherNational, // same ordinal as derivation source for type conversions
 
@@ -80,7 +80,7 @@ public enum PartyType34Code
     /// Encoded/decoded by serializers as &quot;OTHP&quot;.
     /// </summary>
     [EnumMember(Value = "OTHP")]
-    [IsoId("")]
+    [IsoId("_Qrkd0XHIEe60F8I8TAMKmg")]
     [Description(@"Other card payment entity type defined at private level")]
     OtherPrivate = PartyTypeCode.OtherPrivate, // same ordinal as derivation source for type conversions
 }

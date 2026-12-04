@@ -15,17 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies DTCC (The Depository Trust and Clearing Corporation) defined sub event types."
 )]
-[Derivations(
-    typeof(DTCCSubEventType2Code),
-    typeof(DTCCSubEventType8Code),
-    typeof(DTCCSubEventType9Code),
-    typeof(DTCCSubEventType7Code),
-    typeof(DTCCSubEventType3Code),
-    typeof(DTCCSubEventType1Code),
-    typeof(DTCCSubEventType10Code),
-    typeof(DTCCSubEventType4Code),
-    typeof(DTCCSubEventType6Code)
-)]
+[Derivations(typeof(DTCCSubEventType10Code), typeof(DTCCSubEventType11Code), typeof(DTCCSubEventType12Code), typeof(DTCCSubEventType1Code), typeof(DTCCSubEventType2Code), typeof(DTCCSubEventType3Code), typeof(DTCCSubEventType4Code), typeof(DTCCSubEventType6Code), typeof(DTCCSubEventType7Code), typeof(DTCCSubEventType8Code), typeof(DTCCSubEventType9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<DTCCSubEventTypeCode>))]
 public enum DTCCSubEventTypeCode
 {
@@ -591,4 +581,13 @@ public enum DTCCSubEventTypeCode
         @"Identifies a combination of assets or types of assets packaged together and sold as one. For example, a shareholder buying one unit of company stock may get preferred shares, ordinary shares and even warrants in the unit."
     )]
     UnitCombination,
+
+    /// <summary>
+    /// Event where creditors whose claims are impaired are entitled to vote.
+    /// Encoded/decoded by serializers as &quot;VOTE&quot;.
+    /// </summary>
+    [EnumMember(Value = "VOTE")]
+    [IsoId("_1FcC8aMuEe-4O7NbwmwJkQ")]
+    [Description(@"Event where creditors whose claims are impaired are entitled to vote.")]
+    Vote,
 }

@@ -70,6 +70,5 @@ public enum DisputeResolutionType1Code
     [Description(
         @"Indicates that the disputed collateral amount should be confirmed through reconciliation of the initial margin."
     )]
-    ReconcileSegregatedIndependentAmount =
-        DisputeResolutionTypeCode.ReconcileSegregatedIndependentAmount, // same ordinal as derivation source for type conversions
+    ReconcileSegregatedIndependentAmount = DisputeResolutionTypeCode.ReconcileSegregatedIndependentAmount, // same ordinal as derivation source for type conversions
 }

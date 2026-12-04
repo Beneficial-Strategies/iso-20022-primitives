@@ -152,8 +152,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "IRTC")]
     [IsoId("_EP8e8YMNEeq-_7a8Z6CuPA")]
     [Description(@"Interest rate term of contract.")]
-    InterestRateTermOfContract =
-        NonEquitySubClassSegmentationCriteriaCode.InterestRateTermOfContract, // same ordinal as derivation source for type conversions
+    InterestRateTermOfContract = NonEquitySubClassSegmentationCriteriaCode.InterestRateTermOfContract, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interest rate derivative notional currency 1.
@@ -189,8 +188,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "TTMO")]
     [IsoId("_EZljIYMNEeq-_7a8Z6CuPA")]
     [Description(@"Time to maturity bucket of the option.")]
-    OptionTimeToMaturityBucket =
-        NonEquitySubClassSegmentationCriteriaCode.OptionTimeToMaturityBucket, // same ordinal as derivation source for type conversions
+    OptionTimeToMaturityBucket = NonEquitySubClassSegmentationCriteriaCode.OptionTimeToMaturityBucket, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Parameter.
@@ -208,8 +206,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "SSRF")]
     [IsoId("_EeeDIYMNEeq-_7a8Z6CuPA")]
     [Description(@"Size specification related to freight subtype.")]
-    SizeSpecificationRelatedToFreightSubtype =
-        NonEquitySubClassSegmentationCriteriaCode.SizeSpecificationRelatedToFreightSubtype, // same ordinal as derivation source for type conversions
+    SizeSpecificationRelatedToFreightSubtype = NonEquitySubClassSegmentationCriteriaCode.SizeSpecificationRelatedToFreightSubtype, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Issuer of sovereign and public type.
@@ -218,8 +215,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "ISPT")]
     [IsoId("_Eg66MYMNEeq-_7a8Z6CuPA")]
     [Description(@"Issuer of sovereign and public type.")]
-    SovereignAndPublicTypeIssuer =
-        NonEquitySubClassSegmentationCriteriaCode.SovereignAndPublicTypeIssuer, // same ordinal as derivation source for type conversions
+    SovereignAndPublicTypeIssuer = NonEquitySubClassSegmentationCriteriaCode.SovereignAndPublicTypeIssuer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Specific route time charter average.
@@ -228,8 +224,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "SRTC")]
     [IsoId("_EjS4wYMNEeq-_7a8Z6CuPA")]
     [Description(@"Specific route time charter average.")]
-    SpecificRouteTimeCharterAverage =
-        NonEquitySubClassSegmentationCriteriaCode.SpecificRouteTimeCharterAverage, // same ordinal as derivation source for type conversions
+    SpecificRouteTimeCharterAverage = NonEquitySubClassSegmentationCriteriaCode.SpecificRouteTimeCharterAverage, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Sub-asset class.
@@ -301,8 +296,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "UISC")]
     [IsoId("_E3fnIYMNEeq-_7a8Z6CuPA")]
     [Description(@"Sub class of the underlying index credit default swap (CDS).")]
-    UnderlyingIndexCDSSubClassIdentification =
-        NonEquitySubClassSegmentationCriteriaCode.UnderlyingIndexCDSSubClassIdentification, // same ordinal as derivation source for type conversions
+    UnderlyingIndexCDSSubClassIdentification = NonEquitySubClassSegmentationCriteriaCode.UnderlyingIndexCDSSubClassIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying index identification such as an ISIN or an index name.
@@ -311,8 +305,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "UIDX")]
     [IsoId("_E56pAYMNEeq-_7a8Z6CuPA")]
     [Description(@"Underlying index identification such as an ISIN or an index name.")]
-    UnderlyingIndexIdentification =
-        NonEquitySubClassSegmentationCriteriaCode.UnderlyingIndexIdentification, // same ordinal as derivation source for type conversions
+    UnderlyingIndexIdentification = NonEquitySubClassSegmentationCriteriaCode.UnderlyingIndexIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying instrument identification, such as an ISIN code.
@@ -321,8 +314,7 @@ public enum NonEquitySubClassSegmentationCriteria1Code
     [EnumMember(Value = "UINS")]
     [IsoId("_E8ligYMNEeq-_7a8Z6CuPA")]
     [Description(@"Underlying instrument identification, such as an ISIN code.")]
-    UnderlyingInstrumentIdentification =
-        NonEquitySubClassSegmentationCriteriaCode.UnderlyingInstrumentIdentification, // same ordinal as derivation source for type conversions
+    UnderlyingInstrumentIdentification = NonEquitySubClassSegmentationCriteriaCode.UnderlyingInstrumentIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying interest rate.

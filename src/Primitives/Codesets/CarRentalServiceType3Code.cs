@@ -18,22 +18,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum CarRentalServiceType3Code
 {
     /// <summary>
-    /// Rental amount adjustment.
+    /// Rental amount adjustment
     /// Encoded/decoded by serializers as &quot;ADJM&quot;.
     /// </summary>
     [EnumMember(Value = "ADJM")]
     [IsoId("_nsX5MVN8EfC0lMwgjvMClw")]
-    [Description(@"Rental amount adjustment.")]
-    Adjustment = CarRentalServiceTypeCode.Adjustment,
+    [Description(@"Rental amount adjustment")]
+    Adjustment = CarRentalServiceTypeCode.Adjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Authorised amount.
+    /// Authorised amount
     /// Encoded/decoded by serializers as &quot;AUTH&quot;.
     /// </summary>
     [EnumMember(Value = "AUTH")]
     [IsoId("_nsX5M1N8EfC0lMwgjvMClw")]
-    [Description(@"Authorised amount.")]
-    Authorised = CarRentalServiceTypeCode.Authorised,
+    [Description(@"Authorised amount")]
+    Authorised = CarRentalServiceTypeCode.Authorised, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Baby seat.
@@ -42,7 +42,7 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "BAST")]
     [IsoId("_nsX5NVN8EfC0lMwgjvMClw")]
     [Description(@"Baby seat.")]
-    BabySeat = CarRentalServiceTypeCode.BabySeat,
+    BabySeat = CarRentalServiceTypeCode.BabySeat, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Extra charges due to the need to clean the car.
@@ -51,88 +51,79 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "CLEA")]
     [IsoId("_nsX5N1N8EfC0lMwgjvMClw")]
     [Description(@"Extra charges due to the need to clean the car.")]
-    Cleaning = CarRentalServiceTypeCode.Cleaning,
+    Cleaning = CarRentalServiceTypeCode.Cleaning, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charge for delivery of rental vehicle.
-    /// Encoded/decoded by serializers as &quot;DLVR&quot;.
-    /// </summary>
-    [EnumMember(Value = "DLVR")]
-    [IsoId("_nsX5O1N8EfC0lMwgjvMClw")]
-    [Description(@"Charge for delivery of rental vehicle.")]
-    Delivery = CarRentalServiceTypeCode.Delivery,
-
-    /// <summary>
-    /// Charge for damages.
+    /// Charge for damages
     /// Encoded/decoded by serializers as &quot;DMGS&quot;.
     /// </summary>
     [EnumMember(Value = "DMGS")]
     [IsoId("_nsX5OVN8EfC0lMwgjvMClw")]
-    [Description(@"Charge for damages.")]
-    Damage = CarRentalServiceTypeCode.Damage,
+    [Description(@"Charge for damages")]
+    Damage = CarRentalServiceTypeCode.Damage, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Drop off charges.
+    /// Charge for delivery of rental vehicle
+    /// Encoded/decoded by serializers as &quot;DLVR&quot;.
+    /// </summary>
+    [EnumMember(Value = "DLVR")]
+    [IsoId("_nsX5O1N8EfC0lMwgjvMClw")]
+    [Description(@"Charge for delivery of rental vehicle")]
+    Delivery = CarRentalServiceTypeCode.Delivery, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Drop off charges
     /// Encoded/decoded by serializers as &quot;DPOF&quot;.
     /// </summary>
     [EnumMember(Value = "DPOF")]
     [IsoId("_nsX5PVN8EfC0lMwgjvMClw")]
-    [Description(@"Drop off charges.")]
-    DropOff = CarRentalServiceTypeCode.DropOff,
+    [Description(@"Drop off charges")]
+    DropOff = CarRentalServiceTypeCode.DropOff, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Entertainment.
+    /// Entertainment
     /// Encoded/decoded by serializers as &quot;ENTE&quot;.
     /// </summary>
     [EnumMember(Value = "ENTE")]
     [IsoId("_nsX5P1N8EfC0lMwgjvMClw")]
-    [Description(@"Entertainment.")]
-    Entertainment = CarRentalServiceTypeCode.Entertainment,
+    [Description(@"Entertainment")]
+    Entertainment = CarRentalServiceTypeCode.Entertainment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charges for additional distance.
-    /// Encoded/decoded by serializers as &quot;EXDI&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXDI")]
-    [IsoId("_nsX5RVN8EfC0lMwgjvMClw")]
-    [Description(@"Charges for additional distance.")]
-    ExtraDistance = CarRentalServiceTypeCode.ExtraDistance,
-
-    /// <summary>
-    /// Charges for extra days.
-    /// Encoded/decoded by serializers as &quot;EXDY&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXDY")]
-    [IsoId("_nsX5Q1N8EfC0lMwgjvMClw")]
-    [Description(@"Charges for extra days.")]
-    ExtraDays = CarRentalServiceTypeCode.ExtraDays,
-
-    /// <summary>
-    /// Charges for extra hours.
-    /// Encoded/decoded by serializers as &quot;EXHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXHR")]
-    [IsoId("_nsX5R1N8EfC0lMwgjvMClw")]
-    [Description(@"Charges for extra hours.")]
-    ExtraHours = CarRentalServiceTypeCode.ExtraHours,
-
-    /// <summary>
-    /// Extra charges.
+    /// Extra charges
     /// Encoded/decoded by serializers as &quot;EXTC&quot;.
     /// </summary>
     [EnumMember(Value = "EXTC")]
     [IsoId("_nsX5QVN8EfC0lMwgjvMClw")]
-    [Description(@"Extra charges.")]
-    ExtraCharges = CarRentalServiceTypeCode.ExtraCharges,
+    [Description(@"Extra charges")]
+    ExtraCharges = CarRentalServiceTypeCode.ExtraCharges, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charges for Extra miles or kilometers.
-    /// Encoded/decoded by serializers as &quot;EXTR&quot;.
+    /// Charges for extra days
+    /// Encoded/decoded by serializers as &quot;EXDY&quot;.
     /// </summary>
-    [EnumMember(Value = "EXTR")]
-    [IsoId("_wNbUQVN8EfC0lMwgjvMClw")]
-    [Description(@"Charges for Extra miles or kilometers.")]
-    ExtraMileage = CarRentalServiceTypeCode.ExtraMileage,
+    [EnumMember(Value = "EXDY")]
+    [IsoId("_nsX5Q1N8EfC0lMwgjvMClw")]
+    [Description(@"Charges for extra days")]
+    ExtraDays = CarRentalServiceTypeCode.ExtraDays, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Charges for additional distance
+    /// Encoded/decoded by serializers as &quot;EXDI&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXDI")]
+    [IsoId("_nsX5RVN8EfC0lMwgjvMClw")]
+    [Description(@"Charges for additional distance")]
+    ExtraDistance = CarRentalServiceTypeCode.ExtraDistance, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Charges for extra hours
+    /// Encoded/decoded by serializers as &quot;EXHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXHR")]
+    [IsoId("_nsX5R1N8EfC0lMwgjvMClw")]
+    [Description(@"Charges for extra hours")]
+    ExtraHours = CarRentalServiceTypeCode.ExtraHours, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Police and related fines or violation fees reinvoiced by vehicle rental company.
@@ -141,52 +132,43 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "FINE")]
     [IsoId("_nsX5SVN8EfC0lMwgjvMClw")]
     [Description(@"Police and related fines or violation fees reinvoiced by vehicle rental company.")]
-    Fines = CarRentalServiceTypeCode.Fines,
+    Fines = CarRentalServiceTypeCode.Fines, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Fuel.
+    /// Fuel
     /// Encoded/decoded by serializers as &quot;FUEL&quot;.
     /// </summary>
     [EnumMember(Value = "FUEL")]
     [IsoId("_nsX5S1N8EfC0lMwgjvMClw")]
-    [Description(@"Fuel.")]
-    Fuel = CarRentalServiceTypeCode.Fuel,
+    [Description(@"Fuel")]
+    Fuel = CarRentalServiceTypeCode.Fuel, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Garage.
+    /// Garage
     /// Encoded/decoded by serializers as &quot;GARA&quot;.
     /// </summary>
     [EnumMember(Value = "GARA")]
     [IsoId("_nsX5TVN8EfC0lMwgjvMClw")]
-    [Description(@"Garage.")]
-    Garage = CarRentalServiceTypeCode.Garage,
+    [Description(@"Garage")]
+    Garage = CarRentalServiceTypeCode.Garage, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Global Positioning System (GPS).
+    /// Global Positioning System (GPS)
     /// Encoded/decoded by serializers as &quot;GPSY&quot;.
     /// </summary>
     [EnumMember(Value = "GPSY")]
     [IsoId("_nsX5T1N8EfC0lMwgjvMClw")]
-    [Description(@"Global Positioning System (GPS).")]
-    GlobalPositioningSystem = CarRentalServiceTypeCode.GlobalPositioningSystem,
+    [Description(@"Global Positioning System (GPS)")]
+    GlobalPositioningSystem = CarRentalServiceTypeCode.GlobalPositioningSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Insurance.
+    /// Insurance
     /// Encoded/decoded by serializers as &quot;INSU&quot;.
     /// </summary>
     [EnumMember(Value = "INSU")]
     [IsoId("_nsX5UVN8EfC0lMwgjvMClw")]
-    [Description(@"Insurance.")]
-    Insurance = CarRentalServiceTypeCode.Insurance,
-
-    /// <summary>
-    /// On-board internet.
-    /// Encoded/decoded by serializers as &quot;INTE&quot;.
-    /// </summary>
-    [EnumMember(Value = "INTE")]
-    [IsoId("_6FhawVN8EfC0lMwgjvMClw")]
-    [Description(@"On-board internet.")]
-    Internet = CarRentalServiceTypeCode.Internet,
+    [Description(@"Insurance")]
+    Insurance = CarRentalServiceTypeCode.Insurance, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Car returned late.
@@ -195,52 +177,43 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "LATE")]
     [IsoId("_nsX5U1N8EfC0lMwgjvMClw")]
     [Description(@"Car returned late.")]
-    LateReturn = CarRentalServiceTypeCode.LateReturn,
+    LateReturn = CarRentalServiceTypeCode.LateReturn, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charges for Loss Damage Insurance.
-    /// Encoded/decoded by serializers as &quot;LDIN&quot;.
-    /// </summary>
-    [EnumMember(Value = "LDIN")]
-    [IsoId("_nsX5V1N8EfC0lMwgjvMClw")]
-    [Description(@"Charges for Loss Damage Insurance.")]
-    LossDamageInsurance = CarRentalServiceTypeCode.LossDamageInsurance,
-
-    /// <summary>
-    /// Charges for liability insurance.
+    /// Charges for liability insurance
     /// Encoded/decoded by serializers as &quot;LIIN&quot;.
     /// </summary>
     [EnumMember(Value = "LIIN")]
     [IsoId("_nsX5VVN8EfC0lMwgjvMClw")]
-    [Description(@"Charges for liability insurance.")]
-    LiabilityInsurance = CarRentalServiceTypeCode.LiabilityInsurance,
+    [Description(@"Charges for liability insurance")]
+    LiabilityInsurance = CarRentalServiceTypeCode.LiabilityInsurance, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Miles or kilometers charges.
-    /// Encoded/decoded by serializers as &quot;MILE&quot;.
+    /// Charges for Loss Damage Insurance
+    /// Encoded/decoded by serializers as &quot;LDIN&quot;.
     /// </summary>
-    [EnumMember(Value = "MILE")]
-    [IsoId("_286EAVN8EfC0lMwgjvMClw")]
-    [Description(@"Miles or kilometers charges.")]
-    Mileage = CarRentalServiceTypeCode.Mileage,
+    [EnumMember(Value = "LDIN")]
+    [IsoId("_nsX5V1N8EfC0lMwgjvMClw")]
+    [Description(@"Charges for Loss Damage Insurance")]
+    LossDamageInsurance = CarRentalServiceTypeCode.LossDamageInsurance, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Miscellaneous charges.
+    /// Miscellaneous charges
     /// Encoded/decoded by serializers as &quot;MISC&quot;.
     /// </summary>
     [EnumMember(Value = "MISC")]
     [IsoId("_nsX5WVN8EfC0lMwgjvMClw")]
-    [Description(@"Miscellaneous charges.")]
-    Miscellaneous = CarRentalServiceTypeCode.Miscellaneous,
+    [Description(@"Miscellaneous charges")]
+    Miscellaneous = CarRentalServiceTypeCode.Miscellaneous, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charges for navigation system.
+    /// Charges for navigation system
     /// Encoded/decoded by serializers as &quot;NAVI&quot;.
     /// </summary>
     [EnumMember(Value = "NAVI")]
     [IsoId("_nsX5W1N8EfC0lMwgjvMClw")]
-    [Description(@"Charges for navigation system.")]
-    Navigation = CarRentalServiceTypeCode.Navigation,
+    [Description(@"Charges for navigation system")]
+    Navigation = CarRentalServiceTypeCode.Navigation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Customer no-show charges.
@@ -249,7 +222,7 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "NOSH")]
     [IsoId("_nsX5XVN8EfC0lMwgjvMClw")]
     [Description(@"Customer no-show charges.")]
-    NoShow = CarRentalServiceTypeCode.NoShow,
+    NoShow = CarRentalServiceTypeCode.NoShow, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Drop-off charges.
@@ -258,7 +231,7 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "ONEW")]
     [IsoId("_nsX5X1N8EfC0lMwgjvMClw")]
     [Description(@"Drop-off charges.")]
-    OneWay = CarRentalServiceTypeCode.OneWay,
+    OneWay = CarRentalServiceTypeCode.OneWay, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Parking charges.
@@ -267,16 +240,25 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "PARK")]
     [IsoId("_nsX5ZVN8EfC0lMwgjvMClw")]
     [Description(@"Parking charges.")]
-    Parking = CarRentalServiceTypeCode.Parking,
+    Parking = CarRentalServiceTypeCode.Parking, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Personal Effects Insurance.
+    /// Personal Accident Insurance
+    /// Encoded/decoded by serializers as &quot;PRIN&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRIN")]
+    [IsoId("_nsX5Z1N8EfC0lMwgjvMClw")]
+    [Description(@"Personal Accident Insurance")]
+    PersonalAccidentInsurance = CarRentalServiceTypeCode.PersonalAccidentInsurance, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Personal Effects Insurance
     /// Encoded/decoded by serializers as &quot;PFIN&quot;.
     /// </summary>
     [EnumMember(Value = "PFIN")]
     [IsoId("_nsX5aVN8EfC0lMwgjvMClw")]
-    [Description(@"Personal Effects Insurance.")]
-    PersonalEffectsInsurance = CarRentalServiceTypeCode.PersonalEffectsInsurance,
+    [Description(@"Personal Effects Insurance")]
+    PersonalEffectsInsurance = CarRentalServiceTypeCode.PersonalEffectsInsurance, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// On-board telephone service.
@@ -285,25 +267,16 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "PHON")]
     [IsoId("_nsX5a1N8EfC0lMwgjvMClw")]
     [Description(@"On-board telephone service.")]
-    Phone = CarRentalServiceTypeCode.Phone,
+    Phone = CarRentalServiceTypeCode.Phone, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Personal Accident Insurance.
-    /// Encoded/decoded by serializers as &quot;PRIN&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRIN")]
-    [IsoId("_nsX5Z1N8EfC0lMwgjvMClw")]
-    [Description(@"Personal Accident Insurance.")]
-    PersonalAccidentInsurance = CarRentalServiceTypeCode.PersonalAccidentInsurance,
-
-    /// <summary>
-    /// Charges for regular distance.
+    /// Charges for regular distance
     /// Encoded/decoded by serializers as &quot;REGD&quot;.
     /// </summary>
     [EnumMember(Value = "REGD")]
     [IsoId("_nsX5bVN8EfC0lMwgjvMClw")]
-    [Description(@"Charges for regular distance.")]
-    RegularDistance = CarRentalServiceTypeCode.RegularDistance,
+    [Description(@"Charges for regular distance")]
+    RegularDistance = CarRentalServiceTypeCode.RegularDistance, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Extra charges due to smoking in the car.
@@ -312,16 +285,16 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "SMOK")]
     [IsoId("_nsX5b1N8EfC0lMwgjvMClw")]
     [Description(@"Extra charges due to smoking in the car.")]
-    Smoking = CarRentalServiceTypeCode.Smoking,
+    Smoking = CarRentalServiceTypeCode.Smoking, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charges for tolls.
+    /// Charges for tolls
     /// Encoded/decoded by serializers as &quot;TOLL&quot;.
     /// </summary>
     [EnumMember(Value = "TOLL")]
     [IsoId("_nsX5cVN8EfC0lMwgjvMClw")]
-    [Description(@"Charges for tolls.")]
-    Tolls = CarRentalServiceTypeCode.Tolls,
+    [Description(@"Charges for tolls")]
+    Tolls = CarRentalServiceTypeCode.Tolls, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Extra charges due to car towing.
@@ -330,7 +303,16 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "TOWI")]
     [IsoId("_nsX5c1N8EfC0lMwgjvMClw")]
     [Description(@"Extra charges due to car towing.")]
-    Towing = CarRentalServiceTypeCode.Towing,
+    Towing = CarRentalServiceTypeCode.Towing, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Charges for Extra miles or kilometers.
+    /// Encoded/decoded by serializers as &quot;EXTR&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXTR")]
+    [IsoId("_wNbUQVN8EfC0lMwgjvMClw")]
+    [Description(@"Charges for Extra miles or kilometers.")]
+    ExtraMileage = CarRentalServiceTypeCode.ExtraMileage, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Extra charges due to transportation by bus, coach, taxi, limousine, taxi, shuttle, etc.
@@ -339,5 +321,23 @@ public enum CarRentalServiceType3Code
     [EnumMember(Value = "TRAN")]
     [IsoId("_12SaMVN8EfC0lMwgjvMClw")]
     [Description(@"Extra charges due to transportation by bus, coach, taxi, limousine, taxi, shuttle, etc.")]
-    Transportation = CarRentalServiceTypeCode.Transportation,
+    Transportation = CarRentalServiceTypeCode.Transportation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Miles or kilometers charges.
+    /// Encoded/decoded by serializers as &quot;MILE&quot;.
+    /// </summary>
+    [EnumMember(Value = "MILE")]
+    [IsoId("_286EAVN8EfC0lMwgjvMClw")]
+    [Description(@"Miles or kilometers charges.")]
+    Mileage = CarRentalServiceTypeCode.Mileage, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// On-board internet.
+    /// Encoded/decoded by serializers as &quot;INTE&quot;.
+    /// </summary>
+    [EnumMember(Value = "INTE")]
+    [IsoId("_6FhawVN8EfC0lMwgjvMClw")]
+    [Description(@"On-board internet.")]
+    Internet = CarRentalServiceTypeCode.Internet, // same ordinal as derivation source for type conversions
 }

@@ -59,8 +59,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for a distribution of additional rights for round up of fractions as requested for your beneficial owners."
     )]
-    AdditionalRightsForBeneficialOwner =
-        DTCAdjustmentPaymentSubReasonV2Code.AdditionalRightsForBeneficialOwner, // same ordinal as derivation source for type conversions
+    AdditionalRightsForBeneficialOwner = DTCAdjustmentPaymentSubReasonV2Code.AdditionalRightsForBeneficialOwner, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation adjustment due to fractions rounded up by the agent related adjustment.
@@ -71,8 +70,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for an allocation adjustment due to fractions rounded up by the agent related adjustment."
     )]
-    AllocationAdjustmentDueToFractionsRoundedUpByAgent =
-        DTCAdjustmentPaymentSubReasonV2Code.AllocationAdjustmentDueToFractionsRoundedUpByAgent, // same ordinal as derivation source for type conversions
+    AllocationAdjustmentDueToFractionsRoundedUpByAgent = DTCAdjustmentPaymentSubReasonV2Code.AllocationAdjustmentDueToFractionsRoundedUpByAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation of dividend reinvestment shares - DRP/TEDS instruction @100%.
@@ -83,8 +81,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for an allocation of dividend reinvestment shares - DRP/TEDS instruction @100%."
     )]
-    AllocationOfDRPTEDSInstruction =
-        DTCAdjustmentPaymentSubReasonV2Code.AllocationOfDRPTEDSInstruction, // same ordinal as derivation source for type conversions
+    AllocationOfDRPTEDSInstruction = DTCAdjustmentPaymentSubReasonV2Code.AllocationOfDRPTEDSInstruction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation for a participant position that was assumed by your good selves paid on retired Participant number.
@@ -115,8 +112,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for certificates you deposited prior to publication date were subsequently called. The agent paid DTCC the principal redemption proceeds but erroneously paid you the accrued interest."
     )]
-    CalledCertificatesAccruedErroneousInterestChargeBack =
-        DTCAdjustmentPaymentSubReasonV2Code.CalledCertificatesAccruedErroneousInterestChargeBack, // same ordinal as derivation source for type conversions
+    CalledCertificatesAccruedErroneousInterestChargeBack = DTCAdjustmentPaymentSubReasonV2Code.CalledCertificatesAccruedErroneousInterestChargeBack, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for certificates you deposited prior to publication date were subsequently called. The agent paid DTCC the principal proceeds via check, but in your customer’s name. We are forwarding the check today. This adjustment is to charge you for the funds.
@@ -127,8 +123,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for certificates you deposited prior to publication date were subsequently called. The agent paid DTCC the principal proceeds via check, but in your customer’s name. We are forwarding the check today. This adjustment is to charge you for the funds."
     )]
-    CalledCertificatesCheckInParticipantsNameChargeBack =
-        DTCAdjustmentPaymentSubReasonV2Code.CalledCertificatesCheckInParticipantsNameChargeBack, // same ordinal as derivation source for type conversions
+    CalledCertificatesCheckInParticipantsNameChargeBack = DTCAdjustmentPaymentSubReasonV2Code.CalledCertificatesCheckInParticipantsNameChargeBack, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for accrued cash due on DRP share allocation.
@@ -181,8 +176,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that, as per your authorization, we are charging your account in lieu of receipt of dividend reinvestment related shares related adjustment."
     )]
-    ChargeInLieuOfReceiptOfDividendReinvestment =
-        DTCAdjustmentPaymentSubReasonV2Code.ChargeInLieuOfReceiptOfDividendReinvestment, // same ordinal as derivation source for type conversions
+    ChargeInLieuOfReceiptOfDividendReinvestment = DTCAdjustmentPaymentSubReasonV2Code.ChargeInLieuOfReceiptOfDividendReinvestment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an announcement deleted for fail tracking related adjustment.
@@ -193,8 +187,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for an announcement deleted for fail tracking related adjustment."
     )]
-    AnnouncementDeletedOrFailTracking =
-        DTCAdjustmentPaymentSubReasonV2Code.AnnouncementDeletedOrFailTracking, // same ordinal as derivation source for type conversions
+    AnnouncementDeletedOrFailTracking = DTCAdjustmentPaymentSubReasonV2Code.AnnouncementDeletedOrFailTracking, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation of baby bonds amount to be exited in USD.
@@ -205,8 +198,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for an allocation of baby bonds amount to be exited in USD."
     )]
-    AllocationOfBabyBondsAmountToBeExited =
-        DTCAdjustmentPaymentSubReasonV2Code.AllocationOfBabyBondsAmountToBeExited, // same ordinal as derivation source for type conversions
+    AllocationOfBabyBondsAmountToBeExited = DTCAdjustmentPaymentSubReasonV2Code.AllocationOfBabyBondsAmountToBeExited, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation adjustment.
@@ -226,8 +218,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that an agent paid DTC based on combined fractions for all public service New Hampshire. New spinoffs distributed on July 25, 1991."
     )]
-    AgentPaidBasedOnCombinedFractions =
-        DTCAdjustmentPaymentSubReasonV2Code.AgentPaidBasedOnCombinedFractions, // same ordinal as derivation source for type conversions
+    AgentPaidBasedOnCombinedFractions = DTCAdjustmentPaymentSubReasonV2Code.AgentPaidBasedOnCombinedFractions, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an adjustment to your dividend reinvestment (DRP) position related adjustment.
@@ -238,8 +229,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for an adjustment to your dividend reinvestment (DRP) position related adjustment."
     )]
-    AdjustmentToYourDividendReinvestmentPosition =
-        DTCAdjustmentPaymentSubReasonV2Code.AdjustmentToYourDividendReinvestmentPosition, // same ordinal as derivation source for type conversions
+    AdjustmentToYourDividendReinvestmentPosition = DTCAdjustmentPaymentSubReasonV2Code.AdjustmentToYourDividendReinvestmentPosition, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for a bond paying in baby bonds that are issued in minimum/incremental denominations. This is to adjust for the amount of pending unissued bonds.
@@ -294,8 +284,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that, as per agent, this charge is for French avoid fiscal tax credit."
     )]
-    ChargeForFrenchAvoidFiscalTaxCredit =
-        DTCAdjustmentPaymentSubReasonV2Code.ChargeForFrenchAvoidFiscalTaxCredit, // same ordinal as derivation source for type conversions
+    ChargeForFrenchAvoidFiscalTaxCredit = DTCAdjustmentPaymentSubReasonV2Code.ChargeForFrenchAvoidFiscalTaxCredit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that your record date position was adjusted for a COD buy back withdrawal.
@@ -326,8 +315,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that your COD withdrawal was not delivered, however the certificate(s) were issued and outstanding over the record date in the name of your good selves."
     )]
-    CODWithdrawalNotDeliveredInNameOfGoodselves =
-        DTCAdjustmentPaymentSubReasonV2Code.CODWithdrawalNotDeliveredInNameOfGoodselves, // same ordinal as derivation source for type conversions
+    CODWithdrawalNotDeliveredInNameOfGoodselves = DTCAdjustmentPaymentSubReasonV2Code.CODWithdrawalNotDeliveredInNameOfGoodselves, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that your COD withdrawal was not delivered, however the certificate(s) were issued and outstanding over the record date in the name of your nominee.
@@ -338,8 +326,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that your COD withdrawal was not delivered, however the certificate(s) were issued and outstanding over the record date in the name of your nominee."
     )]
-    CODWithdrawalNotDeliveredInNameOfNominee =
-        DTCAdjustmentPaymentSubReasonV2Code.CODWithdrawalNotDeliveredInNameOfNominee, // same ordinal as derivation source for type conversions
+    CODWithdrawalNotDeliveredInNameOfNominee = DTCAdjustmentPaymentSubReasonV2Code.CODWithdrawalNotDeliveredInNameOfNominee, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that the company never declared dividend adjust allocation on user defined date.
@@ -408,8 +395,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for dividend reinvestment allocation why not on normal event."
     )]
-    DividendReinvestmentAllocation =
-        DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocation, // same ordinal as derivation source for type conversions
+    DividendReinvestmentAllocation = DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for date revision for fail tracking related adjustment.
@@ -451,8 +437,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for adjustment related to the deposit of lost certificate over the record date that was registered in the name of your [user defined]."
     )]
-    DepositLostCertificateRegisteredInNameOfYour =
-        DTCAdjustmentPaymentSubReasonV2Code.DepositLostCertificateRegisteredInNameOfYour, // same ordinal as derivation source for type conversions
+    DepositLostCertificateRegisteredInNameOfYour = DTCAdjustmentPaymentSubReasonV2Code.DepositLostCertificateRegisteredInNameOfYour, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for deposit after cut off date transferred into the name of the CEDE on record date.
@@ -463,8 +448,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for deposit after cut off date transferred into the name of the CEDE on record date."
     )]
-    DepositTransferredIntoNameOfCEDEAndCo =
-        DTCAdjustmentPaymentSubReasonV2Code.DepositTransferredIntoNameOfCEDEAndCo, // same ordinal as derivation source for type conversions
+    DepositTransferredIntoNameOfCEDEAndCo = DTCAdjustmentPaymentSubReasonV2Code.DepositTransferredIntoNameOfCEDEAndCo, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for dividend allocation adjustment due to your sub accounting instructions to the agent.
@@ -475,8 +459,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for dividend allocation adjustment due to your sub accounting instructions to the agent."
     )]
-    DividendReinvestmentAllocationAdjustment =
-        DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocationAdjustment, // same ordinal as derivation source for type conversions
+    DividendReinvestmentAllocationAdjustment = DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocationAdjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for dividend reinvestment allocation of cash in lieu of fractions related adjustment.
@@ -487,8 +470,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for dividend reinvestment allocation of cash in lieu of fractions related adjustment."
     )]
-    DividendReinvestmentAllocationOfCashInLieuOfFractions =
-        DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocationOfCashInLieuOfFractions, // same ordinal as derivation source for type conversions
+    DividendReinvestmentAllocationOfCashInLieuOfFractions = DTCAdjustmentPaymentSubReasonV2Code.DividendReinvestmentAllocationOfCashInLieuOfFractions, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for CTF(s) held over record date on which we guarantee to hold you free and harmless of any further claim on this dividend.
@@ -510,8 +492,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your customer."
     )]
-    DTCCClaimInTheNameOfYourCustomer =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourCustomer = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim against registered holder in the name of your customer. Late identification of missed transfer by Transfer Agent.
@@ -522,8 +503,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your customer. Late identification of missed transfer by Transfer Agent."
     )]
-    DTCCClaimInTheNameOfYourCustomerLateTransfer =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourCustomerLateTransfer, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourCustomerLateTransfer = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourCustomerLateTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim against registered holder in the name of your good selves.
@@ -534,8 +514,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your good selves."
     )]
-    DTCCClaimInTheNameOfYourGoodselves =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourGoodselves = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim against registered holder in the name of your nominee. Late identification of missed transfer by Transfer Agent.
@@ -546,8 +525,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your nominee. Late identification of missed transfer by Transfer Agent."
     )]
-    DTCCClaimInTheNameOfYourNominee =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourNominee, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourNominee = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourNominee, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim against registered holder in the name of your nominee.
@@ -558,8 +536,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your nominee."
     )]
-    DTCCClaimInTheNameOfYourNomineeLateTransfer =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourNomineeLateTransfer, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourNomineeLateTransfer = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourNomineeLateTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim on registered holder in the name of your customer.
@@ -570,8 +547,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim on registered holder in the name of your customer."
     )]
-    DTCCClaimOnRegisteredHolderInTheNameOfYourCustomer =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimOnRegisteredHolderInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
+    DTCCClaimOnRegisteredHolderInTheNameOfYourCustomer = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimOnRegisteredHolderInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for due bill for fail tracking related adjustment.
@@ -620,8 +596,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for foreign cash dividends/bonds interest allocation at favourable rate."
     )]
-    ForeignCashDividendsOrBondsInterestAllocationAtFavourableRate =
-        DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondsInterestAllocationAtFavourableRate, // same ordinal as derivation source for type conversions
+    ForeignCashDividendsOrBondsInterestAllocationAtFavourableRate = DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondsInterestAllocationAtFavourableRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for ten percent French withholding tax, based on your revised instructions to reduce favourable tax status to unfavourable.
@@ -632,8 +607,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for ten percent French withholding tax, based on your revised instructions to reduce favourable tax status to unfavourable."
     )]
-    FrenchWithholdingTax10Percent =
-        DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax10Percent, // same ordinal as derivation source for type conversions
+    FrenchWithholdingTax10Percent = DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax10Percent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for foreign cash dividends or bond interest allocation at unfavourable rate.
@@ -644,8 +618,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for foreign cash dividends or bond interest allocation at unfavourable rate."
     )]
-    ForeignCashDividendsOrBondInterestAllocationAtUnfavourableRate =
-        DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondInterestAllocationAtUnfavourableRate, // same ordinal as derivation source for type conversions
+    ForeignCashDividendsOrBondInterestAllocationAtUnfavourableRate = DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondInterestAllocationAtUnfavourableRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for foreign cash dividends/bond interest allocation at exempt rate.
@@ -656,8 +629,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for foreign cash dividends/bond interest allocation at exempt rate."
     )]
-    ForeignCashDividendsOrBondInterestAllocationAtExemptRate =
-        DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondInterestAllocationAtExemptRate, // same ordinal as derivation source for type conversions
+    ForeignCashDividendsOrBondInterestAllocationAtExemptRate = DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendsOrBondInterestAllocationAtExemptRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that your record date position was adjusted for a DWAC buy back withdrawal.
@@ -679,8 +651,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim on registered holder in the name of your good selves."
     )]
-    DTCCClaimOnRegisteredHolderInTheNameOfYourGoodselves =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimOnRegisteredHolderInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
+    DTCCClaimOnRegisteredHolderInTheNameOfYourGoodselves = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimOnRegisteredHolderInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC claim against registered holder in the name of your good selves. Late identification of missed transfer by Transfer Agent.
@@ -691,8 +662,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for DTCC claim against registered holder in the name of your good selves. Late identification of missed transfer by Transfer Agent."
     )]
-    DTCCClaimInTheNameOfYourGoodselvesLateTransfer =
-        DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourGoodselvesLateTransfer, // same ordinal as derivation source for type conversions
+    DTCCClaimInTheNameOfYourGoodselvesLateTransfer = DTCAdjustmentPaymentSubReasonV2Code.DTCCClaimInTheNameOfYourGoodselvesLateTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for foreign cash dividends allocation at unfavourable rate.
@@ -703,8 +673,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for foreign cash dividends allocation at unfavourable rate."
     )]
-    ForeignCashDividendUnfavourableRate =
-        DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendUnfavourableRate, // same ordinal as derivation source for type conversions
+    ForeignCashDividendUnfavourableRate = DTCAdjustmentPaymentSubReasonV2Code.ForeignCashDividendUnfavourableRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for allocation of fractional rights.
@@ -724,8 +693,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for fifteen percent French withholding tax, based on your option election of 100% ADRs at the favourable rate."
     )]
-    FrenchWithholdingTax15Percent =
-        DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax15Percent, // same ordinal as derivation source for type conversions
+    FrenchWithholdingTax15Percent = DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax15Percent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for twenty five percent French withholding tax, based on your option election of 100% ADRs at the unfavourable rate.
@@ -736,8 +704,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for twenty five percent French withholding tax, based on your option election of 100% ADRs at the unfavourable rate."
     )]
-    FrenchWithholdingTax25Percent =
-        DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax25Percent, // same ordinal as derivation source for type conversions
+    FrenchWithholdingTax25Percent = DTCAdjustmentPaymentSubReasonV2Code.FrenchWithholdingTax25Percent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is as per memo requesting a frozen letter movement from part number.
@@ -768,8 +735,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that this adjustment represents credits/debits to your account in lieu of reorganisation deposit activity."
     )]
-    InLieuOfReorganisationDepositActivity =
-        DTCAdjustmentPaymentSubReasonV2Code.InLieuOfReorganisationDepositActivity, // same ordinal as derivation source for type conversions
+    InLieuOfReorganisationDepositActivity = DTCAdjustmentPaymentSubReasonV2Code.InLieuOfReorganisationDepositActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that adjustment is in response to your inquiry. Refer to control number.
@@ -791,8 +757,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for in settlement of a trade - DTCC reorganisation account 428-10271-1-2-039."
     )]
-    InSettlementOfTradeDTCCReorganisationAccount =
-        DTCAdjustmentPaymentSubReasonV2Code.InSettlementOfTradeDTCCReorganisationAccount, // same ordinal as derivation source for type conversions
+    InSettlementOfTradeDTCCReorganisationAccount = DTCAdjustmentPaymentSubReasonV2Code.InSettlementOfTradeDTCCReorganisationAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for Interest adjusted due to early withdrawal (certificate of deposit).
@@ -803,8 +768,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for Interest adjusted due to early withdrawal (certificate of deposit)."
     )]
-    InterestAdjustedDueToEarlyWithdrawal =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestAdjustedDueToEarlyWithdrawal, // same ordinal as derivation source for type conversions
+    InterestAdjustedDueToEarlyWithdrawal = DTCAdjustmentPaymentSubReasonV2Code.InterestAdjustedDueToEarlyWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest allocated in error first payment on &quot;date user defined&quot;.
@@ -826,8 +790,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that the interest due on the above CUSIP was erroneously paid to you by the issuer although the certificate of deposit was transferred to CEDE (DTCC) prior to the interest payment date."
     )]
-    InterestDueWasErroneouslyPaidToYouByIssuer =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestDueWasErroneouslyPaidToYouByIssuer, // same ordinal as derivation source for type conversions
+    InterestDueWasErroneouslyPaidToYouByIssuer = DTCAdjustmentPaymentSubReasonV2Code.InterestDueWasErroneouslyPaidToYouByIssuer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest or dividend due on conversion related adjustment.
@@ -838,8 +801,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for interest or dividend due on conversion related adjustment."
     )]
-    InterestorDividendDueOnConversion =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestorDividendDueOnConversion, // same ordinal as derivation source for type conversions
+    InterestorDividendDueOnConversion = DTCAdjustmentPaymentSubReasonV2Code.InterestorDividendDueOnConversion, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest or dividend due on merger related adjustment.
@@ -850,8 +812,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for interest or dividend due on merger related adjustment."
     )]
-    InterestOrDividendDueOnMerger =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnMerger, // same ordinal as derivation source for type conversions
+    InterestOrDividendDueOnMerger = DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnMerger, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest or dividend due on redemption.
@@ -860,8 +821,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SAR7")]
     [IsoId("_QQMV4cMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is for interest or dividend due on redemption.")]
-    InterestOrDividendDueOnRedemption =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnRedemption, // same ordinal as derivation source for type conversions
+    InterestOrDividendDueOnRedemption = DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnRedemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest or dividend due on repayment option.
@@ -870,8 +830,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SAP7")]
     [IsoId("_QWvCwcMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is for interest or dividend due on repayment option.")]
-    InterestOrDividendDueOnRepaymentOption =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnRepaymentOption, // same ordinal as derivation source for type conversions
+    InterestOrDividendDueOnRepaymentOption = DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnRepaymentOption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for interest or dividend due on tender.
@@ -880,8 +839,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SAT7")]
     [IsoId("_QdIlscMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is for interest or dividend due on tender.")]
-    InterestOrDividendDueOnTender =
-        DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnTender, // same ordinal as derivation source for type conversions
+    InterestOrDividendDueOnTender = DTCAdjustmentPaymentSubReasonV2Code.InterestOrDividendDueOnTender, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that interest pays at maturity. Allocated in error on user defined date.
@@ -903,8 +861,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for that your interim position was adjusted for deliver order activity."
     )]
-    InterimPositionAdjustedForDeliverOrderActivity =
-        DTCAdjustmentPaymentSubReasonV2Code.InterimPositionAdjustedForDeliverOrderActivity, // same ordinal as derivation source for type conversions
+    InterimPositionAdjustedForDeliverOrderActivity = DTCAdjustmentPaymentSubReasonV2Code.InterimPositionAdjustedForDeliverOrderActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that DTCC investment identification related adjustment.
@@ -915,8 +872,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that DTCC investment identification related adjustment."
     )]
-    InvestmentIdentificationAdjustment =
-        DTCAdjustmentPaymentSubReasonV2Code.InvestmentIdentificationAdjustment, // same ordinal as derivation source for type conversions
+    InvestmentIdentificationAdjustment = DTCAdjustmentPaymentSubReasonV2Code.InvestmentIdentificationAdjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for issue in default related adjustment.
@@ -947,8 +903,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for late announcement activity due bill activity related adjustment."
     )]
-    LateAnnouncementActivityDueBillActivity =
-        DTCAdjustmentPaymentSubReasonV2Code.LateAnnouncementActivityDueBillActivity, // same ordinal as derivation source for type conversions
+    LateAnnouncementActivityDueBillActivity = DTCAdjustmentPaymentSubReasonV2Code.LateAnnouncementActivityDueBillActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for that the adjustment related to the deposit of lost certificate over the record date was registered in the name of your good selves.
@@ -959,8 +914,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for that the adjustment related to the deposit of lost certificate over the record date was registered in the name of your good selves."
     )]
-    LostCertificateRegisteredInTheNameOfYourGoodselves =
-        DTCAdjustmentPaymentSubReasonV2Code.LostCertificateRegisteredInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
+    LostCertificateRegisteredInTheNameOfYourGoodselves = DTCAdjustmentPaymentSubReasonV2Code.LostCertificateRegisteredInTheNameOfYourGoodselves, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for withdrawal by transfer - lost certificate over the record date was registered in the name of your customer.
@@ -971,8 +925,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for withdrawal by transfer - lost certificate over the record date was registered in the name of your customer."
     )]
-    LostCertificateWasRegisteredInTheNameOfYourCustomer =
-        DTCAdjustmentPaymentSubReasonV2Code.LostCertificateWasRegisteredInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
+    LostCertificateWasRegisteredInTheNameOfYourCustomer = DTCAdjustmentPaymentSubReasonV2Code.LostCertificateWasRegisteredInTheNameOfYourCustomer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for adjustment related to the deposit of lost certificate over the record date that was registered in the name of your nominee.
@@ -983,8 +936,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for adjustment related to the deposit of lost certificate over the record date that was registered in the name of your nominee."
     )]
-    LostCertificateWasRegisteredInTheNameOfYourNominee =
-        DTCAdjustmentPaymentSubReasonV2Code.LostCertificateWasRegisteredInTheNameOfYourNominee, // same ordinal as derivation source for type conversions
+    LostCertificateWasRegisteredInTheNameOfYourNominee = DTCAdjustmentPaymentSubReasonV2Code.LostCertificateWasRegisteredInTheNameOfYourNominee, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for adjustment made for the Midwest depository (6942).
@@ -1024,8 +976,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for muni bearer bond coupon adjustment excess coupon(s) withdrawn on user defined date."
     )]
-    MuniBearerBondCouponAdjustmentExcessCouponsWithdrawn =
-        DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentExcessCouponsWithdrawn, // same ordinal as derivation source for type conversions
+    MuniBearerBondCouponAdjustmentExcessCouponsWithdrawn = DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentExcessCouponsWithdrawn, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for non allocation for fail tracking related adjustment.
@@ -1047,8 +998,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for optional dividend (ops) allocation related adjustment."
     )]
-    OptionalDividendAllocationAdjustment =
-        DTCAdjustmentPaymentSubReasonV2Code.OptionalDividendAllocationAdjustment, // same ordinal as derivation source for type conversions
+    OptionalDividendAllocationAdjustment = DTCAdjustmentPaymentSubReasonV2Code.OptionalDividendAllocationAdjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for part claim payment.
@@ -1077,8 +1027,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that your record date position was adjusted for deposit activity."
     )]
-    PositionAdjustedForDepositActivity =
-        DTCAdjustmentPaymentSubReasonV2Code.PositionAdjustedForDepositActivity, // same ordinal as derivation source for type conversions
+    PositionAdjustedForDepositActivity = DTCAdjustmentPaymentSubReasonV2Code.PositionAdjustedForDepositActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that your position was reinstated for a withdrawal by transfer. However the certificates(s) were issued and outstanding over the record date in the name of your customer(s).
@@ -1089,8 +1038,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that your position was reinstated for a withdrawal by transfer. However the certificates(s) were issued and outstanding over the record date in the name of your customer(s)."
     )]
-    PositionReinstatedCertificatesIssuedAndOutstanding =
-        DTCAdjustmentPaymentSubReasonV2Code.PositionReinstatedCertificatesIssuedAndOutstanding, // same ordinal as derivation source for type conversions
+    PositionReinstatedCertificatesIssuedAndOutstanding = DTCAdjustmentPaymentSubReasonV2Code.PositionReinstatedCertificatesIssuedAndOutstanding, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reserved for new user defined reason codes.
@@ -1121,8 +1069,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that payment of full avoid fiscal tax refund (equal to 42.5% of the dividend)."
     )]
-    PaymentOfFullAvoidFiscalTaxRefund =
-        DTCAdjustmentPaymentSubReasonV2Code.PaymentOfFullAvoidFiscalTaxRefund, // same ordinal as derivation source for type conversions
+    PaymentOfFullAvoidFiscalTaxRefund = DTCAdjustmentPaymentSubReasonV2Code.PaymentOfFullAvoidFiscalTaxRefund, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that payment of partial avoid fiscal tax refund (equal to 15% of the dividend).
@@ -1133,8 +1080,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that payment of partial avoid fiscal tax refund (equal to 15% of the dividend)."
     )]
-    PaymentOfPartialAvoidFiscalTaxRefund =
-        DTCAdjustmentPaymentSubReasonV2Code.PaymentOfPartialAvoidFiscalTaxRefund, // same ordinal as derivation source for type conversions
+    PaymentOfPartialAvoidFiscalTaxRefund = DTCAdjustmentPaymentSubReasonV2Code.PaymentOfPartialAvoidFiscalTaxRefund, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for adjustment made for the Philadelphia depository (6070).
@@ -1165,8 +1111,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for post date change for fail tracking related adjustment."
     )]
-    PostDateChangeForFailTracking =
-        DTCAdjustmentPaymentSubReasonV2Code.PostDateChangeForFailTracking, // same ordinal as derivation source for type conversions
+    PostDateChangeForFailTracking = DTCAdjustmentPaymentSubReasonV2Code.PostDateChangeForFailTracking, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for part-claim reversal.
@@ -1186,8 +1131,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for muni bearer bond coupon adjustment. Your interim position was adjusted for deposit activity."
     )]
-    MuniBearerBondCouponPositionAdjustedForDepositActivity =
-        DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponPositionAdjustedForDepositActivity, // same ordinal as derivation source for type conversions
+    MuniBearerBondCouponPositionAdjustedForDepositActivity = DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponPositionAdjustedForDepositActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for muni bearer bond coupon adjustment excess coupon(s) deposited on user defined date.
@@ -1198,8 +1142,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for muni bearer bond coupon adjustment excess coupon(s) deposited on user defined date."
     )]
-    MuniBearerBondCouponAdjustmentExcessCouponsDeposited =
-        DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentExcessCouponsDeposited, // same ordinal as derivation source for type conversions
+    MuniBearerBondCouponAdjustmentExcessCouponsDeposited = DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentExcessCouponsDeposited, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for muni bearer bond coupon adjustment for coupon(s) missing from a withdrawal.
@@ -1210,8 +1153,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for muni bearer bond coupon adjustment for coupon(s) missing from a withdrawal."
     )]
-    MuniBearerBondCouponAdjustmentCouponsMissingFromWithdrawal =
-        DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentCouponsMissingFromWithdrawal, // same ordinal as derivation source for type conversions
+    MuniBearerBondCouponAdjustmentCouponsMissingFromWithdrawal = DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentCouponsMissingFromWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for muni bearer bond coupon adjustment for coupon(s) missing from a deposit related adjustment.
@@ -1222,8 +1164,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for muni bearer bond coupon adjustment for coupon(s) missing from a deposit related adjustment."
     )]
-    MuniBearerBondCouponAdjustmentCouponsMissingFromDeposit =
-        DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentCouponsMissingFromDeposit, // same ordinal as derivation source for type conversions
+    MuniBearerBondCouponAdjustmentCouponsMissingFromDeposit = DTCAdjustmentPaymentSubReasonV2Code.MuniBearerBondCouponAdjustmentCouponsMissingFromDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation of a pay in kind distribution.
@@ -1243,8 +1184,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for that you deposited securities that were previously called. The agent paid DTCC the redemption proceeds. This adjustment is to pass these proceeds on to you. Your free account security position will be adjusted (shorted) today for the called quantity."
     )]
-    PreviouslyCalledCertificatesFundsDelivery =
-        DTCAdjustmentPaymentSubReasonV2Code.PreviouslyCalledCertificatesFundsDelivery, // same ordinal as derivation source for type conversions
+    PreviouslyCalledCertificatesFundsDelivery = DTCAdjustmentPaymentSubReasonV2Code.PreviouslyCalledCertificatesFundsDelivery, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for allocation adjustment for dividend reinvestment due to price correction by the agent.
@@ -1255,8 +1195,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for allocation adjustment for dividend reinvestment due to price correction by the agent."
     )]
-    PriceCorrectionDividendReinvestment =
-        DTCAdjustmentPaymentSubReasonV2Code.PriceCorrectionDividendReinvestment, // same ordinal as derivation source for type conversions
+    PriceCorrectionDividendReinvestment = DTCAdjustmentPaymentSubReasonV2Code.PriceCorrectionDividendReinvestment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for proceeds from sale of.
@@ -1276,8 +1215,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for proceeds resulting from a (buy) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039)."
     )]
-    ProceedsFromBuyTransactionInDividendTradingAccount =
-        DTCAdjustmentPaymentSubReasonV2Code.ProceedsFromBuyTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
+    ProceedsFromBuyTransactionInDividendTradingAccount = DTCAdjustmentPaymentSubReasonV2Code.ProceedsFromBuyTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for proceeds resulting from a (sell) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039).
@@ -1288,8 +1226,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for proceeds resulting from a (sell) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039)."
     )]
-    ProceedsFromSellTransactionInDividendTradingAccount =
-        DTCAdjustmentPaymentSubReasonV2Code.ProceedsFromSellTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
+    ProceedsFromSellTransactionInDividendTradingAccount = DTCAdjustmentPaymentSubReasonV2Code.ProceedsFromSellTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that this allocation was adjusted for a rate change. Please refer to DIVA comment field for additional information.
@@ -1333,8 +1270,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that our record date position was adjusted for a withdrawal by transfer activity."
     )]
-    RecordDatePositionAdjustedForWithdrawalByTransfer =
-        DTCAdjustmentPaymentSubReasonV2Code.RecordDatePositionAdjustedForWithdrawalByTransfer, // same ordinal as derivation source for type conversions
+    RecordDatePositionAdjustedForWithdrawalByTransfer = DTCAdjustmentPaymentSubReasonV2Code.RecordDatePositionAdjustedForWithdrawalByTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC redemption related adjustment.
@@ -1352,8 +1288,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SGLP")]
     [IsoId("_YdXLocMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is for redemption payment due to pledge release.")]
-    RedemptionPaymentDueToPledgeRelease =
-        DTCAdjustmentPaymentSubReasonV2Code.RedemptionPaymentDueToPledgeRelease, // same ordinal as derivation source for type conversions
+    RedemptionPaymentDueToPledgeRelease = DTCAdjustmentPaymentSubReasonV2Code.RedemptionPaymentDueToPledgeRelease, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is that the 25% French withholding rate has been revised. This adjustment is based on the refunded tax rate.
@@ -1415,8 +1350,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for reorganisation related adjustment on user defined date."
     )]
-    ReorganisationRelatedAdjustment =
-        DTCAdjustmentPaymentSubReasonV2Code.ReorganisationRelatedAdjustment, // same ordinal as derivation source for type conversions
+    ReorganisationRelatedAdjustment = DTCAdjustmentPaymentSubReasonV2Code.ReorganisationRelatedAdjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for Rep payment / charge.
@@ -1445,8 +1379,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for a reversal of an accrual claim payment related to a stock distribution payable on user defined date."
     )]
-    ReversalOfAccrualClaimPayment =
-        DTCAdjustmentPaymentSubReasonV2Code.ReversalOfAccrualClaimPayment, // same ordinal as derivation source for type conversions
+    ReversalOfAccrualClaimPayment = DTCAdjustmentPaymentSubReasonV2Code.ReversalOfAccrualClaimPayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for a reversal of a COD withdrawal related adjustment.
@@ -1488,8 +1421,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for share adjustment resulting from a (buy) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039)."
     )]
-    ShareAdjustmentFromBuyTransactionInDividendTradingAccount =
-        DTCAdjustmentPaymentSubReasonV2Code.ShareAdjustmentFromBuyTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
+    ShareAdjustmentFromBuyTransactionInDividendTradingAccount = DTCAdjustmentPaymentSubReasonV2Code.ShareAdjustmentFromBuyTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for share adjustment resulting from a (sell) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039).
@@ -1500,8 +1432,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for share adjustment resulting from a (sell) transaction affected in our DTCC/dividend trading account (#428‑10288‑1‑3‑039)."
     )]
-    ShareAdjustmentFromSellTransactionInDividendTradingAccount =
-        DTCAdjustmentPaymentSubReasonV2Code.ShareAdjustmentFromSellTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
+    ShareAdjustmentFromSellTransactionInDividendTradingAccount = DTCAdjustmentPaymentSubReasonV2Code.ShareAdjustmentFromSellTransactionInDividendTradingAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for an allocation of spinoff security.
@@ -1541,8 +1472,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for supplemental interim activity from Midwest (6942)."
     )]
-    SupplementalInterimActivityFromMidwest =
-        DTCAdjustmentPaymentSubReasonV2Code.SupplementalInterimActivityFromMidwest, // same ordinal as derivation source for type conversions
+    SupplementalInterimActivityFromMidwest = DTCAdjustmentPaymentSubReasonV2Code.SupplementalInterimActivityFromMidwest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for supplementary interim on user defined date.
@@ -1562,8 +1492,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for supplemental interim activity from Philadelphia (6070)."
     )]
-    SupplementalInterimActivityFromPhiladelphia =
-        DTCAdjustmentPaymentSubReasonV2Code.SupplementalInterimActivityFromPhiladelphia, // same ordinal as derivation source for type conversions
+    SupplementalInterimActivityFromPhiladelphia = DTCAdjustmentPaymentSubReasonV2Code.SupplementalInterimActivityFromPhiladelphia, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for supplemental interim activity related adjustment.
@@ -1581,8 +1510,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SAJA")]
     [IsoId("_bsv4wcMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is for revision of charge for withholding tax.")]
-    RevisionOfChargeForWithholdingTax =
-        DTCAdjustmentPaymentSubReasonV2Code.RevisionOfChargeForWithholdingTax, // same ordinal as derivation source for type conversions
+    RevisionOfChargeForWithholdingTax = DTCAdjustmentPaymentSubReasonV2Code.RevisionOfChargeForWithholdingTax, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is due to shares escheated to New York state in error. This is to reverse.
@@ -1593,8 +1521,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is due to shares escheated to New York state in error. This is to reverse."
     )]
-    ReverseOfSharesEscheatedToNYStateInError =
-        DTCAdjustmentPaymentSubReasonV2Code.ReverseOfSharesEscheatedToNYStateInError, // same ordinal as derivation source for type conversions
+    ReverseOfSharesEscheatedToNYStateInError = DTCAdjustmentPaymentSubReasonV2Code.ReverseOfSharesEscheatedToNYStateInError, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is due to a reverse of escheated amount of claim.
@@ -1603,8 +1530,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [EnumMember(Value = "SFAP")]
     [IsoId("_b0yaccMKEee-Vv_OVx0uAQ")]
     [Description(@"Adjustment sub-reason is due to a reverse of escheated amount of claim.")]
-    ReverseOfEscheatedAmountOfClaim =
-        DTCAdjustmentPaymentSubReasonV2Code.ReverseOfEscheatedAmountOfClaim, // same ordinal as derivation source for type conversions
+    ReverseOfEscheatedAmountOfClaim = DTCAdjustmentPaymentSubReasonV2Code.ReverseOfEscheatedAmountOfClaim, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for a reversal of a withdrawal by transfer adjustment.
@@ -1615,8 +1541,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for a reversal of a withdrawal by transfer adjustment."
     )]
-    ReversalOfWithdrawalByTransfer =
-        DTCAdjustmentPaymentSubReasonV2Code.ReversalOfWithdrawalByTransfer, // same ordinal as derivation source for type conversions
+    ReversalOfWithdrawalByTransfer = DTCAdjustmentPaymentSubReasonV2Code.ReversalOfWithdrawalByTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is to adjust allocation at 100% on your tax exempt instructions.
@@ -1678,8 +1603,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for adjustment made for a withdrawal by transfer that was not transferred into your clients name by the record date."
     )]
-    WithdrawalByTransferNotTransferredIntoClientsName =
-        DTCAdjustmentPaymentSubReasonV2Code.WithdrawalByTransferNotTransferredIntoClientsName, // same ordinal as derivation source for type conversions
+    WithdrawalByTransferNotTransferredIntoClientsName = DTCAdjustmentPaymentSubReasonV2Code.WithdrawalByTransferNotTransferredIntoClientsName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason code is for adjustment made for a withdrawal by transfer set up after the cut off date made transfer into your clients name.
@@ -1690,8 +1614,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason code is for adjustment made for a withdrawal by transfer set up after the cut off date made transfer into your clients name."
     )]
-    WithdrawalByTransferSetUpAfterCutOffDateTransferIntoClientsName =
-        DTCAdjustmentPaymentSubReasonV2Code.WithdrawalByTransferSetUpAfterCutOffDateTransferIntoClientsName, // same ordinal as derivation source for type conversions
+    WithdrawalByTransferSetUpAfterCutOffDateTransferIntoClientsName = DTCAdjustmentPaymentSubReasonV2Code.WithdrawalByTransferSetUpAfterCutOffDateTransferIntoClientsName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for DTCC WT related adjustment.
@@ -1711,8 +1634,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is that your record date position was adjusted for a w/t buy back withdrawal."
     )]
-    WithdrawalTransferBuyBackWithdrawal =
-        DTCAdjustmentPaymentSubReasonV2Code.WithdrawalTransferBuyBackWithdrawal, // same ordinal as derivation source for type conversions
+    WithdrawalTransferBuyBackWithdrawal = DTCAdjustmentPaymentSubReasonV2Code.WithdrawalTransferBuyBackWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is for adjustment to allocation to charge (user defined percentage) withholding tax in (user defined) country.
@@ -1723,8 +1645,7 @@ public enum DTCAdjustmentPaymentSubReason2Code
     [Description(
         @"Adjustment sub-reason is for adjustment to allocation to charge (user defined percentage) withholding tax in (user defined) country."
     )]
-    WithholdingTaxAdjustmentInUserDefinedCountry =
-        DTCAdjustmentPaymentSubReasonV2Code.WithholdingTaxAdjustmentInUserDefinedCountry, // same ordinal as derivation source for type conversions
+    WithholdingTaxAdjustmentInUserDefinedCountry = DTCAdjustmentPaymentSubReasonV2Code.WithholdingTaxAdjustmentInUserDefinedCountry, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjustment sub-reason is in response to your written inquiry.

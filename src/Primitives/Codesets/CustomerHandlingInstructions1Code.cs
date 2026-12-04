@@ -90,8 +90,7 @@ public enum CustomerHandlingInstructions1Code
     [Description(
         @"Indicates that a position in the underlying is traded for a futures position in the physical commodity markets."
     )]
-    ExchangeForPhysicalTransaction =
-        CustomerHandlingInstructionsCode.ExchangeForPhysicalTransaction, // same ordinal as derivation source for type conversions
+    ExchangeForPhysicalTransaction = CustomerHandlingInstructionsCode.ExchangeForPhysicalTransaction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Indicates that the order can only hit the imbalance during a call auction. The imbalance is the remaining quantity when other buy and sell orders are matched at the auction clearing price.

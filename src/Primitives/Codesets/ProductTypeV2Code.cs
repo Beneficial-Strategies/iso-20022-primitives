@@ -13,12 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_g9bYnwOEEeWs3sTa9Sj6Lg")]
 [Description(@"Specifies the type of product or financial instrument.")]
-[Derivations(
-    typeof(ProductType4Code),
-    typeof(ProductType5Code),
-    typeof(ProductType6Code),
-    typeof(ProductType7Code)
-)]
+[Derivations(typeof(DebtIssuerType1Code), typeof(ProductType4Code), typeof(ProductType5Code), typeof(ProductType6Code), typeof(ProductType7Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ProductTypeV2Code>))]
 public enum ProductTypeV2Code
 {
@@ -203,4 +198,25 @@ public enum ProductTypeV2Code
     [IsoId("_qxLCYDXvEemdWfjs3tykFQ")]
     [Description(@"Asset type is sovereign.")]
     Sovereign,
+
+    /// <summary>
+    /// Supranational entities refer to global entities that are not based in a specific nation. More specifically, a supranational entity has members that exist in multiple countries. Examples of supranational entities that issue bonds are the World Bank or the European Investment Bank. Like government bonds, these bonds are typically quite highly rated.
+    /// A supranational entity may issue bonds to fund its operations, and pay out coupon payments through operational revenue.
+    /// Encoded/decoded by serializers as &quot;SUPR&quot;.
+    /// </summary>
+    [EnumMember(Value = "SUPR")]
+    [IsoId("_9bmXcIrWEe-RMan1tLkKgA")]
+    [Description(@"Supranational entities refer to global entities that are not based in a specific nation. More specifically, a supranational entity has members that exist in multiple countries. Examples of supranational entities that issue bonds are the World Bank or the European Investment Bank. Like government bonds, these bonds are typically quite highly rated.
+
+A supranational entity may issue bonds to fund its operations, and pay out coupon payments through operational revenue.")]
+    SupranationalEntities,
+
+    /// <summary>
+    /// Firms or governments may issue bonds for special projects or through special purpose vehicles. These bonds are tied to a specific project, such as an infrastructure build. The bond proceeds are then used to finance that project, and the coupon payments and principal are paid out through the project’s revenue.
+    /// Encoded/decoded by serializers as &quot;SPVS&quot;.
+    /// </summary>
+    [EnumMember(Value = "SPVS")]
+    [IsoId("_QkvLgIrXEe-RMan1tLkKgA")]
+    [Description(@"Firms or governments may issue bonds for special projects or through special purpose vehicles. These bonds are tied to a specific project, such as an infrastructure build. The bond proceeds are then used to finance that project, and the coupon payments and principal are paid out through the project’s revenue.")]
+    SpecialProjectsAndSpecialPurposeVehicles,
 }

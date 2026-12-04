@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Location category code of the place where the merchant actually performed the transaction."
 )]
-[Derivations(typeof(LocationCategory4Code))]
+[Derivations(typeof(LocationCategory3Code), typeof(LocationCategory4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<LocationCategoryV2Code>))]
 public enum LocationCategoryV2Code
 {

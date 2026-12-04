@@ -26,8 +26,7 @@ public enum Exemption2Code
     [Description(
         @"Payment is processed in a environment where strong customer authentication is inappropriate."
     )]
-    TransportFareOrParkingFeeUnattendedPaymentExemption =
-        ExemptionCode.TransportFareOrParkingFeeUnattendedPaymentExemption, // same ordinal as derivation source for type conversions
+    TransportFareOrParkingFeeUnattendedPaymentExemption = ExemptionCode.TransportFareOrParkingFeeUnattendedPaymentExemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cardholder has enrolled the Card Acceptor in the exemption list of strong customer authentication.

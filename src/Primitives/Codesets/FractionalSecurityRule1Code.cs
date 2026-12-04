@@ -46,6 +46,5 @@ public enum FractionalSecurityRule1Code
     [Description(
         @"Round Down x and below beneficial owner fractions, where x is the rounding factor. For an example if rounding factor is 0.6 this means that fractional units greater than or equal to 6 will be rounded up and less than 6 will be rounded down."
     )]
-    BeneficialOwnerRoundDownXAndBelow =
-        FractionalSecurityRuleCode.BeneficialOwnerRoundDownXAndBelow, // same ordinal as derivation source for type conversions
+    BeneficialOwnerRoundDownXAndBelow = FractionalSecurityRuleCode.BeneficialOwnerRoundDownXAndBelow, // same ordinal as derivation source for type conversions
 }

@@ -53,8 +53,7 @@ public enum InvestigationRejection1Code
     [EnumMember(Value = "PCOR")]
     [IsoId("_abwLN9p-Ed-ak6NoX_4Aeg_-283942334")]
     [Description(@"Used when the payment instruction has previously been cancelled or rejected.")]
-    PaymentPreviouslyCancelledOrRejected =
-        InvestigationRejectionCode.PaymentPreviouslyCancelledOrRejected, // same ordinal as derivation source for type conversions
+    PaymentPreviouslyCancelledOrRejected = InvestigationRejectionCode.PaymentPreviouslyCancelledOrRejected, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Wrong message has been used in the investigation workflow.

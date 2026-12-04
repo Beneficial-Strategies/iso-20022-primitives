@@ -72,6 +72,5 @@ public enum StandingOrderQueryType1Code
     [Description(
         @"Used to query a specific standing order within a link set of sequenced liquidity transfer standing orders. The link set is a collection of standing order defined in a specific sequence."
     )]
-    StandingOrderDetailsWithinLinkSet =
-        StandingOrderQueryTypeCode.StandingOrderDetailsWithinLinkSet, // same ordinal as derivation source for type conversions
+    StandingOrderDetailsWithinLinkSet = StandingOrderQueryTypeCode.StandingOrderDetailsWithinLinkSet, // same ordinal as derivation source for type conversions
 }

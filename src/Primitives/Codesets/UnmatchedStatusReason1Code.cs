@@ -181,8 +181,7 @@ public enum UnmatchedStatusReason1Code
     [EnumMember(Value = "REPP")]
     [IsoId("_Y7y0Vdp-Ed-ak6NoX_4Aeg_689720459")]
     [Description(@"Repurchase premium amount does not match.")]
-    DisagreementRepurchasePremiumAmount =
-        UnmatchedStatusReasonCode.DisagreementRepurchasePremiumAmount, // same ordinal as derivation source for type conversions
+    DisagreementRepurchasePremiumAmount = UnmatchedStatusReasonCode.DisagreementRepurchasePremiumAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counterparty&apos;s instructions is for physical settlement, and yours is not, or vice versa.
@@ -240,8 +239,7 @@ public enum UnmatchedStatusReason1Code
     [EnumMember(Value = "FORF")]
     [IsoId("_Y77-Qdp-Ed-ak6NoX_4Aeg_689720472")]
     [Description(@"Repurchase forfeit amount does not match.")]
-    DisagreementForfeitRepurchaseamount =
-        UnmatchedStatusReasonCode.DisagreementForfeitRepurchaseamount, // same ordinal as derivation source for type conversions
+    DisagreementForfeitRepurchaseamount = UnmatchedStatusReasonCode.DisagreementForfeitRepurchaseamount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Discrepancies exist in the registration details linked to the transaction.
@@ -306,8 +304,7 @@ public enum UnmatchedStatusReason1Code
     [EnumMember(Value = "NCRR")]
     [IsoId("_Y77-SNp-Ed-ak6NoX_4Aeg_689720487")]
     [Description(@"Counterparty disagrees with the currency of the settlement amount.")]
-    DisagreementCurrencySettlementAmount =
-        UnmatchedStatusReasonCode.DisagreementCurrencySettlementAmount, // same ordinal as derivation source for type conversions
+    DisagreementCurrencySettlementAmount = UnmatchedStatusReasonCode.DisagreementCurrencySettlementAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Matching process has not yet started.
@@ -363,6 +360,5 @@ public enum UnmatchedStatusReason1Code
     [EnumMember(Value = "ICUS")]
     [IsoId("_Y8FvQ9p-Ed-ak6NoX_4Aeg_689720493")]
     [Description(@"Incorrect delivering or receiving custodian.")]
-    DisagreementReceivingOrDeliveringCustodian =
-        UnmatchedStatusReasonCode.DisagreementReceivingOrDeliveringCustodian, // same ordinal as derivation source for type conversions
+    DisagreementReceivingOrDeliveringCustodian = UnmatchedStatusReasonCode.DisagreementReceivingOrDeliveringCustodian, // same ordinal as derivation source for type conversions
 }

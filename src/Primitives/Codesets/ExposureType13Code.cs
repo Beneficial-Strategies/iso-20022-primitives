@@ -313,8 +313,7 @@ public enum ExposureType13Code
     [Description(
         @"Total initial margin on outstanding liquidity providing open market operations."
     )]
-    TotalInitialMarginOnOutstandingLiquidity =
-        ExposureTypeV3Code.TotalInitialMarginOnOutstandingLiquidity, // same ordinal as derivation source for type conversions
+    TotalInitialMarginOnOutstandingLiquidity = ExposureTypeV3Code.TotalInitialMarginOnOutstandingLiquidity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total open market credit operations interest.
@@ -323,8 +322,7 @@ public enum ExposureType13Code
     [EnumMember(Value = "EOMI")]
     [IsoId("_Sr65sSgvEeyn17RQIQtLkQ")]
     [Description(@"Total open market credit operations interest.")]
-    TotalOpenMarketCreditOperationsInterest =
-        ExposureTypeV3Code.TotalOpenMarketCreditOperationsInterest, // same ordinal as derivation source for type conversions
+    TotalOpenMarketCreditOperationsInterest = ExposureTypeV3Code.TotalOpenMarketCreditOperationsInterest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trading of treasury bonds.

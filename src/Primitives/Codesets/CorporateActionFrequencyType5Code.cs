@@ -69,6 +69,5 @@ public enum CorporateActionFrequencyType5Code
     [EnumMember(Value = "SPRE")]
     [IsoId("_5TuGoWK-EeWR9ZSfjmHwUA")]
     [Description(@"Special Dividend with reinvestment component.")]
-    SpecialDividendWithReinvestment =
-        CorporateActionFrequencyTypeV2Code.SpecialDividendWithReinvestment, // same ordinal as derivation source for type conversions
+    SpecialDividendWithReinvestment = CorporateActionFrequencyTypeV2Code.SpecialDividendWithReinvestment, // same ordinal as derivation source for type conversions
 }

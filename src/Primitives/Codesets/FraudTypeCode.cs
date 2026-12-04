@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_aFPakHa6Eeef9c2nwgY9Xw")]
 [Description(@"Type of confirmed fraud.")]
-[Derivations(typeof(FraudType1Code))]
+[Derivations(typeof(FraudType1Code), typeof(FraudType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FraudTypeCode>))]
 public enum FraudTypeCode
 {

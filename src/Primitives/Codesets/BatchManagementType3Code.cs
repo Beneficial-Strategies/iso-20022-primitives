@@ -18,22 +18,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum BatchManagementType3Code
 {
     /// <summary>
-    /// Acknowledgement response by the destination to the originator (used with a notification message exclusively).
-    /// Encoded/decoded by serializers as &quot;AKRP&quot;.
-    /// </summary>
-    [EnumMember(Value = "AKRP")]
-    [IsoId("_p9sf8xQgEfC_aaedwHHlmw")]
-    [Description(@"Acknowledgement response by the destination to the originator (used with a notification message exclusively).")]
-    AcknowledgementResponse = BatchManagementTypeCode.AcknowledgementResponse,
-
-    /// <summary>
     /// Acknowledgement requested by the originator to the destination (used with a notification message exclusively).
     /// Encoded/decoded by serializers as &quot;AKRQ&quot;.
     /// </summary>
     [EnumMember(Value = "AKRQ")]
     [IsoId("_p9sf8RQgEfC_aaedwHHlmw")]
     [Description(@"Acknowledgement requested by the originator to the destination (used with a notification message exclusively).")]
-    AcknowledgementRequest = BatchManagementTypeCode.AcknowledgementRequest,
+    AcknowledgementRequest = BatchManagementTypeCode.AcknowledgementRequest, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Acknowledgement response by the destination to the originator (used with a notification message exclusively).
+    /// Encoded/decoded by serializers as &quot;AKRP&quot;.
+    /// </summary>
+    [EnumMember(Value = "AKRP")]
+    [IsoId("_p9sf8xQgEfC_aaedwHHlmw")]
+    [Description(@"Acknowledgement response by the destination to the originator (used with a notification message exclusively).")]
+    AcknowledgementResponse = BatchManagementTypeCode.AcknowledgementResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// End of a collection or batch by the originator (used with a request message exclusively).
@@ -42,7 +42,7 @@ public enum BatchManagementType3Code
     [EnumMember(Value = "ENDB")]
     [IsoId("_p9sf9RQgEfC_aaedwHHlmw")]
     [Description(@"End of a collection or batch by the originator (used with a request message exclusively).")]
-    End = BatchManagementTypeCode.End,
+    End = BatchManagementTypeCode.End, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Contains a list of batch or collection identifications.
@@ -51,7 +51,7 @@ public enum BatchManagementType3Code
     [EnumMember(Value = "IDNT")]
     [IsoId("_p9sf9xQgEfC_aaedwHHlmw")]
     [Description(@"Contains a list of batch or collection identifications.")]
-    IdentificationList = BatchManagementTypeCode.IdentificationList,
+    IdentificationList = BatchManagementTypeCode.IdentificationList, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A request to resend a batch or collection.
@@ -60,7 +60,7 @@ public enum BatchManagementType3Code
     [EnumMember(Value = "RERQ")]
     [IsoId("_p9sf_RQgEfC_aaedwHHlmw")]
     [Description(@"A request to resend a batch or collection.")]
-    ResendRequest = BatchManagementTypeCode.ResendRequest,
+    ResendRequest = BatchManagementTypeCode.ResendRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Initiation of a collection or batch by the originator (used with a request message exclusively).
@@ -69,5 +69,5 @@ public enum BatchManagementType3Code
     [EnumMember(Value = "STRT")]
     [IsoId("_p9sf_xQgEfC_aaedwHHlmw")]
     [Description(@"Initiation of a collection or batch by the originator (used with a request message exclusively).")]
-    Start = BatchManagementTypeCode.Start,
+    Start = BatchManagementTypeCode.Start, // same ordinal as derivation source for type conversions
 }

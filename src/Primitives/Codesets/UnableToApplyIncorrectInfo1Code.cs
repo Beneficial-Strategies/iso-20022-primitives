@@ -52,8 +52,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN04")]
     [IsoId("_Vncuttp-Ed-ak6NoX_4Aeg_-121793630")]
     [Description(@"RequestedExecutionDate is incorrect.")]
-    IncorrectRequestedExecutionDate =
-        UnableToApplyIncorrectInfoCode.IncorrectRequestedExecutionDate, // same ordinal as derivation source for type conversions
+    IncorrectRequestedExecutionDate = UnableToApplyIncorrectInfoCode.IncorrectRequestedExecutionDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// ValueDate is incorrect.
@@ -71,8 +70,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN06")]
     [IsoId("_VncuuNp-Ed-ak6NoX_4Aeg_-121793570")]
     [Description(@"InterbankSettledAmount is incorrect.")]
-    IncorrectInterbankSettledAmount =
-        UnableToApplyIncorrectInfoCode.IncorrectInterbankSettledAmount, // same ordinal as derivation source for type conversions
+    IncorrectInterbankSettledAmount = UnableToApplyIncorrectInfoCode.IncorrectInterbankSettledAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor is incorrect.
@@ -108,8 +106,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN10")]
     [IsoId("_Vnmfs9p-Ed-ak6NoX_4Aeg_-121793198")]
     [Description(@"ThirdReimbursementInstitution is incorrect.")]
-    IncorrectThirdReimbursementInstitution =
-        UnableToApplyIncorrectInfoCode.IncorrectThirdReimbursementInstitution, // same ordinal as derivation source for type conversions
+    IncorrectThirdReimbursementInstitution = UnableToApplyIncorrectInfoCode.IncorrectThirdReimbursementInstitution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// PaymentScheme is incorrect.
@@ -127,8 +124,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN12")]
     [IsoId("_Vnmftdp-Ed-ak6NoX_4Aeg_-121793121")]
     [Description(@"AccountOfBeneficiaryInstitution is incorrect.")]
-    IncorrectAccountOfBeneficiaryInstitution =
-        UnableToApplyIncorrectInfoCode.IncorrectAccountOfBeneficiaryInstitution, // same ordinal as derivation source for type conversions
+    IncorrectAccountOfBeneficiaryInstitution = UnableToApplyIncorrectInfoCode.IncorrectAccountOfBeneficiaryInstitution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Creditor is incorrect.
@@ -182,8 +178,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN18")]
     [IsoId("_Vnvpodp-Ed-ak6NoX_4Aeg_-121792519")]
     [Description(@"SenderToReceiverInformation is incorrect.")]
-    IncorrectSenderToReceiverInformation =
-        UnableToApplyIncorrectInfoCode.IncorrectSenderToReceiverInformation, // same ordinal as derivation source for type conversions
+    IncorrectSenderToReceiverInformation = UnableToApplyIncorrectInfoCode.IncorrectSenderToReceiverInformation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// InstructionForFinalAgent is incorrect.
@@ -192,8 +187,7 @@ public enum UnableToApplyIncorrectInfo1Code
     [EnumMember(Value = "IN19")]
     [IsoId("_Vnvpotp-Ed-ak6NoX_4Aeg_-121792267")]
     [Description(@"InstructionForFinalAgent is incorrect.")]
-    IncorrectInstructionForFinalAgent =
-        UnableToApplyIncorrectInfoCode.IncorrectInstructionForFinalAgent, // same ordinal as derivation source for type conversions
+    IncorrectInstructionForFinalAgent = UnableToApplyIncorrectInfoCode.IncorrectInstructionForFinalAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name and Account of Creditor mismatched.

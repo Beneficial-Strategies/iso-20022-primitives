@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_ZLby1dp-Ed-ak6NoX_4Aeg_1690826366")]
 [Description(@"Specifies the date of settlement, in coded form.")]
-[DerivedFrom(typeof(SettlementDateCode))]
+[DerivedFrom(typeof(SettlementDateV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<SettlementDate4Code>))]
 public enum SettlementDate4Code
 {
@@ -22,7 +22,7 @@ public enum SettlementDate4Code
     /// Encoded/decoded by serializers as &quot;WISS&quot;.
     /// </summary>
     [EnumMember(Value = "WISS")]
-    [IsoId("_ZLby1tp-Ed-ak6NoX_4Aeg_1853523100")]
+    [IsoId("_kgJqIUWrEe6RZYUnHXjemQ")]
     [Description(@"Settlement is to be done when the security is issued.")]
-    WhenIssued = SettlementDateCode.WhenIssued, // same ordinal as derivation source for type conversions
+    WhenIssued = SettlementDateV2Code.WhenIssued, // same ordinal as derivation source for type conversions
 }

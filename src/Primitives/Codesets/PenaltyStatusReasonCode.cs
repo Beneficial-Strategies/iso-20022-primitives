@@ -18,33 +18,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PenaltyStatusReasonCode
 {
     /// <summary>
-    /// Specifies that due to a specific corporate action, the security does no longer exists.
-    /// Encoded/decoded by serializers as &quot;CORP&quot;.
+    /// Penalty has been updated.
+    /// Encoded/decoded by serializers as &quot;UPDT&quot;.
     /// </summary>
-    [EnumMember(Value = "CORP")]
-    [IsoId("_FCpQBx-JEeuwwezkzufkMw")]
-    [Description(@"Specifies that due to a specific corporate action, the security does no longer exists.")]
-    CorporateAction = 1,
+    [EnumMember(Value = "UPDT")]
+    [IsoId("_FCpQBB-JEeuwwezkzufkMw")]
+    [Description(@"Penalty has been updated.")]
+    Updated = 1,
 
     /// <summary>
-    /// Penalty was removed because insolvency proceedings are opened against the failing participant.
-    /// Encoded/decoded by serializers as &quot;INSO&quot;.
+    /// Penalty has been switched between the failing and non-failing party.
+    /// Encoded/decoded by serializers as &quot;SWIC&quot;.
     /// </summary>
-    [EnumMember(Value = "INSO")]
-    [IsoId("_FCpQAR-JEeuwwezkzufkMw")]
-    [Description(
-        @"Penalty was removed becuase insolvency proceedings are opened against the failing participant."
-    )]
-    Insolvency,
-
-    /// <summary>
-    /// Penalty is not computed because the settlement has been internalised.
-    /// Encoded/decoded by serializers as &quot;INTS&quot;.
-    /// </summary>
-    [EnumMember(Value = "INTS")]
-    [IsoId("_RHrIER-JEeuwwezkzufkMw")]
-    [Description(@"Penalty is not computed because the settlement has been internalised.")]
-    InternalisedSettlement,
+    [EnumMember(Value = "SWIC")]
+    [IsoId("_FCpQBR-JEeuwwezkzufkMw")]
+    [Description(@"Penalty has been switched between the failing and non-failing party.")]
+    Switched,
 
     /// <summary>
     /// Penalty is new.
@@ -54,24 +43,6 @@ public enum PenaltyStatusReasonCode
     [IsoId("_FCpQAB-JEeuwwezkzufkMw")]
     [Description(@"Penalty is new.")]
     NewPenalty,
-
-    /// <summary>
-    /// Penalty is not computed or removed because the security is not subject to penalties.
-    /// Encoded/decoded by serializers as &quot;NOSU&quot;.
-    /// </summary>
-    [EnumMember(Value = "NOSU")]
-    [IsoId("_UavaUB-UEeuwwezkzufkMw")]
-    [Description(@"Penalty is not computed or removed because the security is not subject to penalties.")]
-    NotSubject,
-
-    /// <summary>
-    /// See narrative.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_FCpP_h-JEeuwwezkzufkMw")]
-    [Description(@"See narrative.")]
-    Other,
 
     /// <summary>
     /// Re-allocation of a late matching fail penalty from the instructing party to the delivering/receiving party.
@@ -85,6 +56,24 @@ public enum PenaltyStatusReasonCode
     Reallocated,
 
     /// <summary>
+    /// See narrative.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_FCpP_h-JEeuwwezkzufkMw")]
+    [Description(@"See narrative.")]
+    Other,
+
+    /// <summary>
+    /// Specifies that due to a specific corporate action, the security does no longer exists.
+    /// Encoded/decoded by serializers as &quot;CORP&quot;.
+    /// </summary>
+    [EnumMember(Value = "CORP")]
+    [IsoId("_FCpQBx-JEeuwwezkzufkMw")]
+    [Description(@"Specifies that due to a specific corporate action, the security does no longer exists.")]
+    CorporateAction,
+
+    /// <summary>
     /// Settlement on multiple platforms where one of the platforms is closed for settlement (either cash or securities).
     /// Encoded/decoded by serializers as &quot;SEMP&quot;.
     /// </summary>
@@ -94,6 +83,17 @@ public enum PenaltyStatusReasonCode
         @"Settlement on multiple platforms where one of the platforms is closed for settlement (either cash or securities)."
     )]
     SettlementOnMultiplePlatforms,
+
+    /// <summary>
+    /// Penalty was removed because insolvency proceedings are opened against the failing participant.
+    /// Encoded/decoded by serializers as &quot;INSO&quot;.
+    /// </summary>
+    [EnumMember(Value = "INSO")]
+    [IsoId("_FCpQAR-JEeuwwezkzufkMw")]
+    [Description(
+        @"Penalty was removed becuase insolvency proceedings are opened against the failing participant."
+    )]
+    Insolvency,
 
     /// <summary>
     /// Penalty was removed because of ISIN suspension from settlement due to a reconciliation issue under Article 65 (2) and (6) of the RTS on CSD Requirements.
@@ -116,15 +116,6 @@ public enum PenaltyStatusReasonCode
     TradingSuspended,
 
     /// <summary>
-    /// Penalty has been switched between the failing and non-failing party.
-    /// Encoded/decoded by serializers as &quot;SWIC&quot;.
-    /// </summary>
-    [EnumMember(Value = "SWIC")]
-    [IsoId("_FCpQBR-JEeuwwezkzufkMw")]
-    [Description(@"Penalty has been switched between the failing and non-failing party.")]
-    Switched,
-
-    /// <summary>
     /// Penalty was removed because there were technical impossibilities at the CSD level that prevent settlement.
     /// Encoded/decoded by serializers as &quot;TECH&quot;.
     /// </summary>
@@ -136,11 +127,20 @@ public enum PenaltyStatusReasonCode
     TechnicalImpossibilities,
 
     /// <summary>
-    /// Penalty has been updated.
-    /// Encoded/decoded by serializers as &quot;UPDT&quot;.
+    /// Penalty is not computed because the settlement has been internalised.
+    /// Encoded/decoded by serializers as &quot;INTS&quot;.
     /// </summary>
-    [EnumMember(Value = "UPDT")]
-    [IsoId("_FCpQBB-JEeuwwezkzufkMw")]
-    [Description(@"Penalty has been updated.")]
-    Updated,
+    [EnumMember(Value = "INTS")]
+    [IsoId("_RHrIER-JEeuwwezkzufkMw")]
+    [Description(@"Penalty is not computed because the settlement has been internalised.")]
+    InternalisedSettlement,
+
+    /// <summary>
+    /// Penalty is not computed or removed because the security is not subject to penalties.
+    /// Encoded/decoded by serializers as &quot;NOSU&quot;.
+    /// </summary>
+    [EnumMember(Value = "NOSU")]
+    [IsoId("_UavaUB-UEeuwwezkzufkMw")]
+    [Description(@"Penalty is not computed or removed because the security is not subject to penalties.")]
+    NotSubject,
 }

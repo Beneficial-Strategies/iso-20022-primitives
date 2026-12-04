@@ -100,8 +100,7 @@ public enum RejectedStatusReason10Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_ZdLDE9p-Ed-ak6NoX_4Aeg_-275598408")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid subscriber or redeemer.
@@ -137,8 +136,7 @@ public enum RejectedStatusReason10Code
     [EnumMember(Value = "IPAC")]
     [IsoId("_ZdLDF9p-Ed-ak6NoX_4Aeg_-275597573")]
     [Description(@"Instructing party is not allowed to instruct for this investment account.")]
-    InstructingPartyNotAllowedForAccount =
-        RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
+    InstructingPartyNotAllowedForAccount = RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction was received after market deadline.
@@ -252,8 +250,7 @@ public enum RejectedStatusReason10Code
     [EnumMember(Value = "URSC")]
     [IsoId("_ZdUNCdp-Ed-ak6NoX_4Aeg_-275598019")]
     [Description(@"Settlement currency requested is not supported.")]
-    UnacceptedRequestedSettlementCurrency =
-        RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
+    UnacceptedRequestedSettlementCurrency = RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid ordered amount.
@@ -271,8 +268,7 @@ public enum RejectedStatusReason10Code
     [EnumMember(Value = "BMIN")]
     [IsoId("_Zdd-Adp-Ed-ak6NoX_4Aeg_1927127756")]
     [Description(@"Amount of subscription is below the minimum initial investment amount.")]
-    BelowMinimumInitialInvestmentAmount =
-        RejectedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
+    BelowMinimumInitialInvestmentAmount = RejectedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Amount of subscription is below the minimum top-up investment.

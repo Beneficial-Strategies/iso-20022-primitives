@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PendingCancellationReason8Code
 {
     /// <summary>
-    /// Received after the election to counterparty response market deadline.
-    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
-    /// </summary>
-    [EnumMember(Value = "ECRD")]
-    [IsoId("_mYhgUTPuEfCIZLORDJsr-g")]
-    [Description(@"Received after the election to counterparty response market deadline.")]
-    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
@@ -43,4 +34,13 @@ public enum PendingCancellationReason8Code
     [IsoId("_0rs4gd8fEe-NrtAAlrBEgQ")]
     [Description(@"Pending acceptance from the counterparty.")]
     PendingCounterpartyAcceptance = RejectionReasonV3Code.PendingCounterpartyAcceptance, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Received after the election to counterparty response market deadline.
+    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
+    /// </summary>
+    [EnumMember(Value = "ECRD")]
+    [IsoId("_mYhgUTPuEfCIZLORDJsr-g")]
+    [Description(@"Received after the election to counterparty response market deadline.")]
+    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
 }

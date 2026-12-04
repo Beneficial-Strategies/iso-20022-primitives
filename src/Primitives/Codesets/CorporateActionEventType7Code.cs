@@ -449,8 +449,7 @@ public enum CorporateActionEventType7Code
     [Description(
         @"Securities are redeemed in part before their scheduled final maturity date with reduction of the nominal value of the shares. The outstanding amount of securities will be reduced proportionally."
     )]
-    PartialRedemptionWithNominalValueReduction =
-        CorporateActionEventTypeV3Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithNominalValueReduction = CorporateActionEventTypeV3Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Also called partial defeasance. Issuer has money set aside to redeem a portion of an issue and the indenture states that the securities could be called earlier than the stated maturity.
@@ -505,8 +504,7 @@ public enum CorporateActionEventType7Code
     [Description(
         @"Securities are redeemed in part before their scheduled final maturity date without reduction of the nominal value of the shares. This is commonly done by pool factor reduction."
     )]
-    PartialRedemptionWithoutNominalValueReduction =
-        CorporateActionEventTypeV3Code.PartialRedemptionWithoutNominalValueReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithoutNominalValueReduction = CorporateActionEventTypeV3Code.PartialRedemptionWithoutNominalValueReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// An event which consists of two components, the decrease of the amortized value of a pool factor security and an interest payment.
@@ -572,8 +570,7 @@ public enum CorporateActionEventType7Code
     [Description(
         @"The distribution of intermediate securities or privilege that gives the holder the right to take part in a future event."
     )]
-    IntermediateSecuritiesDistribution =
-        CorporateActionEventTypeV3Code.IntermediateSecuritiesDistribution, // same ordinal as derivation source for type conversions
+    IntermediateSecuritiesDistribution = CorporateActionEventTypeV3Code.IntermediateSecuritiesDistribution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Rights Issue/ Subscription Rights/ Rights Offer. Distribution of a security or privilege that gives the holder an entitlement or right to take part in a future event.
@@ -688,8 +685,7 @@ public enum CorporateActionEventType7Code
     [Description(
         @"Certification process for withholding tax reduction or exemption based on the tax status of the holder."
     )]
-    WithholdingTaxReliefCertification =
-        CorporateActionEventTypeV3Code.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
+    WithholdingTaxReliefCertification = CorporateActionEventTypeV3Code.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// An occurrence of credit derivative for which the issuer of one or several underlying securities is unable to fulfill its financial obligations (as defined in terms and conditions).

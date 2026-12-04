@@ -26,8 +26,7 @@ public enum CollateralDeliveryMethod1Code
     [EnumMember(Value = "SICA")]
     [IsoId("_lJtHMSDmEeahCJeThTBhHA")]
     [Description(@"Securities interest collateral arrangement.")]
-    SecuritiesInterestCollateralArrangement =
-        CollateralDeliveryMethodCode.SecuritiesInterestCollateralArrangement, // same ordinal as derivation source for type conversions
+    SecuritiesInterestCollateralArrangement = CollateralDeliveryMethodCode.SecuritiesInterestCollateralArrangement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Securities interest with the right of use.
@@ -45,6 +44,5 @@ public enum CollateralDeliveryMethod1Code
     [EnumMember(Value = "TTCA")]
     [IsoId("_laNoYSDmEeahCJeThTBhHA")]
     [Description(@"Title transfer collateral arrangement.")]
-    TitleTransferCollateralArrangement =
-        CollateralDeliveryMethodCode.TitleTransferCollateralArrangement, // same ordinal as derivation source for type conversions
+    TitleTransferCollateralArrangement = CollateralDeliveryMethodCode.TitleTransferCollateralArrangement, // same ordinal as derivation source for type conversions
 }

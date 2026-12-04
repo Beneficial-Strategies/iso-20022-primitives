@@ -186,15 +186,6 @@ public enum PurchaseIdentifierTypeCode
     TransactionIdentification,
 
     /// <summary>
-    /// Transaction Reference
-    /// Encoded/decoded by serializers as &quot;TREF&quot;.
-    /// </summary>
-    [EnumMember(Value = "TREF")]
-    [IsoId("_6hqt4G6aEe6DxcrvCrq6hQ")]
-    [Description(@"Transaction Reference")]
-    TransactionReference,
-
-    /// <summary>
     /// Tracking Number
     /// Encoded/decoded by serializers as &quot;TRNU&quot;.
     /// </summary>
@@ -202,4 +193,13 @@ public enum PurchaseIdentifierTypeCode
     [IsoId("_l4c5gPJPEeiJn9rM2Znz2w")]
     [Description(@"Tracking Number")]
     TrackingNumber,
+
+    /// <summary>
+    /// Transaction Reference Number
+    /// Encoded/decoded by serializers as &quot;TREF&quot;.
+    /// </summary>
+    [EnumMember(Value = "TREF")]
+    [IsoId("_6hqt4G6aEe6DxcrvCrq6hQ")]
+    [Description(@"Transaction Reference Number")]
+    TransactionReference,
 }

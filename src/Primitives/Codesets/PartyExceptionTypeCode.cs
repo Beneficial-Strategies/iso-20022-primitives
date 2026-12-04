@@ -27,13 +27,13 @@ public enum PartyExceptionTypeCode
     AggregatedOrders = 1,
 
     /// <summary>
-    /// Aggregated orders.
-    /// Encoded/decoded by serializers as &quot;INTC&quot;.
+    /// Pending allocations.
+    /// Encoded/decoded by serializers as &quot;PNAL&quot;.
     /// </summary>
-    [EnumMember(Value = "INTC")]
-    [IsoId("_dGlcQP53Ee-OpdG84aFU1Q")]
-    [Description(@"Aggregated orders")]
-    AggregatedOrder,
+    [EnumMember(Value = "PNAL")]
+    [IsoId("_cc8NoGveEe2Re-GccwOX8g")]
+    [Description(@"Pending allocations ")]
+    PendingAllocations,
 
     /// <summary>
     /// Not applicable.
@@ -45,11 +45,11 @@ public enum PartyExceptionTypeCode
     NotApplicable,
 
     /// <summary>
-    /// Pending allocations.
-    /// Encoded/decoded by serializers as &quot;PNAL&quot;.
+    /// Aggregated orders.
+    /// Encoded/decoded by serializers as &quot;INTC&quot;.
     /// </summary>
-    [EnumMember(Value = "PNAL")]
-    [IsoId("_cc8NoGveEe2Re-GccwOX8g")]
-    [Description(@"Pending allocations ")]
-    PendingAllocations,
+    [EnumMember(Value = "INTC")]
+    [IsoId("_dGlcQP53Ee-OpdG84aFU1Q")]
+    [Description(@"Aggregated orders")]
+    AggregatedOrder,
 }

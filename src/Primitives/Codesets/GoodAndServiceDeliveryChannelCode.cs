@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_A9WDQD5GEeyHI64WSlzTlg")]
 [Description(@"Code that specifies the good or service delivery channel.")]
-[Derivations(typeof(GoodAndServiceDeliveryChannel1Code))]
+[Derivations(typeof(GoodAndServiceDeliveryChannel1Code), typeof(GoodAndServiceDeliveryChannel2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<GoodAndServiceDeliveryChannelCode>))]
 public enum GoodAndServiceDeliveryChannelCode
 {

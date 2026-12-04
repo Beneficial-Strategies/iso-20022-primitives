@@ -846,12 +846,12 @@ public enum UnmatchedReasonCode
     TerminationAmount,
 
     /// <summary>
-    /// Termination Currency does not match
+    /// Termination Currency does not match.
     /// Encoded/decoded by serializers as &quot;TMCY&quot;.
     /// </summary>
     [EnumMember(Value = "TMCY")]
     [IsoId("_AMg1QNCqEeqVwOG0fcjVKA")]
-    [Description(@"Termination Currency does not match")]
+    [Description(@"Termination Currency does not match.")]
     TerminationCurrency,
 
     /// <summary>

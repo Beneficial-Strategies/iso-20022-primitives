@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Type of terminal under the control of the card acceptor used for the card transaction."
 )]
-[Derivations(typeof(TerminalType1Code))]
+[Derivations(typeof(TerminalType1Code), typeof(TerminalType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TerminalTypeCode>))]
 public enum TerminalTypeCode
 {

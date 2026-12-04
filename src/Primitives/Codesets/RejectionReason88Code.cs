@@ -20,49 +20,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum RejectionReason88Code
 {
     /// <summary>
-    /// Cancellation declined.
-    /// Encoded/decoded by serializers as &quot;DCAN&quot;.
+    /// Linked reference is unknown.
+    /// Encoded/decoded by serializers as &quot;ULNK&quot;.
     /// </summary>
-    [EnumMember(Value = "DCAN")]
-    [IsoId("_qs0Ay98PEe-NrtAAlrBEgQ")]
-    [Description(@"Cancellation request was rejected since the instruction has already been cancelled.")]
-    RejectedSinceAlreadyCancelled = RejectionReasonV3Code.RejectedSinceAlreadyCancelled, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Cancellation request has been rejected because the instruction process is in progress or has been processed.
-    /// Encoded/decoded by serializers as &quot;DPRG&quot;.
-    /// </summary>
-    [EnumMember(Value = "DPRG")]
-    [IsoId("_qs0Azd8PEe-NrtAAlrBEgQ")]
-    [Description(@"Cancellation request has been rejected because the instruction process is in progress or has been processed.")]
-    RejectedSinceInProgress = RejectionReasonV3Code.RejectedSinceInProgress, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instruction is a duplicate of another instruction.
-    /// Encoded/decoded by serializers as &quot;DUPL&quot;.
-    /// </summary>
-    [EnumMember(Value = "DUPL")]
-    [IsoId("_qs0A398PEe-NrtAAlrBEgQ")]
-    [Description(@"Instruction is a duplicate of another instruction.")]
-    DuplicateInstruction = RejectionReasonV3Code.DuplicateInstruction, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Received after the election to counterparty mandate market deadline.
-    /// Encoded/decoded by serializers as &quot;ECMD&quot;.
-    /// </summary>
-    [EnumMember(Value = "ECMD")]
-    [IsoId("_csW9ADPuEfCIZLORDJsr-g")]
-    [Description(@"Received after the election to counterparty market deadline.")]
-    ElectionToCounterpartyMarketDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyMarketDeadlineMissed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Received after the election to counterparty response market deadline.
-    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
-    /// </summary>
-    [EnumMember(Value = "ECRD")]
-    [IsoId("_czPoITPuEfCIZLORDJsr-g")]
-    [Description(@"Received after the election to counterparty response market deadline.")]
-    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "ULNK")]
+    [IsoId("_qs0Axd8PEe-NrtAAlrBEgQ")]
+    [Description(@"Linked reference is unknown.")]
+    InvalidReference = RejectionReasonV3Code.InvalidReference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Received after market deadline.
@@ -83,11 +47,47 @@ public enum RejectionReason88Code
     Other = RejectionReasonV3Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Linked reference is unknown.
-    /// Encoded/decoded by serializers as &quot;ULNK&quot;.
+    /// Cancellation declined.
+    /// Encoded/decoded by serializers as &quot;DCAN&quot;.
     /// </summary>
-    [EnumMember(Value = "ULNK")]
-    [IsoId("_qs0Axd8PEe-NrtAAlrBEgQ")]
-    [Description(@"Linked reference is unknown.")]
-    InvalidReference = RejectionReasonV3Code.InvalidReference, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DCAN")]
+    [IsoId("_qs0Ay98PEe-NrtAAlrBEgQ")]
+    [Description(@"Cancellation request was rejected since the instruction has already been cancelled.")]
+    RejectedSinceAlreadyCancelled = RejectionReasonV3Code.RejectedSinceAlreadyCancelled, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Cancellation request has been rejected because the instruction process is in progress or has been processed.
+    /// Encoded/decoded by serializers as &quot;DPRG&quot;.
+    /// </summary>
+    [EnumMember(Value = "DPRG")]
+    [IsoId("_qs0Azd8PEe-NrtAAlrBEgQ")]
+    [Description(@"Cancellation request has been rejected because the instruction process is in progress or has been processed.")]
+    RejectedSinceInProgress = RejectionReasonV3Code.RejectedSinceInProgress, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instruction is rejected due to duplicate business message identifier.
+    /// Encoded/decoded by serializers as &quot;DUPL&quot;.
+    /// </summary>
+    [EnumMember(Value = "DUPL")]
+    [IsoId("_qs0A398PEe-NrtAAlrBEgQ")]
+    [Description(@"Instruction is rejected due to duplicate business message identifier.")]
+    DuplicateInstruction = RejectionReasonV3Code.DuplicateInstruction, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Received after the election to counterparty mandate market deadline.
+    /// Encoded/decoded by serializers as &quot;ECMD&quot;.
+    /// </summary>
+    [EnumMember(Value = "ECMD")]
+    [IsoId("_csW9ADPuEfCIZLORDJsr-g")]
+    [Description(@"Received after the election to counterparty market deadline.")]
+    ElectionToCounterpartyMarketDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyMarketDeadlineMissed, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Received after the election to counterparty response market deadline.
+    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
+    /// </summary>
+    [EnumMember(Value = "ECRD")]
+    [IsoId("_czPoITPuEfCIZLORDJsr-g")]
+    [Description(@"Received after the election to counterparty response market deadline.")]
+    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
 }

@@ -125,8 +125,7 @@ public enum ConditionallyAcceptedStatusReason3Code
     [Description(
         @"Order is accepted for further processing but the execution of the order is pending as the order is below the minimum initial investment amount and is subject to the investment manager's approval."
     )]
-    BelowMinimumInitialInvestmentAmount =
-        ConditionallyAcceptedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
+    BelowMinimumInitialInvestmentAmount = ConditionallyAcceptedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order is accepted for further processing but the execution of the subscription order is pending as the order is below the minimum top-up investment and is subject to the investment manager&apos;s approval.
@@ -170,8 +169,7 @@ public enum ConditionallyAcceptedStatusReason3Code
     [Description(
         @"Order is accepted for further processing but the execution of the redemption order is pending as it is below the minimum redemption amount and subject to the investment manager's approval."
     )]
-    BelowMinimumRedemptionAmount =
-        ConditionallyAcceptedStatusReasonCode.BelowMinimumRedemptionAmount, // same ordinal as derivation source for type conversions
+    BelowMinimumRedemptionAmount = ConditionallyAcceptedStatusReasonCode.BelowMinimumRedemptionAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order is accepted for further processing but the execution of the redemption order is pending as the holding will be below the minimum retained value and subject to the investment manager&apos;s approval.

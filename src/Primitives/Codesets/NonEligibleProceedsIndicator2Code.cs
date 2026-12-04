@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum NonEligibleProceedsIndicator2Code
 {
     /// <summary>
-    /// Participant's account limitation.
-    /// Encoded/decoded by serializers as &quot;ACLI&quot;.
-    /// </summary>
-    [EnumMember(Value = "ACLI")]
-    [IsoId("_04YFM2HYEe6yt_d72zQZeQ")]
-    [Description(@"Participant's account limitation.")]
-    AccountLimitation = NonEligibleProceedsIndicatorCode.AccountLimitation, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Currency not eligible for settlement in the Central Securities Depository (CSD).
     /// Encoded/decoded by serializers as &quot;NELC&quot;.
     /// </summary>
@@ -38,13 +29,13 @@ public enum NonEligibleProceedsIndicator2Code
     NonEligibleCurrency = NonEligibleProceedsIndicatorCode.NonEligibleCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Security not eligible in the Central Securities Depository (CSD).
-    /// Encoded/decoded by serializers as &quot;NELS&quot;.
+    /// Participant's account limitation.
+    /// Encoded/decoded by serializers as &quot;ACLI&quot;.
     /// </summary>
-    [EnumMember(Value = "NELS")]
-    [IsoId("_3MyX0WHYEe6yt_d72zQZeQ")]
-    [Description(@"Security not eligible in the Central Securities Depository (CSD).")]
-    NonEligibleSecurity = NonEligibleProceedsIndicatorCode.NonEligibleSecurity, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "ACLI")]
+    [IsoId("_04YFM2HYEe6yt_d72zQZeQ")]
+    [Description(@"Participant's account limitation.")]
+    AccountLimitation = NonEligibleProceedsIndicatorCode.AccountLimitation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other source of non eligibility.
@@ -54,4 +45,13 @@ public enum NonEligibleProceedsIndicator2Code
     [IsoId("_04YFNWHYEe6yt_d72zQZeQ")]
     [Description(@"Other source of non eligibility.")]
     OtherNonEligibility = NonEligibleProceedsIndicatorCode.OtherNonEligibility, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Security not eligible in the Central Securities Depository (CSD).
+    /// Encoded/decoded by serializers as &quot;NELS&quot;.
+    /// </summary>
+    [EnumMember(Value = "NELS")]
+    [IsoId("_3MyX0WHYEe6yt_d72zQZeQ")]
+    [Description(@"Security not eligible in the Central Securities Depository (CSD).")]
+    NonEligibleSecurity = NonEligibleProceedsIndicatorCode.NonEligibleSecurity, // same ordinal as derivation source for type conversions
 }

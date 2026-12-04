@@ -15,13 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Cardholder verification capabilities of the POI (Personal Identification Number) performing the transaction."
 )]
-[Derivations(
-    typeof(CardholderVerificationCapability5Code),
-    typeof(CardholderVerificationCapability2Code),
-    typeof(CardholderVerificationCapability1Code),
-    typeof(CardholderVerificationCapability3Code),
-    typeof(CardholderVerificationCapability4Code)
-)]
+[Derivations(typeof(CardholderVerificationCapability1Code), typeof(CardholderVerificationCapability2Code), typeof(CardholderVerificationCapability3Code), typeof(CardholderVerificationCapability4Code), typeof(CardholderVerificationCapability5Code), typeof(CardholderVerificationCapability6Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardholderVerificationCapabilityCode>))]
 public enum CardholderVerificationCapabilityCode
 {

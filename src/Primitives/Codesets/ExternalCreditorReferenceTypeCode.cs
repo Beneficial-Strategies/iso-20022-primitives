@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalCreditorReferenceTypeCode")]
+[IsoId("_6_68QDH2Ee6mzvR3CHiUhA")]
 [Description(
     @"Specifies the type of creditor reference as published in an external creditor reference type code set."
 )]

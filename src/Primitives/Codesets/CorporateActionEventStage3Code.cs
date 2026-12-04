@@ -66,8 +66,7 @@ public enum CorporateActionEventStage3Code
     [Description(
         @"Cancellation and re-run of a supplemental lottery only. A subsequent new supplemental lottery will be performed under the original event."
     )]
-    SupplementalCancellationAndReRun =
-        CorporateActionEventStageV2Code.SupplementalCancellationAndReRun, // same ordinal as derivation source for type conversions
+    SupplementalCancellationAndReRun = CorporateActionEventStageV2Code.SupplementalCancellationAndReRun, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Open for acceptance until the next specified deadline in the announcement (if any).

@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ValidityPeriodType1Code
 {
     /// <summary>
-    /// Order expiring at the end of the trading day on which it was entered in the order book.
-    /// Encoded/decoded by serializers as &quot;DAVY&quot;.
-    /// </summary>
-    [EnumMember(Value = "DAVY")]
-    [IsoId("__HHawWvrEe2Re-GccwOX8g")]
-    [Description(@"Order expiring at the end of the trading day on which it was entered in the order book.")]
-    GoodForDay = ValidityPeriodTypeCode.GoodForDay, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).
     /// Encoded/decoded by serializers as &quot;FOKV&quot;.
     /// </summary>
@@ -61,6 +52,15 @@ public enum ValidityPeriodType1Code
     [IsoId("_IgpycWvrEe2Re-GccwOX8g")]
     [Description(@"Order being active only after a pre-determined time within the current trading session.")]
     GoodAfterTime = ValidityPeriodTypeCode.GoodAfterTime, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Order expiring at the end of the trading day on which it was entered in the order book.
+    /// Encoded/decoded by serializers as &quot;DAVY&quot;.
+    /// </summary>
+    [EnumMember(Value = "DAVY")]
+    [IsoId("__HHawWvrEe2Re-GccwOX8g")]
+    [Description(@"Order expiring at the end of the trading day on which it was entered in the order book.")]
+    GoodForDay = ValidityPeriodTypeCode.GoodForDay, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order remaining active in the order book and be executable until it is actually cancelled

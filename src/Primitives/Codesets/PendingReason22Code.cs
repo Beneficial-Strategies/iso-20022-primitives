@@ -73,8 +73,7 @@ public enum PendingReason22Code
     [Description(
         @"Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient money in counterparty&apos;s account.

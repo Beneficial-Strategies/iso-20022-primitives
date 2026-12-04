@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_lnn88BZNEeiXa46FI4OtcQ")]
 [Description(@"Entity to perform verification.")]
-[Derivations(typeof(VerificationEntity1Code), typeof(VerificationEntity2Code))]
+[Derivations(typeof(VerificationEntity1Code), typeof(VerificationEntity2Code), typeof(VerificationEntity3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<VerificationEntityCode>))]
 public enum VerificationEntityCode
 {

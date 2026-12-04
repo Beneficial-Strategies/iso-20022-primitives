@@ -24,8 +24,7 @@ public enum RetailerService6Code
     [EnumMember(Value = "RPTQ")]
     [IsoId("_potZgd6PEeiwsev40qZGEQ")]
     [Description(@"The Sale System requests to the POI System a report on a list of transactions.")]
-    AdministrativeReportTransactionRequest =
-        RetailerServiceCode.AdministrativeReportTransactionRequest, // same ordinal as derivation source for type conversions
+    AdministrativeReportTransactionRequest = RetailerServiceCode.AdministrativeReportTransactionRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale System requests to the POI System a report on the totals figures of the POI system.

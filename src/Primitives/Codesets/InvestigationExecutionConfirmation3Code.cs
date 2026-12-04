@@ -126,8 +126,7 @@ public enum InvestigationExecutionConfirmation3Code
     [EnumMember(Value = "PECR")]
     [IsoId("_abTfQdp-Ed-ak6NoX_4Aeg_-1345816597")]
     [Description(@"Used when a requested cancellation has been partially executed.")]
-    PartiallyExecutedCancellationRequest =
-        InvestigationExecutionConfirmationCode.PartiallyExecutedCancellationRequest, // same ordinal as derivation source for type conversions
+    PartiallyExecutedCancellationRequest = InvestigationExecutionConfirmationCode.PartiallyExecutedCancellationRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Used when a requested cancellation is pending.
@@ -145,8 +144,7 @@ public enum InvestigationExecutionConfirmation3Code
     [EnumMember(Value = "RJCR")]
     [IsoId("_abTfQ9p-Ed-ak6NoX_4Aeg_-1345816567")]
     [Description(@"Used when a requested cancellation has been rejected.")]
-    RejectedCancellationRequest =
-        InvestigationExecutionConfirmationCode.RejectedCancellationRequest, // same ordinal as derivation source for type conversions
+    RejectedCancellationRequest = InvestigationExecutionConfirmationCode.RejectedCancellationRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Used when the entry in the statement is correct.

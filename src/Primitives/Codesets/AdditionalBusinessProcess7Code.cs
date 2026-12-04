@@ -71,7 +71,7 @@ public enum AdditionalBusinessProcess7Code
     CancelUnderlyingTrades = AdditionalBusinessProcessCode.CancelUnderlyingTrades, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV//CONS).
+    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV
     /// Encoded/decoded by serializers as &quot;CONS&quot;.
     /// </summary>
     [EnumMember(Value = "CONS")]
@@ -90,8 +90,7 @@ public enum AdditionalBusinessProcess7Code
     [Description(
         @"Event will not automatically give rise to market claims and transformations by the account servicer, for example, a Central Securities Depository (CSD)."
     )]
-    NoAutomaticMarketClaimsAndTransformations =
-        AdditionalBusinessProcessCode.NoAutomaticMarketClaimsAndTransformations, // same ordinal as derivation source for type conversions
+    NoAutomaticMarketClaimsAndTransformations = AdditionalBusinessProcessCode.NoAutomaticMarketClaimsAndTransformations, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Issuer only allows a single option to be selected per designated holding.

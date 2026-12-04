@@ -18,13 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum POIComponentType7Code
 {
     /// <summary>
-    /// Payment application software.
-    /// Encoded/decoded by serializers as &quot;APLI&quot;.
+    /// Parameters for acquirer interface of the point of interaction, including acquirer host configuration parameters.
+    /// Encoded/decoded by serializers as &quot;AQPP&quot;.
     /// </summary>
-    [EnumMember(Value = "APLI")]
-    [IsoId("_DwU1kZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Payment application software.")]
-    PaymentApplication = POIComponentTypeCode.PaymentApplication, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "AQPP")]
+    [IsoId("_DwU1gZxJEe-Jl6tBAvMHqA")]
+    [Description(
+        @"Parameters for acquirer interface of the point of interaction, including acquirer host configuration parameters."
+    )]
+    AcquirerProtocolParameters = POIComponentTypeCode.AcquirerProtocolParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Parameters of a payment application running on the point of interaction.
@@ -38,42 +40,40 @@ public enum POIComponentType7Code
     ApplicationParameters = POIComponentTypeCode.ApplicationParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Parameters for acquirer interface of the point of interaction, including acquirer host configuration parameters.
-    /// Encoded/decoded by serializers as &quot;AQPP&quot;.
+    /// Manufacturer configuration parameters of the point of interaction.
+    /// Encoded/decoded by serializers as &quot;TLPR&quot;.
     /// </summary>
-    [EnumMember(Value = "AQPP")]
-    [IsoId("_DwU1gZxJEe-Jl6tBAvMHqA")]
-    [Description(
-        @"Parameters for acquirer interface of the point of interaction, including acquirer host configuration parameters."
-    )]
-    AcquirerProtocolParameters = POIComponentTypeCode.AcquirerProtocolParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "TLPR")]
+    [IsoId("_DwU1hZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Manufacturer configuration parameters of the point of interaction.")]
+    TerminalParameters = POIComponentTypeCode.TerminalParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Configuration file relevant for the POI.
-    /// Encoded/decoded by serializers as &quot;CONF&quot;.
+    /// Security parameters of the point of interaction.
+    /// Encoded/decoded by serializers as &quot;SCPR&quot;.
     /// </summary>
-    [EnumMember(Value = "CONF")]
-    [IsoId("_DwU1rZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Configuration file relevant for the POI.")]
-    ConfigurationFile = POIComponentTypeCode.ConfigurationFile, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "SCPR")]
+    [IsoId("_DwU1h5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Security parameters of the point of interaction.")]
+    SecurityParameters = POIComponentTypeCode.SecurityParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Certificate provided by a terminal manager.
-    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
+    /// Payment server of a point of interaction system.
+    /// Encoded/decoded by serializers as &quot;SERV&quot;.
     /// </summary>
-    [EnumMember(Value = "CRTF")]
-    [IsoId("_DwU1n5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Certificate provided by a terminal manager.")]
-    CertificateParameters = POIComponentTypeCode.CertificateParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "SERV")]
+    [IsoId("_DwU1iZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Payment server of a point of interaction system.")]
+    Server = POIComponentTypeCode.Server, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Driver module of the point of interaction.
-    /// Encoded/decoded by serializers as &quot;DRVR&quot;.
+    /// Payment terminal point of interaction.
+    /// Encoded/decoded by serializers as &quot;TERM&quot;.
     /// </summary>
-    [EnumMember(Value = "DRVR")]
-    [IsoId("_DwU1mZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Driver module of the point of interaction.")]
-    Driver = POIComponentTypeCode.Driver, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "TERM")]
+    [IsoId("_DwU1i5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Payment terminal point of interaction.")]
+    Terminal = POIComponentTypeCode.Terminal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Device sub-component of a component of the point of interaction.
@@ -83,6 +83,24 @@ public enum POIComponentType7Code
     [IsoId("_DwU1jZxJEe-Jl6tBAvMHqA")]
     [Description(@"Device sub-component of a component of the point of interaction.")]
     Device = POIComponentTypeCode.Device, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Security module.
+    /// Encoded/decoded by serializers as &quot;SECM&quot;.
+    /// </summary>
+    [EnumMember(Value = "SECM")]
+    [IsoId("_DwU1j5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Security module.")]
+    SecureModule = POIComponentTypeCode.SecureModule, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Payment application software.
+    /// Encoded/decoded by serializers as &quot;APLI&quot;.
+    /// </summary>
+    [EnumMember(Value = "APLI")]
+    [IsoId("_DwU1kZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Payment application software.")]
+    PaymentApplication = POIComponentTypeCode.PaymentApplication, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// EMV application kernel.
@@ -107,24 +125,6 @@ public enum POIComponentType7Code
     EMVLevel1 = POIComponentTypeCode.EMVLevel1, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Any repository used for recording log traces.
-    /// Encoded/decoded by serializers as &quot;LOGF&quot;.
-    /// </summary>
-    [EnumMember(Value = "LOGF")]
-    [IsoId("_DwU1p5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Any repository used for recording log traces.")]
-    LogFile = POIComponentTypeCode.LogFile, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Media file managed by an application of the POI.
-    /// Encoded/decoded by serializers as &quot;MDFL&quot;.
-    /// </summary>
-    [EnumMember(Value = "MDFL")]
-    [IsoId("_DwU1qZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Media file managed by an application of the POI.")]
-    MediaFile = POIComponentTypeCode.MediaFile, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Software module of the point of interaction.
     /// Encoded/decoded by serializers as &quot;MDWR&quot;.
     /// </summary>
@@ -134,13 +134,13 @@ public enum POIComponentType7Code
     Middleware = POIComponentTypeCode.Middleware, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Merchant configuration parameters for the point of interaction (POI).
-    /// Encoded/decoded by serializers as &quot;MRPR&quot;.
+    /// Driver module of the point of interaction.
+    /// Encoded/decoded by serializers as &quot;DRVR&quot;.
     /// </summary>
-    [EnumMember(Value = "MRPR")]
-    [IsoId("_DwU1nZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Merchant configuration parameters for the point of interaction (POI).")]
-    MerchantParameters = POIComponentTypeCode.MerchantParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DRVR")]
+    [IsoId("_DwU1mZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Driver module of the point of interaction.")]
+    Driver = POIComponentTypeCode.Driver, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Software that manages hardware to provide common services to the applications.
@@ -154,22 +154,31 @@ public enum POIComponentType7Code
     OperatingSystem = POIComponentTypeCode.OperatingSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Probe used to monitor a feature on the POI.
-    /// Encoded/decoded by serializers as &quot;PROB&quot;.
+    /// Merchant configuration parameters for the point of interaction (POI).
+    /// Encoded/decoded by serializers as &quot;MRPR&quot;.
     /// </summary>
-    [EnumMember(Value = "PROB")]
-    [IsoId("_WJY3IaDhEe-MRKYsaX6JDg")]
-    [Description(@"Probe used to monitor a feature on the POI.")]
-    Probe = POIComponentTypeCode.Probe, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "MRPR")]
+    [IsoId("_DwU1nZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Merchant configuration parameters for the point of interaction (POI).")]
+    MerchantParameters = POIComponentTypeCode.MerchantParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Report file generated by the POI.
-    /// Encoded/decoded by serializers as &quot;RPFL&quot;.
+    /// Certificate provided by a terminal manager.
+    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
     /// </summary>
-    [EnumMember(Value = "RPFL")]
-    [IsoId("_DwU1r5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Report file generated by the POI.")]
-    ReportFile = POIComponentTypeCode.ReportFile, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CRTF")]
+    [IsoId("_DwU1n5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Certificate provided by a terminal manager.")]
+    CertificateParameters = POIComponentTypeCode.CertificateParameters, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Configuration parameters for the TMS protocol.
+    /// Encoded/decoded by serializers as &quot;TMSP&quot;.
+    /// </summary>
+    [EnumMember(Value = "TMSP")]
+    [IsoId("_DwU1oZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Configuration parameters for the TMS protocol.")]
+    TMSProtocolParameters = POIComponentTypeCode.TMSProtocolParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Component of the Sale system.
@@ -190,31 +199,22 @@ public enum POIComponentType7Code
     SaleToPOIProtocolParameters = POIComponentTypeCode.SaleToPOIProtocolParameters, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Security parameters of the point of interaction.
-    /// Encoded/decoded by serializers as &quot;SCPR&quot;.
+    /// Any repository used for recording log traces.
+    /// Encoded/decoded by serializers as &quot;LOGF&quot;.
     /// </summary>
-    [EnumMember(Value = "SCPR")]
-    [IsoId("_DwU1h5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Security parameters of the point of interaction.")]
-    SecurityParameters = POIComponentTypeCode.SecurityParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "LOGF")]
+    [IsoId("_DwU1p5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Any repository used for recording log traces.")]
+    LogFile = POIComponentTypeCode.LogFile, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Security module.
-    /// Encoded/decoded by serializers as &quot;SECM&quot;.
+    /// Media file managed by an application of the POI.
+    /// Encoded/decoded by serializers as &quot;MDFL&quot;.
     /// </summary>
-    [EnumMember(Value = "SECM")]
-    [IsoId("_DwU1j5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Security module.")]
-    SecureModule = POIComponentTypeCode.SecureModule, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Payment server of a point of interaction system.
-    /// Encoded/decoded by serializers as &quot;SERV&quot;.
-    /// </summary>
-    [EnumMember(Value = "SERV")]
-    [IsoId("_DwU1iZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Payment server of a point of interaction system.")]
-    Server = POIComponentTypeCode.Server, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "MDFL")]
+    [IsoId("_DwU1qZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Media file managed by an application of the POI.")]
+    MediaFile = POIComponentTypeCode.MediaFile, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment or other software application.
@@ -226,29 +226,29 @@ public enum POIComponentType7Code
     Soft = POIComponentTypeCode.Soft, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Payment terminal point of interaction.
-    /// Encoded/decoded by serializers as &quot;TERM&quot;.
+    /// Configuration file relevant for the POI.
+    /// Encoded/decoded by serializers as &quot;CONF&quot;.
     /// </summary>
-    [EnumMember(Value = "TERM")]
-    [IsoId("_DwU1i5xJEe-Jl6tBAvMHqA")]
-    [Description(@"Payment terminal point of interaction.")]
-    Terminal = POIComponentTypeCode.Terminal, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CONF")]
+    [IsoId("_DwU1rZxJEe-Jl6tBAvMHqA")]
+    [Description(@"Configuration file relevant for the POI.")]
+    ConfigurationFile = POIComponentTypeCode.ConfigurationFile, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Manufacturer configuration parameters of the point of interaction.
-    /// Encoded/decoded by serializers as &quot;TLPR&quot;.
+    /// Report file generated by the POI.
+    /// Encoded/decoded by serializers as &quot;RPFL&quot;.
     /// </summary>
-    [EnumMember(Value = "TLPR")]
-    [IsoId("_DwU1hZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Manufacturer configuration parameters of the point of interaction.")]
-    TerminalParameters = POIComponentTypeCode.TerminalParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "RPFL")]
+    [IsoId("_DwU1r5xJEe-Jl6tBAvMHqA")]
+    [Description(@"Report file generated by the POI.")]
+    ReportFile = POIComponentTypeCode.ReportFile, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Configuration parameters for the TMS protocol.
-    /// Encoded/decoded by serializers as &quot;TMSP&quot;.
+    /// Probe used to monitor a feature on the POI.
+    /// Encoded/decoded by serializers as &quot;PROB&quot;.
     /// </summary>
-    [EnumMember(Value = "TMSP")]
-    [IsoId("_DwU1oZxJEe-Jl6tBAvMHqA")]
-    [Description(@"Configuration parameters for the TMS protocol.")]
-    TMSProtocolParameters = POIComponentTypeCode.TMSProtocolParameters, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "PROB")]
+    [IsoId("_WJY3IaDhEe-MRKYsaX6JDg")]
+    [Description(@"Probe used to monitor a feature on the POI.")]
+    Probe = POIComponentTypeCode.Probe, // same ordinal as derivation source for type conversions
 }

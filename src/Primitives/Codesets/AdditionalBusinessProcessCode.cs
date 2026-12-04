@@ -15,19 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the additional business process linked to a corporate action event such as an automatic market claim."
 )]
-[Derivations(
-    typeof(AdditionalBusinessProcess1Code),
-    typeof(AdditionalBusinessProcess6Code),
-    typeof(AdditionalBusinessProcess4Code),
-    typeof(AdditionalBusinessProcess11Code),
-    typeof(AdditionalBusinessProcess5Code),
-    typeof(AdditionalBusinessProcess7Code),
-    typeof(AdditionalBusinessProcess10Code),
-    typeof(AdditionalBusinessProcess3Code),
-    typeof(AdditionalBusinessProcess2Code),
-    typeof(AdditionalBusinessProcess9Code),
-    typeof(AdditionalBusinessProcess8Code)
-)]
+[Derivations(typeof(AdditionalBusinessProcess10Code), typeof(AdditionalBusinessProcess11Code), typeof(AdditionalBusinessProcess12Code), typeof(AdditionalBusinessProcess13Code), typeof(AdditionalBusinessProcess1Code), typeof(AdditionalBusinessProcess2Code), typeof(AdditionalBusinessProcess3Code), typeof(AdditionalBusinessProcess4Code), typeof(AdditionalBusinessProcess5Code), typeof(AdditionalBusinessProcess6Code), typeof(AdditionalBusinessProcess7Code), typeof(AdditionalBusinessProcess8Code), typeof(AdditionalBusinessProcess9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<AdditionalBusinessProcessCode>))]
 public enum AdditionalBusinessProcessCode
 {
@@ -125,7 +113,7 @@ public enum AdditionalBusinessProcessCode
     NotificationOfReversal,
 
     /// <summary>
-    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV//CONS).
+    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV
     /// Encoded/decoded by serializers as &quot;CONS&quot;.
     /// </summary>
     [EnumMember(Value = "CONS")]
@@ -189,4 +177,31 @@ public enum AdditionalBusinessProcessCode
         @"The event is a payment of an incentive premium related to the voting conditions prescribed at a general meeting."
     )]
     IncentivePremiumPayment,
+
+    /// <summary>
+    /// Market Claim is to transfer proceeds received from the issuer to the entitled party.
+    /// Encoded/decoded by serializers as &quot;CLFT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLFT")]
+    [IsoId("_k6_agIYXEe-haozGYc1X7Q")]
+    [Description(@"Market Claim is to transfer proceeds received from the issuer to the entitled party.")]
+    FullTransferOfReceivedProceeds,
+
+    /// <summary>
+    /// Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.
+    /// Encoded/decoded by serializers as &quot;CLNT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLNT")]
+    [IsoId("_wXAK0IYXEe-haozGYc1X7Q")]
+    [Description(@"Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.")]
+    PartialTransferOfReceivedProceeds,
+
+    /// <summary>
+    /// Market Claim is to compensate the entitled party in cash by the party that failed to fulfil its obligation. No proceeds have been received from the issuer.
+    /// Encoded/decoded by serializers as &quot;CLPT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLPT")]
+    [IsoId("_15gxIIYXEe-haozGYc1X7Q")]
+    [Description(@"Market Claim is to compensate the entitled party in cash by the party that failed to fulfil its obligation. No proceeds have been received from the issuer.")]
+    NoTransferOfReceivedProceeds,
 }

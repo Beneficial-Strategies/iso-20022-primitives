@@ -82,8 +82,7 @@ public enum CRSFormType1Code
     [Description(
         @"Self certification as a document included into contract of the account opening."
     )]
-    SelfCertificationWithAccountOpeningContract =
-        CRSFormTypeCode.SelfCertificationWithAccountOpeningContract, // same ordinal as derivation source for type conversions
+    SelfCertificationWithAccountOpeningContract = CRSFormTypeCode.SelfCertificationWithAccountOpeningContract, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Standardised industry coding system for the entity.

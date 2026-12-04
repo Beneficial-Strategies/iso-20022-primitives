@@ -26,8 +26,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "DCAQ")]
     [IsoId("_rENZUdt9EeiXqq0XHEoNUA")]
     [Description(@"A service to send commands to a card.")]
-    DeviceSendApplicationProtocolDataUnitCardReaderRequest =
-        RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderRequest, // same ordinal as derivation source for type conversions
+    DeviceSendApplicationProtocolDataUnitCardReaderRequest = RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// An administrative request, to select and start customised administrative services provided by the POI, using a &quot;menu&quot; for an interactive or software interface, initiated by the Sale system.
@@ -56,8 +55,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "RPAP")]
     [IsoId("_rfJB0dt9EeiXqq0XHEoNUA")]
     [Description(@"The POI System responds to a totals figures request.")]
-    AdministrativeReportGetTotalsResponse =
-        RetailerServiceCode.AdministrativeReportGetTotalsResponse, // same ordinal as derivation source for type conversions
+    AdministrativeReportGetTotalsResponse = RetailerServiceCode.AdministrativeReportGetTotalsResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale System requests to the POI System a report on the totals figures of the POI system.
@@ -77,8 +75,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "RPTQ")]
     [IsoId("_rpvIQdt9EeiXqq0XHEoNUA")]
     [Description(@"The Sale System requests to the POI System a report on a list of transactions.")]
-    AdministrativeReportTransactionRequest =
-        RetailerServiceCode.AdministrativeReportTransactionRequest, // same ordinal as derivation source for type conversions
+    AdministrativeReportTransactionRequest = RetailerServiceCode.AdministrativeReportTransactionRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a transaction report request.
@@ -87,8 +84,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "RPTP")]
     [IsoId("_rurSodt9EeiXqq0XHEoNUA")]
     [Description(@"The POI System responds to a transaction report request.")]
-    AdministrativeReportTransactionResponse =
-        RetailerServiceCode.AdministrativeReportTransactionResponse, // same ordinal as derivation source for type conversions
+    AdministrativeReportTransactionResponse = RetailerServiceCode.AdministrativeReportTransactionResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale System requests a session diagnosis to the POI System.
@@ -97,8 +93,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMDQ")]
     [IsoId("_rzHGsdt9EeiXqq0XHEoNUA")]
     [Description(@"The Sale System requests a session diagnosis to the POI System.")]
-    AdministrativeSessionManagementDiagnosisRequest =
-        RetailerServiceCode.AdministrativeSessionManagementDiagnosisRequest, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementDiagnosisRequest = RetailerServiceCode.AdministrativeSessionManagementDiagnosisRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a diagnosis request.
@@ -107,8 +102,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMDP")]
     [IsoId("_r3ScEdt9EeiXqq0XHEoNUA")]
     [Description(@"The POI System responds to a diagnosis request.")]
-    AdministrativeSessionManagementDiagnosisResponse =
-        RetailerServiceCode.AdministrativeSessionManagementDiagnosisResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementDiagnosisResponse = RetailerServiceCode.AdministrativeSessionManagementDiagnosisResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale System requests a login to the POI System.
@@ -117,8 +111,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMIQ")]
     [IsoId("_r7j4Edt9EeiXqq0XHEoNUA")]
     [Description(@"The Sale System requests a login to the POI System.")]
-    AdministrativeSessionManagementLoginRequest =
-        RetailerServiceCode.AdministrativeSessionManagementLoginRequest, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLoginRequest = RetailerServiceCode.AdministrativeSessionManagementLoginRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a login request.
@@ -127,8 +120,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMIP")]
     [IsoId("_sAHn8dt9EeiXqq0XHEoNUA")]
     [Description(@"The POI System responds to a login request.")]
-    AdministrativeSessionManagementLoginResponse =
-        RetailerServiceCode.AdministrativeSessionManagementLoginResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLoginResponse = RetailerServiceCode.AdministrativeSessionManagementLoginResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale System requests a logout to the POI System.
@@ -137,8 +129,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMOQ")]
     [IsoId("_sEkqIdt9EeiXqq0XHEoNUA")]
     [Description(@"The Sale System requests a logout to the POI System.")]
-    AdministrativeSessionManagementLogoutRequest =
-        RetailerServiceCode.AdministrativeSessionManagementLogoutRequest, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLogoutRequest = RetailerServiceCode.AdministrativeSessionManagementLogoutRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI System responds to a logout request.
@@ -147,8 +138,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "SMOP")]
     [IsoId("_sIm1kdt9EeiXqq0XHEoNUA")]
     [Description(@"The POI System responds to a logout request.")]
-    AdministrativeSessionManagementLogoutResponse =
-        RetailerServiceCode.AdministrativeSessionManagementLogoutResponse, // same ordinal as derivation source for type conversions
+    AdministrativeSessionManagementLogoutResponse = RetailerServiceCode.AdministrativeSessionManagementLogoutResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// One System requests the other to display a message for cashier or customer.
@@ -177,8 +167,7 @@ public enum RetailerService1Code
     [Description(
         @"Service to send parameters to use when card reader initializes a new communication with the card."
     )]
-    DeviceInitialisationCardReaderRequest =
-        RetailerServiceCode.DeviceInitialisationCardReaderRequest, // same ordinal as derivation source for type conversions
+    DeviceInitialisationCardReaderRequest = RetailerServiceCode.DeviceInitialisationCardReaderRequest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI system responds to the Sale System for a card reader initialisation.
@@ -187,8 +176,7 @@ public enum RetailerService1Code
     [EnumMember(Value = "DCIP")]
     [IsoId("_sadakdt9EeiXqq0XHEoNUA")]
     [Description(@"The POI system responds to the Sale System for a card reader initialisation.")]
-    DeviceInitialisationCardReaderResponse =
-        RetailerServiceCode.DeviceInitialisationCardReaderResponse, // same ordinal as derivation source for type conversions
+    DeviceInitialisationCardReaderResponse = RetailerServiceCode.DeviceInitialisationCardReaderResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// One system sends a notification to the POI System to update a input request.
@@ -300,8 +288,7 @@ public enum RetailerService1Code
     [Description(
         @"The POI system responds to the Sale System for a card reader Application Protocol Data Unit sending."
     )]
-    DeviceSendApplicationProtocolDataUnitCardReaderResponse =
-        RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderResponse, // same ordinal as derivation source for type conversions
+    DeviceSendApplicationProtocolDataUnitCardReaderResponse = RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The Sale system requests to the POI System to transmit a message (for instance to a mobile server).

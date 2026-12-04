@@ -83,4 +83,58 @@ public enum IssuanceTypeCode
     [IsoId("_cEWqQFBoEfCpNoeDQdjnVw")]
     [Description(@"Primary bond offering not made under a programme.")]
     Standalone,
+
+    /// <summary>
+    /// A primary offer under a global note.
+    /// Encoded/decoded by serializers as &quot;GLBL&quot;.
+    /// </summary>
+    [EnumMember(Value = "GLBL")]
+    [IsoId("_iKZiQJSrEfG6fvMJ8tD3wg")]
+    [Description(@"A primary offer under a global note.")]
+    GlobalNote,
+
+    /// <summary>
+    /// Issuance of a new note under an existing programme.
+    /// Encoded/decoded by serializers as &quot;PRGN&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRGN")]
+    [IsoId("_nX-aYJSrEfG6fvMJ8tD3wg")]
+    [Description(@"Issuance of a new note under an existing programme.")]
+    ProgrammeNote,
+
+    /// <summary>
+    /// Indicates that this is a TAP or reopening where additional fungible notes are being offered.
+    /// Encoded/decoded by serializers as &quot;TAPP&quot;.
+    /// </summary>
+    [EnumMember(Value = "TAPP")]
+    [IsoId("_rxTLEJSrEfG6fvMJ8tD3wg")]
+    [Description(@"Indicates that this is a TAP or reopening where additional fungible notes are being offered.")]
+    TAP,
+
+    /// <summary>
+    /// Issuance of a new note as a new series under an existing programme.
+    /// Encoded/decoded by serializers as &quot;SERS&quot;.
+    /// </summary>
+    [EnumMember(Value = "SERS")]
+    [IsoId("_un_rYJSrEfG6fvMJ8tD3wg")]
+    [Description(@"Issuance of a new note as a new series under an existing programme.")]
+    Series,
+
+    /// <summary>
+    /// Issuance of a new note as a new tranche under an existing programme.
+    /// Encoded/decoded by serializers as &quot;TRNC&quot;.
+    /// </summary>
+    [EnumMember(Value = "TRNC")]
+    [IsoId("_xexEMJSrEfG6fvMJ8tD3wg")]
+    [Description(@"Issuance of a new note as a new tranche under an existing programme.")]
+    Tranche,
+
+    /// <summary>
+    /// Issuance of a new note as a new class under an existing programme.
+    /// Encoded/decoded by serializers as &quot;CLAS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLAS")]
+    [IsoId("_3nNCEJSrEfG6fvMJ8tD3wg")]
+    [Description(@"Issuance of a new note as a new class under an existing programme.")]
+    Class,
 }

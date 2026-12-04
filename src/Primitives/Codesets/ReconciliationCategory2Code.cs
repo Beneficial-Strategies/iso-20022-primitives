@@ -18,13 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ReconciliationCategory2Code
 {
     /// <summary>
-    /// Reconciliation category is a chargeback.
-    /// Encoded/decoded by serializers as &quot;CGBK&quot;.
+    /// Reconciliation category is reversal.
+    /// Encoded/decoded by serializers as &quot;RVSL&quot;.
     /// </summary>
-    [EnumMember(Value = "CGBK")]
-    [IsoId("_Y9M9CWP5EfCX7uJiAWHfoQ")]
-    [Description(@"Reconciliation category is a chargeback.")]
-    Chargeback = ReconciliationCategoryCode.Chargeback, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "RVSL")]
+    [IsoId("_Y9M9AWP5EfCX7uJiAWHfoQ")]
+    [Description(@"Reconciliation category is reversal.")]
+    Reversal = ReconciliationCategoryCode.Reversal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reconciliation category is financial.
@@ -36,11 +36,11 @@ public enum ReconciliationCategory2Code
     Financial = ReconciliationCategoryCode.Financial, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Reconciliation category is reversal.
-    /// Encoded/decoded by serializers as &quot;RVSL&quot;.
+    /// Reconciliation category is a chargeback.
+    /// Encoded/decoded by serializers as &quot;CGBK&quot;.
     /// </summary>
-    [EnumMember(Value = "RVSL")]
-    [IsoId("_Y9M9AWP5EfCX7uJiAWHfoQ")]
-    [Description(@"Reconciliation category is reversal.")]
-    Reversal = ReconciliationCategoryCode.Reversal, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CGBK")]
+    [IsoId("_Y9M9CWP5EfCX7uJiAWHfoQ")]
+    [Description(@"Reconciliation category is a chargeback.")]
+    Chargeback = ReconciliationCategoryCode.Chargeback, // same ordinal as derivation source for type conversions
 }

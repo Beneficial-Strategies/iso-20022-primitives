@@ -24,7 +24,7 @@ public enum OtherReviewRelatedToValueAndOrChargesUKTypeCode
     /// Encoded/decoded by serializers as &quot;REVA&quot;.
     /// </summary>
     [EnumMember(Value = "REVA")]
-    [IsoId("")]
+    [IsoId("_Bp9NoCucEe6GGqp7D_oKtA")]
     [Description(
         @"In line with the ESMA supervisory briefing on the supervision of costs in UCITS and AIFs or relevant NCA supervisory activity."
     )]
@@ -35,7 +35,7 @@ public enum OtherReviewRelatedToValueAndOrChargesUKTypeCode
     /// Encoded/decoded by serializers as &quot;REVO&quot;.
     /// </summary>
     [EnumMember(Value = "REVO")]
-    [IsoId("")]
+    [IsoId("_O0euMCucEe6GGqp7D_oKtA")]
     [Description(@"In line with other local requirements or procedures.")]
     Other,
 }

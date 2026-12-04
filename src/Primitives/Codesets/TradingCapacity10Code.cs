@@ -18,24 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum TradingCapacity10Code
 {
     /// <summary>
-    /// Trading as Agent on behalf of a customer.
-    /// Encoded/decoded by serializers as &quot;AGEN&quot;.
-    /// </summary>
-    [EnumMember(Value = "AGEN")]
-    [IsoId("72911961-9ac1-44c7-be86-9dcf35e1ed8b")]
-    [Description(@"Trading as Agent on behalf of a customer.")]
-    Agent = TradingCapacityCode.Agent, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Trading as an agent on behalf of the customer and as a principal.
-    /// Encoded/decoded by serializers as &quot;MIXC&quot;.
-    /// </summary>
-    [EnumMember(Value = "MIXC")]
-    [IsoId("88415639-013c-4783-9210-9224480d153b")]
-    [Description(@"Trading as an agent on behalf of the customer and as a principal.")]
-    Mixed = TradingCapacityCode.Mixed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Trading as Principal.
     /// Encoded/decoded by serializers as &quot;PRIN&quot;.
     /// </summary>
@@ -52,4 +34,22 @@ public enum TradingCapacity10Code
     [IsoId("f70f8242-69d8-4ba4-ada7-badbdbef826b")]
     [Description(@"Trading as a riskless principal, ie, the order to buy(sell) has been simultaneously offset by an order to sell (buy) with another party.")]
     RisklessPrincipal = TradingCapacityCode.RisklessPrincipal, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Trading as Agent on behalf of a customer.
+    /// Encoded/decoded by serializers as &quot;AGEN&quot;.
+    /// </summary>
+    [EnumMember(Value = "AGEN")]
+    [IsoId("72911961-9ac1-44c7-be86-9dcf35e1ed8b")]
+    [Description(@"Trading as Agent on behalf of a customer.")]
+    Agent = TradingCapacityCode.Agent, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Trading as an agent on behalf of the customer and as a principal.
+    /// Encoded/decoded by serializers as &quot;MIXC&quot;.
+    /// </summary>
+    [EnumMember(Value = "MIXC")]
+    [IsoId("88415639-013c-4783-9210-9224480d153b")]
+    [Description(@"Trading as an agent on behalf of the customer and as a principal.")]
+    Mixed = TradingCapacityCode.Mixed, // same ordinal as derivation source for type conversions
 }

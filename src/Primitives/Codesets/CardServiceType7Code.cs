@@ -24,7 +24,7 @@ public enum CardServiceType7Code
     [EnumMember(Value = "KYDL")]
     [IsoId("_Lbtc8RQjEfC_aaedwHHlmw")]
     [Description(@"Convey the key to the receiver.")]
-    DeliverKey = CardServiceTypeCode.DeliverKey,
+    DeliverKey = CardServiceTypeCode.DeliverKey, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deactivate the specified key.
@@ -33,7 +33,7 @@ public enum CardServiceType7Code
     [EnumMember(Value = "DEKY")]
     [IsoId("_Lbtc9xQjEfC_aaedwHHlmw")]
     [Description(@"Deactivate the specified key.")]
-    DeactivateKey = CardServiceTypeCode.DeactivateKey,
+    DeactivateKey = CardServiceTypeCode.DeactivateKey, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Request new key to be generated and conveyed.
@@ -42,5 +42,5 @@ public enum CardServiceType7Code
     [EnumMember(Value = "RQKY")]
     [IsoId("_Lbtc-RQjEfC_aaedwHHlmw")]
     [Description(@"Request new key to be generated and conveyed.")]
-    RequestKey = CardServiceTypeCode.RequestKey,
+    RequestKey = CardServiceTypeCode.RequestKey, // same ordinal as derivation source for type conversions
 }

@@ -24,7 +24,7 @@ public enum ExchangeRateAgreementType2Code
     [EnumMember(Value = "FWCT")]
     [IsoId("_GQvKwSH2EfCkq6-p7S3J1Q")]
     [Description(@"Forward contract exchange rate type.")]
-    ForwardContract = ExchangeRateAgreementTypeCode.ForwardContract,
+    ForwardContract = ExchangeRateAgreementTypeCode.ForwardContract, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Normal exchange rate agreement type.
@@ -33,7 +33,7 @@ public enum ExchangeRateAgreementType2Code
     [EnumMember(Value = "NORM")]
     [IsoId("_GQvKwyH2EfCkq6-p7S3J1Q")]
     [Description(@"Normal exchange rate agreement type.")]
-    Normal = ExchangeRateAgreementTypeCode.Normal,
+    Normal = ExchangeRateAgreementTypeCode.Normal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Spot agreement exchange rate type.
@@ -42,5 +42,5 @@ public enum ExchangeRateAgreementType2Code
     [EnumMember(Value = "SPOT")]
     [IsoId("_GQvKySH2EfCkq6-p7S3J1Q")]
     [Description(@"Spot agreement exchange rate type.")]
-    Spot = ExchangeRateAgreementTypeCode.Spot,
+    Spot = ExchangeRateAgreementTypeCode.Spot, // same ordinal as derivation source for type conversions
 }

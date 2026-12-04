@@ -115,13 +115,4 @@ public enum PeriodUnitCode
     [IsoId("__zIsDHyKEemHsOqJOzMVfg")]
     [Description(@"Other Private")]
     OtherPrivate,
-
-    /// <summary>
-    /// Period unit expressed in seconds.
-    /// Encoded/decoded by serializers as &quot;SECO&quot;.
-    /// </summary>
-    [EnumMember(Value = "SECO")]
-    [IsoId("__zIsDXyKEemHsOqJOzMVfg")]
-    [Description(@"Period unit expressed in seconds.")]
-    Seconds,
 }

@@ -45,15 +45,6 @@ public enum MessageClass2Code
     Authorisation = MessageClassCode.Authorisation, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Charge back class of messages.
-    /// Encoded/decoded by serializers as &quot;CBCK&quot;.
-    /// </summary>
-    [EnumMember(Value = "CBCK")]
-    [IsoId("_yCYryWvbEfCyxsm1jzUNug")]
-    [Description(@"Charge back class of messages.")]
-    ChargeBack = MessageClassCode.ChargeBack, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Card management class of messages.
     /// Encoded/decoded by serializers as &quot;CMGT&quot;.
     /// </summary>
@@ -61,6 +52,15 @@ public enum MessageClass2Code
     [IsoId("_yCYrx2vbEfCyxsm1jzUNug")]
     [Description(@"Card management class of messages.")]
     CardManagement = MessageClassCode.CardManagement, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Charge back class of messages.
+    /// Encoded/decoded by serializers as &quot;CBCK&quot;.
+    /// </summary>
+    [EnumMember(Value = "CBCK")]
+    [IsoId("_yCYryWvbEfCyxsm1jzUNug")]
+    [Description(@"Charge back class of messages.")]
+    ChargeBack = MessageClassCode.ChargeBack, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Fee collection class of messages.

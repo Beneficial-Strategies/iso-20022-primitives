@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_KxndUJfMEeuqNYk2TG3bTg")]
 [Description(@"Type of identification for the device.")]
-[Derivations(typeof(DeviceIdentificationType1Code))]
+[Derivations(typeof(DeviceIdentificationType1Code), typeof(DeviceIdentificationType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<DeviceIdentificationTypeCode>))]
 public enum DeviceIdentificationTypeCode
 {

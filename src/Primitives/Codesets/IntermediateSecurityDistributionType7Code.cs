@@ -18,13 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum IntermediateSecurityDistributionType7Code
 {
     /// <summary>
-    /// Offer to existing holders by the issuing company to repurchase its own securities.
-    /// Encoded/decoded by serializers as &quot;BIDS&quot;.
+    /// Intermediate securities are distributed before the use of them has been established.
+    /// Encoded/decoded by serializers as &quot;UKWN&quot;.
     /// </summary>
-    [EnumMember(Value = "BIDS")]
-    [IsoId("_AE_qQaRYEfC9EJoPPbbyNQ")]
-    [Description(@"Offer to existing holders by the issuing company to repurchase its own securities. The objective of the offer is to reduce the number of outstanding securities.")]
-    ReverseRights = IntermediateSecurityDistributionTypeV2Code.ReverseRights, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "UKWN")]
+    [IsoId("_0UBWr6RXEfC9EJoPPbbyNQ")]
+    [Description(@"Intermediate securities are distributed before the use of them has been established.")]
+    Unknown = IntermediateSecurityDistributionTypeV2Code.Unknown, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Bonus or capitalisation issue.
@@ -34,15 +34,6 @@ public enum IntermediateSecurityDistributionType7Code
     [IsoId("_3i67gaRXEfC9EJoPPbbyNQ")]
     [Description(@"Bonus or capitalisation issue. Security holders receive additional assets free of payment from the issuer, in proportion to their holding.")]
     BonusRights = IntermediateSecurityDistributionTypeV2Code.BonusRights, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Dividend payment where holders can keep cash or have the cash reinvested in the market by the issuer into additional shares in the issuing company.
-    /// Encoded/decoded by serializers as &quot;DRIP&quot;.
-    /// </summary>
-    [EnumMember(Value = "DRIP")]
-    [IsoId("_5Wt0YaRXEfC9EJoPPbbyNQ")]
-    [Description(@"Dividend payment where holders can keep cash or have the cash reinvested in the market by the issuer into additional shares in the issuing company. To be distinguished from DVOP as the company invests the dividend in the market rather than creating new share capital in exchange for the dividend.")]
-    DividendReinvestment = IntermediateSecurityDistributionTypeV2Code.DividendReinvestment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Distribution of cash to shareholders, in proportion to their equity holding.
@@ -63,31 +54,13 @@ public enum IntermediateSecurityDistributionType7Code
     DividendOption = IntermediateSecurityDistributionTypeV2Code.DividendOption, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Dividend or interest paid in the form of scrip.
-    /// Encoded/decoded by serializers as &quot;DVSC&quot;.
+    /// Dividend payment where holders can keep cash or have the cash reinvested in the market by the issuer into additional shares in the issuing company.
+    /// Encoded/decoded by serializers as &quot;DRIP&quot;.
     /// </summary>
-    [EnumMember(Value = "DVSC")]
-    [IsoId("_Bd5W4aRYEfC9EJoPPbbyNQ")]
-    [Description(@"Dividend or interest paid in the form of scrip.")]
-    ScripDividendOrPayment = IntermediateSecurityDistributionTypeV2Code.ScripDividendOrPayment, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Dividend paid to shareholders in the form of equities of the issuing corporation.
-    /// Encoded/decoded by serializers as &quot;DVSE&quot;.
-    /// </summary>
-    [EnumMember(Value = "DVSE")]
-    [IsoId("_FOD10aRYEfC9EJoPPbbyNQ")]
-    [Description(@"Dividend paid to shareholders in the form of equities of the issuing corporation.")]
-    StockDividend = IntermediateSecurityDistributionTypeV2Code.StockDividend, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI).
-    /// Encoded/decoded by serializers as &quot;EXRI&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXRI")]
-    [IsoId("_GvqygaRYEfC9EJoPPbbyNQ")]
-    [Description(@"Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI). This code is used for the second event, when an intermediate securities' issue (rights/coupons) is composed of two events, the first event being the distribution of intermediate securities.")]
-    SubscriptionRights = IntermediateSecurityDistributionTypeV2Code.SubscriptionRights, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DRIP")]
+    [IsoId("_5Wt0YaRXEfC9EJoPPbbyNQ")]
+    [Description(@"Dividend payment where holders can keep cash or have the cash reinvested in the market by the issuer into additional shares in the issuing company. To be distinguished from DVOP as the company invests the dividend in the market rather than creating new share capital in exchange for the dividend.")]
+    DividendReinvestment = IntermediateSecurityDistributionTypeV2Code.DividendReinvestment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interest payment distributed to holders of an interest bearing asset.
@@ -117,6 +90,24 @@ public enum IntermediateSecurityDistributionType7Code
     OpenOfferRights = IntermediateSecurityDistributionTypeV2Code.OpenOfferRights, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Offer to existing holders by the issuing company to repurchase its own securities.
+    /// Encoded/decoded by serializers as &quot;BIDS&quot;.
+    /// </summary>
+    [EnumMember(Value = "BIDS")]
+    [IsoId("_AE_qQaRYEfC9EJoPPbbyNQ")]
+    [Description(@"Offer to existing holders by the issuing company to repurchase its own securities. The objective of the offer is to reduce the number of outstanding securities.")]
+    ReverseRights = IntermediateSecurityDistributionTypeV2Code.ReverseRights, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Dividend or interest paid in the form of scrip.
+    /// Encoded/decoded by serializers as &quot;DVSC&quot;.
+    /// </summary>
+    [EnumMember(Value = "DVSC")]
+    [IsoId("_Bd5W4aRYEfC9EJoPPbbyNQ")]
+    [Description(@"Dividend or interest paid in the form of scrip.")]
+    ScripDividendOrPayment = IntermediateSecurityDistributionTypeV2Code.ScripDividendOrPayment, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Distribution of subsidiary stock to the shareholders.
     /// Encoded/decoded by serializers as &quot;SOFF&quot;.
     /// </summary>
@@ -126,11 +117,20 @@ public enum IntermediateSecurityDistributionType7Code
     SpinOff = IntermediateSecurityDistributionTypeV2Code.SpinOff, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Intermediate securities are distributed before the use of them has been established.
-    /// Encoded/decoded by serializers as &quot;UKWN&quot;.
+    /// Dividend paid to shareholders in the form of equities of the issuing corporation.
+    /// Encoded/decoded by serializers as &quot;DVSE&quot;.
     /// </summary>
-    [EnumMember(Value = "UKWN")]
-    [IsoId("_0UBWr6RXEfC9EJoPPbbyNQ")]
-    [Description(@"Intermediate securities are distributed before the use of them has been established.")]
-    Unknown = IntermediateSecurityDistributionTypeV2Code.Unknown, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DVSE")]
+    [IsoId("_FOD10aRYEfC9EJoPPbbyNQ")]
+    [Description(@"Dividend paid to shareholders in the form of equities of the issuing corporation.")]
+    StockDividend = IntermediateSecurityDistributionTypeV2Code.StockDividend, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI).
+    /// Encoded/decoded by serializers as &quot;EXRI&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXRI")]
+    [IsoId("_GvqygaRYEfC9EJoPPbbyNQ")]
+    [Description(@"Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI). This code is used for the second event, when an intermediate securities' issue (rights/coupons) is composed of two events, the first event being the distribution of intermediate securities.")]
+    SubscriptionRights = IntermediateSecurityDistributionTypeV2Code.SubscriptionRights, // same ordinal as derivation source for type conversions
 }

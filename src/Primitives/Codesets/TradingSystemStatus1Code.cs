@@ -24,7 +24,7 @@ public enum TradingSystemStatus1Code
     [EnumMember(Value = "ACTV")]
     [IsoId("_IGEPkYo_EfCtyJmOYds7PQ")]
     [Description(@"The trading system is active.")]
-    Active = TradingSystemStatusCode.Active,
+    Active = TradingSystemStatusCode.Active, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The trading system is disrupted
@@ -33,7 +33,7 @@ public enum TradingSystemStatus1Code
     [EnumMember(Value = "OTAG")]
     [IsoId("_IJNqMYo_EfCtyJmOYds7PQ")]
     [Description(@"The trading system is disrupted")]
-    OutageOfTheTradingSystem = TradingSystemStatusCode.OutageOfTheTradingSystem,
+    OutageOfTheTradingSystem = TradingSystemStatusCode.OutageOfTheTradingSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The trading system is partially disrupted
@@ -42,5 +42,5 @@ public enum TradingSystemStatus1Code
     [EnumMember(Value = "POTG")]
     [IsoId("_IMLeoYo_EfCtyJmOYds7PQ")]
     [Description(@"The trading system is partially disrupted")]
-    PartialOutageOfTheTradingSystem = TradingSystemStatusCode.PartialOutageOfTheTradingSystem,
+    PartialOutageOfTheTradingSystem = TradingSystemStatusCode.PartialOutageOfTheTradingSystem, // same ordinal as derivation source for type conversions
 }

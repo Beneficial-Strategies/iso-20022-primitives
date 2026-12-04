@@ -113,8 +113,7 @@ public enum InvestmentFundRole4Code
     [EnumMember(Value = "CONI")]
     [IsoId("_acpjEdp-Ed-ak6NoX_4Aeg_-1685745025")]
     [Description(@"Party acting as the contact person at the instructing party institution.")]
-    ContactPersonAtInstructingPartyInstitution =
-        PartyRoleCode.ContactPersonAtInstructingPartyInstitution, // same ordinal as derivation source for type conversions
+    ContactPersonAtInstructingPartyInstitution = PartyRoleCode.ContactPersonAtInstructingPartyInstitution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Party acting as the contact person at the executing party institution.
@@ -123,8 +122,7 @@ public enum InvestmentFundRole4Code
     [EnumMember(Value = "CONE")]
     [IsoId("_acpjEtp-Ed-ak6NoX_4Aeg_-1634030236")]
     [Description(@"Party acting as the contact person at the executing party institution.")]
-    ContactPersonAtExecutingPartyInstitution =
-        PartyRoleCode.ContactPersonAtExecutingPartyInstitution, // same ordinal as derivation source for type conversions
+    ContactPersonAtExecutingPartyInstitution = PartyRoleCode.ContactPersonAtExecutingPartyInstitution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of Agent to the order, if different from the instructing party.

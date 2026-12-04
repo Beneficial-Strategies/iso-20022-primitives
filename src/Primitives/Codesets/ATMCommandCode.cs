@@ -13,14 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_T4nIoIqJEeSRT5rEzcAHEw")]
 [Description(@"Type of command performed by an ATM.")]
-[Derivations(
-    typeof(ATMCommand3Code),
-    typeof(ATMCommand4Code),
-    typeof(ATMCommand1Code),
-    typeof(ATMCommand5Code),
-    typeof(ATMCommand2Code),
-    typeof(ATMCommand6Code)
-)]
+[Derivations(typeof(ATMCommand1Code), typeof(ATMCommand2Code), typeof(ATMCommand3Code), typeof(ATMCommand4Code), typeof(ATMCommand5Code), typeof(ATMCommand6Code), typeof(ATMCommand7Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMCommandCode>))]
 public enum ATMCommandCode
 {
@@ -182,4 +175,13 @@ public enum ATMCommandCode
         @"Replaces an existing cryptographic key. In a TR34 scheme this would be used to implement a Rebind operation."
     )]
     KeyReplace,
+
+    /// <summary>
+    /// Send a ReconciliationRequest message.
+    /// Encoded/decoded by serializers as &quot;RREQ&quot;.
+    /// </summary>
+    [EnumMember(Value = "RREQ")]
+    [IsoId("_o6pgcJwwEe--557UVrMuSQ")]
+    [Description(@"Send a ReconciliationRequest message.")]
+    ReconciliationRequest,
 }

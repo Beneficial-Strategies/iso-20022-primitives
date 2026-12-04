@@ -63,11 +63,11 @@ public enum ProtectionMethod2Code
     TrustedPlatformModule = ProtectionMethodCode.TrustedPlatformModule, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Virtual trusted execution environment.
+    /// Virtual trusted execution environment
     /// Encoded/decoded by serializers as &quot;VTEE&quot;.
     /// </summary>
     [EnumMember(Value = "VTEE")]
     [IsoId("_aBv9oRRBEfC_aaedwHHlmw")]
-    [Description(@"Virtual trusted execution environment.")]
+    [Description(@"Virtual trusted execution environment")]
     VirtualTrustedExecutionEnvironment = ProtectionMethodCode.VirtualTrustedExecutionEnvironment, // same ordinal as derivation source for type conversions
 }

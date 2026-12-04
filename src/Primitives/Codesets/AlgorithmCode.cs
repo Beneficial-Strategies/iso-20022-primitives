@@ -13,31 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TVpK_AEcEeCQm6a_G2yO_w_454879121")]
 [Description(@"Identification of the MAC algorithm.")]
-[Derivations(
-    typeof(Algorithm8Code),
-    typeof(Algorithm7Code),
-    typeof(Algorithm25Code),
-    typeof(Algorithm11Code),
-    typeof(Algorithm3Code),
-    typeof(Algorithm9Code),
-    typeof(Algorithm5Code),
-    typeof(Algorithm18Code),
-    typeof(Algorithm17Code),
-    typeof(Algorithm2Code),
-    typeof(Algorithm15Code),
-    typeof(Algorithm13Code),
-    typeof(Algorithm24Code),
-    typeof(Algorithm20Code),
-    typeof(Algorithm4Code),
-    typeof(Algorithm23Code),
-    typeof(Algorithm1Code),
-    typeof(Algorithm19Code),
-    typeof(Algorithm6Code),
-    typeof(Algorithm12Code),
-    typeof(Algorithm10Code),
-    typeof(Algorithm14Code),
-    typeof(Algorithm16Code)
-)]
+[Derivations(typeof(Algorithm10Code), typeof(Algorithm11Code), typeof(Algorithm12Code), typeof(Algorithm13Code), typeof(Algorithm14Code), typeof(Algorithm15Code), typeof(Algorithm16Code), typeof(Algorithm17Code), typeof(Algorithm18Code), typeof(Algorithm19Code), typeof(Algorithm1Code), typeof(Algorithm20Code), typeof(Algorithm23Code), typeof(Algorithm24Code), typeof(Algorithm25Code), typeof(Algorithm26Code), typeof(Algorithm27Code), typeof(Algorithm28Code), typeof(Algorithm29Code), typeof(Algorithm2Code), typeof(Algorithm3Code), typeof(Algorithm4Code), typeof(Algorithm5Code), typeof(Algorithm6Code), typeof(Algorithm7Code), typeof(Algorithm8Code), typeof(Algorithm9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<AlgorithmCode>))]
 public enum AlgorithmCode
 {
@@ -858,4 +834,274 @@ public enum AlgorithmCode
         @"Elliptic Curve Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm."
     )]
     EcdsaSha512,
+
+    /// <summary>
+    /// ShangMi 3 hash function as defined by ISO/IEC 10118-3:2018.
+    /// Encoded/decoded by serializers as &quot;SMS3&quot;.
+    /// </summary>
+    [EnumMember(Value = "SMS3")]
+    [IsoId("_QMmOYI8KEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi 3 hash function as defined by ISO/IEC 10118-3:2018.")]
+    SM3,
+
+    /// <summary>
+    /// ShangMi 4 enciphering method used in CBC mode coupled with ShangMi 3 hash function.
+    /// Encoded/decoded by serializers as &quot;S34C&quot;.
+    /// </summary>
+    [EnumMember(Value = "S34C")]
+    [IsoId("_ZD8CgI8KEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi 4 enciphering method used in CBC mode coupled with ShangMi 3 hash function.")]
+    SM3SM4CBC,
+
+    /// <summary>
+    /// ShangMi 4 enciphering method used in CTR mode coupled with ShangMi 3 hash function.
+    /// Encoded/decoded by serializers as &quot;S34R&quot;.
+    /// </summary>
+    [EnumMember(Value = "S34R")]
+    [IsoId("_jGlzMI8KEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi 4 enciphering method used in CTR mode coupled with ShangMi 3 hash function.")]
+    SM3SM4CTR,
+
+    /// <summary>
+    /// ShangMi 4 enciphering method used in CBC mode.
+    /// Encoded/decoded by serializers as &quot;SM4C&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM4C")]
+    [IsoId("_tJVqgI8KEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi 4 enciphering method used in CBC mode.")]
+    SM4CBC,
+
+    /// <summary>
+    /// ShangMi 4 enciphering method used in CTR mode.
+    /// Encoded/decoded by serializers as &quot;SM4R&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM4R")]
+    [IsoId("_2mSGEI8KEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi 4 enciphering method used in CTR mode.")]
+    SM4CTR,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO22&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO22")]
+    [IsoId("_ADYSoI8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.")]
+    EcosdsaSha256,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO32&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO32")]
+    [IsoId("_K4k6kI8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.")]
+    EcosdaSha3_256,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO33&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO33")]
+    [IsoId("_V6TioI8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.")]
+    EcosdsaSha3_384,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO35&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO35")]
+    [IsoId("_hIWIYI8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.")]
+    EcosdsaSha3_512,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO23&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO23")]
+    [IsoId("_sWW48I8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.")]
+    EcosdsaSha384,
+
+    /// <summary>
+    /// Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EO25&quot;.
+    /// </summary>
+    [EnumMember(Value = "EO25")]
+    [IsoId("_3K9rAI8LEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Optimised Schnorr Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.")]
+    EcosdsaSha512,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF22&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF22")]
+    [IsoId("_CAH2sI8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.")]
+    EcfsdsaSha256,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF32&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF32")]
+    [IsoId("_M095UI8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.")]
+    EcfsdaSha3_256,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF33&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF33")]
+    [IsoId("_X1-vsI8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.")]
+    EcfsdsaSha3_384,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF35&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF35")]
+    [IsoId("_jEIDII8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.")]
+    EcfsdsaSha3_512,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF23&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF23")]
+    [IsoId("_uR8mcI8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.")]
+    EcfsdsaSha384,
+
+    /// <summary>
+    /// Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;EF25&quot;.
+    /// </summary>
+    [EnumMember(Value = "EF25")]
+    [IsoId("_5GZAcI8MEe6r6f2NSkdeiA")]
+    [Description(@"Elliptic Curve Full Schnorr Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.")]
+    EcfsdsaSha512,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD22&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD22")]
+    [IsoId("_D6_LcI8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.")]
+    EddsaSha256,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD32&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD32")]
+    [IsoId("_OW-CII8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.")]
+    EddsaSha3_256,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD33&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD33")]
+    [IsoId("_ZLswAI8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.")]
+    EddsaSha3_384,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD35&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD35")]
+    [IsoId("_kAtxwI8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.")]
+    EddsaSha3_512,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD23&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD23")]
+    [IsoId("_u1PEQI8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.")]
+    EddsaSha384,
+
+    /// <summary>
+    /// Edward Curve Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;DD25&quot;.
+    /// </summary>
+    [EnumMember(Value = "DD25")]
+    [IsoId("_5ROiAI8NEe6r6f2NSkdeiA")]
+    [Description(@"Edward Curve Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.")]
+    EddsaSha512,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM22&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM22")]
+    [IsoId("_DsiqUI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-256 Digest Algorithm.")]
+    SM2Sha256,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM32&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM32")]
+    [IsoId("_Nu11sI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-256 Digest Algorithm.")]
+    SM2Sha3_256,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM33&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM33")]
+    [IsoId("_YKVkMI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-384 Digest Algorithm.")]
+    SM2Sha3_384,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM35&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM35")]
+    [IsoId("_imFxYI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA3-512 Digest Algorithm.")]
+    SM2Sha3_512,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM23&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM23")]
+    [IsoId("_tB_IgI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-384 Digest Algorithm.")]
+    SM2Sha384,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;SM25&quot;.
+    /// </summary>
+    [EnumMember(Value = "SM25")]
+    [IsoId("_3ErVcI8OEe6r6f2NSkdeiA")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with SHA2-512 Digest Algorithm.")]
+    SM2Sha512,
+
+    /// <summary>
+    /// ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with ShangMi3 Digest Algorithm.
+    /// Encoded/decoded by serializers as &quot;S2S3&quot;.
+    /// </summary>
+    [EnumMember(Value = "S2S3")]
+    [IsoId("_vqkBcJWqEe6FeYYOKs6hxw")]
+    [Description(@"ShangMi2 Elliptic Curve Digital Signature Algorithm coupled with ShangMi3 Digest Algorithm.")]
+    SM2SM3,
 }

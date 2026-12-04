@@ -18,6 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PendingReason30Code
 {
     /// <summary>
+    /// Other. See Narrative.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_JFt5498FEe-NrtAAlrBEgQ")]
+    [Description(@"Other. See Narrative.")]
+    Other = PendingFailingReasonV2Code.Other, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Counterparty disagreement on the chosen corporate action outturn.
     /// Encoded/decoded by serializers as &quot;BUMM&quot;.
     /// </summary>
@@ -34,15 +43,6 @@ public enum PendingReason30Code
     [IsoId("_hoJ-ETPtEfCIZLORDJsr-g")]
     [Description(@"Received after the election to counterparty response market deadline.")]
     ElectionToCounterpartyResponseDeadlineMissed = PendingFailingReasonV2Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Other. See Narrative.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_JFt5498FEe-NrtAAlrBEgQ")]
-    [Description(@"Other. See Narrative.")]
-    Other = PendingFailingReasonV2Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Allegement has been sent out to counterparty. Waiting for the response.

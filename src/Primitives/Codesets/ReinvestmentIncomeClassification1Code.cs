@@ -35,8 +35,7 @@ public enum ReinvestmentIncomeClassification1Code
     [Description(
         @"Cash proceeds being reinvested is classified as cash dividend on increased shares."
     )]
-    CashDividendOnIncreasedShares =
-        ReinvestmentIncomeClassificationCode.CashDividendOnIncreasedShares, // same ordinal as derivation source for type conversions
+    CashDividendOnIncreasedShares = ReinvestmentIncomeClassificationCode.CashDividendOnIncreasedShares, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cash proceeds being reinvested is classified as cash dividend at the unfavourable rate elected through the DTC (the Depository Trust Company) Foreign Tax Payment service.

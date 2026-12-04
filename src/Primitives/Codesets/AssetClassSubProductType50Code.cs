@@ -22,7 +22,7 @@ public enum AssetClassSubProductType50Code
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
     [EnumMember(Value = "OTHR")]
-    [IsoId("")]
+    [IsoId("_JD_yEeFeEe64Zfh-zMOIZQ")]
     [Description(@"Commodity of other type.")]
     Other = AssetClassSubProductTypeCode.Other, // same ordinal as derivation source for type conversions
 
@@ -31,7 +31,7 @@ public enum AssetClassSubProductType50Code
     /// Encoded/decoded by serializers as &quot;RCVP&quot;.
     /// </summary>
     [EnumMember(Value = "RCVP")]
-    [IsoId("")]
+    [IsoId("_MYGAEeFeEe64Zfh-zMOIZQ")]
     [Description(@"Commodity of type recovered paper.")]
     RecoveredPaper = AssetClassSubProductTypeCode.RecoveredPaper, // same ordinal as derivation source for type conversions
 }

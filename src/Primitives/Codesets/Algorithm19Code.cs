@@ -57,8 +57,7 @@ public enum Algorithm19Code
     [EnumMember(Value = "ECC5")]
     [IsoId("_AqfxMdtlEee9e6xduATmQg")]
     [Description(@"Fifth Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.")]
-    EllipticCryptographicCurveFifthAlgortihm =
-        AlgorithmCode.EllipticCryptographicCurveFifthAlgortihm, // same ordinal as derivation source for type conversions
+    EllipticCryptographicCurveFifthAlgortihm = AlgorithmCode.EllipticCryptographicCurveFifthAlgortihm, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// First Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.
@@ -67,8 +66,7 @@ public enum Algorithm19Code
     [EnumMember(Value = "ECC1")]
     [IsoId("_AvuPcdtlEee9e6xduATmQg")]
     [Description(@"First Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.")]
-    EllipticCryptographicCurveFirstAlgorithm =
-        AlgorithmCode.EllipticCryptographicCurveFirstAlgorithm, // same ordinal as derivation source for type conversions
+    EllipticCryptographicCurveFirstAlgorithm = AlgorithmCode.EllipticCryptographicCurveFirstAlgorithm, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Fourth Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.
@@ -77,8 +75,7 @@ public enum Algorithm19Code
     [EnumMember(Value = "ECC4")]
     [IsoId("_A0_J8dtlEee9e6xduATmQg")]
     [Description(@"Fourth Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.")]
-    EllipticCryptographicCurveFourthAlgorithm =
-        AlgorithmCode.EllipticCryptographicCurveFourthAlgorithm, // same ordinal as derivation source for type conversions
+    EllipticCryptographicCurveFourthAlgorithm = AlgorithmCode.EllipticCryptographicCurveFourthAlgorithm, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Second Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.
@@ -87,8 +84,7 @@ public enum Algorithm19Code
     [EnumMember(Value = "ECC2")]
     [IsoId("_A5yxcdtlEee9e6xduATmQg")]
     [Description(@"Second Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.")]
-    EllipticCryptographicCurveSecondAlgorithm =
-        AlgorithmCode.EllipticCryptographicCurveSecondAlgorithm, // same ordinal as derivation source for type conversions
+    EllipticCryptographicCurveSecondAlgorithm = AlgorithmCode.EllipticCryptographicCurveSecondAlgorithm, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Third Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.
@@ -97,8 +93,7 @@ public enum Algorithm19Code
     [EnumMember(Value = "ECC3")]
     [IsoId("_A_gX4dtlEee9e6xduATmQg")]
     [Description(@"Third Elliptic Cryptographic Curve Algorithm identified by EMVCo Nextgen.")]
-    EllipticCryptographicCurveThirdAlgorithm =
-        AlgorithmCode.EllipticCryptographicCurveThirdAlgorithm, // same ordinal as derivation source for type conversions
+    EllipticCryptographicCurveThirdAlgorithm = AlgorithmCode.EllipticCryptographicCurveThirdAlgorithm, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Signature algorithms with RSA, using SHA3-256 digest algorithm. (ASN.1 Object Identifier: id-rsassa-pkcs1-v1-5-with-sha3-256).

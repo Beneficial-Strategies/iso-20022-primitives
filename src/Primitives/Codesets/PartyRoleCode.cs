@@ -384,4 +384,112 @@ public enum PartyRoleCode
         @"Legal entity, other than the issuer, who gives a guarantee. The guarantor becomes liable in case of default."
     )]
     Guarantor,
+
+    /// <summary>
+    /// The entity is a bank.
+    /// Encoded/decoded by serializers as &quot;BANK&quot;.
+    /// </summary>
+    [EnumMember(Value = "BANK")]
+    [IsoId("_mis84OtQEe6GDu6DljhDaQ")]
+    [Description(@"The entity is a bank.")]
+    Bank,
+
+    /// <summary>
+    /// The entity is a Beneficiary.
+    /// Encoded/decoded by serializers as &quot;BENE&quot;.
+    /// </summary>
+    [EnumMember(Value = "BENE")]
+    [IsoId("_x_HV0OtQEe6GDu6DljhDaQ")]
+    [Description(@"The entity is a Beneficiary.")]
+    Beneficiary,
+
+    /// <summary>
+    /// Trade executed through a broker.
+    /// Encoded/decoded by serializers as &quot;BROK&quot;.
+    /// </summary>
+    [EnumMember(Value = "BROK")]
+    [IsoId("_BXjfcOtREe6GDu6DljhDaQ")]
+    [Description(@"Trade executed through a broker.")]
+    Broker,
+
+    /// <summary>
+    /// Buyer in a trade.
+    /// Encoded/decoded by serializers as &quot;BYER&quot;.
+    /// </summary>
+    [EnumMember(Value = "BYER")]
+    [IsoId("_G6duYOtREe6GDu6DljhDaQ")]
+    [Description(@"Buyer in a trade.")]
+    Buyer,
+
+    /// <summary>
+    /// The entity is a Central Matching Utility (CMU).
+    /// Encoded/decoded by serializers as &quot;CMUT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CMUT")]
+    [IsoId("_SPqFAOtREe6GDu6DljhDaQ")]
+    [Description(@"The entity is a Central Matching Utility (CMU).")]
+    CentralMatchingMtility,
+
+    /// <summary>
+    /// The entity is a Central Settlement System.
+    /// Encoded/decoded by serializers as &quot;CSTS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CSTS")]
+    [IsoId("_WzQMAOtREe6GDu6DljhDaQ")]
+    [Description(@"The entity is a Central Settlement System.")]
+    CentralSettlementSystem,
+
+    /// <summary>
+    /// The entity is a corporate.
+    /// Encoded/decoded by serializers as &quot;CORP&quot;.
+    /// </summary>
+    [EnumMember(Value = "CORP")]
+    [IsoId("_6a42AOtVEe6GDu6DljhDaQ")]
+    [Description(@"The entity is a corporate.")]
+    Corporate,
+
+    /// <summary>
+    /// Seller in a trade.
+    /// Encoded/decoded by serializers as &quot;SLLR&quot;.
+    /// </summary>
+    [EnumMember(Value = "SLLR")]
+    [IsoId("_LEpdkOtWEe6GDu6DljhDaQ")]
+    [Description(@"Seller in a trade.")]
+    Seller,
+
+    /// <summary>
+    /// Delivering Agent
+    /// Encoded/decoded by serializers as &quot;DEAG&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEAG")]
+    [IsoId("_mZg88OtWEe6GDu6DljhDaQ")]
+    [Description(@"Delivering Agent")]
+    DeliveringAgent,
+
+    /// <summary>
+    /// Receiving Agent
+    /// Encoded/decoded by serializers as &quot;REAG&quot;.
+    /// </summary>
+    [EnumMember(Value = "REAG")]
+    [IsoId("_vKwwIOtWEe6GDu6DljhDaQ")]
+    [Description(@"Receiving Agent")]
+    ReceivingAgent,
+
+    /// <summary>
+    /// Receiving Intermediary is the Party within the settlement chain, between the delivery and receiving agents
+    /// Encoded/decoded by serializers as &quot;REIN&quot;.
+    /// </summary>
+    [EnumMember(Value = "REIN")]
+    [IsoId("_HiS7sOtXEe6GDu6DljhDaQ")]
+    [Description(@"Receiving Intermediary is the Party within the settlement chain, between the delivery and receiving agents")]
+    ReceivingIntermediary,
+
+    /// <summary>
+    /// Delivering Intermediary is the Party within the settlement chain, between the delivery and receiving agents
+    /// Encoded/decoded by serializers as &quot;DEIN&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEIN")]
+    [IsoId("_PssKQOtXEe6GDu6DljhDaQ")]
+    [Description(@"Delivering Intermediary is the Party within the settlement chain, between the delivery and receiving agents")]
+    DeliveringIntermediary,
 }

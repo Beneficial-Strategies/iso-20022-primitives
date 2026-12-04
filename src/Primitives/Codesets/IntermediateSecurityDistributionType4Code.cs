@@ -107,8 +107,7 @@ public enum IntermediateSecurityDistributionType4Code
     [EnumMember(Value = "LIQU")]
     [IsoId("_q4-YQ2tdEeCY4-KZ9JEyUQ_-1336047334")]
     [Description(@"A distribution of cash, assets or both.")]
-    LiquidationDividendOrPayment =
-        IntermediateSecurityDistributionTypeCode.LiquidationDividendOrPayment, // same ordinal as derivation source for type conversions
+    LiquidationDividendOrPayment = IntermediateSecurityDistributionTypeCode.LiquidationDividendOrPayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A distribution of subsidiary stock to the shareholders.

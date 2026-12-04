@@ -24,7 +24,7 @@ public enum ProrationReturnQuantityTreatment1Code
     /// Encoded/decoded by serializers as &quot;ACPT&quot;.
     /// </summary>
     [EnumMember(Value = "ACPT")]
-    [IsoId("")]
+    [IsoId("_6ZqSEXGzEe6S2Llv74R19w")]
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be accepted in full."
     )]
@@ -35,7 +35,7 @@ public enum ProrationReturnQuantityTreatment1Code
     /// Encoded/decoded by serializers as &quot;ADJT&quot;.
     /// </summary>
     [EnumMember(Value = "ADJT")]
-    [IsoId("")]
+    [IsoId("_6dr2cXGzEe6S2Llv74R19w")]
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be adjusted up."
     )]
@@ -46,7 +46,7 @@ public enum ProrationReturnQuantityTreatment1Code
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_6iAVwXGzEe6S2Llv74R19w")]
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be rejected in full."
     )]

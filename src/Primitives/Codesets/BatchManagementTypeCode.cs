@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_Zw7p8FAXEeedyPuM0kK2EQ")]
 [Description(@"Type of batch management activity.")]
-[Derivations(typeof(BatchManagementType1Code), typeof(BatchManagementType2Code))]
+[Derivations(typeof(BatchManagementType1Code), typeof(BatchManagementType2Code), typeof(BatchManagementType3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<BatchManagementTypeCode>))]
 public enum BatchManagementTypeCode
 {

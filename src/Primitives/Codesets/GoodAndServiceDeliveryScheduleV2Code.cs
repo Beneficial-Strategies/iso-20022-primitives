@@ -18,22 +18,31 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum GoodAndServiceDeliveryScheduleV2Code
 {
     /// <summary>
+    /// Same day delivery.
+    /// Encoded/decoded by serializers as &quot;SDDL&quot;.
+    /// </summary>
+    [EnumMember(Value = "SDDL")]
+    [IsoId("_rEt8Co16EfC7DL86GVtK-Q")]
+    [Description(@"Same day delivery.")]
+    SameDayDelivery = 1,
+
+    /// <summary>
     /// Overnight delivery.
     /// Encoded/decoded by serializers as &quot;ONDL&quot;.
     /// </summary>
     [EnumMember(Value = "ONDL")]
     [IsoId("_rEt8CI16EfC7DL86GVtK-Q")]
     [Description(@"Overnight delivery.")]
-    OvernightDelivery = 1,
+    OvernightDelivery,
 
     /// <summary>
-    /// Other delivery schedule defined at national level.
-    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
+    /// Two days or more delivery.
+    /// Encoded/decoded by serializers as &quot;TDDL&quot;.
     /// </summary>
-    [EnumMember(Value = "OTHN")]
-    [IsoId("_rEt8B416EfC7DL86GVtK-Q")]
-    [Description(@"Other delivery schedule defined at national level.")]
-    OtherNational,
+    [EnumMember(Value = "TDDL")]
+    [IsoId("_rEt8CY16EfC7DL86GVtK-Q")]
+    [Description(@"Two days or more delivery.")]
+    TwoDaysOrMoreDelivery,
 
     /// <summary>
     /// Other delivery schedule defined at private level.
@@ -45,20 +54,11 @@ public enum GoodAndServiceDeliveryScheduleV2Code
     OtherPrivate,
 
     /// <summary>
-    /// Same day delivery.
-    /// Encoded/decoded by serializers as &quot;SDDL&quot;.
+    /// Other delivery schedule defined at national level.
+    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
     /// </summary>
-    [EnumMember(Value = "SDDL")]
-    [IsoId("_rEt8Co16EfC7DL86GVtK-Q")]
-    [Description(@"Same day delivery.")]
-    SameDayDelivery,
-
-    /// <summary>
-    /// Two days or more delivery.
-    /// Encoded/decoded by serializers as &quot;TDDL&quot;.
-    /// </summary>
-    [EnumMember(Value = "TDDL")]
-    [IsoId("_rEt8CY16EfC7DL86GVtK-Q")]
-    [Description(@"Two days or more delivery.")]
-    TwoDaysOrMoreDelivery,
+    [EnumMember(Value = "OTHN")]
+    [IsoId("_rEt8B416EfC7DL86GVtK-Q")]
+    [Description(@"Other delivery schedule defined at national level.")]
+    OtherNational,
 }

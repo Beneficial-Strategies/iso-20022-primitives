@@ -312,8 +312,7 @@ public enum SecuritiesBalanceType14Code
     [Description(
         @"Purchased investment fund units that were purchased prior to the last ex-div date.|"
     )]
-    PurchasedInvestmentFundTaxGroupUnit1 =
-        SecuritiesBalanceTypeV3Code.PurchasedInvestmentFundTaxGroupUnit1, // same ordinal as derivation source for type conversions
+    PurchasedInvestmentFundTaxGroupUnit1 = SecuritiesBalanceTypeV3Code.PurchasedInvestmentFundTaxGroupUnit1, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Purchased investment fund units that were purchased since the ex-div date, and that benefit from the tax exemption.
@@ -324,6 +323,5 @@ public enum SecuritiesBalanceType14Code
     [Description(
         @"Purchased investment fund units that were purchased since the ex-div date, and that benefit from the tax exemption."
     )]
-    PurchasedInvestmentFundTaxGroupUnit2 =
-        SecuritiesBalanceTypeV3Code.PurchasedInvestmentFundTaxGroupUnit2, // same ordinal as derivation source for type conversions
+    PurchasedInvestmentFundTaxGroupUnit2 = SecuritiesBalanceTypeV3Code.PurchasedInvestmentFundTaxGroupUnit2, // same ordinal as derivation source for type conversions
 }

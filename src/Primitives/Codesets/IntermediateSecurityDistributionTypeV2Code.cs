@@ -63,6 +63,24 @@ public enum IntermediateSecurityDistributionTypeV2Code
     DividendOption,
 
     /// <summary>
+    /// Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI).
+    /// Encoded/decoded by serializers as &quot;EXRI&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXRI")]
+    [IsoId("_ChNbkKQ4EfCieoAD4BflNw")]
+    [Description(@"Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI). This code is used for the second event, when an intermediate securities' issue (rights/coupons) is composed of two events, the first event being the distribution of intermediate securities.")]
+    SubscriptionRights,
+
+    /// <summary>
+    /// Form of open or public offer where, due to a limited amount of securities available, priority is given to existing shareholders.
+    /// Encoded/decoded by serializers as &quot;PRIO&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRIO")]
+    [IsoId("_ChNblaQ4EfCieoAD4BflNw")]
+    [Description(@"Form of open or public offer where, due to a limited amount of securities available, priority is given to existing shareholders.")]
+    OpenOfferRights,
+
+    /// <summary>
     /// Dividend or interest paid in the form of scrip.
     /// Encoded/decoded by serializers as &quot;DVSC&quot;.
     /// </summary>
@@ -79,24 +97,6 @@ public enum IntermediateSecurityDistributionTypeV2Code
     [IsoId("_ChNbkqQ4EfCieoAD4BflNw")]
     [Description(@"Dividend paid to shareholders in the form of equities of the issuing corporation.")]
     StockDividend,
-
-    /// <summary>
-    /// Exchange of holdings for other securities and/or cash.
-    /// Encoded/decoded by serializers as &quot;EXOF&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXOF")]
-    [IsoId("_ChNbl6Q4EfCieoAD4BflNw")]
-    [Description(@"Exchange of holdings for other securities and/or cash. The exchange can be either mandatory or voluntary involving the exchange of outstanding securities for different securities and/or cash. For example ""exchange offer"", ""capital reorganisation"" or ""funds separation"".")]
-    Exchange,
-
-    /// <summary>
-    /// Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI).
-    /// Encoded/decoded by serializers as &quot;EXRI&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXRI")]
-    [IsoId("_ChNbkKQ4EfCieoAD4BflNw")]
-    [Description(@"Call or exercise on nil paid securities or intermediate securities resulting from an intermediate securities distribution (RHDI). This code is used for the second event, when an intermediate securities' issue (rights/coupons) is composed of two events, the first event being the distribution of intermediate securities.")]
-    SubscriptionRights,
 
     /// <summary>
     /// Interest payment distributed to holders of an interest bearing asset.
@@ -117,24 +117,6 @@ public enum IntermediateSecurityDistributionTypeV2Code
     LiquidationDividendOrPayment,
 
     /// <summary>
-    /// Exchange of outstanding securities, initiated by the issuer which may include options, as the result of two or more companies combining assets.
-    /// Encoded/decoded by serializers as &quot;MRGR&quot;.
-    /// </summary>
-    [EnumMember(Value = "MRGR")]
-    [IsoId("_ChNbmKQ4EfCieoAD4BflNw")]
-    [Description(@"Exchange of outstanding securities, initiated by the issuer which may include options, as the result of two or more companies combining assets, that is, an external, third party company. Cash payments may accompany share exchange.")]
-    Merger,
-
-    /// <summary>
-    /// Form of open or public offer where, due to a limited amount of securities available, priority is given to existing shareholders.
-    /// Encoded/decoded by serializers as &quot;PRIO&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRIO")]
-    [IsoId("_ChNblaQ4EfCieoAD4BflNw")]
-    [Description(@"Form of open or public offer where, due to a limited amount of securities available, priority is given to existing shareholders.")]
-    OpenOfferRights,
-
-    /// <summary>
     /// Distribution of subsidiary stock to the shareholders.
     /// Encoded/decoded by serializers as &quot;SOFF&quot;.
     /// </summary>
@@ -151,6 +133,24 @@ public enum IntermediateSecurityDistributionTypeV2Code
     [IsoId("_ChNbmaQ4EfCieoAD4BflNw")]
     [Description(@"Also known as change in nominal value or subdivision. Increase in a corporation's number of outstanding equities without any change in the shareholder's equity or the aggregate market value at the time of the split. Equity price and nominal value are reduced accordingly.")]
     StockSplit,
+
+    /// <summary>
+    /// Exchange of holdings for other securities and/or cash.
+    /// Encoded/decoded by serializers as &quot;EXOF&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXOF")]
+    [IsoId("_ChNbl6Q4EfCieoAD4BflNw")]
+    [Description(@"Exchange of holdings for other securities and/or cash. The exchange can be either mandatory or voluntary involving the exchange of outstanding securities for different securities and/or cash. For example ""exchange offer"", ""capital reorganisation"" or ""funds separation"".")]
+    Exchange,
+
+    /// <summary>
+    /// Exchange of outstanding securities, initiated by the issuer which may include options, as the result of two or more companies combining assets.
+    /// Encoded/decoded by serializers as &quot;MRGR&quot;.
+    /// </summary>
+    [EnumMember(Value = "MRGR")]
+    [IsoId("_ChNbmKQ4EfCieoAD4BflNw")]
+    [Description(@"Exchange of outstanding securities, initiated by the issuer which may include options, as the result of two or more companies combining assets, that is, an external, third party company. Cash payments may accompany share exchange.")]
+    Merger,
 
     /// <summary>
     /// Intermediate securities are distributed before the use of them has been established.

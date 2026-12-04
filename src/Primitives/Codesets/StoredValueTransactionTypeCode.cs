@@ -105,7 +105,7 @@ public enum StoredValueTransactionTypeCode
     /// Encoded/decoded by serializers as &quot;BALC&quot;.
     /// </summary>
     [EnumMember(Value = "BALC")]
-    [IsoId("")]
+    [IsoId("_CFlBoI8QEe6r6f2NSkdeiA")]
     [Description(@"Balance enquiry.")]
     Balance,
 }

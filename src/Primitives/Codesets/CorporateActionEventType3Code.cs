@@ -332,8 +332,7 @@ public enum CorporateActionEventType3Code
     [Description(
         @"Securities are redeemed in part before their scheduled final maturity date with reduction of the nominal value of the shares. The outstanding amount of securities will be reduced proportionally."
     )]
-    PartialRedemptionWithNominalValueReduction =
-        CorporateActionEventTypeV2Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithNominalValueReduction = CorporateActionEventTypeV2Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Also called partial defeasance. Issuer has money set aside to redeem a portion of an issue and the indenture states that the securities could be called earlier than the stated maturity.

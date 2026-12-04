@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum SoftwareType2Code
 {
     /// <summary>
-    /// Application Software.
-    /// Encoded/decoded by serializers as &quot;APSW&quot;.
-    /// </summary>
-    [EnumMember(Value = "APSW")]
-    [IsoId("_eU2FNXn0EfCmC4yYaU27Kg")]
-    [Description(@"Application Software.")]
-    ApplicationSoftware = SoftwareTypeCode.ApplicationSoftware, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Manufacturer Firmware.
     /// Encoded/decoded by serializers as &quot;MFFW&quot;.
     /// </summary>
@@ -43,4 +34,13 @@ public enum SoftwareType2Code
     [IsoId("_eU2FM3n0EfCmC4yYaU27Kg")]
     [Description(@"Manufacturer Software.")]
     ManufacturerSoftware = SoftwareTypeCode.ManufacturerSoftware, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Application Software.
+    /// Encoded/decoded by serializers as &quot;APSW&quot;.
+    /// </summary>
+    [EnumMember(Value = "APSW")]
+    [IsoId("_eU2FNXn0EfCmC4yYaU27Kg")]
+    [Description(@"Application Software.")]
+    ApplicationSoftware = SoftwareTypeCode.ApplicationSoftware, // same ordinal as derivation source for type conversions
 }

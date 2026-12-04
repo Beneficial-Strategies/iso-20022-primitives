@@ -27,15 +27,6 @@ public enum OutputFormat6Code
     FileName = OutputFormatCode.FileName, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// XHTML document which includes a subset of the XHTML output tag.
-    /// Encoded/decoded by serializers as &quot;HTML&quot;.
-    /// </summary>
-    [EnumMember(Value = "HTML")]
-    [IsoId("_Tgk2r2vYEfCyxsm1jzUNug")]
-    [Description(@"XHTML document which includes a subset of the XHTML output tag.")]
-    XHTML = OutputFormatCode.XHTML, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Predefined configured messages, identified by a reference.
     /// Encoded/decoded by serializers as &quot;MREF&quot;.
     /// </summary>
@@ -70,4 +61,13 @@ public enum OutputFormat6Code
     [IsoId("_Tgk2rWvYEfCyxsm1jzUNug")]
     [Description(@"Uniform Resource Locator (URL) reference for the message.")]
     UniformResourceLocator = OutputFormatCode.UniformResourceLocator, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// XHTML document which includes a subset of the XHTML output tag.
+    /// Encoded/decoded by serializers as &quot;HTML&quot;.
+    /// </summary>
+    [EnumMember(Value = "HTML")]
+    [IsoId("_Tgk2r2vYEfCyxsm1jzUNug")]
+    [Description(@"XHTML document which includes a subset of the XHTML output tag.")]
+    XHTML = OutputFormatCode.XHTML, // same ordinal as derivation source for type conversions
 }

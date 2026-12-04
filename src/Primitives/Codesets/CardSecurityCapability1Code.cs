@@ -33,8 +33,7 @@ public enum CardSecurityCapability1Code
     [EnumMember(Value = "MWOS")]
     [IsoId("_2MaF8piuEeefZKJHxQTztg")]
     [Description(@"Card does not contain a card security code in the magstripe")]
-    MagneticStripeWithoutSecurityCode =
-        CardSecurityCapabilityCode.MagneticStripeWithoutSecurityCode, // same ordinal as derivation source for type conversions
+    MagneticStripeWithoutSecurityCode = CardSecurityCapabilityCode.MagneticStripeWithoutSecurityCode, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Card contains a card security code in the magstripe

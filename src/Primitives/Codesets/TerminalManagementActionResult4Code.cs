@@ -161,8 +161,7 @@ public enum TerminalManagementActionResult4Code
     [Description(
         @"One action of the AcceptorManagementPlan refers to an update unauthorized by the delegation."
     )]
-    InvalidDelegationInManagementPlan =
-        TerminalManagementActionResultCode.InvalidDelegationInManagementPlan, // same ordinal as derivation source for type conversions
+    InvalidDelegationInManagementPlan = TerminalManagementActionResultCode.InvalidDelegationInManagementPlan, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The content analysis of the AcceptorConfigurationUpdate reveals unexpected parameters.
@@ -173,8 +172,7 @@ public enum TerminalManagementActionResult4Code
     [Description(
         @"The content analysis of the AcceptorConfigurationUpdate reveals unexpected parameters."
     )]
-    DelegationParametersReceivedUnauthorized =
-        TerminalManagementActionResultCode.DelegationParametersReceivedUnauthorized, // same ordinal as derivation source for type conversions
+    DelegationParametersReceivedUnauthorized = TerminalManagementActionResultCode.DelegationParametersReceivedUnauthorized, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// This code value means all TerminalManagementActionResultCode except &quot;Any Error&quot; and &quot;Unlisted Error&quot;.

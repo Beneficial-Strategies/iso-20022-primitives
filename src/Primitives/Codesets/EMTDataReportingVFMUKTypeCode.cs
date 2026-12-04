@@ -7,12 +7,13 @@ using System.Text.Json.Serialization;
 namespace BeneficialStrategies.Iso20022.Codesets;
 
 /// <summary>
-/// Specifies if the value for money section is filled in the current EMT posting.
+/// Specifies if the value for money section is filled in the current EMT posting. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 09030.
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_EMTDataReportingVFMUKTypeCode")]
-[Description(@"Specifies if the value for money section is filled in the current EMT posting.")]
+[IsoId("_qAHkoCuSEe6GGqp7D_oKtA")]
+[Description(@"Specifies if the value for money section is filled in the current EMT posting. When used in reference to MiFID, this is in the scope of the European MiFID Template (EMT) reference 09030.")]
+[Derivations(typeof(EMTDataReportingVFMUKType1Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<EMTDataReportingVFMUKTypeCode>))]
 public enum EMTDataReportingVFMUKTypeCode
 {
@@ -21,7 +22,7 @@ public enum EMTDataReportingVFMUKTypeCode
     /// Encoded/decoded by serializers as &quot;YSCO&quot;.
     /// </summary>
     [EnumMember(Value = "YSCO")]
-    [IsoId("_EMTDataReportingVFMUKTypeCode_Yes")]
+    [IsoId("_1gPY4CuSEe6GGqp7D_oKtA")]
     [Description(@"Value for money data is being provided.")]
     Yes = 1,
 }

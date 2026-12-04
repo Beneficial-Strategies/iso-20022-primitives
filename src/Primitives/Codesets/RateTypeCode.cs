@@ -310,11 +310,11 @@ public enum RateTypeCode
     AnyAndAll,
 
     /// <summary>
-    /// Rate is at issuer discretion.
+    /// Indicates that there will not be a uniform proration rate that applies to all instructions or accounts.
     /// Encoded/decoded by serializers as &quot;JLID&quot;.
     /// </summary>
     [EnumMember(Value = "JLID")]
-    [IsoId("")]
-    [Description(@"Rate is at issuer discretion.")]
+    [IsoId("_V4GSYKkHEfCG_LQaXOxwew")]
+    [Description(@"Indicates that there will not be a uniform proration rate that applies to all instructions or accounts.")]
     IssuerDiscretion,
 }

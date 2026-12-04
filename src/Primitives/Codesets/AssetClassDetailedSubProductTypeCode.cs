@@ -697,42 +697,6 @@ public enum AssetClassDetailedSubProductTypeCode
     OffPeak,
 
     /// <summary>
-    /// Commodity attribute of type capesize.
-    /// Encoded/decoded by serializers as &quot;CAPE&quot;.
-    /// </summary>
-    [EnumMember(Value = "CAPE")]
-    [IsoId("_1Z0JIBFbEfCWron1K0BHXg")]
-    [Description(@"Commodity attribute of type capesize.")]
-    Capesize,
-
-    /// <summary>
-    /// Commodity attribute of type clean.
-    /// Encoded/decoded by serializers as &quot;CLAN&quot;.
-    /// </summary>
-    [EnumMember(Value = "CLAN")]
-    [IsoId("_uHANYBFcEfCWron1K0BHXg")]
-    [Description(@"Commodity attribute of type clean.")]
-    Clean,
-
-    /// <summary>
-    /// Commodity attribute of type dirty.
-    /// Encoded/decoded by serializers as &quot;DRTY&quot;.
-    /// </summary>
-    [EnumMember(Value = "DRTY")]
-    [IsoId("_xofXIBFcEfCWron1K0BHXg")]
-    [Description(@"Commodity attribute of type dirty.")]
-    Dirty,
-
-    /// <summary>
-    /// Commodity attribute of type handysize.
-    /// Encoded/decoded by serializers as &quot;HAND&quot;.
-    /// </summary>
-    [EnumMember(Value = "HAND")]
-    [IsoId("_LW9V4BFcEfCWron1K0BHXg")]
-    [Description(@"Commodity attribute of type handysize.")]
-    Handysize,
-
-    /// <summary>
     /// Commodity attribute of type hydrogen.
     /// Encoded/decoded by serializers as &quot;HYDG&quot;.
     /// </summary>
@@ -751,6 +715,15 @@ public enum AssetClassDetailedSubProductTypeCode
     NaturalGas,
 
     /// <summary>
+    /// Commodity attribute of type capesize.
+    /// Encoded/decoded by serializers as &quot;CAPE&quot;.
+    /// </summary>
+    [EnumMember(Value = "CAPE")]
+    [IsoId("_1Z0JIBFbEfCWron1K0BHXg")]
+    [Description(@"Commodity attribute of type capesize.")]
+    Capesize,
+
+    /// <summary>
     /// Commodity attribute of type panamax.
     /// Encoded/decoded by serializers as &quot;PNMX&quot;.
     /// </summary>
@@ -767,4 +740,31 @@ public enum AssetClassDetailedSubProductTypeCode
     [IsoId("_9UjLEBFbEfCWron1K0BHXg")]
     [Description(@"Commodity attribute of type supramax.")]
     Supramax,
+
+    /// <summary>
+    /// Commodity attribute of type handysize.
+    /// Encoded/decoded by serializers as &quot;HAND&quot;.
+    /// </summary>
+    [EnumMember(Value = "HAND")]
+    [IsoId("_LW9V4BFcEfCWron1K0BHXg")]
+    [Description(@"Commodity attribute of type handysize.")]
+    Handysize,
+
+    /// <summary>
+    /// Commodity attribute of type clean.
+    /// Encoded/decoded by serializers as &quot;CLAN&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLAN")]
+    [IsoId("_uHANYBFcEfCWron1K0BHXg")]
+    [Description(@"Commodity attribute of type clean.")]
+    Clean,
+
+    /// <summary>
+    /// Commodity attribute of type dirty.
+    /// Encoded/decoded by serializers as &quot;DRTY&quot;.
+    /// </summary>
+    [EnumMember(Value = "DRTY")]
+    [IsoId("_xofXIBFcEfCWron1K0BHXg")]
+    [Description(@"Commodity attribute of type dirty.")]
+    Dirty,
 }

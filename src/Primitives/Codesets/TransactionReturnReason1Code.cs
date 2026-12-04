@@ -109,8 +109,7 @@ public enum TransactionReturnReason1Code
     [EnumMember(Value = "MD03")]
     [IsoId("_VxI2Mtp-Ed-ak6NoX_4Aeg_1585481845")]
     [Description(@"File format incomplete or invalid.")]
-    InvalidFileFormatForOtherReasonThanGroupingIndicator =
-        TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
+    InvalidFileFormatForOtherReasonThanGroupingIndicator = TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Bank identifier code specified in the message has an incorrect format (formerly IncorrectFormatForRoutingCode).

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_w7olUJitEeefZKJHxQTztg")]
 [Description(@"Identifies security capabilties of the card.")]
-[Derivations(typeof(CardSecurityCapability1Code))]
+[Derivations(typeof(CardSecurityCapability1Code), typeof(CardSecurityCapability2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardSecurityCapabilityCode>))]
 public enum CardSecurityCapabilityCode
 {

@@ -46,8 +46,7 @@ public enum FATCAFormType1Code
     [Description(
         @"Certificate of foreign status of beneficial owner (also known as IRS form W-8BEN)."
     )]
-    CertificateForeignStatusBeneficialOwner =
-        FATCAFormTypeCode.CertificateForeignStatusBeneficialOwner, // same ordinal as derivation source for type conversions
+    CertificateForeignStatusBeneficialOwner = FATCAFormTypeCode.CertificateForeignStatusBeneficialOwner, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Certificate of loss of nationality.

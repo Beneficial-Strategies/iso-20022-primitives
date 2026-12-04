@@ -37,8 +37,7 @@ public enum UnderlyingProductIdentifier1Code
     [Description(
         @"Underlying product type of the transaction is a Foreign Exchange Non Deliverable Forward."
     )]
-    ForeignExchangeNonDeliverableForward =
-        UnderlyingProductIdentifierCode.ForeignExchangeNonDeliverableForward, // same ordinal as derivation source for type conversions
+    ForeignExchangeNonDeliverableForward = UnderlyingProductIdentifierCode.ForeignExchangeNonDeliverableForward, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying product type of the transaction is Foreign Exchange Spot.

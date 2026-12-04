@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalCorporateActionEventType1Code")]
+[IsoId("_Qsi2cD3lEe-thIfLZ94a1w")]
 [Description(
     @"Specifies the corporate action event type, as published in an external corporate action event type code set."
 )]

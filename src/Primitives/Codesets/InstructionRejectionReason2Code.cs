@@ -44,8 +44,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "ADIN")]
     [IsoId("_8I_yYQCpEeqouY-yI_q3qQ")]
     [Description(@"Adjudication of incompetency acknowledgement indicator is invalid.")]
-    AdjudicationOfIncompetencyAcknowledgementIndicatorInvalid =
-        InstructionRejectionReasonCode.AdjudicationOfIncompetencyAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
+    AdjudicationOfIncompetencyAcknowledgementIndicatorInvalid = InstructionRejectionReasonCode.AdjudicationOfIncompetencyAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Beneficial owner death date is missing.
@@ -54,8 +53,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "BODD")]
     [IsoId("_8P0zIQCpEeqouY-yI_q3qQ")]
     [Description(@"Beneficial owner death date is missing.")]
-    BeneficialOwnerDeathDateMissing =
-        InstructionRejectionReasonCode.BeneficialOwnerDeathDateMissing, // same ordinal as derivation source for type conversions
+    BeneficialOwnerDeathDateMissing = InstructionRejectionReasonCode.BeneficialOwnerDeathDateMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Adjudication of incompetency acknowledgement indicator is missing.
@@ -64,8 +62,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "ADIM")]
     [IsoId("_8fME0QCpEeqouY-yI_q3qQ")]
     [Description(@"Adjudication of incompetency acknowledgement indicator is missing.")]
-    AdjudicationOfIncompetencyAcknowledgmentIndicatorMissing =
-        InstructionRejectionReasonCode.AdjudicationOfIncompetencyAcknowledgmentIndicatorMissing, // same ordinal as derivation source for type conversions
+    AdjudicationOfIncompetencyAcknowledgmentIndicatorMissing = InstructionRejectionReasonCode.AdjudicationOfIncompetencyAcknowledgmentIndicatorMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Beneficial owner name is missing.
@@ -128,8 +125,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "BNDU")]
     [IsoId("_9F1OEQCpEeqouY-yI_q3qQ")]
     [Description(@"Bond check on master table is not available.")]
-    BondCheckOnMasterTableNotAvailable =
-        InstructionRejectionReasonCode.BondCheckOnMasterTableNotAvailable, // same ordinal as derivation source for type conversions
+    BondCheckOnMasterTableNotAvailable = InstructionRejectionReasonCode.BondCheckOnMasterTableNotAvailable, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Certificate number is missing.
@@ -156,8 +152,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CERS")]
     [IsoId("_9Rg5oQCpEeqouY-yI_q3qQ")]
     [Description(@"Certificate sequence number is invalid.")]
-    CertificateSequenceNumberInvalid =
-        InstructionRejectionReasonCode.CertificateSequenceNumberInvalid, // same ordinal as derivation source for type conversions
+    CertificateSequenceNumberInvalid = InstructionRejectionReasonCode.CertificateSequenceNumberInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Comment area is invalid.
@@ -328,8 +323,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "COQX")]
     [IsoId("_-60ZwQCpEeqouY-yI_q3qQ")]
     [Description(@"Conditional quantity cannot be zero.")]
-    ConditionalQuantityCannotBeZero =
-        InstructionRejectionReasonCode.ConditionalQuantityCannotBeZero, // same ordinal as derivation source for type conversions
+    ConditionalQuantityCannotBeZero = InstructionRejectionReasonCode.ConditionalQuantityCannotBeZero, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Condition 6 indicator is must be present.
@@ -349,8 +343,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"Conditional quantity does not equal the transaction quantity whilst this offer accepts only full conditional quantity."
     )]
-    ConditionalQuantityDoesNotEqualTransactionQuantity =
-        InstructionRejectionReasonCode.ConditionalQuantityDoesNotEqualTransactionQuantity, // same ordinal as derivation source for type conversions
+    ConditionalQuantityDoesNotEqualTransactionQuantity = InstructionRejectionReasonCode.ConditionalQuantityDoesNotEqualTransactionQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Conditional quantity exceeds the transaction quantity.
@@ -359,8 +352,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "COQE")]
     [IsoId("__HVLwQCpEeqouY-yI_q3qQ")]
     [Description(@"Conditional quantity exceeds the transaction quantity.")]
-    ConditionalQuantityExceedsTransactionQuantity =
-        InstructionRejectionReasonCode.ConditionalQuantityExceedsTransactionQuantity, // same ordinal as derivation source for type conversions
+    ConditionalQuantityExceedsTransactionQuantity = InstructionRejectionReasonCode.ConditionalQuantityExceedsTransactionQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Conditional quantity zeroes are required.
@@ -369,8 +361,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "COQ0")]
     [IsoId("__PqBUQCpEeqouY-yI_q3qQ")]
     [Description(@"Conditional quantity zeroes are required.")]
-    ConditionalQuantityZeroesRequired =
-        InstructionRejectionReasonCode.ConditionalQuantityZeroesRequired, // same ordinal as derivation source for type conversions
+    ConditionalQuantityZeroesRequired = InstructionRejectionReasonCode.ConditionalQuantityZeroesRequired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Contact name is missing.
@@ -406,8 +397,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CNPX")]
     [IsoId("__bCK4QCpEeqouY-yI_q3qQ")]
     [Description(@"Contact phone number is not used with this event.")]
-    ContactPhoneNumberNotUsedWithEvent =
-        InstructionRejectionReasonCode.ContactPhoneNumberNotUsedWithEvent, // same ordinal as derivation source for type conversions
+    ContactPhoneNumberNotUsedWithEvent = InstructionRejectionReasonCode.ContactPhoneNumberNotUsedWithEvent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// There is summary difference between core oversubscription quantity and extension transaction details.
@@ -418,8 +408,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"There is summary difference between core oversubscription quantity and extension transaction details."
     )]
-    CoreInstructionOversubscriptionQuantityAndExtensionTransactionDetailsDifference =
-        InstructionRejectionReasonCode.CoreInstructionOversubscriptionQuantityAndExtensionTransactionDetailsDifference, // same ordinal as derivation source for type conversions
+    CoreInstructionOversubscriptionQuantityAndExtensionTransactionDetailsDifference = InstructionRejectionReasonCode.CoreInstructionOversubscriptionQuantityAndExtensionTransactionDetailsDifference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// There is a summary difference between the core instruction quantity and the extension transaction details.
@@ -430,8 +419,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"There is a summary difference between the core instruction quantity and the extension transaction details."
     )]
-    CoreInstructionQuantityAndExtensionTransactionDetailsDifference =
-        InstructionRejectionReasonCode.CoreInstructionQuantityAndExtensionTransactionDetailsDifference, // same ordinal as derivation source for type conversions
+    CoreInstructionQuantityAndExtensionTransactionDetailsDifference = InstructionRejectionReasonCode.CoreInstructionQuantityAndExtensionTransactionDetailsDifference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Corporate action event identification is invalid.
@@ -449,8 +437,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "COVR")]
     [IsoId("__nn1YQCpEeqouY-yI_q3qQ")]
     [Description(@"Cover quantity is greater than the remaining protect quantity.")]
-    CoverQuantityGreaterThanProtectQuantity =
-        InstructionRejectionReasonCode.CoverQuantityGreaterThanProtectQuantity, // same ordinal as derivation source for type conversions
+    CoverQuantityGreaterThanProtectQuantity = InstructionRejectionReasonCode.CoverQuantityGreaterThanProtectQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Conditional quantity is missing or invalid.
@@ -459,8 +446,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "COQI")]
     [IsoId("__v6OsQCpEeqouY-yI_q3qQ")]
     [Description(@"Conditional quantity is missing or invalid.")]
-    ConditionalQuantityMissingOrInvalid =
-        InstructionRejectionReasonCode.ConditionalQuantityMissingOrInvalid, // same ordinal as derivation source for type conversions
+    ConditionalQuantityMissingOrInvalid = InstructionRejectionReasonCode.ConditionalQuantityMissingOrInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Current date is greater than protect submission end date.
@@ -469,8 +455,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "PROE")]
     [IsoId("_ASMcYQCqEeqouY-yI_q3qQ")]
     [Description(@"Current date is greater than protect submission end date.")]
-    CurrentDatePassedProtectSubmissionEndDate =
-        InstructionRejectionReasonCode.CurrentDatePassedProtectSubmissionEndDate, // same ordinal as derivation source for type conversions
+    CurrentDatePassedProtectSubmissionEndDate = InstructionRejectionReasonCode.CurrentDatePassedProtectSubmissionEndDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Current date is less than protect submission start date.
@@ -479,8 +464,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "PROS")]
     [IsoId("_AVb9oQCqEeqouY-yI_q3qQ")]
     [Description(@"Current date is less than protect submission start date.")]
-    CurrentDatePrecedesProtectSubmissionStartDate =
-        InstructionRejectionReasonCode.CurrentDatePrecedesProtectSubmissionStartDate, // same ordinal as derivation source for type conversions
+    CurrentDatePrecedesProtectSubmissionStartDate = InstructionRejectionReasonCode.CurrentDatePrecedesProtectSubmissionStartDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// CUSIP is depository deliver chilled.
@@ -518,8 +502,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"Customer oversubscription quantities do not add up to total oversubscription quantity."
     )]
-    CustomerAndTotalOversubscriptionQuantitiesMismatch =
-        InstructionRejectionReasonCode.CustomerAndTotalOversubscriptionQuantitiesMismatch, // same ordinal as derivation source for type conversions
+    CustomerAndTotalOversubscriptionQuantitiesMismatch = InstructionRejectionReasonCode.CustomerAndTotalOversubscriptionQuantitiesMismatch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Customer identification is missing or invalid.
@@ -528,8 +511,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CUID")]
     [IsoId("_AjZhIQCqEeqouY-yI_q3qQ")]
     [Description(@"Customer identification is missing or invalid.")]
-    CustomerIdentificationMissingOrInvalid =
-        InstructionRejectionReasonCode.CustomerIdentificationMissingOrInvalid, // same ordinal as derivation source for type conversions
+    CustomerIdentificationMissingOrInvalid = InstructionRejectionReasonCode.CustomerIdentificationMissingOrInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Customer quantities do not add up to total rights quantities.
@@ -538,8 +520,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CQRQ")]
     [IsoId("_AmDMgQCqEeqouY-yI_q3qQ")]
     [Description(@"Customer quantities do not add up to total rights quantities.")]
-    CustomerQuantitiesAndTotalRightsQuantitiesMismatch =
-        InstructionRejectionReasonCode.CustomerQuantitiesAndTotalRightsQuantitiesMismatch, // same ordinal as derivation source for type conversions
+    CustomerQuantitiesAndTotalRightsQuantitiesMismatch = InstructionRejectionReasonCode.CustomerQuantitiesAndTotalRightsQuantitiesMismatch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Customer Reference Identification must be populated for each sequence.
@@ -548,8 +529,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CUST")]
     [IsoId("_AoZV4QCqEeqouY-yI_q3qQ")]
     [Description(@"Customer Reference Identification must be populated for each sequence.")]
-    CustomerReferenceIdentificationMissingInSequence =
-        InstructionRejectionReasonCode.CustomerReferenceIdentificationMissingInSequence, // same ordinal as derivation source for type conversions
+    CustomerReferenceIdentificationMissingInSequence = InstructionRejectionReasonCode.CustomerReferenceIdentificationMissingInSequence, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Customer Sequence number must be all zero.
@@ -632,8 +612,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "INDI")]
     [IsoId("_BQGPEQCqEeqouY-yI_q3qQ")]
     [Description(@"Instruction deletion acknowledgement indicator is invalid.")]
-    InstructionDeletionAcknowledgementIndicatorInvalid =
-        InstructionRejectionReasonCode.InstructionDeletionAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
+    InstructionDeletionAcknowledgementIndicatorInvalid = InstructionRejectionReasonCode.InstructionDeletionAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Participant has insufficient position.
@@ -651,8 +630,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "INDM")]
     [IsoId("_Bei6wQCqEeqouY-yI_q3qQ")]
     [Description(@"Instruction deletion acknowledgement indicator is missing.")]
-    InstructionDeletionAcknowledgementIndicatorMissing =
-        InstructionRejectionReasonCode.InstructionDeletionAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
+    InstructionDeletionAcknowledgementIndicatorMissing = InstructionRejectionReasonCode.InstructionDeletionAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Entry date must be less than or equal to current date.
@@ -670,8 +648,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "SEQD")]
     [IsoId("_Bst5oQCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction sequence number is duplicated.")]
-    DuplicateTransactionSequenceNumber =
-        InstructionRejectionReasonCode.DuplicateTransactionSequenceNumber, // same ordinal as derivation source for type conversions
+    DuplicateTransactionSequenceNumber = InstructionRejectionReasonCode.DuplicateTransactionSequenceNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cut-off time has passed.
@@ -709,8 +686,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"Legal documentation thirty months retention acknowledgement indicator is invalid."
     )]
-    LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorInvalid =
-        InstructionRejectionReasonCode.LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
+    LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorInvalid = InstructionRejectionReasonCode.LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Master tables are not available.
@@ -737,8 +713,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "ODLI")]
     [IsoId("_CrmjwQCqEeqouY-yI_q3qQ")]
     [Description(@"Odd lot indicator is missing or invalid.")]
-    OddLotIndicatorMissingOrInvalid =
-        InstructionRejectionReasonCode.OddLotIndicatorMissingOrInvalid, // same ordinal as derivation source for type conversions
+    OddLotIndicatorMissingOrInvalid = InstructionRejectionReasonCode.OddLotIndicatorMissingOrInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cannot submit odd lot indicator &apos;Yes&apos; for the offer.
@@ -774,8 +749,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "OVRG")]
     [IsoId("_C4izkQCqEeqouY-yI_q3qQ")]
     [Description(@"Oversubscription quantity is greater than percentage of underlying shares.")]
-    OversubscriptionQuantityExceeded =
-        InstructionRejectionReasonCode.OversubscriptionQuantityExceeded, // same ordinal as derivation source for type conversions
+    OversubscriptionQuantityExceeded = InstructionRejectionReasonCode.OversubscriptionQuantityExceeded, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Oversubscription quantity is invalid.
@@ -784,8 +758,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "OVRI")]
     [IsoId("_DCZ6MQCqEeqouY-yI_q3qQ")]
     [Description(@"Oversubscription quantity is invalid.")]
-    OversubscriptionQuantityInvalid =
-        InstructionRejectionReasonCode.OversubscriptionQuantityInvalid, // same ordinal as derivation source for type conversions
+    OversubscriptionQuantityInvalid = InstructionRejectionReasonCode.OversubscriptionQuantityInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Participant eligibility check on master table is not available.
@@ -794,8 +767,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "PAEC")]
     [IsoId("_DHZH4QCqEeqouY-yI_q3qQ")]
     [Description(@"Participant eligibility check on master table is not available.")]
-    ParticipantEligibilityCheckNotAvailable =
-        InstructionRejectionReasonCode.ParticipantEligibilityCheckNotAvailable, // same ordinal as derivation source for type conversions
+    ParticipantEligibilityCheckNotAvailable = InstructionRejectionReasonCode.ParticipantEligibilityCheckNotAvailable, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Participant is globally locked.
@@ -813,8 +785,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "PAPI")]
     [IsoId("_DMHP0ACqEeqouY-yI_q3qQ")]
     [Description(@"Participant does not match participant on Protect ID.")]
-    ParticipantNoMatchOnProtectIdentification =
-        InstructionRejectionReasonCode.ParticipantNoMatchOnProtectIdentification, // same ordinal as derivation source for type conversions
+    ParticipantNoMatchOnProtectIdentification = InstructionRejectionReasonCode.ParticipantNoMatchOnProtectIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Participant is not DTC eligible.
@@ -850,8 +821,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "OVTT")]
     [IsoId("_DiiLwQCqEeqouY-yI_q3qQ")]
     [Description(@"Oversubscription quantity not used with this transaction type.")]
-    OversubscriptionQuantityNotUsed =
-        InstructionRejectionReasonCode.OversubscriptionQuantityNotUsed, // same ordinal as derivation source for type conversions
+    OversubscriptionQuantityNotUsed = InstructionRejectionReasonCode.OversubscriptionQuantityNotUsed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Participant is DO chilled.
@@ -889,8 +859,7 @@ public enum InstructionRejectionReason2Code
     [Description(
         @"Legal documentation thirty Months retention acknowledgement indicator is missing."
     )]
-    LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorMissing =
-        InstructionRejectionReasonCode.LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
+    LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorMissing = InstructionRejectionReasonCode.LegalDocumentationThirtyMonthsRetentionAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Key Information is missing (tenders data).
@@ -908,8 +877,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "POLI")]
     [IsoId("_EsvVEQCqEeqouY-yI_q3qQ")]
     [Description(@"Potential loss acknowledgement indicator is invalid.")]
-    PotentiaLossAcknowledgementIndicatorInvalid =
-        InstructionRejectionReasonCode.PotentiaLossAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
+    PotentiaLossAcknowledgementIndicatorInvalid = InstructionRejectionReasonCode.PotentiaLossAcknowledgementIndicatorInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Potential loss acknowledgement indicator is missing.
@@ -918,8 +886,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "POLM")]
     [IsoId("_EvtJgQCqEeqouY-yI_q3qQ")]
     [Description(@"Potential loss acknowledgement indicator is missing.")]
-    PotentiaLossAcknowledgementIndicatorMissing =
-        InstructionRejectionReasonCode.PotentiaLossAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
+    PotentiaLossAcknowledgementIndicatorMissing = InstructionRejectionReasonCode.PotentiaLossAcknowledgementIndicatorMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Protect Date invalid or missing.
@@ -937,8 +904,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "PROT")]
     [IsoId("_E781wQCqEeqouY-yI_q3qQ")]
     [Description(@"Protect identification is missing or invalid.")]
-    ProtectIdentificationMissingOrInvalid =
-        InstructionRejectionReasonCode.ProtectIdentificationMissingOrInvalid, // same ordinal as derivation source for type conversions
+    ProtectIdentificationMissingOrInvalid = InstructionRejectionReasonCode.ProtectIdentificationMissingOrInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Protect identification is not used with this event.
@@ -974,8 +940,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "RILA")]
     [IsoId("_FGVg0QCqEeqouY-yI_q3qQ")]
     [Description(@"Rights CUSIP has insufficient position.")]
-    RightsCUSIPInsufficientPosition =
-        InstructionRejectionReasonCode.RightsCUSIPInsufficientPosition, // same ordinal as derivation source for type conversions
+    RightsCUSIPInsufficientPosition = InstructionRejectionReasonCode.RightsCUSIPInsufficientPosition, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Not a good return code from rights position check.
@@ -993,8 +958,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "RQDV")]
     [IsoId("_FL2S8QCqEeqouY-yI_q3qQ")]
     [Description(@"Rights quantity for this subscription must be divisible by rights.")]
-    RightsQuantityDivisibleByRights =
-        InstructionRejectionReasonCode.RightsQuantityDivisibleByRights, // same ordinal as derivation source for type conversions
+    RightsQuantityDivisibleByRights = InstructionRejectionReasonCode.RightsQuantityDivisibleByRights, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Rights quantity is invalid.
@@ -1059,8 +1023,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "SOCR")]
     [IsoId("_Fk2BwQCqEeqouY-yI_q3qQ")]
     [Description(@"Comments are required for solicitation fee.")]
-    SolicitationFeeCommentsRequired =
-        InstructionRejectionReasonCode.SolicitationFeeCommentsRequired, // same ordinal as derivation source for type conversions
+    SolicitationFeeCommentsRequired = InstructionRejectionReasonCode.SolicitationFeeCommentsRequired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Solicitation fee indicator is not used with this event.
@@ -1069,8 +1032,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "SOLX")]
     [IsoId("_FnpeIQCqEeqouY-yI_q3qQ")]
     [Description(@"Solicitation fee indicator is not used with this event.")]
-    SolicitationFeeIndicatorNotUsed =
-        InstructionRejectionReasonCode.SolicitationFeeIndicatorNotUsed, // same ordinal as derivation source for type conversions
+    SolicitationFeeIndicatorNotUsed = InstructionRejectionReasonCode.SolicitationFeeIndicatorNotUsed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Submission date is not yet reached.
@@ -1088,8 +1050,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "SOLI")]
     [IsoId("_F8vkYQCqEeqouY-yI_q3qQ")]
     [Description(@"Solicitation fee indicator is required.")]
-    SolicitationFeeIndicatorRequired =
-        InstructionRejectionReasonCode.SolicitationFeeIndicatorRequired, // same ordinal as derivation source for type conversions
+    SolicitationFeeIndicatorRequired = InstructionRejectionReasonCode.SolicitationFeeIndicatorRequired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Date of submission has passed.
@@ -1125,8 +1086,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TRNI")]
     [IsoId("_G-II4QCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction Identification is invalid.")]
-    TransactionIdentificationInvalid =
-        InstructionRejectionReasonCode.TransactionIdentificationInvalid, // same ordinal as derivation source for type conversions
+    TransactionIdentificationInvalid = InstructionRejectionReasonCode.TransactionIdentificationInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction Quantity cannot be zero.
@@ -1135,8 +1095,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TRQ0")]
     [IsoId("_HBu2gQCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction Quantity cannot be zero.")]
-    TransactionQuantityCannotBeZero =
-        InstructionRejectionReasonCode.TransactionQuantityCannotBeZero, // same ordinal as derivation source for type conversions
+    TransactionQuantityCannotBeZero = InstructionRejectionReasonCode.TransactionQuantityCannotBeZero, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction quantity is less than the transaction minimum.
@@ -1145,8 +1104,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TRQM")]
     [IsoId("_HFCCIQCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction quantity is less than the transaction minimum.")]
-    TransactionQuantityLessThanTransactionMinimum =
-        InstructionRejectionReasonCode.TransactionQuantityLessThanTransactionMinimum, // same ordinal as derivation source for type conversions
+    TransactionQuantityLessThanTransactionMinimum = InstructionRejectionReasonCode.TransactionQuantityLessThanTransactionMinimum, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction Quantity is missing or invalid.
@@ -1155,8 +1113,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TRQI")]
     [IsoId("_HH5I4QCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction Quantity is missing or invalid.")]
-    TransactionQuantityMissingOrInvalid =
-        InstructionRejectionReasonCode.TransactionQuantityMissingOrInvalid, // same ordinal as derivation source for type conversions
+    TransactionQuantityMissingOrInvalid = InstructionRejectionReasonCode.TransactionQuantityMissingOrInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction sequence number is invalid, not numeric.
@@ -1165,8 +1122,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TRNS")]
     [IsoId("_HKxdwQCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction sequence number is invalid, not numeric.")]
-    TransactionSequenceNumberInvalid =
-        InstructionRejectionReasonCode.TransactionSequenceNumberInvalid, // same ordinal as derivation source for type conversions
+    TransactionSequenceNumberInvalid = InstructionRejectionReasonCode.TransactionSequenceNumberInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction type and event are incompatible.
@@ -1175,8 +1131,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "TNFN")]
     [IsoId("_HNWQoQCqEeqouY-yI_q3qQ")]
     [Description(@"Transaction type and event are incompatible.")]
-    TransactionTypeAndEventIncompatible =
-        InstructionRejectionReasonCode.TransactionTypeAndEventIncompatible, // same ordinal as derivation source for type conversions
+    TransactionTypeAndEventIncompatible = InstructionRejectionReasonCode.TransactionTypeAndEventIncompatible, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction type is missing.
@@ -1194,8 +1149,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "CUSU")]
     [IsoId("_HZyxMQCqEeqouY-yI_q3qQ")]
     [Description(@"Underlying security CUSIP does not match the original.")]
-    UnderlyingSecurityCUSIPMismatch =
-        InstructionRejectionReasonCode.UnderlyingSecurityCUSIPMismatch, // same ordinal as derivation source for type conversions
+    UnderlyingSecurityCUSIPMismatch = InstructionRejectionReasonCode.UnderlyingSecurityCUSIPMismatch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying share quantity is invalid.
@@ -1213,8 +1167,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "SHQO")]
     [IsoId("_HjNy8QCqEeqouY-yI_q3qQ")]
     [Description(@"Underlying share quantity does not match original share quantity.")]
-    UnderlyingShareQuantityMismatch =
-        InstructionRejectionReasonCode.UnderlyingShareQuantityMismatch, // same ordinal as derivation source for type conversions
+    UnderlyingShareQuantityMismatch = InstructionRejectionReasonCode.UnderlyingShareQuantityMismatch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The rejection reason is unknown.
@@ -1232,8 +1185,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "WARC")]
     [IsoId("_HnnKwQCqEeqouY-yI_q3qQ")]
     [Description(@"Warrant subscription charge amount is not balancing.")]
-    WarrantSubscriptionChargeAmountInvalid =
-        InstructionRejectionReasonCode.WarrantSubscriptionChargeAmountInvalid, // same ordinal as derivation source for type conversions
+    WarrantSubscriptionChargeAmountInvalid = InstructionRejectionReasonCode.WarrantSubscriptionChargeAmountInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal quantity exceeds the remaining quantity.
@@ -1242,8 +1194,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "WITQ")]
     [IsoId("_Hpdk4QCqEeqouY-yI_q3qQ")]
     [Description(@"Withdrawal quantity exceeds the remaining quantity.")]
-    WithdrawalQuantityExceedsRemainingQuantity =
-        InstructionRejectionReasonCode.WithdrawalQuantityExceedsRemainingQuantity, // same ordinal as derivation source for type conversions
+    WithdrawalQuantityExceedsRemainingQuantity = InstructionRejectionReasonCode.WithdrawalQuantityExceedsRemainingQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal transaction quantity cannot be zero.
@@ -1252,8 +1203,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "WIT0")]
     [IsoId("_Hvn3QQCqEeqouY-yI_q3qQ")]
     [Description(@"Withdrawal transaction quantity cannot be zero.")]
-    WithdrawalTransactionQuantityCannotBeZero =
-        InstructionRejectionReasonCode.WithdrawalTransactionQuantityCannotBeZero, // same ordinal as derivation source for type conversions
+    WithdrawalTransactionQuantityCannotBeZero = InstructionRejectionReasonCode.WithdrawalTransactionQuantityCannotBeZero, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Error in withdraw occurred.
@@ -1271,8 +1221,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "WITI")]
     [IsoId("_H83CAQCqEeqouY-yI_q3qQ")]
     [Description(@"Withdrawal Transaction type is invalid.")]
-    WithdrawalTransactionTypeInvalid =
-        InstructionRejectionReasonCode.WithdrawalTransactionTypeInvalid, // same ordinal as derivation source for type conversions
+    WithdrawalTransactionTypeInvalid = InstructionRejectionReasonCode.WithdrawalTransactionTypeInvalid, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal quantity is greater than VOI / protect quantity.
@@ -1281,8 +1230,7 @@ public enum InstructionRejectionReason2Code
     [EnumMember(Value = "WITG")]
     [IsoId("_IAchgQCqEeqouY-yI_q3qQ")]
     [Description(@"Withdrawal quantity is greater than VOI / protect quantity.")]
-    WithdrawalQuantityGreaterThanProtectQuantity =
-        InstructionRejectionReasonCode.WithdrawalQuantityGreaterThanProtectQuantity, // same ordinal as derivation source for type conversions
+    WithdrawalQuantityGreaterThanProtectQuantity = InstructionRejectionReasonCode.WithdrawalQuantityGreaterThanProtectQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Underlying security CUSIP is invalid.

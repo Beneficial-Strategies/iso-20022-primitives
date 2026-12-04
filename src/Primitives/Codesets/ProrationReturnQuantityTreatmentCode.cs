@@ -24,31 +24,31 @@ public enum ProrationReturnQuantityTreatmentCode
     /// Encoded/decoded by serializers as &quot;ACPT&quot;.
     /// </summary>
     [EnumMember(Value = "ACPT")]
-    [IsoId("")]
+    [IsoId("_iw5RAHGzEe6S2Llv74R19w")]
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be accepted in full."
     )]
     Accept = 1,
 
     /// <summary>
-    /// Prorated instructions which result in less than the minimum denominations will be adjusted up.
-    /// Encoded/decoded by serializers as &quot;ADJT&quot;.
-    /// </summary>
-    [EnumMember(Value = "ADJT")]
-    [IsoId("")]
-    [Description(
-        @"Prorated instructions which result in less than the minimum denominations will be adjusted up."
-    )]
-    Adjust,
-
-    /// <summary>
     /// Prorated instructions which result in less than the minimum denominations will be rejected in full.
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_pKX7kHGzEe6S2Llv74R19w")]
     [Description(
         @"Prorated instructions which result in less than the minimum denominations will be rejected in full."
     )]
     Reject,
+
+    /// <summary>
+    /// Prorated instructions which result in less than the minimum denominations will be adjusted up.
+    /// Encoded/decoded by serializers as &quot;ADJT&quot;.
+    /// </summary>
+    [EnumMember(Value = "ADJT")]
+    [IsoId("_vooYcHGzEe6S2Llv74R19w")]
+    [Description(
+        @"Prorated instructions which result in less than the minimum denominations will be adjusted up."
+    )]
+    Adjust,
 }

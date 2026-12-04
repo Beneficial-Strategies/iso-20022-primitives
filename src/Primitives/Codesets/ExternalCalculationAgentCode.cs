@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalCalculationAgentCode")]
+[IsoId("_O1avsEj8Ee-KhcStGV4xTg")]
 [Description(
     @"Specifies the calculation agent, as published in an external calculation agent code list."
 )]

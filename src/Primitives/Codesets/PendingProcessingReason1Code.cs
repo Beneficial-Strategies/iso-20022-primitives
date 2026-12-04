@@ -48,8 +48,7 @@ public enum PendingProcessingReason1Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_aAfLh9p-Ed-ak6NoX_4Aeg_1652718235")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingFailingReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingFailingReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// A foreign exchange instruction from you is missing.
@@ -183,8 +182,7 @@ public enum PendingProcessingReason1Code
     [Description(
         @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
     )]
-    UnavailableDeliverableDenominatedQuantity =
-        PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
+    UnavailableDeliverableDenominatedQuantity = PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Central bank liquidity is insufficient.

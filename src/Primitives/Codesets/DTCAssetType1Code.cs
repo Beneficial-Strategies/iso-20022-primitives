@@ -250,8 +250,7 @@ public enum DTCAssetType1Code
     [EnumMember(Value = "S314")]
     [IsoId("_1w4PcDL3EeKU9IrkkToqcw_1383261992")]
     [Description(@"Municipal Variable Rate Demand Obligation (VRDO).")]
-    MunicipalVariableRateDemandObligationVRDO =
-        DTCAssetTypeCode.MunicipalVariableRateDemandObligationVRDO, // same ordinal as derivation source for type conversions
+    MunicipalVariableRateDemandObligationVRDO = DTCAssetTypeCode.MunicipalVariableRateDemandObligationVRDO, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Municipal Insured Custodial Receipt.
@@ -377,8 +376,7 @@ public enum DTCAssetType1Code
     [EnumMember(Value = "S510")]
     [IsoId("_1xBZZzL3EeKU9IrkkToqcw_-1292235592")]
     [Description(@"CPI Interest at Maturity (IAM) Commercial Paper.")]
-    CPIInterestAtMaturityIAMCommercialPaper =
-        DTCAssetTypeCode.CPIInterestAtMaturityIAMCommercialPaper, // same ordinal as derivation source for type conversions
+    CPIInterestAtMaturityIAMCommercialPaper = DTCAssetTypeCode.CPIInterestAtMaturityIAMCommercialPaper, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Periodic Payment Commercial Paper.
@@ -459,8 +457,7 @@ public enum DTCAssetType1Code
     [EnumMember(Value = "S540")]
     [IsoId("_1xUUUTL3EeKU9IrkkToqcw_-642682034")]
     [Description(@"Collateralized Mortgage Obligation or Global CMO.")]
-    CollateralizedMtgeObligationorGlobalCMO =
-        DTCAssetTypeCode.CollateralizedMtgeObligationorGlobalCMO, // same ordinal as derivation source for type conversions
+    CollateralizedMtgeObligationorGlobalCMO = DTCAssetTypeCode.CollateralizedMtgeObligationorGlobalCMO, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Asset-Backed security (ABS) or global ABS (GABS).

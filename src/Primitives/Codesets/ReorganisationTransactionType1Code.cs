@@ -24,8 +24,7 @@ public enum ReorganisationTransactionType1Code
     [EnumMember(Value = "COVP")]
     [IsoId("_am1Q0cU_EeeWeZMpNX1JUQ")]
     [Description(@"Reorganisation is a cover on behalf of another participant transaction type.")]
-    CoverOnBehalfOfAnotherParticipantTransaction =
-        ReorganisationTransactionTypeCode.CoverOnBehalfOfAnotherParticipantTransaction, // same ordinal as derivation source for type conversions
+    CoverOnBehalfOfAnotherParticipantTransaction = ReorganisationTransactionTypeCode.CoverOnBehalfOfAnotherParticipantTransaction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reorganisation is a cover protect directly to agent transaction type.
@@ -34,8 +33,7 @@ public enum ReorganisationTransactionType1Code
     [EnumMember(Value = "COVA")]
     [IsoId("_arcrEcU_EeeWeZMpNX1JUQ")]
     [Description(@"Reorganisation is a cover protect directly to agent transaction type.")]
-    CoverProtectDirectlyToAgentHeaderTransaction =
-        ReorganisationTransactionTypeCode.CoverProtectDirectlyToAgentHeaderTransaction, // same ordinal as derivation source for type conversions
+    CoverProtectDirectlyToAgentHeaderTransaction = ReorganisationTransactionTypeCode.CoverProtectDirectlyToAgentHeaderTransaction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reorganisation is a cover protect transaction type.
@@ -53,8 +51,7 @@ public enum ReorganisationTransactionType1Code
     [EnumMember(Value = "PROP")]
     [IsoId("_azyHscU_EeeWeZMpNX1JUQ")]
     [Description(@"Reorganisation is a protect on behalf of another participant transaction type.")]
-    ProtectOnBehalfOfAnotherParticipantTransaction =
-        ReorganisationTransactionTypeCode.ProtectOnBehalfOfAnotherParticipantTransaction, // same ordinal as derivation source for type conversions
+    ProtectOnBehalfOfAnotherParticipantTransaction = ReorganisationTransactionTypeCode.ProtectOnBehalfOfAnotherParticipantTransaction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reorganisation is a protect transaction type.
@@ -72,6 +69,5 @@ public enum ReorganisationTransactionType1Code
     [EnumMember(Value = "VOIT")]
     [IsoId("_a8taMcU_EeeWeZMpNX1JUQ")]
     [Description(@"Reorganisation is a voluntary offer instruction transaction type.")]
-    VoluntaryOfferInstructionTransaction =
-        ReorganisationTransactionTypeCode.VoluntaryOfferInstructionTransaction, // same ordinal as derivation source for type conversions
+    VoluntaryOfferInstructionTransaction = ReorganisationTransactionTypeCode.VoluntaryOfferInstructionTransaction, // same ordinal as derivation source for type conversions
 }

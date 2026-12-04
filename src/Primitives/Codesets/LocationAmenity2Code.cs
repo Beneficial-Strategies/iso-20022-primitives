@@ -99,15 +99,6 @@ public enum LocationAmenity2Code
     PayAtPumpAvailable = LocationAmenityCode.PayAtPumpAvailable, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// 24 hour availability
-    /// Encoded/decoded by serializers as &quot;TFHA&quot;.
-    /// </summary>
-    [EnumMember(Value = "TFHA")]
-    [IsoId("_VkyFfXbhEfCmC4yYaU27Kg")]
-    [Description(@"24 hour availability")]
-    TwentyFourHourAvailablity = LocationAmenityCode.TwentyFourHourAvailablity, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Truck Stop Hotel Available
     /// Encoded/decoded by serializers as &quot;TSHA&quot;.
     /// </summary>
@@ -135,6 +126,24 @@ public enum LocationAmenity2Code
     TruckStopWithShowersAvailable = LocationAmenityCode.TruckStopWithShowersAvailable, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// 24 hour availability
+    /// Encoded/decoded by serializers as &quot;TFHA&quot;.
+    /// </summary>
+    [EnumMember(Value = "TFHA")]
+    [IsoId("_VkyFfXbhEfCmC4yYaU27Kg")]
+    [Description(@"24 hour availability")]
+    TwentyFourHourAvailablity = LocationAmenityCode.TwentyFourHourAvailablity, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Vehicle scales and weigh services available
+    /// Encoded/decoded by serializers as &quot;VSWA&quot;.
+    /// </summary>
+    [EnumMember(Value = "VSWA")]
+    [IsoId("_VkyFf3bhEfCmC4yYaU27Kg")]
+    [Description(@"Vehicle scales and weigh services available")]
+    VehicleScalesWeight = LocationAmenityCode.VehicleScalesWeight, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Vehicle parking available
     /// Encoded/decoded by serializers as &quot;VHPA&quot;.
     /// </summary>
@@ -151,13 +160,4 @@ public enum LocationAmenity2Code
     [IsoId("_VkyFg3bhEfCmC4yYaU27Kg")]
     [Description(@"Vehicle maintenance/repair bays available")]
     VehicleMaintenanceRepairBaysAvailable = LocationAmenityCode.VehicleMaintenanceRepairBaysAvailable, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Vehicle scales and weigh services available
-    /// Encoded/decoded by serializers as &quot;VSWA&quot;.
-    /// </summary>
-    [EnumMember(Value = "VSWA")]
-    [IsoId("_VkyFf3bhEfCmC4yYaU27Kg")]
-    [Description(@"Vehicle scales and weigh services available")]
-    VehicleScalesWeight = LocationAmenityCode.VehicleScalesWeight, // same ordinal as derivation source for type conversions
 }

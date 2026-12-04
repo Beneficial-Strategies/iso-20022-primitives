@@ -90,12 +90,12 @@ public enum UnmatchedReason15Code
     Rate = UnmatchedReasonCode.Rate, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Termination Currency does not match
+    /// Termination Currency does not match.
     /// Encoded/decoded by serializers as &quot;TMCY&quot;.
     /// </summary>
     [EnumMember(Value = "TMCY")]
     [IsoId("_xBE68dCrEeqVwOG0fcjVKA")]
-    [Description(@"Termination Currency does not match")]
+    [Description(@"Termination Currency does not match.")]
     TerminationCurrency = UnmatchedReasonCode.TerminationCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>

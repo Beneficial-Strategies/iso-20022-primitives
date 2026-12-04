@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_sf5qh_QDEeihCvvpsmGI2w")]
 [Description(@"Contains the transportation type code list")]
-[Derivations(typeof(TransportType1Code))]
+[Derivations(typeof(TransportType1Code), typeof(TransportType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TransportTypeCode>))]
 public enum TransportTypeCode
 {

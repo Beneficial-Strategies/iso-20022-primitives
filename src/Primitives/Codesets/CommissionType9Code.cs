@@ -80,8 +80,7 @@ public enum CommissionType9Code
     [EnumMember(Value = "PWCD")]
     [IsoId("__1pmpNojEeC60axPepSq7g_-1332688287")]
     [Description(@"Commission is a percentage commission waived as cash discount.")]
-    PercentageCommissionWaivedAsCashDiscount =
-        CommissionTypeV2Code.PercentageCommissionWaivedAsCashDiscount, // same ordinal as derivation source for type conversions
+    PercentageCommissionWaivedAsCashDiscount = CommissionTypeV2Code.PercentageCommissionWaivedAsCashDiscount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Commission is a percentage commission waived as additional units.
@@ -90,8 +89,7 @@ public enum CommissionType9Code
     [EnumMember(Value = "PWEU")]
     [IsoId("__1pmpdojEeC60axPepSq7g_366205654")]
     [Description(@"Commission is a percentage commission waived as additional units.")]
-    PercentageCommissionWaivedAsAdditionalUnits =
-        CommissionTypeV2Code.PercentageCommissionWaivedAsAdditionalUnits, // same ordinal as derivation source for type conversions
+    PercentageCommissionWaivedAsAdditionalUnits = CommissionTypeV2Code.PercentageCommissionWaivedAsAdditionalUnits, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Brokerage commission.

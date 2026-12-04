@@ -15,31 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason why the instruction/cancellation request has a rejected status."
 )]
-[Derivations(
-    typeof(RejectionReason29Code),
-    typeof(RejectionReason42Code),
-    typeof(RejectionReason38Code),
-    typeof(HoldingRejectionReason41Code),
-    typeof(RejectionReason23Code),
-    typeof(RejectionReasonV021Code),
-    typeof(RejectionReason35Code),
-    typeof(RejectionReason34Code),
-    typeof(RejectionReason37Code),
-    typeof(RejectionReason26Code),
-    typeof(RejectionReason24Code),
-    typeof(RejectionReason43Code),
-    typeof(RejectionReason31Code),
-    typeof(RejectionReason32Code),
-    typeof(RejectionReason27Code),
-    typeof(RejectionReason25Code),
-    typeof(RejectionReason39Code),
-    typeof(RejectionReason16Code),
-    typeof(RejectionReason21Code),
-    typeof(RejectionReason22Code),
-    typeof(RejectionReason30Code),
-    typeof(RejectionReason33Code),
-    typeof(RejectionReason40Code)
-)]
+[Derivations(typeof(HoldingRejectionReason41Code), typeof(RejectionReason16Code), typeof(RejectionReason21Code), typeof(RejectionReason22Code), typeof(RejectionReason23Code), typeof(RejectionReason24Code), typeof(RejectionReason25Code), typeof(RejectionReason26Code), typeof(RejectionReason29Code), typeof(RejectionReason30Code), typeof(RejectionReason31Code), typeof(RejectionReason32Code), typeof(RejectionReason37Code), typeof(RejectionReason38Code), typeof(RejectionReason39Code), typeof(RejectionReason40Code), typeof(RejectionReason42Code), typeof(RejectionReason43Code), typeof(RejectionReasonV021Code))]
 [Obsolete("Marked obsolete in the ISO 20022 2025-04-24 snapshot. No removal date recorded.")]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RejectionReasonV2Code>))]
 public enum RejectionReasonV2Code

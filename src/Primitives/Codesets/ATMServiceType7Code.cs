@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_JVzSga4TEeWZgJQOa6iKCQ")]
 [Description(@"Describes the type of ATM transaction selected by the customer.")]
-[DerivedFrom(typeof(ATMServiceTypeCode))]
+[DerivedFrom(typeof(ATMServiceTypeV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMServiceType7Code>))]
 public enum ATMServiceType7Code
 {
@@ -24,7 +24,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "CHSN")]
     [IsoId("_JhuOoa4TEeWZgJQOa6iKCQ")]
     [Description(@"Amount and notes values are chosen by the customer.")]
-    ChosenWithdrawal = ATMServiceTypeCode.ChosenWithdrawal, // same ordinal as derivation source for type conversions
+    ChosenWithdrawal = ATMServiceTypeV2Code.ChosenWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Modification of the card PIN value.
@@ -33,7 +33,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "PINC")]
     [IsoId("_JhuOo64TEeWZgJQOa6iKCQ")]
     [Description(@"Modification of the card PIN value.")]
-    PINChange = ATMServiceTypeCode.PINChange, // same ordinal as derivation source for type conversions
+    PINChange = ATMServiceTypeV2Code.PINChange, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Resetting of a PIN.
@@ -42,7 +42,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "PINR")]
     [IsoId("_JhuOpa4TEeWZgJQOa6iKCQ")]
     [Description(@"Resetting of a PIN.")]
-    PINRecovery = ATMServiceTypeCode.PINRecovery, // same ordinal as derivation source for type conversions
+    PINRecovery = ATMServiceTypeV2Code.PINRecovery, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unblock the PIN.
@@ -51,7 +51,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "PINU")]
     [IsoId("_JhuOp64TEeWZgJQOa6iKCQ")]
     [Description(@"Unblock the PIN.")]
-    PINUnblock = ATMServiceTypeCode.PINUnblock, // same ordinal as derivation source for type conversions
+    PINUnblock = ATMServiceTypeV2Code.PINUnblock, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message.
@@ -62,7 +62,7 @@ public enum ATMServiceType7Code
     [Description(
         @"Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message."
     )]
-    PreAuthorisedWithdrawal = ATMServiceTypeCode.PreAuthorisedWithdrawal, // same ordinal as derivation source for type conversions
+    PreAuthorisedWithdrawal = ATMServiceTypeV2Code.PreAuthorisedWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Amount and notes Values are pre-defined by the customer profile.
@@ -71,7 +71,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "PRFL")]
     [IsoId("_JhuOq64TEeWZgJQOa6iKCQ")]
     [Description(@"Amount and notes Values are pre-defined by the customer profile.")]
-    ProfileWithdrawal = ATMServiceTypeCode.ProfileWithdrawal, // same ordinal as derivation source for type conversions
+    ProfileWithdrawal = ATMServiceTypeV2Code.ProfileWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Standard withdrawal of items.
@@ -80,7 +80,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "STDR")]
     [IsoId("_JhuOra4TEeWZgJQOa6iKCQ")]
     [Description(@"Standard withdrawal of items.")]
-    StandardWithdrawal = ATMServiceTypeCode.StandardWithdrawal, // same ordinal as derivation source for type conversions
+    StandardWithdrawal = ATMServiceTypeV2Code.StandardWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal authorised by a supervisor.
@@ -89,7 +89,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "SPRV")]
     [IsoId("_JhuOr64TEeWZgJQOa6iKCQ")]
     [Description(@"Withdrawal authorised by a supervisor.")]
-    SupervisedWithdrawal = ATMServiceTypeCode.SupervisedWithdrawal, // same ordinal as derivation source for type conversions
+    SupervisedWithdrawal = ATMServiceTypeV2Code.SupervisedWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Funds transfer between accounts belonging to the customer in the same bank.
@@ -98,7 +98,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "TRFC")]
     [IsoId("_PZ5i8a4TEeWZgJQOa6iKCQ")]
     [Description(@"Funds transfer between accounts belonging to the customer in the same bank.")]
-    CustomerTransfer = ATMServiceTypeCode.CustomerTransfer, // same ordinal as derivation source for type conversions
+    CustomerTransfer = ATMServiceTypeV2Code.CustomerTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Funds transfer to another customer.
@@ -107,7 +107,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "TRFI")]
     [IsoId("_Pv8rc64TEeWZgJQOa6iKCQ")]
     [Description(@"Funds transfer to another customer.")]
-    InterCustomerTransfer = ATMServiceTypeCode.InterCustomerTransfer, // same ordinal as derivation source for type conversions
+    InterCustomerTransfer = ATMServiceTypeV2Code.InterCustomerTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deposit of media items unverified by the ATM, for instance in an envelope.
@@ -116,7 +116,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "DPSN")]
     [IsoId("_Qr4vQ64TEeWZgJQOa6iKCQ")]
     [Description(@"Deposit of media items unverified by the ATM, for instance in an envelope.")]
-    NonVerifiedDeposit = ATMServiceTypeCode.NonVerifiedDeposit, // same ordinal as derivation source for type conversions
+    NonVerifiedDeposit = ATMServiceTypeV2Code.NonVerifiedDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deposit of media items verified by the ATM.
@@ -125,7 +125,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "DPSV")]
     [IsoId("_RFErU64TEeWZgJQOa6iKCQ")]
     [Description(@"Deposit of media items verified by the ATM.")]
-    VerifiedDeposit = ATMServiceTypeCode.VerifiedDeposit, // same ordinal as derivation source for type conversions
+    VerifiedDeposit = ATMServiceTypeV2Code.VerifiedDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Making change between media types.
@@ -134,7 +134,7 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "MCHG")]
     [IsoId("_IN4Lka-cEeWJvLRJ8PsD_w")]
     [Description(@"Making change between media types.")]
-    MakingChange = ATMServiceTypeCode.MakingChange, // same ordinal as derivation source for type conversions
+    MakingChange = ATMServiceTypeV2Code.MakingChange, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Funds transfer to pay a third party.
@@ -143,5 +143,5 @@ public enum ATMServiceType7Code
     [EnumMember(Value = "TRFP")]
     [IsoId("_ItCz0a-cEeWJvLRJ8PsD_w")]
     [Description(@"Funds transfer to pay a third party.")]
-    Payment = ATMServiceTypeCode.Payment, // same ordinal as derivation source for type conversions
+    Payment = ATMServiceTypeV2Code.Payment, // same ordinal as derivation source for type conversions
 }

@@ -123,8 +123,7 @@ public enum DTCAdjustmentPaymentType4Code
     [EnumMember(Value = "RRLR")]
     [IsoId("_GzE-YcMOEee-Vv_OVx0uAQ")]
     [Description(@"Mandatory legal reorganisation deposit related adjustment.")]
-    MandatoryLegalReorganisationDeposit =
-        DTCAdjustmentPaymentTypeV3Code.MandatoryLegalReorganisationDeposit, // same ordinal as derivation source for type conversions
+    MandatoryLegalReorganisationDeposit = DTCAdjustmentPaymentTypeV3Code.MandatoryLegalReorganisationDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Mandatory over three year reorganisation deposit related adjustment.
@@ -133,8 +132,7 @@ public enum DTCAdjustmentPaymentType4Code
     [EnumMember(Value = "RRR3")]
     [IsoId("_G0t9IcMOEee-Vv_OVx0uAQ")]
     [Description(@"Mandatory over three year reorganisation deposit related adjustment.")]
-    MandatoryOverThreeYearReorganisationDeposit =
-        DTCAdjustmentPaymentTypeV3Code.MandatoryOverThreeYearReorganisationDeposit, // same ordinal as derivation source for type conversions
+    MandatoryOverThreeYearReorganisationDeposit = DTCAdjustmentPaymentTypeV3Code.MandatoryOverThreeYearReorganisationDeposit, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Manual user tax adjustment.
@@ -219,8 +217,7 @@ public enum DTCAdjustmentPaymentType4Code
     [EnumMember(Value = "TJXV")]
     [IsoId("_H1k9McMOEee-Vv_OVx0uAQ")]
     [Description(@"Intra-day reversal of original tax withholding related adjustment.")]
-    IntraDayReversalOfOriginalTaxWithholding =
-        DTCAdjustmentPaymentTypeV3Code.IntraDayReversalOfOriginalTaxWithholding, // same ordinal as derivation source for type conversions
+    IntraDayReversalOfOriginalTaxWithholding = DTCAdjustmentPaymentTypeV3Code.IntraDayReversalOfOriginalTaxWithholding, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Legal reorganisation deposit related adjustment.

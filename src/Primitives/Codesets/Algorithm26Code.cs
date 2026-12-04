@@ -11,128 +11,128 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_Algorithm26Code")]
+[IsoId("_nb7NAY8QEe6r6f2NSkdeiA")]
 [Description(@"Identification of a digest algorithm.")]
 [DerivedFrom(typeof(AlgorithmCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<Algorithm26Code>))]
 public enum Algorithm26Code
 {
     /// <summary>
-    /// The DEPRECATED Message digest algorithm SHA-1 as defined in FIPS 180-1 - (ASN.1 Object Identifier: id-sha1).
-    /// Encoded/decoded by serializers as &quot;HS01&quot;.
-    /// </summary>
-    [EnumMember(Value = "HS01")]
-    [IsoId("_Algorithm26Code_SHA1")]
-    [Description(
-        @"The DEPRECATED Message digest algorithm SHA-1 as defined in FIPS 180-1 - (ASN.1 Object Identifier: id-sha1)."
-    )]
-    SHA1 = AlgorithmCode.SHA1,
-
-    /// <summary>
     /// Message digest algorithm SHA-256 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha256).
     /// Encoded/decoded by serializers as &quot;HS25&quot;.
     /// </summary>
     [EnumMember(Value = "HS25")]
-    [IsoId("_Algorithm26Code_SHA256")]
+    [IsoId("_nmdpEY8QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA-256 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha256)."
     )]
-    SHA256 = AlgorithmCode.SHA256,
+    SHA256 = AlgorithmCode.SHA256, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA-384 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha384).
     /// Encoded/decoded by serializers as &quot;HS38&quot;.
     /// </summary>
     [EnumMember(Value = "HS38")]
-    [IsoId("_Algorithm26Code_SHA384")]
+    [IsoId("_nmeQIY8QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA-384 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha384)."
     )]
-    SHA384 = AlgorithmCode.SHA384,
+    SHA384 = AlgorithmCode.SHA384, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA-512 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha512).
     /// Encoded/decoded by serializers as &quot;HS51&quot;.
     /// </summary>
     [EnumMember(Value = "HS51")]
-    [IsoId("_Algorithm26Code_SHA512")]
+    [IsoId("_nmeQI48QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA-512 as defined in FIPS 180-1 and 2 - (ASN.1 Object Identifier: id-sha512)."
     )]
-    SHA512 = AlgorithmCode.SHA512,
+    SHA512 = AlgorithmCode.SHA512, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// The DEPRECATED Message digest algorithm SHA-1 as defined in FIPS 180-1 - (ASN.1 Object Identifier: id-sha1).
+    /// Encoded/decoded by serializers as &quot;HS01&quot;.
+    /// </summary>
+    [EnumMember(Value = "HS01")]
+    [IsoId("_nmeQJY8QEe6r6f2NSkdeiA")]
+    [Description(
+        @"The DEPRECATED Message digest algorithm SHA-1 as defined in FIPS 180-1 - (ASN.1 Object Identifier: id-sha1)."
+    )]
+    SHA1 = AlgorithmCode.SHA1, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA3-224 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-224).
     /// Encoded/decoded by serializers as &quot;SH31&quot;.
     /// </summary>
     [EnumMember(Value = "SH31")]
-    [IsoId("_Algorithm26Code_SHA3_224")]
+    [IsoId("_nmeQJ48QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA3-224 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-224)."
     )]
-    SHA3_224 = AlgorithmCode.SHA3_224,
+    SHA3_224 = AlgorithmCode.SHA3_224, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA3-256 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-256).
     /// Encoded/decoded by serializers as &quot;SH32&quot;.
     /// </summary>
     [EnumMember(Value = "SH32")]
-    [IsoId("_Algorithm26Code_SHA3_256")]
+    [IsoId("_nmeQKY8QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA3-256 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-256)."
     )]
-    SHA3_256 = AlgorithmCode.SHA3_256,
+    SHA3_256 = AlgorithmCode.SHA3_256, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA3-384 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-384).
     /// Encoded/decoded by serializers as &quot;SH33&quot;.
     /// </summary>
     [EnumMember(Value = "SH33")]
-    [IsoId("_Algorithm26Code_SHA3_384")]
+    [IsoId("_nmeQK48QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA3-384 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-384)."
     )]
-    SHA3_384 = AlgorithmCode.SHA3_384,
+    SHA3_384 = AlgorithmCode.SHA3_384, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHA3-512 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-512).
     /// Encoded/decoded by serializers as &quot;SH35&quot;.
     /// </summary>
     [EnumMember(Value = "SH35")]
-    [IsoId("_Algorithm26Code_SHA3_512")]
+    [IsoId("_nmeQLY8QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHA3-512 as defined in FIPS 202 - (ASN.1 Object Identifier: id-sha3-512)."
     )]
-    SHA3_512 = AlgorithmCode.SHA3_512,
+    SHA3_512 = AlgorithmCode.SHA3_512, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHAKE-128 as defined in FIPS 202 - (ASN.1 Object Identifier: id-shake128).
     /// Encoded/decoded by serializers as &quot;SHK1&quot;.
     /// </summary>
     [EnumMember(Value = "SHK1")]
-    [IsoId("_Algorithm26Code_SHAKE128")]
+    [IsoId("_nmeQL48QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHAKE-128 as defined in FIPS 202 - (ASN.1 Object Identifier: id-shake128)."
     )]
-    SHAKE128 = AlgorithmCode.SHAKE128,
+    SHAKE128 = AlgorithmCode.SHAKE128, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Message digest algorithm SHAKE-256 as defined in FIPS 202 - (ASN.1 Object Identifier: id-shake256).
     /// Encoded/decoded by serializers as &quot;SHK2&quot;.
     /// </summary>
     [EnumMember(Value = "SHK2")]
-    [IsoId("_Algorithm26Code_SHAKE256")]
+    [IsoId("_nmeQMY8QEe6r6f2NSkdeiA")]
     [Description(
         @"Message digest algorithm SHAKE-256 as defined in FIPS 202 - (ASN.1 Object Identifier: id-shake256)."
     )]
-    SHAKE256 = AlgorithmCode.SHAKE256,
+    SHAKE256 = AlgorithmCode.SHAKE256, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// ShangMi 3 hash function as defined by ISO/IEC 10118-3:2018.
     /// Encoded/decoded by serializers as &quot;SMS3&quot;.
     /// </summary>
     [EnumMember(Value = "SMS3")]
-    [IsoId("_Algorithm26Code_SM3")]
+    [IsoId("_ZJGp4ZWuEe6FeYYOKs6hxw")]
     [Description(@"ShangMi 3 hash function as defined by ISO/IEC 10118-3:2018.")]
-    SM3,
+    SM3 = AlgorithmCode.SM3, // same ordinal as derivation source for type conversions
 }

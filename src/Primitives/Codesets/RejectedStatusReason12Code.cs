@@ -91,8 +91,7 @@ public enum RejectedStatusReason12Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_2Aq6IQVHEeq4ZaI1b_-GPA")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Financial instrument quantity is invalid.
@@ -368,8 +367,7 @@ public enum RejectedStatusReason12Code
     [EnumMember(Value = "IPAC")]
     [IsoId("_YVkmkRaHEeqoX-WM86RAxQ")]
     [Description(@"Instructing party is not allowed to instruct for this investment account.")]
-    InstructingPartyNotAllowedForAccount =
-        RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
+    InstructingPartyNotAllowedForAccount = RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Intermediary is not recognised or is invalid.
@@ -443,6 +441,5 @@ public enum RejectedStatusReason12Code
     [EnumMember(Value = "URSC")]
     [IsoId("_ha8PoRaHEeqoX-WM86RAxQ")]
     [Description(@"Settlement currency requested is not supported.")]
-    UnacceptedRequestedSettlementCurrency =
-        RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
+    UnacceptedRequestedSettlementCurrency = RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
 }

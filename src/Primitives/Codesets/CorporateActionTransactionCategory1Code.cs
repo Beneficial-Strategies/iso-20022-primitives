@@ -35,8 +35,7 @@ public enum CorporateActionTransactionCategory1Code
     [EnumMember(Value = "TC10")]
     [IsoId("_11C9wjL3EeKU9IrkkToqcw_-306535524")]
     [Description(@"Reported event types belong to the unit Investment trust security category.")]
-    UnitInvestmentTrustSecurity =
-        CorporateActionTransactionCategoryCode.UnitInvestmentTrustSecurity, // same ordinal as derivation source for type conversions
+    UnitInvestmentTrustSecurity = CorporateActionTransactionCategoryCode.UnitInvestmentTrustSecurity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported event types belong to the straight through processing category.
@@ -146,8 +145,7 @@ public enum CorporateActionTransactionCategory1Code
     [Description(
         @"Reported event types belong to the recapitalization record date notice category."
     )]
-    RecapitalizationRecordDateNotice =
-        CorporateActionTransactionCategoryCode.RecapitalizationRecordDateNotice, // same ordinal as derivation source for type conversions
+    RecapitalizationRecordDateNotice = CorporateActionTransactionCategoryCode.RecapitalizationRecordDateNotice, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported event types belong to the liquidation record date notice category.
@@ -156,8 +154,7 @@ public enum CorporateActionTransactionCategory1Code
     [EnumMember(Value = "TC47")]
     [IsoId("_11V4sTL3EeKU9IrkkToqcw_-1626566518")]
     [Description(@"Reported event types belong to the liquidation record date notice category.")]
-    LiquidationRecordDateNotice =
-        CorporateActionTransactionCategoryCode.LiquidationRecordDateNotice, // same ordinal as derivation source for type conversions
+    LiquidationRecordDateNotice = CorporateActionTransactionCategoryCode.LiquidationRecordDateNotice, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported event types belong to the sales of assets record date notice category.
@@ -168,8 +165,7 @@ public enum CorporateActionTransactionCategory1Code
     [Description(
         @"Reported event types belong to the sales of assets record date notice category."
     )]
-    SalesOfAssetsRecordDateNotice =
-        CorporateActionTransactionCategoryCode.SalesOfAssetsRecordDateNotice, // same ordinal as derivation source for type conversions
+    SalesOfAssetsRecordDateNotice = CorporateActionTransactionCategoryCode.SalesOfAssetsRecordDateNotice, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported event types belong to the redemptions record date notice category.
@@ -178,6 +174,5 @@ public enum CorporateActionTransactionCategory1Code
     [EnumMember(Value = "TC49")]
     [IsoId("_11V4szL3EeKU9IrkkToqcw_151444510")]
     [Description(@"Reported event types belong to the redemptions record date notice category.")]
-    RedemptionsRecordDateNotice =
-        CorporateActionTransactionCategoryCode.RedemptionsRecordDateNotice, // same ordinal as derivation source for type conversions
+    RedemptionsRecordDateNotice = CorporateActionTransactionCategoryCode.RedemptionsRecordDateNotice, // same ordinal as derivation source for type conversions
 }

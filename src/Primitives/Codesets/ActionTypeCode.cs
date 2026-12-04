@@ -13,22 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TVpK8gEcEeCQm6a_G2yO_w_-1860538994")]
 [Description(@"Type of action to be performed by the POI system (Point Of Interaction).")]
-[Derivations(
-    typeof(ActionType2Code),
-    typeof(ActionType3Code),
-    typeof(ActionType9Code),
-    typeof(ActionType6Code),
-    typeof(ActionType8Code),
-    typeof(ActionType5Code),
-    typeof(ActionType12Code),
-    typeof(ActionType4Code),
-    typeof(ActionType13Code),
-    typeof(ActionType7Code),
-    typeof(ActionType11Code),
-    typeof(ActionType1Code),
-    typeof(ActionType10Code),
-    typeof(RecommendedActionCode1)
-)]
+[Derivations(typeof(ActionType10Code), typeof(ActionType11Code), typeof(ActionType12Code), typeof(ActionType13Code), typeof(ActionType14Code), typeof(ActionType15Code), typeof(ActionType1Code), typeof(ActionType2Code), typeof(ActionType3Code), typeof(ActionType4Code), typeof(ActionType5Code), typeof(ActionType6Code), typeof(ActionType7Code), typeof(ActionType8Code), typeof(ActionType9Code), typeof(RecommendedActionCode1))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ActionTypeCode>))]
 public enum ActionTypeCode
 {
@@ -563,4 +548,13 @@ public enum ActionTypeCode
     [IsoId("_GXExcHC6Ee2bmOA3bkVsMg")]
     [Description(@"Indicates that the authorization should be resubmitted at a later time.")]
     TryAgainLater,
+
+    /// <summary>
+    /// Reference used to process the transaction has been created for this transaction and shouldn't be used for additional transactions.
+    /// Encoded/decoded by serializers as &quot;NCOF&quot;.
+    /// </summary>
+    [EnumMember(Value = "NCOF")]
+    [IsoId("_gfY5cJwyEe--557UVrMuSQ")]
+    [Description(@"Reference used to process the transaction has been created for this transaction and shouldn't be used for additional transactions.")]
+    CardOnFileNotSupported,
 }

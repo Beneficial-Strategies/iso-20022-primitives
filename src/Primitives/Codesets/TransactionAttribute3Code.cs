@@ -72,15 +72,6 @@ public enum TransactionAttribute3Code
     DeferredPayment = TransactionAttributeCode.DeferredPayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// First occurence of a recurring payment.
-    /// Encoded/decoded by serializers as &quot;FRCP&quot;.
-    /// </summary>
-    [EnumMember(Value = "FRCP")]
-    [IsoId("_DxcUjx7aEfCkq6-p7S3J1Q")]
-    [Description(@"First occurence of a recurring payment.")]
-    FirstRecurring = TransactionAttributeCode.FirstRecurring, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// To authorise additional amounts for a previously authorised transaction.
     /// Encoded/decoded by serializers as &quot;INCR&quot;.
     /// </summary>
@@ -88,6 +79,15 @@ public enum TransactionAttribute3Code
     [IsoId("_DxcUjR7aEfCkq6-p7S3J1Q")]
     [Description(@"To authorise additional amounts for a previously authorised transaction.")]
     Incremental = TransactionAttributeCode.Incremental, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// First occurence of a recurring payment.
+    /// Encoded/decoded by serializers as &quot;FRCP&quot;.
+    /// </summary>
+    [EnumMember(Value = "FRCP")]
+    [IsoId("_DxcUjx7aEfCkq6-p7S3J1Q")]
+    [Description(@"First occurence of a recurring payment.")]
+    FirstRecurring = TransactionAttributeCode.FirstRecurring, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment is an instalment one.
@@ -99,15 +99,6 @@ public enum TransactionAttribute3Code
     Instalment = TransactionAttributeCode.Instalment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Financial completion of a pre-authorised transaction within a specified timeframe.
-    /// Encoded/decoded by serializers as &quot;PACP&quot;.
-    /// </summary>
-    [EnumMember(Value = "PACP")]
-    [IsoId("_DxcUmR7aEfCkq6-p7S3J1Q")]
-    [Description(@"Financial completion of a pre-authorised transaction within a specified timeframe.")]
-    PreAuthorisationCompletion = TransactionAttributeCode.PreAuthorisationCompletion, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Preauthorisation for an amount which is unknown at the time when the transaction is initiated and to be cleared within a specified timeframe.
     /// Encoded/decoded by serializers as &quot;PAUT&quot;.
     /// </summary>
@@ -115,6 +106,15 @@ public enum TransactionAttribute3Code
     [IsoId("_DxcUlx7aEfCkq6-p7S3J1Q")]
     [Description(@"Preauthorisation for an amount which is unknown at the time when the transaction is initiated and to be cleared within a specified timeframe.")]
     PreAuthorisation = TransactionAttributeCode.PreAuthorisation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Financial completion of a pre-authorised transaction within a specified timeframe.
+    /// Encoded/decoded by serializers as &quot;PACP&quot;.
+    /// </summary>
+    [EnumMember(Value = "PACP")]
+    [IsoId("_DxcUmR7aEfCkq6-p7S3J1Q")]
+    [Description(@"Financial completion of a pre-authorised transaction within a specified timeframe.")]
+    PreAuthorisationCompletion = TransactionAttributeCode.PreAuthorisationCompletion, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment in advance of receiving goods or services.
@@ -126,12 +126,12 @@ public enum TransactionAttribute3Code
     PrePayment = TransactionAttributeCode.PrePayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// An occurrence of a recurring payment.
+    /// An occurrence of a recurring payment..
     /// Encoded/decoded by serializers as &quot;RCPT&quot;.
     /// </summary>
     [EnumMember(Value = "RCPT")]
     [IsoId("_DxcUnR7aEfCkq6-p7S3J1Q")]
-    [Description(@"An occurrence of a recurring payment.")]
+    [Description(@"An occurrence of a recurring payment..")]
     RecurringPayment = TransactionAttributeCode.RecurringPayment, // same ordinal as derivation source for type conversions
 
     /// <summary>

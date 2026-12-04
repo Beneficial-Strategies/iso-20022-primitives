@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason why the instruction/cancellation request has a rejected status."
 )]
-[DerivedFrom(typeof(RejectionReasonV2Code))]
+[DerivedFrom(typeof(RejectionReasonV3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RejectionReason33Code>))]
 public enum RejectionReason33Code
 {
@@ -24,168 +24,168 @@ public enum RejectionReason33Code
     /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
     [EnumMember(Value = "CASH")]
-    [IsoId("_jV3rs-5NEeCisYr99QEiWA_-486351623")]
+    [IsoId("_Mxdz4YkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid cash account.")]
-    CashAccount = RejectionReasonV2Code.CashAccount, // same ordinal as derivation source for type conversions
+    CashAccount = RejectionReasonV3Code.CashAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction/instruction received after the account servicer&apos;s specified deadline.
     /// Encoded/decoded by serializers as &quot;ADEA&quot;.
     /// </summary>
     [EnumMember(Value = "ADEA")]
-    [IsoId("_jV3rtO5NEeCisYr99QEiWA_1551021963")]
+    [IsoId("_Mxdz44kuEe64YtiuxmT1NA")]
     [Description(
         @"Transaction/instruction received after the account servicer's specified deadline."
     )]
-    AccountServicerDeadlineMissed = RejectionReasonV2Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
+    AccountServicerDeadlineMissed = RejectionReasonV3Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement amount.
     /// Encoded/decoded by serializers as &quot;DMON&quot;.
     /// </summary>
     [EnumMember(Value = "DMON")]
-    [IsoId("_jWBcsO5NEeCisYr99QEiWA_-34758990")]
+    [IsoId("_Mxdz5YkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid settlement amount.")]
-    SettlementAmountRejection = RejectionReasonV2Code.SettlementAmountRejection, // same ordinal as derivation source for type conversions
+    SettlementAmountRejection = RejectionReasonV3Code.SettlementAmountRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement amount currency.
     /// Encoded/decoded by serializers as &quot;NCRR&quot;.
     /// </summary>
     [EnumMember(Value = "NCRR")]
-    [IsoId("_jWBcse5NEeCisYr99QEiWA_1163601061")]
+    [IsoId("_Mxdz54kuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid settlement amount currency.")]
-    SettlementAmountCurrencyRejection = RejectionReasonV2Code.SettlementAmountCurrencyRejection, // same ordinal as derivation source for type conversions
+    SettlementAmountCurrencyRejection = RejectionReasonV3Code.SettlementAmountCurrencyRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Received after market deadline.
     /// Encoded/decoded by serializers as &quot;LATE&quot;.
     /// </summary>
     [EnumMember(Value = "LATE")]
-    [IsoId("_jWBcsu5NEeCisYr99QEiWA_1259064225")]
+    [IsoId("_Mxdz6YkuEe64YtiuxmT1NA")]
     [Description(@"Received after market deadline.")]
-    MarketDeadlineMissed = RejectionReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
+    MarketDeadlineMissed = RejectionReasonV3Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Invalid or unrecognized link.
     /// Encoded/decoded by serializers as &quot;INVL&quot;.
     /// </summary>
     [EnumMember(Value = "INVL")]
-    [IsoId("_AzafZXglEeGqN5NokjUPnw_-2077778906")]
+    [IsoId("_Mxdz64kuEe64YtiuxmT1NA")]
     [Description(@"Invalid or unrecognized link.")]
-    InvalidLink = RejectionReasonV2Code.InvalidLink, // same ordinal as derivation source for type conversions
+    InvalidLink = RejectionReasonV3Code.InvalidLink, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction aims at using an invalid balance.
     /// Encoded/decoded by serializers as &quot;INVB&quot;.
     /// </summary>
     [EnumMember(Value = "INVB")]
-    [IsoId("_AzafZnglEeGqN5NokjUPnw_-1899660234")]
+    [IsoId("_Mxdz7YkuEe64YtiuxmT1NA")]
     [Description(@"Instruction aims at using an invalid balance.")]
-    InvalidBalance = RejectionReasonV2Code.InvalidBalance, // same ordinal as derivation source for type conversions
+    InvalidBalance = RejectionReasonV3Code.InvalidBalance, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Invalid or unrecognized lot number.
     /// Encoded/decoded by serializers as &quot;INVN&quot;.
     /// </summary>
     [EnumMember(Value = "INVN")]
-    [IsoId("_AzkQYHglEeGqN5NokjUPnw_2103349324")]
+    [IsoId("_Mxdz74kuEe64YtiuxmT1NA")]
     [Description(@"Invalid or unrecognized lot number.")]
-    InvalidLotNumber = RejectionReasonV2Code.InvalidLotNumber, // same ordinal as derivation source for type conversions
+    InvalidLotNumber = RejectionReasonV3Code.InvalidLotNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account servicer validation rule rejection.
     /// Encoded/decoded by serializers as &quot;VALR&quot;.
     /// </summary>
     [EnumMember(Value = "VALR")]
-    [IsoId("_AzkQYXglEeGqN5NokjUPnw_-432511471")]
+    [IsoId("_Mxdz8YkuEe64YtiuxmT1NA")]
     [Description(@"Account servicer validation rule rejection.")]
-    InvalidRule = RejectionReasonV2Code.InvalidRule, // same ordinal as derivation source for type conversions
+    InvalidRule = RejectionReasonV3Code.InvalidRule, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient money in your account.
     /// Encoded/decoded by serializers as &quot;MONY&quot;.
     /// </summary>
     [EnumMember(Value = "MONY")]
-    [IsoId("_jWBcs-5NEeCisYr99QEiWA_-514762422")]
+    [IsoId("_Mxdz84kuEe64YtiuxmT1NA")]
     [Description(@"Insufficient money in your account.")]
-    InsufficientMoney = RejectionReasonV2Code.InsufficientMoney, // same ordinal as derivation source for type conversions
+    InsufficientMoney = RejectionReasonV3Code.InsufficientMoney, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Corporate action pending on the financial instrument instructed.
     /// Encoded/decoded by serializers as &quot;CAEV&quot;.
     /// </summary>
     [EnumMember(Value = "CAEV")]
-    [IsoId("_jWBctO5NEeCisYr99QEiWA_1437182897")]
+    [IsoId("_Mxdz9YkuEe64YtiuxmT1NA")]
     [Description(@"Corporate action pending on the financial instrument instructed.")]
-    CorporateActionRejection = RejectionReasonV2Code.CorporateActionRejection, // same ordinal as derivation source for type conversions
+    CorporateActionRejection = RejectionReasonV3Code.CorporateActionRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement date.
     /// Encoded/decoded by serializers as &quot;DDAT&quot;.
     /// </summary>
     [EnumMember(Value = "DDAT")]
-    [IsoId("_jWLNsO5NEeCisYr99QEiWA_-1511834775")]
+    [IsoId("_Mxdz94kuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid settlement date.")]
-    SettlementDateRejection = RejectionReasonV2Code.SettlementDateRejection, // same ordinal as derivation source for type conversions
+    SettlementDateRejection = RejectionReasonV3Code.SettlementDateRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has a reference identical to another previously received instruction.
     /// Encoded/decoded by serializers as &quot;REFE&quot;.
     /// </summary>
     [EnumMember(Value = "REFE")]
-    [IsoId("_jWLNse5NEeCisYr99QEiWA_553949610")]
+    [IsoId("_Mxdz-YkuEe64YtiuxmT1NA")]
     [Description(
         @"Instruction has a reference identical to another previously received instruction."
     )]
-    ReferenceRejection = RejectionReasonV2Code.ReferenceRejection, // same ordinal as derivation source for type conversions
+    ReferenceRejection = RejectionReasonV3Code.ReferenceRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
     [EnumMember(Value = "OTHR")]
-    [IsoId("_jWLNsu5NEeCisYr99QEiWA_261991872")]
+    [IsoId("_Mxdz-4kuEe64YtiuxmT1NA")]
     [Description(@"Other. See Narrative.")]
-    Other = RejectionReasonV2Code.Other, // same ordinal as derivation source for type conversions
+    Other = RejectionReasonV3Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid instructed quantity.
     /// Encoded/decoded by serializers as &quot;DQUA&quot;.
     /// </summary>
     [EnumMember(Value = "DQUA")]
-    [IsoId("_jRQRcO5NEeCisYr99QEiWA_841750264")]
+    [IsoId("_Mxdz_YkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid instructed quantity.")]
-    QuantityRejection = RejectionReasonV2Code.QuantityRejection, // same ordinal as derivation source for type conversions
+    QuantityRejection = RejectionReasonV3Code.QuantityRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid financial instrument identification.
     /// Encoded/decoded by serializers as &quot;DSEC&quot;.
     /// </summary>
     [EnumMember(Value = "DSEC")]
-    [IsoId("_jRaCcu5NEeCisYr99QEiWA_1914384398")]
+    [IsoId("_Mxdz_4kuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid financial instrument identification.")]
-    InvalidSecurity = RejectionReasonV2Code.InvalidSecurity, // same ordinal as derivation source for type conversions
+    InvalidSecurity = RejectionReasonV3Code.InvalidSecurity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument.
     /// Encoded/decoded by serializers as &quot;MINO&quot;.
     /// </summary>
     [EnumMember(Value = "MINO")]
-    [IsoId("_jTMLIe5NEeCisYr99QEiWA_260279970")]
+    [IsoId("_Mxd0AYkuEe64YtiuxmT1NA")]
     [Description(
         @"Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument."
     )]
-    MinimumSettlementQuantity = RejectionReasonV2Code.MinimumSettlementQuantity, // same ordinal as derivation source for type conversions
+    MinimumSettlementQuantity = RejectionReasonV3Code.MinimumSettlementQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quantity instructed is not a multiple of an existing settlement quantity lot for the financial instrument.
     /// Encoded/decoded by serializers as &quot;MUNO&quot;.
     /// </summary>
     [EnumMember(Value = "MUNO")]
-    [IsoId("_jTV8Ie5NEeCisYr99QEiWA_388839182")]
+    [IsoId("_Mxd0A4kuEe64YtiuxmT1NA")]
     [Description(
         @"Quantity instructed is not a multiple of an existing settlement quantity lot for the financial instrument."
     )]
-    MultipleSettlementQuantity = RejectionReasonV2Code.MultipleSettlementQuantity, // same ordinal as derivation source for type conversions
+    MultipleSettlementQuantity = RejectionReasonV3Code.MultipleSettlementQuantity, // same ordinal as derivation source for type conversions
 }

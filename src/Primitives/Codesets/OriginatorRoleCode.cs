@@ -82,15 +82,6 @@ public enum OriginatorRoleCode
     TransfertAgent,
 
     /// <summary>
-    /// Trading platform designated under MiFID II that facilites trading between buyers and sellers.
-    /// Encoded/decoded by serializers as &quot;MSGM&quot;.
-    /// </summary>
-    [EnumMember(Value = "MSGM")]
-    [IsoId("_3kDHUFBtEfCpNoeDQdjnVw")]
-    [Description(@"Trading platform designated under MiFID II that facilites trading between buyers and sellers.")]
-    SMEGrowthMarketMultilateralTradingFacility,
-
-    /// <summary>
     /// Markert or platform that is restricted to a experienced investors designated as qualified.
     /// Encoded/decoded by serializers as &quot;RMQI&quot;.
     /// </summary>
@@ -98,4 +89,13 @@ public enum OriginatorRoleCode
     [IsoId("_2TSqEFBtEfCpNoeDQdjnVw")]
     [Description(@"Markert or platform that is restricted to a experienced investors designated as qualified.")]
     RegulatedMarketOrSegmentLimitedToQualifiedInvestors,
+
+    /// <summary>
+    /// Trading platform designated under MiFID II that facilites trading between buyers and sellers.
+    /// Encoded/decoded by serializers as &quot;MSGM&quot;.
+    /// </summary>
+    [EnumMember(Value = "MSGM")]
+    [IsoId("_3kDHUFBtEfCpNoeDQdjnVw")]
+    [Description(@"Trading platform designated under MiFID II that facilites trading between buyers and sellers.")]
+    SMEGrowthMarketMultilateralTradingFacility,
 }

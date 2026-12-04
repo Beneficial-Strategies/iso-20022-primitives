@@ -24,7 +24,7 @@ public enum CarRentalActivity2Code
     [EnumMember(Value = "CARS")]
     [IsoId("_fK5n4Uh6EfCMZJtj4J7UGQ")]
     [Description(@"Company specialised in car sharing activities.")]
-    CarSharing = CarRentalActivityCode.CarSharing,
+    CarSharing = CarRentalActivityCode.CarSharing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Global car rental activities.
@@ -33,7 +33,7 @@ public enum CarRentalActivity2Code
     [EnumMember(Value = "GLBL")]
     [IsoId("_fK5n40h6EfCMZJtj4J7UGQ")]
     [Description(@"Global car rental activities.")]
-    Global = CarRentalActivityCode.Global,
+    Global = CarRentalActivityCode.Global, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Individual renting a car.
@@ -42,16 +42,7 @@ public enum CarRentalActivity2Code
     [EnumMember(Value = "INDV")]
     [IsoId("_fK5n5Uh6EfCMZJtj4J7UGQ")]
     [Description(@"Individual renting a car.")]
-    Individual = CarRentalActivityCode.Individual,
-
-    /// <summary>
-    /// Other type of car rental activity.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_fK5n7Uh6EfCMZJtj4J7UGQ")]
-    [Description(@"Other type of car rental activity.")]
-    Other = CarRentalActivityCode.Other,
+    Individual = CarRentalActivityCode.Individual, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Peer to peer car rental activities.
@@ -60,5 +51,14 @@ public enum CarRentalActivity2Code
     [EnumMember(Value = "PETP")]
     [IsoId("_fK5n50h6EfCMZJtj4J7UGQ")]
     [Description(@"Peer to peer car rental activities.")]
-    PeerToPeer = CarRentalActivityCode.PeerToPeer,
+    PeerToPeer = CarRentalActivityCode.PeerToPeer, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Other type of car rental activity.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_fK5n7Uh6EfCMZJtj4J7UGQ")]
+    [Description(@"Other type of car rental activity.")]
+    Other = CarRentalActivityCode.Other, // same ordinal as derivation source for type conversions
 }

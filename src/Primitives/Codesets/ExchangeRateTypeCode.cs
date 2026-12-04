@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_ak11w9p-Ed-ak6NoX_4Aeg_-83850044")]
 [Description(@"Code used to define the type of the currency exchange.")]
-[Derivations(typeof(ExchangeRateType1Code), typeof(ExchangeRateType2Code))]
+[Derivations(typeof(ExchangeRateType1Code), typeof(ExchangeRateType2Code), typeof(ExchangeRateType3Code), typeof(ExchangeRateType4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ExchangeRateTypeCode>))]
 public enum ExchangeRateTypeCode
 {

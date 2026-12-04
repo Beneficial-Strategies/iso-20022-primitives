@@ -125,8 +125,7 @@ public enum CorporateActionEventType17Code
     [Description(
         @"Distribution to shareholders of cash resulting from the selling of non-eligible securities, for example, in the frame of a depositary receipt program."
     )]
-    CashDistributionFromNonEligibleSecuritiesSales =
-        CorporateActionEventTypeV5Code.CashDistributionFromNonEligibleSecuritiesSales, // same ordinal as derivation source for type conversions
+    CashDistributionFromNonEligibleSecuritiesSales = CorporateActionEventTypeV5Code.CashDistributionFromNonEligibleSecuritiesSales, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Distribution of cash to shareholders, in proportion to their equity holding. Ordinary dividends are recurring and regular. Shareholder must take cash and may be offered a choice of currency.
@@ -366,8 +365,7 @@ public enum CorporateActionEventType17Code
     [Description(
         @"Distribution of intermediate securities that gives the holder the right to take part in a future event."
     )]
-    IntermediateSecuritiesDistribution =
-        CorporateActionEventTypeV5Code.IntermediateSecuritiesDistribution, // same ordinal as derivation source for type conversions
+    IntermediateSecuritiesDistribution = CorporateActionEventTypeV5Code.IntermediateSecuritiesDistribution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Distribution of cash, assets or both. Debt may be paid in order of priority based on preferred claims to assets specified by the security.
@@ -466,8 +464,7 @@ public enum CorporateActionEventType17Code
     [Description(
         @"Securities are redeemed in part before their scheduled final maturity date with reduction of the nominal value of the shares. The outstanding amount of securities will be reduced proportionally."
     )]
-    PartialRedemptionWithNominalValueReduction =
-        CorporateActionEventTypeV5Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithNominalValueReduction = CorporateActionEventTypeV5Code.PartialRedemptionWithNominalValueReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Securities are redeemed in part before their scheduled final maturity date without reduction of the nominal value of the shares. This is commonly done by pool factor reduction.
@@ -478,8 +475,7 @@ public enum CorporateActionEventType17Code
     [Description(
         @"Securities are redeemed in part before their scheduled final maturity date without reduction of the nominal value of the shares. This is commonly done by pool factor reduction."
     )]
-    PartialRedemptionWithoutNominalValueReduction =
-        CorporateActionEventTypeV5Code.PartialRedemptionWithoutNominalValueReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithoutNominalValueReduction = CorporateActionEventTypeV5Code.PartialRedemptionWithoutNominalValueReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interest payment, in any kind except cash, distributed to holders of an interest bearing asset.
@@ -715,8 +711,7 @@ public enum CorporateActionEventType17Code
     [Description(
         @"Certification process for withholding tax reduction or exemption based on the tax status of the holder."
     )]
-    WithholdingTaxReliefCertification =
-        CorporateActionEventTypeV5Code.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
+    WithholdingTaxReliefCertification = CorporateActionEventTypeV5Code.WithholdingTaxReliefCertification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Booking out of valueless securities.

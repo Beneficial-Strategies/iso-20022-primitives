@@ -18,155 +18,157 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum CorporateActionOption18Code
 {
     /// <summary>
-    /// Abstain.
+    /// Vote expressed as abstain. In this case, the issuing company will add the number of shares to the quorum of the meeting.
+    /// If the voting right is not executed, it will not be added to the quorum. In this case, code NOAC should be used.
     /// Encoded/decoded by serializers as &quot;ABST&quot;.
     /// </summary>
     [EnumMember(Value = "ABST")]
     [IsoId("_oKnJcQ7VEfC-6PbsYHIdig")]
-    [Description(@"Abstain.")]
-    Abstain = CorporateActionOptionCode.Abstain,
+    [Description(@"Vote expressed as abstain. In this case, the issuing company will add the number of shares to the quorum of the meeting.
+If the voting right is not executed, it will not be added to the quorum. In this case, code NOAC should be used.")]
+    Abstain = CorporateActionOptionCode.Abstain, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Bonus share plan.
+    /// Receive equities from the share premium reserve of the company and considered as a capital distribution rather than a disbursement of income with different tax implications (typically found in Australia).
     /// Encoded/decoded by serializers as &quot;BSPL&quot;.
     /// </summary>
     [EnumMember(Value = "BSPL")]
     [IsoId("_oKnJcw7VEfC-6PbsYHIdig")]
-    [Description(@"Bonus share plan.")]
-    BonusSharePlan = CorporateActionOptionCode.BonusSharePlan,
+    [Description(@"Receive equities from the share premium reserve of the company and considered as a capital distribution rather than a disbursement of income with different tax implications (typically found in Australia).")]
+    BonusSharePlan = CorporateActionOptionCode.BonusSharePlan, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Cash and security.
+    /// Option to choose between different security and cash options.
     /// Encoded/decoded by serializers as &quot;CASE&quot;.
     /// </summary>
     [EnumMember(Value = "CASE")]
     [IsoId("_oKnJdw7VEfC-6PbsYHIdig")]
-    [Description(@"Cash and security.")]
-    CashAndSecurity = CorporateActionOptionCode.CashAndSecurity,
+    [Description(@"Option to choose between different security and cash options.")]
+    CashAndSecurity = CorporateActionOptionCode.CashAndSecurity, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Cash.
+    /// Option to choose cash.
     /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
     [EnumMember(Value = "CASH")]
     [IsoId("_oKnJeQ7VEfC-6PbsYHIdig")]
-    [Description(@"Cash.")]
-    Cash = CorporateActionOptionCode.Cash,
+    [Description(@"Option to choose cash.")]
+    Cash = CorporateActionOptionCode.Cash, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Consent and exchange.
+    /// Vote to consent to change the terms of the securities agreement and to exchange securities.
     /// Encoded/decoded by serializers as &quot;CEXC&quot;.
     /// </summary>
     [EnumMember(Value = "CEXC")]
     [IsoId("_oKnJew7VEfC-6PbsYHIdig")]
-    [Description(@"Consent and exchange.")]
-    ConsentAndExchange = CorporateActionOptionCode.ConsentAndExchange,
+    [Description(@"Vote to consent to change the terms of the securities agreement and to exchange securities.")]
+    ConsentAndExchange = CorporateActionOptionCode.ConsentAndExchange, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Consent denied.
+    /// Vote not to approve the event or proposal.
     /// Encoded/decoded by serializers as &quot;CONN&quot;.
     /// </summary>
     [EnumMember(Value = "CONN")]
     [IsoId("_oKnJfQ7VEfC-6PbsYHIdig")]
-    [Description(@"Consent denied.")]
-    ConsentDenied = CorporateActionOptionCode.ConsentDenied,
+    [Description(@"Vote not to approve the event or proposal.")]
+    ConsentDenied = CorporateActionOptionCode.ConsentDenied, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Consent granted.
+    /// Vote to approve the event or proposal.
     /// Encoded/decoded by serializers as &quot;CONY&quot;.
     /// </summary>
     [EnumMember(Value = "CONY")]
     [IsoId("_oKnJfw7VEfC-6PbsYHIdig")]
-    [Description(@"Consent granted.")]
-    ConsentGranted = CorporateActionOptionCode.ConsentGranted,
+    [Description(@"Vote to approve the event or proposal.")]
+    ConsentGranted = CorporateActionOptionCode.ConsentGranted, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Consent and tender.
+    /// Vote to consent to change the terms of the securities agreement and to tender securities for cash.
     /// Encoded/decoded by serializers as &quot;CTEN&quot;.
     /// </summary>
     [EnumMember(Value = "CTEN")]
     [IsoId("_oKnJgQ7VEfC-6PbsYHIdig")]
-    [Description(@"Consent and tender.")]
-    ConsentAndTender = CorporateActionOptionCode.ConsentAndTender,
+    [Description(@"Vote to consent to change the terms of the securities agreement and to tender securities for cash.")]
+    ConsentAndTender = CorporateActionOptionCode.ConsentAndTender, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Exercise.
+    /// Exercise intermediate securities or warrants.
     /// Encoded/decoded by serializers as &quot;EXER&quot;.
     /// </summary>
     [EnumMember(Value = "EXER")]
     [IsoId("_oKnJgw7VEfC-6PbsYHIdig")]
-    [Description(@"Exercise.")]
-    Exercise = CorporateActionOptionCode.Exercise,
+    [Description(@"Exercise intermediate securities or warrants.")]
+    Exercise = CorporateActionOptionCode.Exercise, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Lapse.
+    /// Allow event or entitled security to expire.
     /// Encoded/decoded by serializers as &quot;LAPS&quot;.
     /// </summary>
     [EnumMember(Value = "LAPS")]
     [IsoId("_oKnJhQ7VEfC-6PbsYHIdig")]
-    [Description(@"Lapse.")]
-    Lapse = CorporateActionOptionCode.Lapse,
+    [Description(@"Allow event or entitled security to expire.")]
+    Lapse = CorporateActionOptionCode.Lapse, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Retain.
+    /// Option that allows a holder to elect to retain their holding, for example, a putable bond.
     /// Encoded/decoded by serializers as &quot;MPUT&quot;.
     /// </summary>
     [EnumMember(Value = "MPUT")]
     [IsoId("_oKnJhw7VEfC-6PbsYHIdig")]
-    [Description(@"Retain.")]
-    Retain = CorporateActionOptionCode.Retain,
+    [Description(@"Option that allows a holder to elect to retain their holding, for example, a putable bond.")]
+    Retain = CorporateActionOptionCode.Retain, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// No action.
+    /// Option for the account owner not to take part in the event. This would include opt-out for class actions and lodging of dissenters' rights.
     /// Encoded/decoded by serializers as &quot;NOAC&quot;.
     /// </summary>
     [EnumMember(Value = "NOAC")]
     [IsoId("_oKnJiQ7VEfC-6PbsYHIdig")]
-    [Description(@"No action.")]
-    NoAction = CorporateActionOptionCode.NoAction,
+    [Description(@"Option for the account owner not to take part in the event. This would include opt-out for class actions and lodging of dissenters' rights.")]
+    NoAction = CorporateActionOptionCode.NoAction, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Proposed rate.
+    /// In a remarketing of variable notes, the margin that shareholders can propose in respect of the next interest period.
     /// Encoded/decoded by serializers as &quot;OFFR&quot;.
     /// </summary>
     [EnumMember(Value = "OFFR")]
     [IsoId("_oKnJjQ7VEfC-6PbsYHIdig")]
-    [Description(@"Proposed rate.")]
-    ProposedRate = CorporateActionOptionCode.ProposedRate,
+    [Description(@"In a remarketing of variable notes, the margin that shareholders can propose in respect of the next interest period.")]
+    ProposedRate = CorporateActionOptionCode.ProposedRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Other.
+    /// Generic corporate action option to be used in case that no other specific code is appropriate.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
     [EnumMember(Value = "OTHR")]
     [IsoId("_oKnJjw7VEfC-6PbsYHIdig")]
-    [Description(@"Other.")]
-    Other = CorporateActionOptionCode.Other,
+    [Description(@"Generic corporate action option to be used in case that no other specific code is appropriate.")]
+    Other = CorporateActionOptionCode.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Oversubscribe.
+    /// Subscribe to more equities than underlying securities position allows.
     /// Encoded/decoded by serializers as &quot;OVER&quot;.
     /// </summary>
     [EnumMember(Value = "OVER")]
     [IsoId("_oKnJkQ7VEfC-6PbsYHIdig")]
-    [Description(@"Oversubscribe.")]
-    Oversubscribe = CorporateActionOptionCode.Oversubscribe,
+    [Description(@"Subscribe to more equities than underlying securities position allows.")]
+    Oversubscribe = CorporateActionOptionCode.Oversubscribe, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Security.
+    /// Distribution of securities to holders.
     /// Encoded/decoded by serializers as &quot;SECU&quot;.
     /// </summary>
     [EnumMember(Value = "SECU")]
     [IsoId("_oKnJlQ7VEfC-6PbsYHIdig")]
-    [Description(@"Security.")]
-    Security = CorporateActionOptionCode.Security,
+    [Description(@"Distribution of securities to holders.")]
+    Security = CorporateActionOptionCode.Security, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Unknown proceeds.
+    /// Proceeds not known during election period. The option can result in cash and/or securities.
     /// Encoded/decoded by serializers as &quot;PRUN&quot;.
     /// </summary>
     [EnumMember(Value = "PRUN")]
     [IsoId("_oKnJmQ7VEfC-6PbsYHIdig")]
-    [Description(@"Unknown proceeds.")]
-    UnknownProceeds = CorporateActionOptionCode.UnknownProceeds,
+    [Description(@"Proceeds not known during election period. The option can result in cash and/or securities.")]
+    UnknownProceeds = CorporateActionOptionCode.UnknownProceeds, // same ordinal as derivation source for type conversions
 }

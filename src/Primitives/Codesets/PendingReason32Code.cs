@@ -29,6 +29,15 @@ public enum PendingReason32Code
     AccountServicerDeadlineMissed = PendingFailingReasonV4Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Awaiting confirmation from the counterparty.
+    /// Encoded/decoded by serializers as &quot;CONF&quot;.
+    /// </summary>
+    [EnumMember(Value = "CONF")]
+    [IsoId("_9D-o0ym4EfGfZ9PfK70MMg")]
+    [Description(@"Awaiting confirmation from the counterparty.")]
+    AwaitingConfirmation = PendingFailingReasonV4Code.AwaitingConfirmation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Execution is conditional to the execution of a process linked to the currency of the transaction.
     /// Encoded/decoded by serializers as &quot;CDCY&quot;.
     /// </summary>
@@ -58,15 +67,6 @@ public enum PendingReason32Code
     [IsoId("_9D-o2Sm4EfGfZ9PfK70MMg")]
     [Description(@"Execution is conditional to the execution of a process at the registrar.")]
     ConditionalRegistrar = PendingFailingReasonV4Code.ConditionalRegistrar, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Awaiting confirmation from the counterparty.
-    /// Encoded/decoded by serializers as &quot;CONF&quot;.
-    /// </summary>
-    [EnumMember(Value = "CONF")]
-    [IsoId("_9D-o0ym4EfGfZ9PfK70MMg")]
-    [Description(@"Awaiting confirmation from the counterparty.")]
-    AwaitingConfirmation = PendingFailingReasonV4Code.AwaitingConfirmation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other. See Narrative.

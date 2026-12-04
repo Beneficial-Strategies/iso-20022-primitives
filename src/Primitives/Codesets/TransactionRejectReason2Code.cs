@@ -290,8 +290,7 @@ public enum TransactionRejectReason2Code
     [EnumMember(Value = "MD02")]
     [IsoId("_YtfSl9p-Ed-ak6NoX_4Aeg_-996872404")]
     [Description(@"Mandate related information data required by the scheme is missing.")]
-    MissingMandatoryInformationInMandate =
-        TransactionReasonCode.MissingMandatoryInformationInMandate, // same ordinal as derivation source for type conversions
+    MissingMandatoryInformationInMandate = TransactionReasonCode.MissingMandatoryInformationInMandate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// File format incomplete or invalid.
@@ -300,8 +299,7 @@ public enum TransactionRejectReason2Code
     [EnumMember(Value = "MD03")]
     [IsoId("_YtocgNp-Ed-ak6NoX_4Aeg_-996872379")]
     [Description(@"File format incomplete or invalid.")]
-    InvalidFileFormatForOtherReasonThanGroupingIndicator =
-        TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
+    InvalidFileFormatForOtherReasonThanGroupingIndicator = TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// File format incorrect in terms of grouping indicator.
@@ -310,8 +308,7 @@ public enum TransactionRejectReason2Code
     [EnumMember(Value = "MD04")]
     [IsoId("_Ytocgdp-Ed-ak6NoX_4Aeg_-996872362")]
     [Description(@"File format incorrect in terms of grouping indicator.")]
-    InvalidFileFormatForGroupingIndicator =
-        TransactionReasonCode.InvalidFileFormatForGroupingIndicator, // same ordinal as derivation source for type conversions
+    InvalidFileFormatForGroupingIndicator = TransactionReasonCode.InvalidFileFormatForGroupingIndicator, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Return of funds requested by end customer.

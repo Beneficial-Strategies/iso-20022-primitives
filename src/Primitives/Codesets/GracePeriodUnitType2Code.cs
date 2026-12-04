@@ -18,13 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum GracePeriodUnitType2Code
 {
     /// <summary>
-    /// Grace period days.
-    /// Encoded/decoded by serializers as &quot;DAYS&quot;.
+    /// Grace period weeks.
+    /// Encoded/decoded by serializers as &quot;WEKS&quot;.
     /// </summary>
-    [EnumMember(Value = "DAYS")]
-    [IsoId("_Z0QWWxUUEfC_aaedwHHlmw")]
-    [Description(@"Grace period days.")]
-    Days = GracePeriodUnitTypeCode.Days, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "WEKS")]
+    [IsoId("_Z0QWURUUEfC_aaedwHHlmw")]
+    [Description(@"Grace period weeks.")]
+    Weeks = GracePeriodUnitTypeCode.Weeks, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Grace period months.
@@ -36,11 +36,11 @@ public enum GracePeriodUnitType2Code
     Months = GracePeriodUnitTypeCode.Months, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Grace period weeks.
-    /// Encoded/decoded by serializers as &quot;WEKS&quot;.
+    /// Grace period days.
+    /// Encoded/decoded by serializers as &quot;DAYS&quot;.
     /// </summary>
-    [EnumMember(Value = "WEKS")]
-    [IsoId("_Z0QWURUUEfC_aaedwHHlmw")]
-    [Description(@"Grace period weeks.")]
-    Weeks = GracePeriodUnitTypeCode.Weeks, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DAYS")]
+    [IsoId("_Z0QWWxUUEfC_aaedwHHlmw")]
+    [Description(@"Grace period days.")]
+    Days = GracePeriodUnitTypeCode.Days, // same ordinal as derivation source for type conversions
 }

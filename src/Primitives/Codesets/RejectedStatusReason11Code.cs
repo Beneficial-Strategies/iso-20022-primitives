@@ -71,8 +71,7 @@ public enum RejectedStatusReason11Code
     [EnumMember(Value = "BMIN")]
     [IsoId("_19DWgUggEea9YuSvQGoi-w")]
     [Description(@"Amount of subscription is below the minimum initial investment amount.")]
-    BelowMinimumInitialInvestmentAmount =
-        RejectedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
+    BelowMinimumInitialInvestmentAmount = RejectedStatusReasonCode.BelowMinimumInitialInvestmentAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Amount is below the minimum redemption amount.
@@ -153,8 +152,7 @@ public enum RejectedStatusReason11Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_7ye40UggEea9YuSvQGoi-w")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Financial instrument quantity is invalid.
@@ -181,8 +179,7 @@ public enum RejectedStatusReason11Code
     [EnumMember(Value = "IPAC")]
     [IsoId("__OYX8UggEea9YuSvQGoi-w")]
     [Description(@"Instructing party is not allowed to instruct for this investment account.")]
-    InstructingPartyNotAllowedForAccount =
-        RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
+    InstructingPartyNotAllowedForAccount = RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient capacity.
@@ -511,8 +508,7 @@ public enum RejectedStatusReason11Code
     [EnumMember(Value = "URSC")]
     [IsoId("_QAaKsUghEea9YuSvQGoi-w")]
     [Description(@"Settlement currency requested is not supported.")]
-    UnacceptedRequestedSettlementCurrency =
-        RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
+    UnacceptedRequestedSettlementCurrency = RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Linked reference is not known.

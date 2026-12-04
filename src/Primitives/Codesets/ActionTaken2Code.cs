@@ -7,24 +7,24 @@ using System.Text.Json.Serialization;
 namespace BeneficialStrategies.Iso20022.Codesets;
 
 /// <summary>
-/// Type of action taken as a disposition of a reported card payment fraud. P000-P999 reserved for private use, Z000-Z999 reserved for national use.
+/// Type of action taken as a disposition of a reported card payment fraud. P000-P999 reserved for private use, Z000-Z999 reversed for national use
 /// </summary>
 [DataContract]
 [Serializable]
 [IsoId("_VpPT4RNSEfC1ZfCQz0xB3g")]
-[Description(@"Type of action taken as a disposition of a reported card payment fraud. P000-P999 reserved for private use, Z000-Z999 reserved for national use.")]
+[Description(@"Type of action taken as a disposition of a reported card payment fraud. P000-P999 reserved for private use, Z000-Z999 reversed for national use")]
 [DerivedFrom(typeof(ActionTakenCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ActionTaken2Code>))]
 public enum ActionTaken2Code
 {
     /// <summary>
-    /// Reported fraud was accepted.
+    /// Reported fraud was accepted
     /// Encoded/decoded by serializers as &quot;ACCP&quot;.
     /// </summary>
     [EnumMember(Value = "ACCP")]
     [IsoId("_VwiOsRNSEfC1ZfCQz0xB3g")]
-    [Description(@"Reported fraud was accepted.")]
-    Accepted = ActionTakenCode.Accepted,
+    [Description(@"Reported fraud was accepted")]
+    Accepted = ActionTakenCode.Accepted, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported fraud was rejected.
@@ -33,7 +33,7 @@ public enum ActionTaken2Code
     [EnumMember(Value = "RJCT")]
     [IsoId("_VwiOtxNSEfC1ZfCQz0xB3g")]
     [Description(@"Reported fraud was rejected.")]
-    Rejected = ActionTakenCode.Rejected,
+    Rejected = ActionTakenCode.Rejected, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reported fraud was accepted with warnings.
@@ -42,5 +42,5 @@ public enum ActionTaken2Code
     [EnumMember(Value = "WARN")]
     [IsoId("_VwiOuRNSEfC1ZfCQz0xB3g")]
     [Description(@"Reported fraud was accepted with warnings.")]
-    Warning = ActionTakenCode.Warning,
+    Warning = ActionTakenCode.Warning, // same ordinal as derivation source for type conversions
 }

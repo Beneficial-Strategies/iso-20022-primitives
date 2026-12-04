@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_S_0LwFyqEeeve7Je9cXtkQ")]
 [Description(@"Activity type assigned to a car rental company.")]
-[Derivations(typeof(CarRentalActivity1Code))]
+[Derivations(typeof(CarRentalActivity1Code), typeof(CarRentalActivity2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CarRentalActivityCode>))]
 public enum CarRentalActivityCode
 {

@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalDeviceOperatingSystemType1Code")]
+[IsoId("_Gwl0wL8fEe6tVqdcbD5-mg")]
 [Description(
     @"Type of operating system deployed on device, as published separately in an external device operating system type code set."
 )]

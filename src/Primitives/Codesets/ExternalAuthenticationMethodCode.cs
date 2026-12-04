@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalAuthenticationMethodCode")]
+[IsoId("_GIzJcCxIEeyg-aG5nXcnfg")]
 [Description(
     @"Code to specify the authentication method used, as published separately in an external authentication method code set."
 )]

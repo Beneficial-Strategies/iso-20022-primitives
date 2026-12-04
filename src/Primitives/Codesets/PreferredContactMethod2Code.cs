@@ -18,13 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PreferredContactMethod2Code
 {
     /// <summary>
-    /// Preferred method used to reach the contact is per mobile or cell phone.
-    /// Encoded/decoded by serializers as &quot;CELL&quot;.
+    /// Preferred method used to reach the contact is per email.
+    /// Encoded/decoded by serializers as &quot;MAIL&quot;.
     /// </summary>
-    [EnumMember(Value = "CELL")]
-    [IsoId("_RyuIMTIDEe6mzvR3CHiUhA")]
-    [Description(@"Preferred method used to reach the contact is per mobile or cell phone.")]
-    MobileOrCellPhone = PreferredContactMethodCode.MobileOrCellPhone, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "MAIL")]
+    [IsoId("_Ri2gMTIDEe6mzvR3CHiUhA")]
+    [Description(@"Preferred method used to reach the contact is per email.")]
+    Email = PreferredContactMethodCode.Email, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Preferred method used to reach the contact is per fax.
@@ -45,13 +45,13 @@ public enum PreferredContactMethod2Code
     Letter = PreferredContactMethodCode.Letter, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Preferred method used to reach the contact is per email.
-    /// Encoded/decoded by serializers as &quot;MAIL&quot;.
+    /// Preferred method used to reach the contact is per mobile or cell phone.
+    /// Encoded/decoded by serializers as &quot;CELL&quot;.
     /// </summary>
-    [EnumMember(Value = "MAIL")]
-    [IsoId("_Ri2gMTIDEe6mzvR3CHiUhA")]
-    [Description(@"Preferred method used to reach the contact is per email.")]
-    Email = PreferredContactMethodCode.Email, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CELL")]
+    [IsoId("_RyuIMTIDEe6mzvR3CHiUhA")]
+    [Description(@"Preferred method used to reach the contact is per mobile or cell phone.")]
+    MobileOrCellPhone = PreferredContactMethodCode.MobileOrCellPhone, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Preferred method used to reach the contact is online.

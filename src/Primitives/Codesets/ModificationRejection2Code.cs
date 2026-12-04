@@ -24,8 +24,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM01")]
     [IsoId("_aMHMtNp-Ed-ak6NoX_4Aeg_-2138458495")]
     [Description(@"Related transaction reference cannot be modified.")]
-    UnableToModifyRelatedReference =
-        PaymentModificationRejectionV2Code.UnableToModifyRelatedReference, // same ordinal as derivation source for type conversions
+    UnableToModifyRelatedReference = PaymentModificationRejectionV2Code.UnableToModifyRelatedReference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Service level element of payment type cannot be modified(former UnableToModifyBankOperationCode).
@@ -36,8 +35,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Service level element of payment type cannot be modified(former UnableToModifyBankOperationCode)."
     )]
-    UnableToModifyPaymentServiceLevel =
-        PaymentModificationRejectionV2Code.UnableToModifyPaymentServiceLevel, // same ordinal as derivation source for type conversions
+    UnableToModifyPaymentServiceLevel = PaymentModificationRejectionV2Code.UnableToModifyPaymentServiceLevel, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Category purpose element of payment type cannot be modified (former UnableToModifyInstructionCode).
@@ -48,8 +46,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Category purpose element of payment type cannot be modified (former UnableToModifyInstructionCode)."
     )]
-    UnableToModifyCategoryPurpose =
-        PaymentModificationRejectionV2Code.UnableToModifyCategoryPurpose, // same ordinal as derivation source for type conversions
+    UnableToModifyCategoryPurpose = PaymentModificationRejectionV2Code.UnableToModifyCategoryPurpose, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// RequestedExecutionDate cannot be modified.
@@ -58,8 +55,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM04")]
     [IsoId("_aMHMt9p-Ed-ak6NoX_4Aeg_-2138458434")]
     [Description(@"RequestedExecutionDate cannot be modified.")]
-    UnableToModifyRequestedExecutionDate =
-        PaymentModificationRejectionV2Code.UnableToModifyRequestedExecutionDate, // same ordinal as derivation source for type conversions
+    UnableToModifyRequestedExecutionDate = PaymentModificationRejectionV2Code.UnableToModifyRequestedExecutionDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// InterbankSettlementDate cannot be modified (former UnableToModifyValueDate).
@@ -68,8 +64,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM05")]
     [IsoId("_aMHMuNp-Ed-ak6NoX_4Aeg_-2138458433")]
     [Description(@"InterbankSettlementDate cannot be modified (former UnableToModifyValueDate).")]
-    UnableToModifyInterbankSettlementDate =
-        PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementDate, // same ordinal as derivation source for type conversions
+    UnableToModifyInterbankSettlementDate = PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// SettlementAccount cannot be modified (former UnableToModifyInterbankSettlementAccount).
@@ -80,8 +75,7 @@ public enum ModificationRejection2Code
     [Description(
         @"SettlementAccount cannot be modified (former UnableToModifyInterbankSettlementAccount)."
     )]
-    UnableToModifyInterbankSettlementAccount =
-        PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementAccount, // same ordinal as derivation source for type conversions
+    UnableToModifyInterbankSettlementAccount = PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor cannot be modified.
@@ -110,8 +104,7 @@ public enum ModificationRejection2Code
     [Description(
         @"InstructedReimbursementAgent cannot be modified (former UnableToModifyReceiverCorrespondent)."
     )]
-    UnableToModifyInstructedReimbursementAgent =
-        PaymentModificationRejectionV2Code.UnableToModifyInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
+    UnableToModifyInstructedReimbursementAgent = PaymentModificationRejectionV2Code.UnableToModifyInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// ThirdReimbursementAgent cannot be modified (former UnableToModifyThirdReimbursementInstitution).
@@ -122,8 +115,7 @@ public enum ModificationRejection2Code
     [Description(
         @"ThirdReimbursementAgent cannot be modified (former UnableToModifyThirdReimbursementInstitution)."
     )]
-    UnableToModifyThirdReimbursementAgent =
-        PaymentModificationRejectionV2Code.UnableToModifyThirdReimbursementAgent, // same ordinal as derivation source for type conversions
+    UnableToModifyThirdReimbursementAgent = PaymentModificationRejectionV2Code.UnableToModifyThirdReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Clearing Channel element of payment type cannot be modified (former UnableToModifyPaymentScheme).
@@ -134,8 +126,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Clearing Channel element of payment type cannot be modified (former UnableToModifyPaymentScheme)."
     )]
-    UnableToModifyPaymentClearingChannel =
-        PaymentModificationRejectionV2Code.UnableToModifyPaymentClearingChannel, // same ordinal as derivation source for type conversions
+    UnableToModifyPaymentClearingChannel = PaymentModificationRejectionV2Code.UnableToModifyPaymentClearingChannel, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Creditor agent account cannot be modified (former UnableToModifyAccountOfBeneficiaryInstitution).
@@ -146,8 +137,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Creditor agent account cannot be modified (former UnableToModifyAccountOfBeneficiaryInstitution)."
     )]
-    UnableToModifyCreditorAgentAccount =
-        PaymentModificationRejectionV2Code.UnableToModifyCreditorAgentAccount, // same ordinal as derivation source for type conversions
+    UnableToModifyCreditorAgentAccount = PaymentModificationRejectionV2Code.UnableToModifyCreditorAgentAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Creditor cannot be modified.
@@ -165,8 +155,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM14")]
     [IsoId("_aMQWp9p-Ed-ak6NoX_4Aeg_-2138457971")]
     [Description(@"Creditor account cannot be modified.")]
-    UnableToModifyCreditorAccount =
-        PaymentModificationRejectionV2Code.UnableToModifyCreditorAccount, // same ordinal as derivation source for type conversions
+    UnableToModifyCreditorAccount = PaymentModificationRejectionV2Code.UnableToModifyCreditorAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Remittance information cannot be modified.
@@ -175,8 +164,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM15")]
     [IsoId("_aMQWqNp-Ed-ak6NoX_4Aeg_-2138457970")]
     [Description(@"Remittance information cannot be modified.")]
-    UnableToModifyRemittanceInformation =
-        PaymentModificationRejectionV2Code.UnableToModifyRemittanceInformation, // same ordinal as derivation source for type conversions
+    UnableToModifyRemittanceInformation = PaymentModificationRejectionV2Code.UnableToModifyRemittanceInformation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// PaymentPurpose cannot be modified.
@@ -205,8 +193,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Instruction for next agent cannot be modified (former UnableToModifySenderToReceiver)."
     )]
-    UnableToModifyInstructionForNextAgent =
-        PaymentModificationRejectionV2Code.UnableToModifyInstructionForNextAgent, // same ordinal as derivation source for type conversions
+    UnableToModifyInstructionForNextAgent = PaymentModificationRejectionV2Code.UnableToModifyInstructionForNextAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction for creditor agent cannot be modified. (former UnableToModifyInstructionForFinalAgent).
@@ -217,8 +204,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Instruction for creditor agent cannot be modified. (former UnableToModifyInstructionForFinalAgent)."
     )]
-    UnableToModifyInstructionForCreditorAgent =
-        PaymentModificationRejectionV2Code.UnableToModifyInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
+    UnableToModifyInstructionForCreditorAgent = PaymentModificationRejectionV2Code.UnableToModifyInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Used to inform of cancellation and request a new payment instruction. This should only be used if an agent does not want to modify a pending payment.
@@ -229,8 +215,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Used to inform of cancellation and request a new payment instruction. This should only be used if an agent does not want to modify a pending payment."
     )]
-    InstructionCancelledSubmitNewInstruction =
-        PaymentModificationRejectionV2Code.InstructionCancelledSubmitNewInstruction, // same ordinal as derivation source for type conversions
+    InstructionCancelledSubmitNewInstruction = PaymentModificationRejectionV2Code.InstructionCancelledSubmitNewInstruction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Modification is not possible and the cancellation is requested.
@@ -239,8 +224,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM21")]
     [IsoId("_aMaHpNp-Ed-ak6NoX_4Aeg_-2138457632")]
     [Description(@"Modification is not possible and the cancellation is requested.")]
-    UnableToModifySubmitCancellation =
-        PaymentModificationRejectionV2Code.UnableToModifySubmitCancellation, // same ordinal as derivation source for type conversions
+    UnableToModifySubmitCancellation = PaymentModificationRejectionV2Code.UnableToModifySubmitCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor agent account cannot be modified (applicable for direct debits).
@@ -249,8 +233,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM22")]
     [IsoId("_aMaHpdp-Ed-ak6NoX_4Aeg_-2138457599")]
     [Description(@"Debtor agent account cannot be modified (applicable for direct debits).")]
-    UnableToModifyDebtorAgentAccount =
-        PaymentModificationRejectionV2Code.UnableToModifyDebtorAgentAccount, // same ordinal as derivation source for type conversions
+    UnableToModifyDebtorAgentAccount = PaymentModificationRejectionV2Code.UnableToModifyDebtorAgentAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interbank settlement amount cannot be modified.
@@ -259,8 +242,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM23")]
     [IsoId("_aMaHptp-Ed-ak6NoX_4Aeg_-2138457569")]
     [Description(@"Interbank settlement amount cannot be modified.")]
-    UnableToModifyInterbankSettlementAmount =
-        PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementAmount, // same ordinal as derivation source for type conversions
+    UnableToModifyInterbankSettlementAmount = PaymentModificationRejectionV2Code.UnableToModifyInterbankSettlementAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction for debtor agent cannot be modified (applicable for direct debits).
@@ -271,8 +253,7 @@ public enum ModificationRejection2Code
     [Description(
         @"Instruction for debtor agent cannot be modified (applicable for direct debits)."
     )]
-    UnableToModifyInstructionForDebtorAgent =
-        PaymentModificationRejectionV2Code.UnableToModifyInstructionForDebtorAgent, // same ordinal as derivation source for type conversions
+    UnableToModifyInstructionForDebtorAgent = PaymentModificationRejectionV2Code.UnableToModifyInstructionForDebtorAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Requested collection date cannot be modified (applicable for direct debits).
@@ -281,8 +262,7 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM25")]
     [IsoId("_aMaHqNp-Ed-ak6NoX_4Aeg_-2138457539")]
     [Description(@"Requested collection date cannot be modified (applicable for direct debits).")]
-    UnableToModifyRequestedCollectionDate =
-        PaymentModificationRejectionV2Code.UnableToModifyRequestedCollectionDate, // same ordinal as derivation source for type conversions
+    UnableToModifyRequestedCollectionDate = PaymentModificationRejectionV2Code.UnableToModifyRequestedCollectionDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment type cannot be modified.
@@ -300,6 +280,5 @@ public enum ModificationRejection2Code
     [EnumMember(Value = "UM27")]
     [IsoId("_aMj4oNp-Ed-ak6NoX_4Aeg_-2137537506")]
     [Description(@"Instructed or equivalent amount cannot be modified.")]
-    UnableToModifyInstructedAmount =
-        PaymentModificationRejectionV2Code.UnableToModifyInstructedAmount, // same ordinal as derivation source for type conversions
+    UnableToModifyInstructedAmount = PaymentModificationRejectionV2Code.UnableToModifyInstructedAmount, // same ordinal as derivation source for type conversions
 }

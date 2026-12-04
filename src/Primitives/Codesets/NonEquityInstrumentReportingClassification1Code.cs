@@ -24,8 +24,7 @@ public enum NonEquityInstrumentReportingClassification1Code
     [EnumMember(Value = "SFPS")]
     [IsoId("_eT4oMfVGEeSKpdoott6G4g")]
     [Description(@"Contract is of type structured finance products (SFPs).")]
-    StructuredFinanceProduct =
-        FinancialInstrumentReportingClassificationCode.StructuredFinanceProduct, // same ordinal as derivation source for type conversions
+    StructuredFinanceProduct = FinancialInstrumentReportingClassificationCode.StructuredFinanceProduct, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Contract is of type securitised derivatives.
@@ -70,8 +69,7 @@ public enum NonEquityInstrumentReportingClassification1Code
     [EnumMember(Value = "ETCS")]
     [IsoId("_KNPywQnOEeW1sbwBDSZgiA")]
     [Description(@"Contract is of type exchange traded commodities.")]
-    ExchangeTradedCommodities =
-        FinancialInstrumentReportingClassificationCode.ExchangeTradedCommodities, // same ordinal as derivation source for type conversions
+    ExchangeTradedCommodities = FinancialInstrumentReportingClassificationCode.ExchangeTradedCommodities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Contract is of type exchange traded note.

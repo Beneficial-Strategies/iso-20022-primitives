@@ -135,8 +135,7 @@ public enum AccountOwnershipType4Code
     [Description(
         @"Two or more individuals own shares of the same account. Upon the death of one of the account owners, the entire account ownership is passed onto the surviving owners."
     )]
-    JointAccountWithSurvivorshipRights =
-        AccountOwnershipTypeCode.JointAccountWithSurvivorshipRights, // same ordinal as derivation source for type conversions
+    JointAccountWithSurvivorshipRights = AccountOwnershipTypeCode.JointAccountWithSurvivorshipRights, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is for a limited liability company.

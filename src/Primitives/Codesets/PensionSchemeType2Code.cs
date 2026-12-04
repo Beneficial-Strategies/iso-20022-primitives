@@ -51,8 +51,7 @@ public enum PensionSchemeType2Code
     [EnumMember(Value = "FAVC")]
     [IsoId("_1A2v0TOSEeqKY_RYlDm6Pw")]
     [Description(@"Pension plan is a free standing additional voluntary contribution plan.")]
-    FreeStandingAdditionalVoluntaryContribution =
-        PensionSchemeTypeV2Code.FreeStandingAdditionalVoluntaryContribution, // same ordinal as derivation source for type conversions
+    FreeStandingAdditionalVoluntaryContribution = PensionSchemeTypeV2Code.FreeStandingAdditionalVoluntaryContribution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pension is a group personal pension.

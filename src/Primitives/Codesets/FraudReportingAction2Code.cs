@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum FraudReportingAction2Code
 {
     /// <summary>
-    /// Closing a previously reported fraud.
-    /// Encoded/decoded by serializers as &quot;CLSE&quot;.
-    /// </summary>
-    [EnumMember(Value = "CLSE")]
-    [IsoId("_3gUFwxODEfC1ZfCQz0xB3g")]
-    [Description(@"Closing a previously reported fraud.")]
-    Close = FraudReportingActionCode.Close, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Fraud information already reported.
     /// Encoded/decoded by serializers as &quot;DUPL&quot;.
     /// </summary>
@@ -34,6 +25,15 @@ public enum FraudReportingAction2Code
     [IsoId("_3gUFwRODEfC1ZfCQz0xB3g")]
     [Description(@"Fraud information already reported.")]
     Duplicate = FraudReportingActionCode.Duplicate, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Closing a previously reported fraud.
+    /// Encoded/decoded by serializers as &quot;CLSE&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLSE")]
+    [IsoId("_3gUFwxODEfC1ZfCQz0xB3g")]
+    [Description(@"Closing a previously reported fraud.")]
+    Close = FraudReportingActionCode.Close, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// New fraud information not reported yet.
@@ -45,12 +45,12 @@ public enum FraudReportingAction2Code
     New = FraudReportingActionCode.New, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Reopen a previously closed reported fraud case.
+    /// Reopen a previously closed reported fraud case
     /// Encoded/decoded by serializers as &quot;REOP&quot;.
     /// </summary>
     [EnumMember(Value = "REOP")]
     [IsoId("_3gUFyxODEfC1ZfCQz0xB3g")]
-    [Description(@"Reopen a previously closed reported fraud case.")]
+    [Description(@"Reopen a previously closed reported fraud case")]
     Reopen = FraudReportingActionCode.Reopen, // same ordinal as derivation source for type conversions
 
     /// <summary>

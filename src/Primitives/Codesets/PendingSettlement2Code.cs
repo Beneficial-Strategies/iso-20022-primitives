@@ -50,8 +50,7 @@ public enum PendingSettlement2Code
     [Description(
         @"Instruction that has been refused or not recognised, and is represented automatically."
     )]
-    InstructionRefusedOrNotRecognised =
-        PendingSettlementStatusReasonCode.InstructionRefusedOrNotRecognised, // same ordinal as derivation source for type conversions
+    InstructionRefusedOrNotRecognised = PendingSettlementStatusReasonCode.InstructionRefusedOrNotRecognised, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Securities have not yet been received from the counterparty.
@@ -60,8 +59,7 @@ public enum PendingSettlement2Code
     [EnumMember(Value = "AWSH")]
     [IsoId("_aDKsF9p-Ed-ak6NoX_4Aeg_508169596")]
     [Description(@"Securities have not yet been received from the counterparty.")]
-    AwaitingSharesFromCounterparty =
-        PendingSettlementStatusReasonCode.AwaitingSharesFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingSharesFromCounterparty = PendingSettlementStatusReasonCode.AwaitingSharesFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement is physical and securities are being delivered.
@@ -88,8 +86,7 @@ public enum PendingSettlement2Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_aDUdENp-Ed-ak6NoX_4Aeg_508170459")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting documents or endorsements from the counterparty.
@@ -98,8 +95,7 @@ public enum PendingSettlement2Code
     [EnumMember(Value = "DOCC")]
     [IsoId("_aDUdEdp-Ed-ak6NoX_4Aeg_508170612")]
     [Description(@"Awaiting documents or endorsements from the counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty =
-        PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromCounterparty = PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your account is blocked, no instruction can settle over the account.
@@ -137,8 +133,7 @@ public enum PendingSettlement2Code
     [Description(
         @"Insufficient deliverable securities in the counterparty's account, or counterparty does not hold the securities."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingSettlementStatusReasonCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingSettlementStatusReasonCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Securities quantity is not a multiple of an existing settlement amount lot for the instructed financial instrument.
@@ -176,8 +171,7 @@ public enum PendingSettlement2Code
     [EnumMember(Value = "GUAD")]
     [IsoId("_aDUdGdp-Ed-ak6NoX_4Aeg_509092631")]
     [Description(@"Guaranteed delivery indicator differs in the counterparty's instruction.")]
-    GuaranteedDeliveryIndicatorDifference =
-        PendingSettlementStatusReasonCode.GuaranteedDeliveryIndicatorDifference, // same ordinal as derivation source for type conversions
+    GuaranteedDeliveryIndicatorDifference = PendingSettlementStatusReasonCode.GuaranteedDeliveryIndicatorDifference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade will settle in partials.
@@ -233,8 +227,7 @@ public enum PendingSettlement2Code
     [Description(
         @"Deposit of shares for the issuing of depositary receipts has been refused. The allotment for depositary receipts granted by the issuer is exceeded by the transaction."
     )]
-    RefusedDepositForIssueOfDepositaryReceipts =
-        PendingSettlementStatusReasonCode.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
+    RefusedDepositForIssueOfDepositaryReceipts = PendingSettlementStatusReasonCode.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient deliverable securities in your account because the maximum foreign limit has been reached.
