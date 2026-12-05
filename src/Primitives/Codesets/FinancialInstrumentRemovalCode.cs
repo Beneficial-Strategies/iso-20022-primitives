@@ -24,7 +24,7 @@ public enum FinancialInstrumentRemovalCode
     [EnumMember(Value = "REMO")]
     [IsoId("_V1k88PkMEeicy5Zn42b9bg")]
     [Description(@"Financial instrument must be removed from the collateral pool.")]
-    Removal,
+    Removal = 1,
 
     /// <summary>
     /// Removal period for the financial instrument from the collateral pool must be extended.

@@ -53,6 +53,5 @@ public enum CaseAssignmentRejection2Code
     [EnumMember(Value = "PCOR")]
     [IsoId("_a2IaFdp-Ed-ak6NoX_4Aeg_-2044862530")]
     [Description(@"Used when the payment instruction has previously been cancelled or rejected.")]
-    PaymentPreviouslyCancelledOrRejected =
-        CaseAssignmentRejectionCode.PaymentPreviouslyCancelledOrRejected, // same ordinal as derivation source for type conversions
+    PaymentPreviouslyCancelledOrRejected = CaseAssignmentRejectionCode.PaymentPreviouslyCancelledOrRejected, // same ordinal as derivation source for type conversions
 }

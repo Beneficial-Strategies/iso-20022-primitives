@@ -24,7 +24,7 @@ public enum MessageTypeCode
     [EnumMember(Value = "ST03")]
     [IsoId("_aL9btNp-Ed-ak6NoX_4Aeg_-97453198")]
     [Description(@"Accounting Statement of Holdings (semt 003).")]
-    AccountingHoldings,
+    AccountingHoldings = 1,
 
     /// <summary>
     /// Custody Statement of Holdings (semt 002).

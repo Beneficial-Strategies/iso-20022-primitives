@@ -26,7 +26,7 @@ public enum CorporateActionStatementTypeCode
     [EnumMember(Value = "MISS")]
     [IsoId("_bTMJhtp-Ed-ak6NoX_4Aeg_-454336023")]
     [Description(@"Statement contains missing instructions.")]
-    Missing,
+    Missing = 1,
 
     /// <summary>
     /// Statement contains all instructions.

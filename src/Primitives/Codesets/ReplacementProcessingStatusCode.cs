@@ -24,7 +24,7 @@ public enum ReplacementProcessingStatusCode
     [EnumMember(Value = "DEND")]
     [IsoId("_ZwirAdp-Ed-ak6NoX_4Aeg_1109777748")]
     [Description(@"Replacement request cannot be executed.")]
-    Denied,
+    Denied = 1,
 
     /// <summary>
     /// Replacement request previously received from you has been received at the stock exchange.

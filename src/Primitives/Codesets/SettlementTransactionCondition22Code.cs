@@ -27,15 +27,6 @@ public enum SettlementTransactionCondition22Code
     Clean = SettlementTransactionConditionCode.Clean, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Taxable financial instruments are to be settled.
-    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DIRT")]
-    [IsoId("_1tnaofISEfCMaqDZ_tShqQ")]
-    [Description(@"Taxable financial instruments are to be settled.")]
-    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Matching receipt instruction not required (only for concerned international or national central securities depositories).
     /// Encoded/decoded by serializers as &quot;DLWM&quot;.
     /// </summary>
@@ -43,6 +34,15 @@ public enum SettlementTransactionCondition22Code
     [IsoId("_1oPLYfISEfCMaqDZ_tShqQ")]
     [Description(@"Matching receipt instruction not required (only for concerned international or national central securities depositories).")]
     DeliveryWithoutMatching = SettlementTransactionConditionCode.DeliveryWithoutMatching, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Taxable financial instruments are to be settled.
+    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIRT")]
+    [IsoId("_1tnaofISEfCMaqDZ_tShqQ")]
+    [Description(@"Taxable financial instruments are to be settled.")]
+    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Gating event participation. Hold until event start time.

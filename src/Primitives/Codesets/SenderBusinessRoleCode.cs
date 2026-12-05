@@ -26,7 +26,7 @@ public enum SenderBusinessRoleCode
     [Description(
         @"Sender is the owner of the safekeeping account. The sender is disclosing the breakdown of the underlying owners of sender’s holdings with the receiver."
     )]
-    AccountOwner,
+    AccountOwner = 1,
 
     /// <summary>
     /// Sender is the account servicer of an account owned by the receiver.

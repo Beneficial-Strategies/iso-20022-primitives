@@ -61,8 +61,7 @@ public enum PendingReason24Code
     [Description(
         @"Instruction has been refused or not recognised and is represented automatically."
     )]
-    InstructionRefusedOrNotRecognised =
-        PendingFailingReasonV2Code.InstructionRefusedOrNotRecognised, // same ordinal as derivation source for type conversions
+    InstructionRefusedOrNotRecognised = PendingFailingReasonV2Code.InstructionRefusedOrNotRecognised, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Financial instruments have not yet been received from the counterparty (if receive against payment trade), the money has been delivered.
@@ -73,8 +72,7 @@ public enum PendingReason24Code
     [Description(
         @"Financial instruments have not yet been received from the counterparty (if receive against payment trade), the money has been delivered."
     )]
-    AwaitingSecuritiesFromCounterparty =
-        PendingFailingReasonV2Code.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingSecuritiesFromCounterparty = PendingFailingReasonV2Code.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement is physical. Financial instruments are being delivered.
@@ -101,8 +99,7 @@ public enum PendingReason24Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_4Bl5_yW_Eeyr3ZXX_BfH2g")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting documents or endorsements from counterparty.
@@ -111,8 +108,7 @@ public enum PendingReason24Code
     [EnumMember(Value = "DOCC")]
     [IsoId("_4Bl6ASW_Eeyr3ZXX_BfH2g")]
     [Description(@"Awaiting documents or endorsements from counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty =
-        PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromCounterparty = PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your account is blocked, no instruction can settle over the account.
@@ -150,8 +146,7 @@ public enum PendingReason24Code
     [Description(
         @"Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quantity instructed is not a multiple of an existing settlement quantity lot for the financial instrument.
@@ -245,8 +240,7 @@ public enum PendingReason24Code
     [Description(
         @"Deposit of shares for the issuing of depositary receipts has been refused. The allotment granted by the issuer is exceeded by your transaction."
     )]
-    RefusedDepositForIssueOfDepositaryReceipts =
-        PendingFailingReasonV2Code.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
+    RefusedDepositForIssueOfDepositaryReceipts = PendingFailingReasonV2Code.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached.
@@ -459,8 +453,7 @@ public enum PendingReason24Code
     [Description(
         @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
     )]
-    UnavailableDeliverableDenominatedQuantity =
-        PendingFailingReasonV2Code.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
+    UnavailableDeliverableDenominatedQuantity = PendingFailingReasonV2Code.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Exceptional closing of all financial institutions due to natural disaster, for example, earthquake.
@@ -600,8 +593,7 @@ public enum PendingReason24Code
     [Description(
         @"Instruction is in a hold/frozen/preadvice mode. Market infrastructure platform is awaiting release."
     )]
-    ConditionalDeliveryAwaitingRelease =
-        PendingFailingReasonV2Code.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
+    ConditionalDeliveryAwaitingRelease = PendingFailingReasonV2Code.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Not all the instructions part of a pool have been received.

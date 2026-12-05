@@ -24,7 +24,7 @@ public enum OperationalStatusCode
     [EnumMember(Value = "ENAB")]
     [IsoId("_8DcqACDYEeWCLu74WLgP4w")]
     [Description(@"Enabled.")]
-    Enabled,
+    Enabled = 1,
 
     /// <summary>
     /// Special circumstances.

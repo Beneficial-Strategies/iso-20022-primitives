@@ -26,7 +26,7 @@ public enum DateModeCode
     [EnumMember(Value = "BODY")]
     [IsoId("_rQlwYFuREeSmO6RkXg92Lg")]
     [Description(@"Beginning of day.")]
-    BODY,
+    BODY = 1,
 
     /// <summary>
     /// End of day.

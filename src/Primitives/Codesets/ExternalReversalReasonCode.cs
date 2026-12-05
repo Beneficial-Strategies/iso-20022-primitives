@@ -27,7 +27,7 @@ public enum ExternalReversalReasonCode
     [EnumMember(Value = "AC03")]
     [IsoId("_t8gqIPRYEeuLhpyIdtJzwg")]
     [Description(@"Wrong IBAN in  SCT")]
-    InvalidCreditorAccountNumber,
+    InvalidCreditorAccountNumber = 1,
 
     /// <summary>
     /// Account number specified has been closed on the Receiver&apos;s books

@@ -24,7 +24,7 @@ public enum SecuritiesStatementTypeCode
     [EnumMember(Value = "CUST")]
     [IsoId("_ZF7Attp-Ed-ak6NoX_4Aeg_-1780504515")]
     [Description(@"Statement is a custody statement.")]
-    Custody,
+    Custody = 1,
 
     /// <summary>
     /// Statement is an accounting statement.

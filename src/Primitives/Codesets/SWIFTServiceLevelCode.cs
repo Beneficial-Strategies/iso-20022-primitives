@@ -24,7 +24,7 @@ public enum SWIFTServiceLevelCode
     [EnumMember(Value = "SPAY")]
     [IsoId("_ZRGV-Np-Ed-ak6NoX_4Aeg_1129333404")]
     [Description(@"Credit transfer is to be processed according to the SWIFTPay Service Level.")]
-    SWIFTPay,
+    SWIFTPay = 1,
 
     /// <summary>
     /// Credit transfer is to be processed according to the Priority Service Level.

@@ -24,7 +24,7 @@ public enum AppearanceCode
     [EnumMember(Value = "DELI")]
     [IsoId("_bfHFo9p-Ed-ak6NoX_4Aeg_-1137977785")]
     [Description(@"Physical certificates exist.")]
-    Deliverable,
+    Deliverable = 1,
 
     /// <summary>
     /// Not yet deliverable contract.

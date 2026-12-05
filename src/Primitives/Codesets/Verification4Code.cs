@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum Verification4Code
 {
     /// <summary>
-    /// Device or entity to perform the verification was unavailable.
-    /// Encoded/decoded by serializers as &quot;ERRR&quot;.
-    /// </summary>
-    [EnumMember(Value = "ERRR")]
-    [IsoId("_VFqXcz1wEfCQAqQ9lolFUg")]
-    [Description(@"Device or entity to perform the verification was unavailable.")]
-    TechnicalError = VerificationCode.TechnicalError, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Verification failed.
     /// Encoded/decoded by serializers as &quot;FAIL&quot;.
     /// </summary>
@@ -88,4 +79,13 @@ public enum Verification4Code
     [IsoId("_VFqXcT1wEfCQAqQ9lolFUg")]
     [Description(@"Verification was successful.")]
     Successful = VerificationCode.Successful, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Device or entity to perform the verification was unavailable.
+    /// Encoded/decoded by serializers as &quot;ERRR&quot;.
+    /// </summary>
+    [EnumMember(Value = "ERRR")]
+    [IsoId("_VFqXcz1wEfCQAqQ9lolFUg")]
+    [Description(@"Device or entity to perform the verification was unavailable.")]
+    TechnicalError = VerificationCode.TechnicalError, // same ordinal as derivation source for type conversions
 }

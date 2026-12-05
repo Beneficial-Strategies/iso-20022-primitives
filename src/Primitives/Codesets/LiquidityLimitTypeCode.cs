@@ -26,7 +26,7 @@ public enum LiquidityLimitTypeCode
     [Description(
         @"Maximum value set by either the transaction administrator or by a member for the participation of a member in the system. The global limit may be expressed as a credit or debit maximum value and is taken into account by the transaction administrator when processing transaction inside the system. With the help of the global limit, the direct participant may limit the use of liquidity when clearing specific type of payments."
     )]
-    Global,
+    Global = 1,
 
     /// <summary>
     /// Amount set aside by a participant to reserve liquidity from its own account, exclusively for executing cash withdrawals.

@@ -26,7 +26,7 @@ public enum AuthenticationEntityCode
     [Description(
         @"Application in the chip card (Integrated Circuit Card), for instance an offline PIN verification."
     )]
-    ICC,
+    ICC = 1,
 
     /// <summary>
     /// Authorisation agent of the issuer.

@@ -24,7 +24,7 @@ public enum ProcessingTypeCode
     [EnumMember(Value = "RJCT")]
     [IsoId("_8JmxAaMgEeCJ6YNENx4h-w_-1077443998")]
     [Description(@"Restriction is the rejection during the settlement instruction validation.")]
-    Rejection,
+    Rejection = 1,
 
     /// <summary>
     /// Restriction is setting the CSD validation automatically to hold when accepting a settlement instruction.

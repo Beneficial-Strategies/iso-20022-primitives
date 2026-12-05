@@ -32,7 +32,7 @@ public enum ExposureTypeCode
     [EnumMember(Value = "CCIR")]
     [IsoId("_alvNotp-Ed-ak6NoX_4Aeg_1862457676")]
     [Description(@"Cross currency interest rate swap.")]
-    CrossCurrencyIRS,
+    CrossCurrencyIRS = 1,
 
     /// <summary>
     /// Trading of exchanged traded commodities.

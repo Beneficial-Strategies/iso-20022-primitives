@@ -24,7 +24,7 @@ public enum OptionPayoutTypeCode
     [EnumMember(Value = "VANI")]
     [IsoId("_dV968KbEEeSxuMLA5o46jQ")]
     [Description(@"Indicates the type of vanilla option.")]
-    Vanilla,
+    Vanilla = 1,
 
     /// <summary>
     /// Indicates the type of capped option.

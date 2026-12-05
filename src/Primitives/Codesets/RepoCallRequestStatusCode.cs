@@ -26,7 +26,7 @@ public enum RepoCallRequestStatusCode
     [EnumMember(Value = "CACK")]
     [IsoId("_ZTCPoNp-Ed-ak6NoX_4Aeg_-1094415277")]
     [Description(@"Repurchase agreement call request is acknowledged/accepted.")]
-    AcknowledgedAccepted,
+    AcknowledgedAccepted = 1,
 
     /// <summary>
     /// Repuchase agreement call request is denied.

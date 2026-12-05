@@ -27,7 +27,7 @@ public enum TaxableIncomePerShareCalculatedCode
     [EnumMember(Value = "TSIY")]
     [IsoId("_ZScZwNp-Ed-ak6NoX_4Aeg_2020526873")]
     [Description(@"Fund is calculating the taxable interest per share with the NAV.")]
-    FundCalculates,
+    FundCalculates = 1,
 
     /// <summary>
     /// Fund is not calculating the taxable interest per share with the NAV.

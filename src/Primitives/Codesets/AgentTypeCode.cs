@@ -28,7 +28,7 @@ public enum AgentTypeCode
     [Description(
         @"Trust company, bank or similar financial institution who acts on behalf of an out of town agent or event agent where securities can be delivered in person. Specific to bearer securities."
     )]
-    DropAgentBearer,
+    DropAgentBearer = 1,
 
     /// <summary>
     /// Agent that cannot be classified as any listed type of agent.

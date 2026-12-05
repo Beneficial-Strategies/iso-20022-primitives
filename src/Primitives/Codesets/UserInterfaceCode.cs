@@ -13,16 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TVfZ_wEcEeCQm6a_G2yO_w_1617799141")]
 [Description(@"Type of user interface to display or print information.")]
-[Derivations(
-    typeof(UserInterface7Code),
-    typeof(UserInterface2Code),
-    typeof(UserInterface5Code),
-    typeof(UserInterface1Code),
-    typeof(UserInterface4Code),
-    typeof(UserInterface6Code),
-    typeof(UserInterface8Code),
-    typeof(UserInterface3Code)
-)]
+[Derivations(typeof(UserInterface1Code), typeof(UserInterface2Code), typeof(UserInterface3Code), typeof(UserInterface4Code), typeof(UserInterface5Code), typeof(UserInterface6Code), typeof(UserInterface7Code), typeof(UserInterface8Code), typeof(UserInterface9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<UserInterfaceCode>))]
 public enum UserInterfaceCode
 {
@@ -33,7 +24,7 @@ public enum UserInterfaceCode
     [EnumMember(Value = "CDSP")]
     [IsoId("_TVfaAAEcEeCQm6a_G2yO_w_-1891105555")]
     [Description(@"Cardholder display or interface.")]
-    CardholderDisplay,
+    CardholderDisplay = 1,
 
     /// <summary>
     /// Cardholder receipt.
@@ -251,7 +242,7 @@ public enum UserInterfaceCode
     /// Encoded/decoded by serializers as &quot;CSTM&quot;.
     /// </summary>
     [EnumMember(Value = "CSTM")]
-    [IsoId("_PKRJYZ_8EfC4Q_xhaK1hdQ")]
+    [IsoId("_nLh_cJ_7EfC4Q_xhaK1hdQ")]
     [Description(@"Cardholder bank statement.")]
     CustomerStatement,
 }

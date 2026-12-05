@@ -295,8 +295,7 @@ public enum RepairReason1Code
     [EnumMember(Value = "RTGS")]
     [IsoId("_ZtHjldp-Ed-ak6NoX_4Aeg_-1096932928")]
     [Description(@"Impossible to use the RTGS system instructed (NRTG or YRTG).")]
-    ImpossibleToUseTheRTGSSystemInstructed =
-        RepairReasonCode.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
+    ImpossibleToUseTheRTGSSystemInstructed = RepairReasonCode.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid message sender&apos;s safekeeping account.

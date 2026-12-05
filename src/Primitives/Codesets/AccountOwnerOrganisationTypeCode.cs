@@ -23,14 +23,14 @@ public enum AccountOwnerOrganisationTypeCode
     [EnumMember(Value = "ORGN")]
     [IsoId("_w6OqEIbPEe-t37QnP3-RAg")]
     [Description(@"An organisation owns the account. Usage: This can be any kind of organisation, for example corporate, not for profit, government.")]
-    Organisation,
+    Organisation = 1,
 
     /// <summary>
-    /// A private person owns the account.
+    /// A private person owns the account
     /// Encoded/decoded by serializers as &quot;PRIV&quot;.
     /// </summary>
     [EnumMember(Value = "PRIV")]
     [IsoId("_zYajwYbPEe-t37QnP3-RAg")]
-    [Description(@"A private person owns the account.")]
+    [Description(@"A private person owns the account")]
     Private,
 }

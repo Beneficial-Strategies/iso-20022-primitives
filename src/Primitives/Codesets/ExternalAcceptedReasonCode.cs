@@ -28,7 +28,7 @@ public enum ExternalAcceptedReasonCode
     [EnumMember(Value = "ADEA")]
     [IsoId("_uVGJSfRYEeuLhpyIdtJzwg")]
     [Description(@"Received after the servicer's deadline. Processed on best effort basis")]
-    AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Instruction was not straight through processing and had to be processed manually

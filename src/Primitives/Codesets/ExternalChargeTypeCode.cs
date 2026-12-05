@@ -28,7 +28,7 @@ public enum ExternalChargeTypeCode
     [EnumMember(Value = "BRKF")]
     [IsoId("_uLHG3PRYEeuLhpyIdtJzwg")]
     [Description(@"Fee paid to a broker for services provided.")]
-    BrokerageFee,
+    BrokerageFee = 1,
 
     /// <summary>
     /// Fee paid for processing a batch of transactions.

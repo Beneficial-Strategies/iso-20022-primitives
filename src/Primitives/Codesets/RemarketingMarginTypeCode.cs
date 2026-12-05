@@ -24,7 +24,7 @@ public enum RemarketingMarginTypeCode
     [EnumMember(Value = "AGRE")]
     [IsoId("_aUJuaNp-Ed-ak6NoX_4Aeg_2083917829")]
     [Description(@"Agreed margin.")]
-    Agreed,
+    Agreed = 1,
 
     /// <summary>
     /// Alternative margin.

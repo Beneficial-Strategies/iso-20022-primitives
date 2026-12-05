@@ -73,21 +73,21 @@ public enum TypeOfAmount24Code
 
     /// <summary>
     /// Fee for exchanging a ticket (modifying an itinerary)
-    /// Encoded/decoded by serializers as &quot;EXTF&quot;.
-    /// </summary>
-    [EnumMember(Value = "EXTF")]
-    [IsoId("_nOK-f1N1EfC0lMwgjvMClw")]
-    [Description(@"Fee for exchanging a ticket (modifying an itinerary)")]
-    ExchangeTicketFee = TypeOfAmountCode.ExchangeTicketFee, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fee for exchanging a ticket (modifying an itinerary)
     /// Encoded/decoded by serializers as &quot;EXTK&quot;.
     /// </summary>
     [EnumMember(Value = "EXTK")]
     [IsoId("_nOK-fVN1EfC0lMwgjvMClw")]
     [Description(@"Fee for exchanging a ticket (modifying an itinerary)")]
     ExchangeTicket = TypeOfAmountCode.ExchangeTicket, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Fee for exchanging a ticket (modifying an itinerary)
+    /// Encoded/decoded by serializers as &quot;EXTF&quot;.
+    /// </summary>
+    [EnumMember(Value = "EXTF")]
+    [IsoId("_nOK-f1N1EfC0lMwgjvMClw")]
+    [Description(@"Fee for exchanging a ticket (modifying an itinerary)")]
+    ExchangeTicketFee = TypeOfAmountCode.ExchangeTicketFee, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Extra charges (for example, minibar, etc.)
@@ -115,15 +115,6 @@ public enum TypeOfAmount24Code
     [IsoId("_nOK-hVN1EfC0lMwgjvMClw")]
     [Description(@"Amount of food and beverages")]
     FoodBeverage = TypeOfAmountCode.FoodBeverage, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fees.
-    /// Encoded/decoded by serializers as &quot;FEES&quot;.
-    /// </summary>
-    [EnumMember(Value = "FEES")]
-    [IsoId("_nOK-nVN1EfC0lMwgjvMClw")]
-    [Description(@"Fees.")]
-    Fees = TypeOfAmountCode.Fees, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insurance charges
@@ -171,15 +162,6 @@ public enum TypeOfAmount24Code
     Prepayment = TypeOfAmountCode.Prepayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Ticket delivery amount.
-    /// Encoded/decoded by serializers as &quot;TKDL&quot;.
-    /// </summary>
-    [EnumMember(Value = "TKDL")]
-    [IsoId("_nOK-m1N1EfC0lMwgjvMClw")]
-    [Description(@"Ticket delivery amount.")]
-    TicketDelivery = TypeOfAmountCode.TicketDelivery, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Total amount of charges
     /// Encoded/decoded by serializers as &quot;TOTL&quot;.
     /// </summary>
@@ -205,4 +187,22 @@ public enum TypeOfAmount24Code
     [IsoId("_nOK-mVN1EfC0lMwgjvMClw")]
     [Description(@"Amount for an upgrade.")]
     Upgrade = TypeOfAmountCode.Upgrade, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Ticket delivery amount.
+    /// Encoded/decoded by serializers as &quot;TKDL&quot;.
+    /// </summary>
+    [EnumMember(Value = "TKDL")]
+    [IsoId("_nOK-m1N1EfC0lMwgjvMClw")]
+    [Description(@"Ticket delivery amount.")]
+    TicketDelivery = TypeOfAmountCode.TicketDelivery, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Fees.
+    /// Encoded/decoded by serializers as &quot;FEES&quot;.
+    /// </summary>
+    [EnumMember(Value = "FEES")]
+    [IsoId("_nOK-nVN1EfC0lMwgjvMClw")]
+    [Description(@"Fees.")]
+    Fees = TypeOfAmountCode.Fees, // same ordinal as derivation source for type conversions
 }

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_VNYCoOhAEeSbwP3G-MV9YA")]
 [Description(@"Type of logical or physical operation on an ATM.")]
-[Derivations(typeof(ATMOperation1Code))]
+[Derivations(typeof(ATMOperation1Code), typeof(ATMOperation2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMOperationCode>))]
 public enum ATMOperationCode
 {
@@ -24,7 +24,7 @@ public enum ATMOperationCode
     [EnumMember(Value = "ADJU")]
     [IsoId("_csAXYOhAEeSbwP3G-MV9YA")]
     [Description(@"Adjust logical counters of the cassette.")]
-    Adjust,
+    Adjust = 1,
 
     /// <summary>
     /// Add physically media to cassette.
@@ -61,4 +61,22 @@ public enum ATMOperationCode
     [IsoId("_xL_CkOhAEeSbwP3G-MV9YA")]
     [Description(@"Unloading cassette.")]
     Unloading,
+
+    /// <summary>
+    /// Remotely updating an ATM counter.
+    /// Encoded/decoded by serializers as &quot;RCUP&quot;.
+    /// </summary>
+    [EnumMember(Value = "RCUP")]
+    [IsoId("_v0KggJwxEe--557UVrMuSQ")]
+    [Description(@"Remotely updating an ATM counter.")]
+    RemoteCounterUpdate,
+
+    /// <summary>
+    /// Unload all cassettes, and load a new set of cassettes to replace these. The Cassette structures determines what was removed and what was added.
+    /// Encoded/decoded by serializers as &quot;SWAP&quot;.
+    /// </summary>
+    [EnumMember(Value = "SWAP")]
+    [IsoId("_0Cho0KjeEe--FqfI7l8ySw")]
+    [Description(@"Unload all cassettes, and load a new set of cassettes to replace these. The Cassette structures determines what was removed and what was added.")]
+    Swap,
 }

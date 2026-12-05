@@ -24,7 +24,7 @@ public enum SettlementDeniedReasonCode
     [EnumMember(Value = "ADEA")]
     [IsoId("_SKYhE1hcEeS8HfHHd4stCA")]
     [Description(@"Received after the account servicer's deadline.")]
-    AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Repo call request was denied since another call already applies.

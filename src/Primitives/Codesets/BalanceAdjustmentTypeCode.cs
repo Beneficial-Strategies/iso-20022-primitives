@@ -24,7 +24,7 @@ public enum BalanceAdjustmentTypeCode
     [EnumMember(Value = "LDGR")]
     [IsoId("_6Uas8JqlEeGSON8vddiWzQ_817535103")]
     [Description(@"Adjustment applies to the average ledger (book) balance.")]
-    Ledger,
+    Ledger = 1,
 
     /// <summary>
     /// Adjustment applies to the average float (unavailable) balance.

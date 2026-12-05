@@ -400,8 +400,7 @@ public enum PaymentPurpose1Code
     [Description(
         @"Transaction is a payment used by a third party who can collect funds to pay on behalf of consumers, ie credit counseling or bill payment companies."
     )]
-    ConsumerThirdPartyConsolidatedPayment =
-        PaymentPurposeCode.ConsumerThirdPartyConsolidatedPayment, // same ordinal as derivation source for type conversions
+    ConsumerThirdPartyConsolidatedPayment = PaymentPurposeCode.ConsumerThirdPartyConsolidatedPayment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Collection of funds initiated via a debit transfer.

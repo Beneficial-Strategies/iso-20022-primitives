@@ -24,7 +24,7 @@ public enum TR34StatusCode
     [EnumMember(Value = "BUND")]
     [IsoId("_uee8MLTiEeeQy4o2AayYHg")]
     [Description(@"The device is bound.")]
-    Bound,
+    Bound = 1,
 
     /// <summary>
     /// The device is unbound.

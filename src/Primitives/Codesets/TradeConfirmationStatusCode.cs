@@ -26,7 +26,7 @@ public enum TradeConfirmationStatusCode
     [Description(
         @"Trade information between Central Matching Utility(analogous to virtual matching utility) and the trading member is mismatched."
     )]
-    Mismatched,
+    Mismatched = 1,
 
     /// <summary>
     /// Home party has confirmed, but couterparty is unrecognized.

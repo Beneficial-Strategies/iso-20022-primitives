@@ -26,7 +26,7 @@ public enum OfferTypeCode
     [Description(
         @"Securities holder has the right to disagree with a mandatory event. This right is not inherent in all offers and therefore must be noted in announcements only when applicable."
     )]
-    DissenterRights,
+    DissenterRights = 1,
 
     /// <summary>
     /// Exchange of Restricted to Unrestricted (or vice versa).

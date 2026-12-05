@@ -26,7 +26,7 @@ public enum MeetingTypeV2Code
     [Description(
         @"Specifies a meeting held periodically to approve the financial statements and elect the board members and the auditors."
     )]
-    AnnualGeneralMeeting,
+    AnnualGeneralMeeting = 1,
 
     /// <summary>
     /// Specifies a meeting that is not planned in the by laws.

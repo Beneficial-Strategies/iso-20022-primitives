@@ -50,8 +50,7 @@ public enum ExtendedEventType6Code
     [Description(
         @"Feature of a security that allows an issuer to make a payment to the security holder. This event will be used for securities subject to redemptions other than those categorised as full and partial calls (for example early Certificate of Deposit redemptions)."
     )]
-    CertificateOfDepositEarlyRedemption =
-        ExtendedEventTypeV2Code.CertificateOfDepositEarlyRedemption, // same ordinal as derivation source for type conversions
+    CertificateOfDepositEarlyRedemption = ExtendedEventTypeV2Code.CertificateOfDepositEarlyRedemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Event is a redemption of warrant.

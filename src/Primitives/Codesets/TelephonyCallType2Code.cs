@@ -18,13 +18,31 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum TelephonyCallType2Code
 {
     /// <summary>
-    /// Incoming phone call
-    /// Encoded/decoded by serializers as &quot;ICPC&quot;.
+    /// Voice mail
+    /// Encoded/decoded by serializers as &quot;VCML&quot;.
     /// </summary>
-    [EnumMember(Value = "ICPC")]
-    [IsoId("_OEKqn1XaEfC0lMwgjvMClw")]
-    [Description(@"Incoming phone call")]
-    IncomingCall = TelephonyCallTypeCode.IncomingCall, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "VCML")]
+    [IsoId("_OEKqkVXaEfC0lMwgjvMClw")]
+    [Description(@"Voice mail")]
+    VoiceMail = TelephonyCallTypeCode.VoiceMail, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Toll free phone call
+    /// Encoded/decoded by serializers as &quot;TFPC&quot;.
+    /// </summary>
+    [EnumMember(Value = "TFPC")]
+    [IsoId("_OEKqk1XaEfC0lMwgjvMClw")]
+    [Description(@"Toll free phone call")]
+    TollFreeCall = TelephonyCallTypeCode.TollFreeCall, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Page
+    /// Encoded/decoded by serializers as &quot;PAGE&quot;.
+    /// </summary>
+    [EnumMember(Value = "PAGE")]
+    [IsoId("_OEKqlVXaEfC0lMwgjvMClw")]
+    [Description(@"Page")]
+    Page = TelephonyCallTypeCode.Page, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Outgoing phone call
@@ -45,29 +63,11 @@ public enum TelephonyCallType2Code
     Other = TelephonyCallTypeCode.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Page
-    /// Encoded/decoded by serializers as &quot;PAGE&quot;.
+    /// Incoming phone call
+    /// Encoded/decoded by serializers as &quot;ICPC&quot;.
     /// </summary>
-    [EnumMember(Value = "PAGE")]
-    [IsoId("_OEKqlVXaEfC0lMwgjvMClw")]
-    [Description(@"Page")]
-    Page = TelephonyCallTypeCode.Page, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Toll free phone call
-    /// Encoded/decoded by serializers as &quot;TFPC&quot;.
-    /// </summary>
-    [EnumMember(Value = "TFPC")]
-    [IsoId("_OEKqk1XaEfC0lMwgjvMClw")]
-    [Description(@"Toll free phone call")]
-    TollFreeCall = TelephonyCallTypeCode.TollFreeCall, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Voice mail
-    /// Encoded/decoded by serializers as &quot;VCML&quot;.
-    /// </summary>
-    [EnumMember(Value = "VCML")]
-    [IsoId("_OEKqkVXaEfC0lMwgjvMClw")]
-    [Description(@"Voice mail")]
-    VoiceMail = TelephonyCallTypeCode.VoiceMail, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "ICPC")]
+    [IsoId("_OEKqn1XaEfC0lMwgjvMClw")]
+    [Description(@"Incoming phone call")]
+    IncomingCall = TelephonyCallTypeCode.IncomingCall, // same ordinal as derivation source for type conversions
 }

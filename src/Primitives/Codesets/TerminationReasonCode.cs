@@ -24,7 +24,7 @@ public enum TerminationReasonCode
     [EnumMember(Value = "BUFI")]
     [IsoId("_oq2kIBSJEeKyNbjzgBLUcA")]
     [Description(@"Reason for termination is underlying business has finished.")]
-    UnderlyingBusinessFinished,
+    UnderlyingBusinessFinished = 1,
 
     /// <summary>
     /// Reason for termination is warranty obligation period has expired.

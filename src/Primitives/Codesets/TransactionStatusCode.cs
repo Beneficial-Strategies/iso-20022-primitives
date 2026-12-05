@@ -24,7 +24,7 @@ public enum TransactionStatusCode
     [EnumMember(Value = "RVSL")]
     [IsoId("_YuO5dtp-Ed-ak6NoX_4Aeg_-163376564")]
     [Description(@"Transaction has been reversed.")]
-    Reversal,
+    Reversal = 1,
 
     /// <summary>
     /// Transaction has been rebooked.

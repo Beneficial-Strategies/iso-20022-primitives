@@ -23,7 +23,7 @@ public enum NoticePeriodTypeCode
     [EnumMember(Value = "BKWD")]
     [IsoId("_aNwLcdp-Ed-ak6NoX_4Aeg_-1131461794")]
     [Description(@"The notice period is expressed in banking working days.")]
-    BankWorkingDay,
+    BankWorkingDay = 1,
 
     /// <summary>
     /// The notice period is expressed in calendar days.

@@ -36,15 +36,6 @@ public enum SettlementTransactionCondition21Code
     Clean = SettlementTransactionConditionCode.Clean, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Taxable financial instruments are to be settled.
-    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DIRT")]
-    [IsoId("_aj2YAfISEfCMaqDZ_tShqQ")]
-    [Description(@"Taxable financial instruments are to be settled.")]
-    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Matching receipt instruction not required (only for concerned international or national central securities depositories).
     /// Encoded/decoded by serializers as &quot;DLWM&quot;.
     /// </summary>
@@ -52,6 +43,15 @@ public enum SettlementTransactionCondition21Code
     [IsoId("_agDdIfISEfCMaqDZ_tShqQ")]
     [Description(@"Matching receipt instruction not required (only for concerned international or national central securities depositories).")]
     DeliveryWithoutMatching = SettlementTransactionConditionCode.DeliveryWithoutMatching, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Taxable financial instruments are to be settled.
+    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIRT")]
+    [IsoId("_aj2YAfISEfCMaqDZ_tShqQ")]
+    [Description(@"Taxable financial instruments are to be settled.")]
+    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement transactions relates to drawn securities.
@@ -72,15 +72,6 @@ public enum SettlementTransactionCondition21Code
     Exercised = SettlementTransactionConditionCode.Exercised, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Delivery will be made free of payment but a clean payment order will be sent.
-    /// Encoded/decoded by serializers as &quot;FRCL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FRCL")]
-    [IsoId("_c9jaUfISEfCMaqDZ_tShqQ")]
-    [Description(@"Delivery will be made free of payment but a clean payment order will be sent.")]
-    FreeCleanSettlement = SettlementTransactionConditionCode.FreeCleanSettlement, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Gating event participation. Hold until event start time.
     /// Encoded/decoded by serializers as &quot;GATE&quot;.
     /// </summary>
@@ -88,6 +79,15 @@ public enum SettlementTransactionCondition21Code
     [IsoId("_a-JuYfISEfCMaqDZ_tShqQ")]
     [Description(@"Gating event participation. Hold until event start time.")]
     GatingEventParticipation = SettlementTransactionConditionCode.GatingEventParticipation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Delivery will be made free of payment but a clean payment order will be sent.
+    /// Encoded/decoded by serializers as &quot;FRCL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FRCL")]
+    [IsoId("_c9jaUfISEfCMaqDZ_tShqQ")]
+    [Description(@"Delivery will be made free of payment but a clean payment order will be sent.")]
+    FreeCleanSettlement = SettlementTransactionConditionCode.FreeCleanSettlement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement transaction relates to options, futures or derivatives that are expired worthless.

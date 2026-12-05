@@ -24,7 +24,7 @@ public enum InvestorTypeCode
     [EnumMember(Value = "RETL")]
     [IsoId("_adQAB9p-Ed-ak6NoX_4Aeg_-382312596")]
     [Description(@"Investor is a retail investor.")]
-    Retail,
+    Retail = 1,
 
     /// <summary>
     /// Investor is a professional or institutional investor.

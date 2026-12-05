@@ -24,7 +24,7 @@ public enum IdentificationCode
     [EnumMember(Value = "CUID")]
     [IsoId("_6jmf4MV1Eee3gsS0IxDWIA")]
     [Description(@"Identification of customer.")]
-    CustomerIdentification,
+    CustomerIdentification = 1,
 
     /// <summary>
     /// Social security number.

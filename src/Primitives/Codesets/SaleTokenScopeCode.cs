@@ -26,7 +26,7 @@ public enum SaleTokenScopeCode
     [Description(
         @"The token is generated to recognise  a customer during the lifetime of a transaction."
     )]
-    SingleUse,
+    SingleUse = 1,
 
     /// <summary>
     /// The token is generated to recognise a customer for a longer period.

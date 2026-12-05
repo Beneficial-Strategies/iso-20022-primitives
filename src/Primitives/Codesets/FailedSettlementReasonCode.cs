@@ -24,7 +24,7 @@ public enum FailedSettlementReasonCode
     [EnumMember(Value = "CANE")]
     [IsoId("_amyWiNp-Ed-ak6NoX_4Aeg_822057797")]
     [Description(@"Credit account is not eligible.")]
-    CreditAccountNotEligible,
+    CreditAccountNotEligible = 1,
 
     /// <summary>
     /// Credit account is disabled.

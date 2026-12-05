@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_b6ylkJx-EeuwYeL1lHu9zw")]
 [Description(@"Code that specifies the storage location.")]
-[Derivations(typeof(StorageLocation1Code))]
+[Derivations(typeof(StorageLocation1Code), typeof(StorageLocation2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<StorageLocationCode>))]
 public enum StorageLocationCode
 {
@@ -24,7 +24,7 @@ public enum StorageLocationCode
     [EnumMember(Value = "DVCE")]
     [IsoId("_k3ZUMJx-EeuwYeL1lHu9zw")]
     [Description(@"Stored in device.")]
-    Device,
+    Device = 1,
 
     /// <summary>
     /// Storage is on file.

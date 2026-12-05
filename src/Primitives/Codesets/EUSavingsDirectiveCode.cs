@@ -26,7 +26,7 @@ public enum EUSavingsDirectiveCode
     [EnumMember(Value = "EUSI")]
     [IsoId("_ai58Etp-Ed-ak6NoX_4Aeg_-1192571141")]
     [Description(@"Investment Fund is in the scope of the directive.")]
-    EUSavingsInScope,
+    EUSavingsInScope = 1,
 
     /// <summary>
     /// Investment Fund is out of the scope of the directive.

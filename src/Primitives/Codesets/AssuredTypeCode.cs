@@ -24,7 +24,7 @@ public enum AssuredTypeCode
     [EnumMember(Value = "BUYE")]
     [IsoId("_bjbk8Np-Ed-ak6NoX_4Aeg_1647471499")]
     [Description(@"The buyer should be the assured.")]
-    Buyer,
+    Buyer = 1,
 
     /// <summary>
     /// The seller should be the assured.

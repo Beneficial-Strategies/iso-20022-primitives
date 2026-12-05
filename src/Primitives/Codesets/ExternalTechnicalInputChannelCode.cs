@@ -27,7 +27,7 @@ public enum ExternalTechnicalInputChannelCode
     [EnumMember(Value = "FAXI")]
     [IsoId("_uG8YgPRYEeuLhpyIdtJzwg")]
     [Description(@"Technical Input Channel is fax or facsimile")]
-    Fax,
+    Fax = 1,
 
     /// <summary>
     /// Technical Input Channel is paper

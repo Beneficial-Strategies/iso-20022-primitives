@@ -26,7 +26,7 @@ public enum CardTypeCode
     [Description(
         @"Card where the holder has been granted a line of credit. The card enables the holder to make purchases and withdraw cash up to a pre-arranged ceiling."
     )]
-    CreditCard,
+    CreditCard = 1,
 
     /// <summary>
     /// Card enabling the holder to have its purchases directly charged to its account. The card may also combine other functions, for example, cash card or cheque guaranteed card.

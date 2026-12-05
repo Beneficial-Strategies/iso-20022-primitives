@@ -24,7 +24,7 @@ public enum Endpoint2Code
     [EnumMember(Value = "DEST")]
     [IsoId("_RkkE4SH1EfCkq6-p7S3J1Q")]
     [Description(@"Destination")]
-    Destination = EndpointCode.Destination,
+    Destination = EndpointCode.Destination, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Origination
@@ -33,5 +33,5 @@ public enum Endpoint2Code
     [EnumMember(Value = "ORIG")]
     [IsoId("_RkkE4yH1EfCkq6-p7S3J1Q")]
     [Description(@"Origination")]
-    Origination = EndpointCode.Origination,
+    Origination = EndpointCode.Origination, // same ordinal as derivation source for type conversions
 }

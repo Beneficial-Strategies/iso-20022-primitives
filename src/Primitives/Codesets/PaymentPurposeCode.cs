@@ -24,7 +24,7 @@ public enum PaymentPurposeCode
     [EnumMember(Value = "SALA")]
     [IsoId("_Z5yGk9p-Ed-ak6NoX_4Aeg_1855256994")]
     [Description(@"Transaction is the payment of salaries.")]
-    SalaryPayment,
+    SalaryPayment = 1,
 
     /// <summary>
     /// Transaction is related to treasury operations.

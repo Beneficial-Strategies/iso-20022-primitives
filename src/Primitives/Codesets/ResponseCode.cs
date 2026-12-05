@@ -36,7 +36,7 @@ public enum ResponseCode
     [EnumMember(Value = "DECL")]
     [IsoId("_TVMfEQEcEeCQm6a_G2yO_w_-587786230")]
     [Description(@"Service is declined.")]
-    Declined,
+    Declined = 1,
 
     /// <summary>
     /// Service has been successfuly provided.
@@ -218,11 +218,11 @@ public enum ResponseCode
     Warning,
 
     /// <summary>
-    /// Approval is suspended.
+    /// To provide this service additional information needs to be provided by the customer.
     /// Encoded/decoded by serializers as &quot;ASUP&quot;.
     /// </summary>
     [EnumMember(Value = "ASUP")]
     [IsoId("_SqzCoKDcEe-MRKYsaX6JDg")]
-    [Description(@"Approval is suspended.")]
+    [Description(@"To provide this service additional information needs to be provided by the customer.")]
     ApprovalSuspended,
 }

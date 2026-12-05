@@ -24,8 +24,7 @@ public enum OrganisationLegalStatus1Code
     [EnumMember(Value = "CIOC")]
     [IsoId("_TbNnwX6rEeePx-IqKegQ8Q")]
     [Description(@"Charitable incorporated organisation (CIO)")]
-    CharitableIncorporatedOrganisation =
-        OrganisationLegalStatusCode.CharitableIncorporatedOrganisation, // same ordinal as derivation source for type conversions
+    CharitableIncorporatedOrganisation = OrganisationLegalStatusCode.CharitableIncorporatedOrganisation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Charity

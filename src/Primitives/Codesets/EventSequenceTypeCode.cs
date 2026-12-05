@@ -26,7 +26,7 @@ public enum EventSequenceTypeCode
     [EnumMember(Value = "FINL")]
     [IsoId("_LVpPILXIEeiTob_PrFFUxA")]
     [Description(@"Final event in a series of successive events.")]
-    Final,
+    Final = 1,
 
     /// <summary>
     /// Interim event in a series of successive events.

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_ndM2AHbBEeef9c2nwgY9Xw")]
 [Description(@"Type of fraud reporting.")]
-[Derivations(typeof(FraudReportingAction1Code))]
+[Derivations(typeof(FraudReportingAction1Code), typeof(FraudReportingAction2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FraudReportingActionCode>))]
 public enum FraudReportingActionCode
 {
@@ -24,7 +24,7 @@ public enum FraudReportingActionCode
     [EnumMember(Value = "NEWF")]
     [IsoId("_r0wFEHbBEeef9c2nwgY9Xw")]
     [Description(@"New fraud information not reported yet.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Fraud information already reported.

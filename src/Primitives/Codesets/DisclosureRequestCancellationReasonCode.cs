@@ -24,7 +24,7 @@ public enum DisclosureRequestCancellationReasonCode
     [EnumMember(Value = "PROC")]
     [IsoId("_ZKixwEV4EemRx7jyevcLwg")]
     [Description(@"The cancellation of the disclosure request is due to a processsing error.")]
-    Processing,
+    Processing = 1,
 
     /// <summary>
     /// The cancellation of the discolure request is due to the withdrawal of the request  by the issuer.

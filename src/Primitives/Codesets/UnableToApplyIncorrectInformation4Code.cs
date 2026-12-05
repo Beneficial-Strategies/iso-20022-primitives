@@ -33,8 +33,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN02")]
     [IsoId("_hRURIEgsEeaGKYpLDboHPQ")]
     [Description(@"Payment type service level is incorrect (former IncorrectBankOperationCode).")]
-    IncorrectPaymentServiceLevel =
-        UnableToApplyIncorrectInformationV2Code.IncorrectPaymentServiceLevel, // same ordinal as derivation source for type conversions
+    IncorrectPaymentServiceLevel = UnableToApplyIncorrectInformationV2Code.IncorrectPaymentServiceLevel, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment type category purpose is incorrect (former IncorrectInstructionCode).
@@ -52,8 +51,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN04")]
     [IsoId("_hRURGEgsEeaGKYpLDboHPQ")]
     [Description(@"RequestedExecutionDate is incorrect.")]
-    IncorrectRequestedExecutionDate =
-        UnableToApplyIncorrectInformationV2Code.IncorrectRequestedExecutionDate, // same ordinal as derivation source for type conversions
+    IncorrectRequestedExecutionDate = UnableToApplyIncorrectInformationV2Code.IncorrectRequestedExecutionDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interbank settlement date is incorrect (former IncorrectValueDate).
@@ -62,8 +60,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN05")]
     [IsoId("_hRURJkgsEeaGKYpLDboHPQ")]
     [Description(@"Interbank settlement date is incorrect (former IncorrectValueDate).")]
-    IncorrectInterbankSettlementDate =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInterbankSettlementDate, // same ordinal as derivation source for type conversions
+    IncorrectInterbankSettlementDate = UnableToApplyIncorrectInformationV2Code.IncorrectInterbankSettlementDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Interbank settlement amount is incorrect (former IncorrectSettledAmount).
@@ -72,8 +69,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN06")]
     [IsoId("_hRURI0gsEeaGKYpLDboHPQ")]
     [Description(@"Interbank settlement amount is incorrect (former IncorrectSettledAmount).")]
-    IncorrectInterbankSettlementAmount =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInterbankSettlementAmount, // same ordinal as derivation source for type conversions
+    IncorrectInterbankSettlementAmount = UnableToApplyIncorrectInformationV2Code.IncorrectInterbankSettlementAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor is incorrect.
@@ -102,8 +98,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"InstructedReimbursementAgent is incorrect (former IncorrectReceiverCorrespondent)."
     )]
-    IncorrectInstructedReimbursementAgent =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
+    IncorrectInstructedReimbursementAgent = UnableToApplyIncorrectInformationV2Code.IncorrectInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// ThirdReimbursementAgent is incorrect (former IncorrectThirdReimbursementInstitution).
@@ -114,8 +109,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"ThirdReimbursementAgent is incorrect (former IncorrectThirdReimbursementInstitution)."
     )]
-    IncorrectThirdReimbursementAgent =
-        UnableToApplyIncorrectInformationV2Code.IncorrectThirdReimbursementAgent, // same ordinal as derivation source for type conversions
+    IncorrectThirdReimbursementAgent = UnableToApplyIncorrectInformationV2Code.IncorrectThirdReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment type clearing channel is incorrect (former PaymentScheme).
@@ -124,8 +118,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN11")]
     [IsoId("_hRURLEgsEeaGKYpLDboHPQ")]
     [Description(@"Payment type clearing channel is incorrect (former PaymentScheme).")]
-    IncorrectPaymentClearingChannel =
-        UnableToApplyIncorrectInformationV2Code.IncorrectPaymentClearingChannel, // same ordinal as derivation source for type conversions
+    IncorrectPaymentClearingChannel = UnableToApplyIncorrectInformationV2Code.IncorrectPaymentClearingChannel, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// CreditorAgentAccount is incorrect (former IncorrectAccountOfBeneficiaryInstitution).
@@ -136,8 +129,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"CreditorAgentAccount is incorrect (former IncorrectAccountOfBeneficiaryInstitution)."
     )]
-    IncorrectCreditorAgentAccount =
-        UnableToApplyIncorrectInformationV2Code.IncorrectCreditorAgentAccount, // same ordinal as derivation source for type conversions
+    IncorrectCreditorAgentAccount = UnableToApplyIncorrectInformationV2Code.IncorrectCreditorAgentAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Creditor is incorrect.
@@ -164,8 +156,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN15")]
     [IsoId("_hRURKUgsEeaGKYpLDboHPQ")]
     [Description(@"RemittanceInformation is incorrect.")]
-    IncorrectRemittanceInformation =
-        UnableToApplyIncorrectInformationV2Code.IncorrectRemittanceInformation, // same ordinal as derivation source for type conversions
+    IncorrectRemittanceInformation = UnableToApplyIncorrectInformationV2Code.IncorrectRemittanceInformation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction payment purpose is incorrect.
@@ -194,8 +185,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Instruction for next agent is incorrect (former IncorrectSenderToReceiverInformation)."
     )]
-    IncorrectInstructionForNextAgent =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInstructionForNextAgent, // same ordinal as derivation source for type conversions
+    IncorrectInstructionForNextAgent = UnableToApplyIncorrectInformationV2Code.IncorrectInstructionForNextAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction for creditor agent is incorrect (former IncorrectInstructionForFinalAgent).
@@ -206,8 +196,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Instruction for creditor agent is incorrect (former IncorrectInstructionForFinalAgent)."
     )]
-    IncorrectInstructionForCreditorAgent =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
+    IncorrectInstructionForCreditorAgent = UnableToApplyIncorrectInformationV2Code.IncorrectInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name and account of creditor are not matching.
@@ -216,8 +205,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "MM20")]
     [IsoId("_hRURH0gsEeaGKYpLDboHPQ")]
     [Description(@"Name and account of creditor are not matching.")]
-    MismatchCreditorNameAccount =
-        UnableToApplyIncorrectInformationV2Code.MismatchCreditorNameAccount, // same ordinal as derivation source for type conversions
+    MismatchCreditorNameAccount = UnableToApplyIncorrectInformationV2Code.MismatchCreditorNameAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name and account of debtor are not matching.
@@ -235,8 +223,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "MM22")]
     [IsoId("_hRUREEgsEeaGKYpLDboHPQ")]
     [Description(@"Name and account of creditor agent (former FinalAgent) are not matching.")]
-    MismatchCreditorAgentNameAccount =
-        UnableToApplyIncorrectInformationV2Code.MismatchCreditorAgentNameAccount, // same ordinal as derivation source for type conversions
+    MismatchCreditorAgentNameAccount = UnableToApplyIncorrectInformationV2Code.MismatchCreditorAgentNameAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment is pending execution. For reasons of regulatory requirements we request further information on the account number or unique identification of the debtor.
@@ -247,8 +234,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment is pending execution. For reasons of regulatory requirements we request further information on the account number or unique identification of the debtor."
     )]
-    PendingExecutionDebtorAccountOrIdentification =
-        UnableToApplyIncorrectInformationV2Code.PendingExecutionDebtorAccountOrIdentification, // same ordinal as derivation source for type conversions
+    PendingExecutionDebtorAccountOrIdentification = UnableToApplyIncorrectInformationV2Code.PendingExecutionDebtorAccountOrIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment is pending execution. For reasons of regulatory requirements we request further information on the name and/or address of the debtor.
@@ -259,8 +245,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment is pending execution. For reasons of regulatory requirements we request further information on the name and/or address of the debtor."
     )]
-    PendingExecutionDebtorNameOrAddress =
-        UnableToApplyIncorrectInformationV2Code.PendingExecutionDebtorNameOrAddress, // same ordinal as derivation source for type conversions
+    PendingExecutionDebtorNameOrAddress = UnableToApplyIncorrectInformationV2Code.PendingExecutionDebtorNameOrAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment has been executed. For reasons of regulatory requirements we request further information on the account number or unique identification of the debtor.
@@ -271,8 +256,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment has been executed. For reasons of regulatory requirements we request further information on the account number or unique identification of the debtor."
     )]
-    PaymentExecutedDebtorAccountOrIdentification =
-        UnableToApplyIncorrectInformationV2Code.PaymentExecutedDebtorAccountOrIdentification, // same ordinal as derivation source for type conversions
+    PaymentExecutedDebtorAccountOrIdentification = UnableToApplyIncorrectInformationV2Code.PaymentExecutedDebtorAccountOrIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment has been executed. For reasons of regulatory requirements we request further information on the name and/or address of the debtor.
@@ -283,8 +267,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment has been executed. For reasons of regulatory requirements we request further information on the name and/or address of the debtor."
     )]
-    PaymentExecutedDebtorNameOrAddress =
-        UnableToApplyIncorrectInformationV2Code.PaymentExecutedDebtorNameOrAddress, // same ordinal as derivation source for type conversions
+    PaymentExecutedDebtorNameOrAddress = UnableToApplyIncorrectInformationV2Code.PaymentExecutedDebtorNameOrAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment is pending execution. For reasons of regulatory requirements we request further information on the account number or unique identification of the creditor.
@@ -295,8 +278,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment is pending execution. For reasons of regulatory requirements we request further information on the account number or unique identification of the creditor."
     )]
-    PendingExecutionCreditorAccountOrIdentification =
-        UnableToApplyIncorrectInformationV2Code.PendingExecutionCreditorAccountOrIdentification, // same ordinal as derivation source for type conversions
+    PendingExecutionCreditorAccountOrIdentification = UnableToApplyIncorrectInformationV2Code.PendingExecutionCreditorAccountOrIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment is pending execution. For reasons of regulatory requirements we request further information on the name and/or address of the creditor.
@@ -307,8 +289,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment is pending execution. For reasons of regulatory requirements we request further information on the name and/or address of the creditor."
     )]
-    PendingExecutionCreditorNameOrAddress =
-        UnableToApplyIncorrectInformationV2Code.PendingExecutionCreditorNameOrAddress, // same ordinal as derivation source for type conversions
+    PendingExecutionCreditorNameOrAddress = UnableToApplyIncorrectInformationV2Code.PendingExecutionCreditorNameOrAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment has been executed. For reasons of regulatory requirements we request further information on the account number or unique identification of the creditor.
@@ -319,8 +300,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment has been executed. For reasons of regulatory requirements we request further information on the account number or unique identification of the creditor."
     )]
-    PaymentExecutedCreditorAccountOrIdentification =
-        UnableToApplyIncorrectInformationV2Code.PaymentExecutedCreditorAccountOrIdentification, // same ordinal as derivation source for type conversions
+    PaymentExecutedCreditorAccountOrIdentification = UnableToApplyIncorrectInformationV2Code.PaymentExecutedCreditorAccountOrIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment has been executed. For reasons of regulatory requirements we request further information on the name and/or address of the creditor.
@@ -331,8 +311,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [Description(
         @"Payment has been executed. For reasons of regulatory requirements we request further information on the name and/or address of the creditor."
     )]
-    PaymentExecutedCreditorNameOrAddress =
-        UnableToApplyIncorrectInformationV2Code.PaymentExecutedCreditorNameOrAddress, // same ordinal as derivation source for type conversions
+    PaymentExecutedCreditorNameOrAddress = UnableToApplyIncorrectInformationV2Code.PaymentExecutedCreditorNameOrAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Amount in statement entry is incorrect.
@@ -377,8 +356,7 @@ public enum UnableToApplyIncorrectInformation4Code
     [EnumMember(Value = "IN37")]
     [IsoId("_hRURHkgsEeaGKYpLDboHPQ")]
     [Description(@"Instructing reimbursement agent is incorrect.")]
-    IncorrectInstructingReimbursementAgent =
-        UnableToApplyIncorrectInformationV2Code.IncorrectInstructingReimbursementAgent, // same ordinal as derivation source for type conversions
+    IncorrectInstructingReimbursementAgent = UnableToApplyIncorrectInformationV2Code.IncorrectInstructingReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor&apos;s address is incorrect.

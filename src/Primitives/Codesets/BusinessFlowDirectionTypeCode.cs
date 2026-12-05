@@ -26,7 +26,7 @@ public enum BusinessFlowDirectionTypeCode
     [EnumMember(Value = "ADLV")]
     [IsoId("_8y4J9_skEeCIi9ZETLBv8g")]
     [Description(@"Assets to be delivered.")]
-    AssetstoBeDelivered,
+    AssetstoBeDelivered = 1,
 
     /// <summary>
     /// Assets to be received.

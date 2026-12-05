@@ -24,7 +24,7 @@ public enum LegSwapTypeCode
     [EnumMember(Value = "PFPR")]
     [IsoId("_aeSh19p-Ed-ak6NoX_4Aeg_336256660")]
     [Description(@"Type of leg involved in a swap whose purpose is to exchange principal.")]
-    ParForPar,
+    ParForPar = 1,
 
     /// <summary>
     /// Type of leg involved in a swap whose purpose is to exchange price volatility.

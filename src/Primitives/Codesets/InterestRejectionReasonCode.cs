@@ -28,7 +28,7 @@ public enum InterestRejectionReasonCode
     [Description(
         @"Indicates whether the interest request is rejected due a value date difference."
     )]
-    ValueDate,
+    ValueDate = 1,
 
     /// <summary>
     /// Indicates whether the interest request is rejected due an interest amount difference.

@@ -26,7 +26,7 @@ public enum FloorLimitTypeCode
     [EnumMember(Value = "CRED")]
     [IsoId("_aqzT19p-Ed-ak6NoX_4Aeg_611309456")]
     [Description(@"Floor limit applies to credit entries.")]
-    Credit,
+    Credit = 1,
 
     /// <summary>
     /// Floor limit applies to debit entries.

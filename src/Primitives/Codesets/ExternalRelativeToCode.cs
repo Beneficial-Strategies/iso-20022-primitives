@@ -27,7 +27,7 @@ public enum ExternalRelativeToCode
     [EnumMember(Value = "GOOD")]
     [IsoId("_uQCDEPRYEeuLhpyIdtJzwg")]
     [Description(@"Percentage rate expressed relative to the value of goods.")]
-    ValueOfGoods,
+    ValueOfGoods = 1,
 
     /// <summary>
     /// Percentage rate expressed relative to the payment amount.

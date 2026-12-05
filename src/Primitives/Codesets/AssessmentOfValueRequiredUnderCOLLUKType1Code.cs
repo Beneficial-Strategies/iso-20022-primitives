@@ -20,20 +20,20 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum AssessmentOfValueRequiredUnderCOLLUKType1Code
 {
     /// <summary>
-    /// Assessement of value is not required.
-    /// Encoded/decoded by serializers as &quot;NSCO&quot;.
-    /// </summary>
-    [EnumMember(Value = "NSCO")]
-    [IsoId("")]
-    [Description(@"Assessement of value is not required.")]
-    No = AssessmentOfValueRequiredUnderCOLLUKTypeCode.No, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Assessement of value is required.
     /// Encoded/decoded by serializers as &quot;YSCO&quot;.
     /// </summary>
     [EnumMember(Value = "YSCO")]
-    [IsoId("")]
+    [IsoId("_M6RIcSuVEe6GGqp7D_oKtA")]
     [Description(@"Assessement of value is required.")]
     Yes = AssessmentOfValueRequiredUnderCOLLUKTypeCode.Yes, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Assessement of value is not required.
+    /// Encoded/decoded by serializers as &quot;NSCO&quot;.
+    /// </summary>
+    [EnumMember(Value = "NSCO")]
+    [IsoId("_NAOmgSuVEe6GGqp7D_oKtA")]
+    [Description(@"Assessement of value is not required.")]
+    No = AssessmentOfValueRequiredUnderCOLLUKTypeCode.No, // same ordinal as derivation source for type conversions
 }

@@ -11,29 +11,29 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ActivationStatus2Code")]
+[IsoId("_Z1bfsJwuEe-XpuX9q9xjLg")]
 [Description(@"Status of a configuration.")]
 [DerivedFrom(typeof(ActivationStatusCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ActivationStatus2Code>))]
 public enum ActivationStatus2Code
 {
     /// <summary>
-    /// The configuration update has failed.
-    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FAIL")]
-    [IsoId("_ActivationStatus2Code_Fail")]
-    [Description(@"The configuration update has failed.")]
-    Fail = ActivationStatusCode.Fail,
-
-    /// <summary>
     /// The configuration download was successful and is now awaiting a future activation date.
     /// Encoded/decoded by serializers as &quot;WACT&quot;.
     /// </summary>
     [EnumMember(Value = "WACT")]
-    [IsoId("_ActivationStatus2Code_AwaitingActivation")]
+    [IsoId("_mV40IcEQEe-MiKrW3VQ1Sg")]
     [Description(
         @"The configuration download was successful and is now awaiting a future activation date."
     )]
-    AwaitingActivation = ActivationStatusCode.AwaitingActivation,
+    AwaitingActivation = ActivationStatusCode.AwaitingActivation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// The configuration update has failed.
+    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FAIL")]
+    [IsoId("_mV40I8EQEe-MiKrW3VQ1Sg")]
+    [Description(@"The configuration update has failed.")]
+    Fail = ActivationStatusCode.Fail, // same ordinal as derivation source for type conversions
 }

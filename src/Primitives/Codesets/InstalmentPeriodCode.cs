@@ -24,7 +24,7 @@ public enum InstalmentPeriodCode
     [EnumMember(Value = "MNTH")]
     [IsoId("_ji469duTEei2qvU6FBLZYA")]
     [Description(@"Monthly instalment period.")]
-    Monthly,
+    Monthly = 1,
 
     /// <summary>
     /// Annual instalment period.

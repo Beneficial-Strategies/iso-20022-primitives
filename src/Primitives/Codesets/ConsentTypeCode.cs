@@ -24,7 +24,7 @@ public enum ConsentTypeCode
     [EnumMember(Value = "CTRM")]
     [IsoId("_-6d_4CHmEeOQ7qT4JUI53A")]
     [Description(@"Change in the terms and conditions of the bond.")]
-    ChangeInTerms,
+    ChangeInTerms = 1,
 
     /// <summary>
     /// Change in the due and payable conditions.

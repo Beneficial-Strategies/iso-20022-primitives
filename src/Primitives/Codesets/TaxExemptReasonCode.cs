@@ -30,7 +30,7 @@ public enum TaxExemptReasonCode
     [EnumMember(Value = "NONE")]
     [IsoId("_YhkWcdp-Ed-ak6NoX_4Aeg_1468189283")]
     [Description(@"Account is not tax exempt.")]
-    None,
+    None = 1,
 
     /// <summary>
     /// Maxi Individual Savings Account (ISA). Account is an ISA with a single ISA manager that may contain cash, stocks and shares, investment funds and life assurance up to the prescribed annual subscription limit (required for UK). The Maxi ISA allows an investor to save all three of the different elements of ISA investments that are allowed, with one savings institution in a single account.

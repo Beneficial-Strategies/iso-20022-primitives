@@ -26,7 +26,7 @@ public enum ProfileTypeCode
     [Description(
         @"Trading system of federal securities in the retail market directly to the investor. The operation can be performed directly over the Internet."
     )]
-    Treasury,
+    Treasury = 1,
 
     /// <summary>
     /// Investors operating through algorithms and send orders automatically according to the strategies defined by their managers. Through this access model, the participants of these servers are hosted primarily within the premises of Brazilian Market and significantly reduce the time of submission of offers to trading systems.

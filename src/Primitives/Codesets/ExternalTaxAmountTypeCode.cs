@@ -28,7 +28,7 @@ public enum ExternalTaxAmountTypeCode
     [EnumMember(Value = "CITY")]
     [IsoId("_uMAeufRYEeuLhpyIdtJzwg")]
     [Description(@"Tax accessed by city jurisdications within a country.")]
-    CityTax,
+    CityTax = 1,
 
     /// <summary>
     /// Tax accessed by county jurisdications within a country.

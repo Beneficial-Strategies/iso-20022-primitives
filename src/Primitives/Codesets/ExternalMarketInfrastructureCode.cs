@@ -28,7 +28,7 @@ public enum ExternalMarketInfrastructureCode
     [EnumMember(Value = "ABE")]
     [IsoId("_uiNYNvRYEeuLhpyIdtJzwg")]
     [Description(@"EBA Euro1/Step1.")]
-    EBAEuro1Step1,
+    EBAEuro1Step1 = 1,
 
     /// <summary>
     /// Automated Clearing House. Payment system that clears cash transfers and settles the proceeds in a lump sum, usually on a multilateral netting basis.

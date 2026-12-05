@@ -30,7 +30,7 @@ public enum InstructionRejectionReasonV2Code
     [EnumMember(Value = "ACKA")]
     [IsoId("_IWfw3g-xEeuE0Pnt-OcNOA")]
     [Description(@"Acknowledgement must be agreed.")]
-    AcknowledgementNotAgreed,
+    AcknowledgementNotAgreed = 1,
 
     /// <summary>
     /// Acknowledgment indicator is missing.

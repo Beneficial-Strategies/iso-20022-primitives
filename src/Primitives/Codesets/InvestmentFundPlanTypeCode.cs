@@ -24,7 +24,7 @@ public enum InvestmentFundPlanTypeCode
     [EnumMember(Value = "INVP")]
     [IsoId("_xwSXgF9BEeicg40_9gK9vQ")]
     [Description(@"Savings investment plan.")]
-    SavingsInvestmentPlan,
+    SavingsInvestmentPlan = 1,
 
     /// <summary>
     /// Withdrawal plan.

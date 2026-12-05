@@ -24,7 +24,7 @@ public enum CorporateTaxTypeCode
     [EnumMember(Value = "CORP")]
     [IsoId("_tID-oP4zEeix6ug6HlF6IQ")]
     [Description(@"Corporate")]
-    Corporate,
+    Corporate = 1,
 
     /// <summary>
     /// Small Business

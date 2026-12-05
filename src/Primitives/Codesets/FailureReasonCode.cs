@@ -13,16 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TUmCFQEcEeCQm6a_G2yO_w_-1240682578")]
 [Description(@"List of incidents happening during the transaction.")]
-[Derivations(
-    typeof(FailureReason7Code),
-    typeof(FailureReason1Code),
-    typeof(FailureReason8Code),
-    typeof(FailureReason2Code),
-    typeof(FailureReason4Code),
-    typeof(FailureReason6Code),
-    typeof(FailureReason3Code),
-    typeof(FailureReason5Code)
-)]
+[Derivations(typeof(FailureReason1Code), typeof(FailureReason2Code), typeof(FailureReason3Code), typeof(FailureReason4Code), typeof(FailureReason5Code), typeof(FailureReason6Code), typeof(FailureReason7Code), typeof(FailureReason8Code), typeof(FailureReason9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FailureReasonCode>))]
 public enum FailureReasonCode
 {
@@ -35,7 +26,7 @@ public enum FailureReasonCode
     [Description(
         @"Customer cancellation, for example removing the card before the end of the transaction."
     )]
-    CustomerCancel,
+    CustomerCancel = 1,
 
     /// <summary>
     /// Suspected malfunction.
@@ -278,67 +269,13 @@ public enum FailureReasonCode
     CustomerTimeOut,
 
     /// <summary>
-    /// Following a cash dispense operation the consumer forgot to take the returned notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is known as the device was able to count the notes retracted.
-    /// Encoded/decoded by serializers as &quot;CFGC&quot;.
+    /// The ATM Manager has sent an ATMReject message in response to an authorisation request.
+    /// Encoded/decoded by serializers as &quot;RJCT&quot;.
     /// </summary>
-    [EnumMember(Value = "CFGC")]
-    [IsoId("_AxkK4Jw0Ee--557UVrMuSQ")]
-    [Description(@"Following a cash dispense operation the consumer forgot to take the returned notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is known as the device was able to count the notes retracted.")]
-    CashDispenserRetractCounted,
-
-    /// <summary>
-    /// Following a cash dispense operation the consumer forgot to take the notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is unknown.
-    /// Encoded/decoded by serializers as &quot;CHFG&quot;.
-    /// </summary>
-    [EnumMember(Value = "CHFG")]
-    [IsoId("_0EOVkJwzEe--557UVrMuSQ")]
-    [Description(@"Following a cash dispense operation the consumer forgot to take the notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is unknown.")]
-    CashDispenserRetract,
-
-    /// <summary>
-    /// Following cheques being returned, on a cheque deposit operation, the consumer forgot to take the returned cheques, causing them to be retracted. The number of cheques retracted is unknown.
-    /// Encoded/decoded by serializers as &quot;CQFG&quot;.
-    /// </summary>
-    [EnumMember(Value = "CQFG")]
-    [IsoId("_8hI3gJwzEe--557UVrMuSQ")]
-    [Description(@"Following cheques being returned, on a cheque deposit operation, the consumer forgot to take the returned cheques, causing them to be retracted. The number of cheques retracted is unknown.")]
-    ChequeDepositRetract,
-
-    /// <summary>
-    /// Cheques have been retained by the terminal since it has been unable to return them.
-    /// Encoded/decoded by serializers as &quot;CQRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "CQRT")]
-    [IsoId("_RpaRwJw0Ee--557UVrMuSQ")]
-    [Description(@"Cheques have been retained by the terminal since it has been unable to return them.")]
-    ChequesRetained,
-
-    /// <summary>
-    /// Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is unknown.
-    /// Encoded/decoded by serializers as &quot;DCFG&quot;.
-    /// </summary>
-    [EnumMember(Value = "DCFG")]
-    [IsoId("_4Sqr8JwzEe--557UVrMuSQ")]
-    [Description(@"Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is unknown.")]
-    CashDepositRetract,
-
-    /// <summary>
-    /// Cash has been retained by the terminal since it has been unable to return it.
-    /// Encoded/decoded by serializers as &quot;DCRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DCRT")]
-    [IsoId("_Na8tQJw0Ee--557UVrMuSQ")]
-    [Description(@"Cash has been retained by the terminal since it has been unable to return it.")]
-    DepositsRetained,
-
-    /// <summary>
-    /// Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is known as the device was able to count the notes retracted.
-    /// Encoded/decoded by serializers as &quot;DFGC&quot;.
-    /// </summary>
-    [EnumMember(Value = "DFGC")]
-    [IsoId("_E-CyYJw0Ee--557UVrMuSQ")]
-    [Description(@"Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is known as the device was able to count the notes retracted.")]
-    CashDepositRetractCounted,
+    [EnumMember(Value = "RJCT")]
+    [IsoId("_nY2PIJwzEe--557UVrMuSQ")]
+    [Description(@"The ATM Manager has sent an ATMReject message in response to an authorisation request.")]
+    Reject,
 
     /// <summary>
     /// The ATM Manager has sent a response message in response to an authorisation request where some of its required elements were badly formatted (for example an integer value where a dateTime value was expected).
@@ -350,6 +287,60 @@ public enum FailureReasonCode
     FormatError,
 
     /// <summary>
+    /// The ATM Manager has sent a response message in response to an authorisation request where some of its required elements were invalid (for example an incorrect ExchangeIdentifier).
+    /// Encoded/decoded by serializers as &quot;VLTE&quot;.
+    /// </summary>
+    [EnumMember(Value = "VLTE")]
+    [IsoId("_v1vi8JwzEe--557UVrMuSQ")]
+    [Description(@"The ATM Manager has sent a response message in response to an authorisation request where some of its required elements were invalid (for example an incorrect ExchangeIdentifier).")]
+    ValidationError,
+
+    /// <summary>
+    /// Following a cash dispense operation the consumer forgot to take the notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is unknown.
+    /// Encoded/decoded by serializers as &quot;CHFG&quot;.
+    /// </summary>
+    [EnumMember(Value = "CHFG")]
+    [IsoId("_0EOVkJwzEe--557UVrMuSQ")]
+    [Description(@"Following a cash dispense operation the consumer forgot to take the notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is unknown.")]
+    CashDispenserRetract,
+
+    /// <summary>
+    /// Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is unknown.
+    /// Encoded/decoded by serializers as &quot;DCFG&quot;.
+    /// </summary>
+    [EnumMember(Value = "DCFG")]
+    [IsoId("_4Sqr8JwzEe--557UVrMuSQ")]
+    [Description(@"Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is unknown.")]
+    CashDepositRetract,
+
+    /// <summary>
+    /// Following cheques being returned, on a cheque deposit operation, the consumer forgot to take the returned cheques, causing them to be retracted. The number of cheques retracted is unknown.
+    /// Encoded/decoded by serializers as &quot;CQFG&quot;.
+    /// </summary>
+    [EnumMember(Value = "CQFG")]
+    [IsoId("_8hI3gJwzEe--557UVrMuSQ")]
+    [Description(@"Following cheques being returned, on a cheque deposit operation, the consumer forgot to take the returned cheques, causing them to be retracted. The number of cheques retracted is unknown.")]
+    ChequeDepositRetract,
+
+    /// <summary>
+    /// Following a cash dispense operation the consumer forgot to take the returned notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is known as the device was able to count the notes retracted.
+    /// Encoded/decoded by serializers as &quot;CFGC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CFGC")]
+    [IsoId("_AxkK4Jw0Ee--557UVrMuSQ")]
+    [Description(@"Following a cash dispense operation the consumer forgot to take the returned notes, which have subsequently been retracted following a Present time-out. The number of notes retracted is known as the device was able to count the notes retracted.")]
+    CashDispenserRetractCounted,
+
+    /// <summary>
+    /// Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is known as the device was able to count the notes retracted.
+    /// Encoded/decoded by serializers as &quot;DFGC&quot;.
+    /// </summary>
+    [EnumMember(Value = "DFGC")]
+    [IsoId("_E-CyYJw0Ee--557UVrMuSQ")]
+    [Description(@"Following a cash return, on a deposit operation, the consumer forgot to take the returned notes, causing them to be retracted. The number of notes retracted is known as the device was able to count the notes retracted.")]
+    CashDepositRetractCounted,
+
+    /// <summary>
     /// Following cheques being returned, on a cheque deposit operation, the consumer forgot to take the returned cheques, causing them to be retracted. The number of cheques retracted is known as the device was able to count the cheques retracted.
     /// Encoded/decoded by serializers as &quot;QFGC&quot;.
     /// </summary>
@@ -359,13 +350,22 @@ public enum FailureReasonCode
     ChequeDepositRetractCounted,
 
     /// <summary>
-    /// The ATM Manager has sent an ATMReject message in response to an authorisation request.
-    /// Encoded/decoded by serializers as &quot;RJCT&quot;.
+    /// Cash has been retained by the terminal since it has been unable to return it.
+    /// Encoded/decoded by serializers as &quot;DCRT&quot;.
     /// </summary>
-    [EnumMember(Value = "RJCT")]
-    [IsoId("_nY2PIJwzEe--557UVrMuSQ")]
-    [Description(@"The ATM Manager has sent an ATMReject message in response to an authorisation request.")]
-    Reject,
+    [EnumMember(Value = "DCRT")]
+    [IsoId("_Na8tQJw0Ee--557UVrMuSQ")]
+    [Description(@"Cash has been retained by the terminal since it has been unable to return it.")]
+    DepositsRetained,
+
+    /// <summary>
+    /// Cheques have been retained by the terminal since it has been unable to return them.
+    /// Encoded/decoded by serializers as &quot;CQRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CQRT")]
+    [IsoId("_RpaRwJw0Ee--557UVrMuSQ")]
+    [Description(@"Cheques have been retained by the terminal since it has been unable to return them.")]
+    ChequesRetained,
 
     /// <summary>
     /// The ATM has restarted.
@@ -375,13 +375,4 @@ public enum FailureReasonCode
     [IsoId("_6l7UUKjyEe--FqfI7l8ySw")]
     [Description(@"The ATM has restarted.")]
     Restart,
-
-    /// <summary>
-    /// The ATM Manager has sent a response message in response to an authorisation request where some of its required elements were invalid (for example an incorrect ExchangeIdentifier).
-    /// Encoded/decoded by serializers as &quot;VLTE&quot;.
-    /// </summary>
-    [EnumMember(Value = "VLTE")]
-    [IsoId("_v1vi8JwzEe--557UVrMuSQ")]
-    [Description(@"The ATM Manager has sent a response message in response to an authorisation request where some of its required elements were invalid (for example an incorrect ExchangeIdentifier).")]
-    ValidationError,
 }

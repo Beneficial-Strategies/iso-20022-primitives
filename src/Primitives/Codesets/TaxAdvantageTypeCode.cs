@@ -24,7 +24,7 @@ public enum TaxAdvantageTypeCode
     [EnumMember(Value = "CGST")]
     [IsoId("_Eovz4Ff2EeOuDtoQo1qilA")]
     [Description(@"Tax advantage type is: Concessional Goods and Services Tax.")]
-    ConcessionalGST,
+    ConcessionalGST = 1,
 
     /// <summary>
     /// Tax advantage type is not applicable.

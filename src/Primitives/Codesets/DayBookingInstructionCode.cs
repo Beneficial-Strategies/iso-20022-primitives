@@ -24,7 +24,7 @@ public enum DayBookingInstructionCode
     [EnumMember(Value = "AUTO")]
     [IsoId("_ay2ckNp-Ed-ak6NoX_4Aeg_335336067")]
     [Description(@"Can trigger booking without reference to the order initiator.")]
-    Auto,
+    Auto = 1,
 
     /// <summary>
     /// Speak with order initiator before booking.

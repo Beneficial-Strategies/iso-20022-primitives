@@ -26,7 +26,7 @@ public enum KnowYourCustomerCheckTypeCode
     [EnumMember(Value = "ORDN")]
     [IsoId("_pgZWYBRxEeOKWo1NF21OVw")]
     [Description(@"Ordinary check, typically carried out on standard accounts.")]
-    Ordinary,
+    Ordinary = 1,
 
     /// <summary>
     /// Simple check, typically carried out on accounts that have a low risk of anti-money laundering, such as an account owned by a financial institution.

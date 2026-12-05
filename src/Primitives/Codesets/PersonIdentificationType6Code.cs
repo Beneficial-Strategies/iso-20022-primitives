@@ -73,8 +73,7 @@ public enum PersonIdentificationType6Code
     [Description(
         @"National registration identification number. In Singapore this is known as the NRIC."
     )]
-    NationalRegistrationIdentificationNumber =
-        PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
+    NationalRegistrationIdentificationNumber = PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Another type of identification type.
@@ -137,8 +136,7 @@ public enum PersonIdentificationType6Code
     [EnumMember(Value = "ATIN")]
     [IsoId("_7sydoWXEEeSrv8256XoCZg")]
     [Description(@"Temporary tax processing number (used in the domestic adoption of a child).")]
-    AdoptionTaxpayerIdentificationNumber =
-        PersonIdentificationTypeCode.AdoptionTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
+    AdoptionTaxpayerIdentificationNumber = PersonIdentificationTypeCode.AdoptionTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Generic tax identification number.
@@ -156,6 +154,5 @@ public enum PersonIdentificationType6Code
     [EnumMember(Value = "ITIN")]
     [IsoId("_9sJGQWXEEeSrv8256XoCZg")]
     [Description(@"Tax processing number.")]
-    IndividualTaxpayerIdentificationNumber =
-        PersonIdentificationTypeCode.IndividualTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
+    IndividualTaxpayerIdentificationNumber = PersonIdentificationTypeCode.IndividualTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
 }

@@ -26,7 +26,7 @@ public enum TaxEfficientProductTypeCode
     [Description(
         @"Stocks and shares individual savings account. In the UK, this is known as a stocks and shares ISA."
     )]
-    StocksAndShares,
+    StocksAndShares = 1,
 
     /// <summary>
     /// Junior stocks and shares individual savings account. In the UK, this is known as a stocks and shares  JISA.

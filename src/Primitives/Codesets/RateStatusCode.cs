@@ -24,7 +24,7 @@ public enum RateStatusCode
     [EnumMember(Value = "ACTU")]
     [IsoId("_ZY_tt9p-Ed-ak6NoX_4Aeg_626942051")]
     [Description(@"Rate is actual.")]
-    ActualRate,
+    ActualRate = 1,
 
     /// <summary>
     /// Rate is indicative.

@@ -29,7 +29,7 @@ public enum ReorganisationTransactionTypeCode
     [EnumMember(Value = "PROT")]
     [IsoId("_iUhnMMU9EeeWeZMpNX1JUQ")]
     [Description(@"Reorganisation is a protect transaction type.")]
-    ProtectTransaction,
+    ProtectTransaction = 1,
 
     /// <summary>
     /// Reorganisation is a cover protect transaction type.

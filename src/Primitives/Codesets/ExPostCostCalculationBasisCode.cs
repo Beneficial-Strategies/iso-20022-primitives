@@ -24,7 +24,7 @@ public enum ExPostCostCalculationBasisCode
     [EnumMember(Value = "ROLL")]
     [IsoId("_sQ4xkJ9XEeqxTNfi5y7ywQ")]
     [Description(@"Basis for cost calculation is rolling, that is, the last twelve months.")]
-    RollingBasis,
+    RollingBasis = 1,
 
     /// <summary>
     /// Basic for cost calculation is fixed, that is calendar year.

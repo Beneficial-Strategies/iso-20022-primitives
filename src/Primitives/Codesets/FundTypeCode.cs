@@ -29,7 +29,7 @@ public enum FundTypeCode
     [Description(
         @"Fund of which at least one unit or share class is traded throughout the day on at|least one trading venue and with at least one market maker which takes action to ensure that the price of its units or shares on the trading venue does not vary significantly from its net asset value and, where applicable, from its indicative net asset value.||"
     )]
-    ExchangeTradedFund,
+    ExchangeTradedFund = 1,
 
     /// <summary>
     /// Indication that a fund is a public debt constant net asset value money market fund, low volatility net asset value money market fund or variable net asset value money market fund.

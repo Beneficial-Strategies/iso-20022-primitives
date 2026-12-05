@@ -24,7 +24,7 @@ public enum SecuritiesPaymentStatusCode
     [EnumMember(Value = "FULL")]
     [IsoId("_ZFx2wtp-Ed-ak6NoX_4Aeg_274626433")]
     [Description(@"Security is fully paid.")]
-    FullyPaid,
+    FullyPaid = 1,
 
     /// <summary>
     /// Security is nill paid.

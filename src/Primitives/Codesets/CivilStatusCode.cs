@@ -24,7 +24,7 @@ public enum CivilStatusCode
     [EnumMember(Value = "SING")]
     [IsoId("_L0NugCChEeWJd9HF2tO7BA")]
     [Description(@"Person is single.")]
-    Single,
+    Single = 1,
 
     /// <summary>
     /// Person is married.

@@ -26,7 +26,7 @@ public enum TerminalIntegrationCategoryCode
     [EnumMember(Value = "MPOI")]
     [IsoId("_qt9Mq2XOEem9Y55YJ70L8g")]
     [Description(@"Multiple terminals linked to a unique sale terminal.")]
-    MultiplePOITerminal,
+    MultiplePOITerminal = 1,
 
     /// <summary>
     /// Terminal serving multiple sale terminals.

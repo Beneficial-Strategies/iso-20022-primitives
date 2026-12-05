@@ -27,7 +27,7 @@ public enum UnitOfMeasure2Code
     [EnumMember(Value = "KGM")]
     [IsoId("_Y2SCN9p-Ed-ak6NoX_4Aeg_-481523840")]
     [Description(@"Basic unit of mass in the SI system, 1000 grams.")]
-    Kilogram,
+    Kilogram = 1,
 
     /// <summary>
     /// Unit of count defining the number of items regarded as separate units.

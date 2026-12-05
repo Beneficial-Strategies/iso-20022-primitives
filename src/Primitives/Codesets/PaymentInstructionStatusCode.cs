@@ -24,7 +24,7 @@ public enum PaymentInstructionStatusCode
     [EnumMember(Value = "ACPD")]
     [IsoId("_Zzq3iNp-Ed-ak6NoX_4Aeg_-1407038166")]
     [Description(@"Transaction has been accepted by the clearing agent.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Transaction has been validated by the clearing agent.

@@ -54,15 +54,6 @@ public enum SettlementTransactionCondition19Code
     Clean = SettlementTransactionConditionCode.Clean, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Taxable financial instruments are to be settled.
-    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DIRT")]
-    [IsoId("_rcIOofIQEfCMaqDZ_tShqQ")]
-    [Description(@"Taxable financial instruments are to be settled.")]
-    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Matching receipt instruction not required (only for concerned international or national central securities depositories).
     /// Encoded/decoded by serializers as &quot;DLWM&quot;.
     /// </summary>
@@ -70,6 +61,15 @@ public enum SettlementTransactionCondition19Code
     [IsoId("_rYQbQfIQEfCMaqDZ_tShqQ")]
     [Description(@"Matching receipt instruction not required (only for concerned international or national central securities depositories).")]
     DeliveryWithoutMatching = SettlementTransactionConditionCode.DeliveryWithoutMatching, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Taxable financial instruments are to be settled.
+    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIRT")]
+    [IsoId("_rcIOofIQEfCMaqDZ_tShqQ")]
+    [Description(@"Taxable financial instruments are to be settled.")]
+    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement transactions relates to drawn securities.
@@ -153,15 +153,6 @@ public enum SettlementTransactionCondition19Code
     Physical = SettlementTransactionConditionCode.Physical, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
-    /// Encoded/decoded by serializers as &quot;RESI&quot;.
-    /// </summary>
-    [EnumMember(Value = "RESI")]
-    [IsoId("_vCwXEfIQEfCMaqDZ_tShqQ")]
-    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
-    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Collateral position is available for other purposes (for example, onwards delivery).
     /// Encoded/decoded by serializers as &quot;RHYP&quot;.
     /// </summary>
@@ -178,6 +169,15 @@ public enum SettlementTransactionCondition19Code
     [IsoId("_u-rIUfIQEfCMaqDZ_tShqQ")]
     [Description(@"Relates to a transaction that is for reporting purposes only.")]
     Reporting = SettlementTransactionConditionCode.Reporting, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
+    /// Encoded/decoded by serializers as &quot;RESI&quot;.
+    /// </summary>
+    [EnumMember(Value = "RESI")]
+    [IsoId("_vCwXEfIQEfCMaqDZ_tShqQ")]
+    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
+    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is used for short sale orders.

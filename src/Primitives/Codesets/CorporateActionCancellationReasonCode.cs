@@ -24,7 +24,7 @@ public enum CorporateActionCancellationReasonCode
     [EnumMember(Value = "PROC")]
     [IsoId("_bCpMF9p-Ed-ak6NoX_4Aeg_401443465")]
     [Description(@"Cancellation due to a processing error.")]
-    Processing,
+    Processing = 1,
 
     /// <summary>
     /// Cancellation due to the corporate action event being cancelled by the issuer.

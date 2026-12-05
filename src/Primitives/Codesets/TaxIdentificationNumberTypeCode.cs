@@ -24,7 +24,7 @@ public enum TaxIdentificationNumberTypeCode
     [EnumMember(Value = "GTIN")]
     [IsoId("_WVR24AhJEeSUPbC7DbLJpQ")]
     [Description(@"Tax identification number.")]
-    TaxIdentificationNumber,
+    TaxIdentificationNumber = 1,
 
     /// <summary>
     /// Global intermediary tax identification number.

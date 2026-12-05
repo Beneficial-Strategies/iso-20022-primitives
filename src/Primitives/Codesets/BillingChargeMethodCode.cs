@@ -26,7 +26,7 @@ public enum BillingChargeMethodCode
     [Description(
         @"Charge is calculated as the product of volume times unit price. This is the default value."
     )]
-    UnitPriced,
+    UnitPriced = 1,
 
     /// <summary>
     /// Service is specifically identified as a stamp duty for accounting purposes. The charge is calculated as the product of volume times unit price.

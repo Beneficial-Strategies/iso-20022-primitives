@@ -24,7 +24,7 @@ public enum AllegementRemovalReason1Code
     [EnumMember(Value = "CANC")]
     [IsoId("_AzKcwd8kEe-NrtAAlrBEgQ")]
     [Description(@"Allegement removed as the counterparty has cancelled its instruction.")]
-    Cancelled = AllegementRemovalReasonCode.Cancelled,
+    Cancelled = AllegementRemovalReasonCode.Cancelled, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Allegement removed as a matching instruction has been received.
@@ -33,5 +33,5 @@ public enum AllegementRemovalReason1Code
     [EnumMember(Value = "REMO")]
     [IsoId("_A5NaYt8kEe-NrtAAlrBEgQ")]
     [Description(@"Allegement removed as a matching instruction has been received.")]
-    Removed = AllegementRemovalReasonCode.Removed,
+    Removed = AllegementRemovalReasonCode.Removed, // same ordinal as derivation source for type conversions
 }

@@ -24,7 +24,7 @@ public enum PresentationPartyCode
     [EnumMember(Value = "EXCN")]
     [IsoId("_miKJ0HydEeGWJuGCfvwOsQ")]
     [Description(@"Presentation made exclusively to the confirmer.")]
-    ExclusiveConfirmer,
+    ExclusiveConfirmer = 1,
 
     /// <summary>
     /// Presentation made exclusively to the issuer.

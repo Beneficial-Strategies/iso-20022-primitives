@@ -24,8 +24,7 @@ public enum InvestmentNeed1Code
     [EnumMember(Value = "ESGO")]
     [IsoId("_-DCJ8TcdEeidBoT_PugKiA")]
     [Description(@"Investment need is for environmental social corporate governance.|")]
-    EnvironmentalSocialCorporateGovernance =
-        InvestmentNeedCode.EnvironmentalSocialCorporateGovernance, // same ordinal as derivation source for type conversions
+    EnvironmentalSocialCorporateGovernance = InvestmentNeedCode.EnvironmentalSocialCorporateGovernance, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Investment need is for ethical investment.

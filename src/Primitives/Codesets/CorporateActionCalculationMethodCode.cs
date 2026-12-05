@@ -24,7 +24,7 @@ public enum CorporateActionCalculationMethodCode
     [EnumMember(Value = "PROR")]
     [IsoId("_bCgCKNp-Ed-ak6NoX_4Aeg_833244970")]
     [Description(@"Pro-rata for drawings.")]
-    ProRata,
+    ProRata = 1,
 
     /// <summary>
     /// Lottery for drawings.

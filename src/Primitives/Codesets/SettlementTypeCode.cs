@@ -24,7 +24,7 @@ public enum SettlementTypeCode
     [EnumMember(Value = "PRIN")]
     [IsoId("_ZOREYtp-Ed-ak6NoX_4Aeg_-149211342")]
     [Description(@"Option trade is settled as principal.")]
-    Principal,
+    Principal = 1,
 
     /// <summary>
     /// Option trade is netted off against another trade.

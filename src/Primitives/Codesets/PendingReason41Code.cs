@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PendingReason41Code
 {
     /// <summary>
-    /// Additional documents requested missing.
-    /// Encoded/decoded by serializers as &quot;ADDM&quot;.
-    /// </summary>
-    [EnumMember(Value = "ADDM")]
-    [IsoId("d69aafda-2bae-41e9-9217-c7cdce5c364e")]
-    [Description(@"Additional documents requested missing.")]
-    AdditionalDocumentationMissing = PendingFailingReasonV4Code.AdditionalDocumentationMissing, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Instruction was received after the account servicer's deadline. It will be managed as per the bilateral service agreement between the account servicer and account owner.
     /// Encoded/decoded by serializers as &quot;ADEA&quot;.
     /// </summary>
@@ -38,13 +29,13 @@ public enum PendingReason41Code
     AccountServicerDeadlineMissed = PendingFailingReasonV4Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Quantity of financial instruments does not match.
-    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
+    /// Additional documents requested missing.
+    /// Encoded/decoded by serializers as &quot;ADDM&quot;.
     /// </summary>
-    [EnumMember(Value = "DQUA")]
-    [IsoId("f01d8be8-c3f3-4c99-b15d-e5e87d12b4e8")]
-    [Description(@"Quantity of financial instruments does not match.")]
-    QuantityDisagreement = PendingFailingReasonV4Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "ADDM")]
+    [IsoId("d69aafda-2bae-41e9-9217-c7cdce5c364e")]
+    [Description(@"Additional documents requested missing.")]
+    AdditionalDocumentationMissing = PendingFailingReasonV4Code.AdditionalDocumentationMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deadline to register is missed.
@@ -56,15 +47,6 @@ public enum PendingReason41Code
     DeadlineToRegisterMissed = PendingFailingReasonV4Code.DeadlineToRegisterMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Pending receipt of beneficiary owner details.
-    /// Encoded/decoded by serializers as &quot;FULL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FULL")]
-    [IsoId("dcdc8ed5-3b06-45e6-8acb-4d32b34ed376")]
-    [Description(@"Pending receipt of beneficiary owner details.")]
-    PendingBeneficiaryOwnerDetails = PendingFailingReasonV4Code.PendingBeneficiaryOwnerDetails, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Instruction was received prior to entitlement date.
     /// Encoded/decoded by serializers as &quot;IPED&quot;.
     /// </summary>
@@ -74,15 +56,6 @@ public enum PendingReason41Code
     InstructionPriorToEntitlementDate = PendingFailingReasonV4Code.InstructionPriorToEntitlementDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Missing or invalid power of attorney.
-    /// Encoded/decoded by serializers as &quot;IPOA&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPOA")]
-    [IsoId("3360c645-736a-40bd-a64d-c25a13628c4d")]
-    [Description(@"Missing or invalid power of attorney.")]
-    MissingOrInvalidPOA = PendingFailingReasonV4Code.MissingOrInvalidPOA, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Position is less than required threshold.
     /// Encoded/decoded by serializers as &quot;IPOS&quot;.
     /// </summary>
@@ -90,15 +63,6 @@ public enum PendingReason41Code
     [IsoId("cd984b28-8410-4569-9714-1d5cdaceeffb")]
     [Description(@"Position is less than required threshold.")]
     InsufficientThresholdPosition = PendingFailingReasonV4Code.InsufficientThresholdPosition, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Invalid registration discrepancy.
-    /// Encoded/decoded by serializers as &quot;IREG&quot;.
-    /// </summary>
-    [EnumMember(Value = "IREG")]
-    [IsoId("482cbfb5-4c36-40e2-bfa7-eb9444935c8d")]
-    [Description(@"Invalid registration discrepancy.")]
-    RegistrationDiscrepancy = PendingFailingReasonV4Code.RegistrationDiscrepancy, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient financial instruments in your account.
@@ -119,6 +83,15 @@ public enum PendingReason41Code
     MarketDeadlineMissed = PendingFailingReasonV4Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Missing or invalid power of attorney.
+    /// Encoded/decoded by serializers as &quot;IPOA&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPOA")]
+    [IsoId("3360c645-736a-40bd-a64d-c25a13628c4d")]
+    [Description(@"Missing or invalid power of attorney.")]
+    MissingOrInvalidPOA = PendingFailingReasonV4Code.MissingOrInvalidPOA, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Insufficient or no registered position.
     /// Encoded/decoded by serializers as &quot;NPOS&quot;.
     /// </summary>
@@ -135,6 +108,15 @@ public enum PendingReason41Code
     [IsoId("31801b89-e664-4cb3-aa9a-746034b4f055")]
     [Description(@"Other. See Narrative.")]
     Other = PendingFailingReasonV4Code.Other, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Pending receipt of beneficiary owner details.
+    /// Encoded/decoded by serializers as &quot;FULL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FULL")]
+    [IsoId("dcdc8ed5-3b06-45e6-8acb-4d32b34ed376")]
+    [Description(@"Pending receipt of beneficiary owner details.")]
+    PendingBeneficiaryOwnerDetails = PendingFailingReasonV4Code.PendingBeneficiaryOwnerDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction is pending receipt of securities, for example, from a purchase or loan.
@@ -155,4 +137,22 @@ public enum PendingReason41Code
     [IsoId("44ac464c-d5bb-42a2-b9e4-049384f1faa2")]
     [Description(@"Invalid Proxy Information.")]
     ProxyCardDiscrepancy = PendingFailingReasonV4Code.ProxyCardDiscrepancy, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Quantity of financial instruments does not match.
+    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
+    /// </summary>
+    [EnumMember(Value = "DQUA")]
+    [IsoId("f01d8be8-c3f3-4c99-b15d-e5e87d12b4e8")]
+    [Description(@"Quantity of financial instruments does not match.")]
+    QuantityDisagreement = PendingFailingReasonV4Code.QuantityDisagreement, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Invalid registration discrepancy.
+    /// Encoded/decoded by serializers as &quot;IREG&quot;.
+    /// </summary>
+    [EnumMember(Value = "IREG")]
+    [IsoId("482cbfb5-4c36-40e2-bfa7-eb9444935c8d")]
+    [Description(@"Invalid registration discrepancy.")]
+    RegistrationDiscrepancy = PendingFailingReasonV4Code.RegistrationDiscrepancy, // same ordinal as derivation source for type conversions
 }

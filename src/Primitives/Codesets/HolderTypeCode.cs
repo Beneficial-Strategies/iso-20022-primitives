@@ -26,7 +26,7 @@ public enum HolderTypeCode
     [Description(
         @"Holder is the transferee party. The transferee party may also be known as the acquiring party."
     )]
-    Transferee,
+    Transferee = 1,
 
     /// <summary>
     /// Holder is the transferor party. The transferee party may also be known as the ceding party.

@@ -24,7 +24,7 @@ public enum ExchangeRateType3Code
     [EnumMember(Value = "SELL")]
     [IsoId("_blL_0SH2EfCkq6-p7S3J1Q")]
     [Description(@"Exchange rate is the Sell rate.")]
-    Sell = ExchangeRateTypeCode.Sell,
+    Sell = ExchangeRateTypeCode.Sell, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Exchange rate is the Middle rate.
@@ -33,7 +33,7 @@ public enum ExchangeRateType3Code
     [EnumMember(Value = "MIDL")]
     [IsoId("_blL_1yH2EfCkq6-p7S3J1Q")]
     [Description(@"Exchange rate is the Middle rate.")]
-    Middle = ExchangeRateTypeCode.Middle,
+    Middle = ExchangeRateTypeCode.Middle, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Exchange rate is the Buy rate.
@@ -42,7 +42,7 @@ public enum ExchangeRateType3Code
     [EnumMember(Value = "BUYR")]
     [IsoId("_blL_2SH2EfCkq6-p7S3J1Q")]
     [Description(@"Exchange rate is the Buy rate.")]
-    Buy = ExchangeRateTypeCode.Buy,
+    Buy = ExchangeRateTypeCode.Buy, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Exchange rate applied is the rate agreed between the parties.
@@ -51,5 +51,5 @@ public enum ExchangeRateType3Code
     [EnumMember(Value = "AGRD")]
     [IsoId("_blL_2yH2EfCkq6-p7S3J1Q")]
     [Description(@"Exchange rate applied is the rate agreed between the parties.")]
-    Agreed = ExchangeRateTypeCode.Agreed,
+    Agreed = ExchangeRateTypeCode.Agreed, // same ordinal as derivation source for type conversions
 }

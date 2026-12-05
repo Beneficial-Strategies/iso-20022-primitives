@@ -24,7 +24,7 @@ public enum ReconciliationFunctionCode
     [EnumMember(Value = "INQR")]
     [IsoId("_gpSC1PGHEeiGNursv3uE_g")]
     [Description(@"Inquiry for reconciliation totals")]
-    Inquire,
+    Inquire = 1,
 
     /// <summary>
     /// Convey reconciliation totals

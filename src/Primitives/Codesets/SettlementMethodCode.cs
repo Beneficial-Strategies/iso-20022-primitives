@@ -24,7 +24,7 @@ public enum SettlementMethodCode
     [EnumMember(Value = "INDA")]
     [IsoId("_ZMMAwtp-Ed-ak6NoX_4Aeg_712208109")]
     [Description(@"Settlement is done by the agent instructed to execute a payment instruction.")]
-    InstructedAgent,
+    InstructedAgent = 1,
 
     /// <summary>
     /// Settlement is done by the agent instructing and forwarding the payment to the next party in the payment chain.

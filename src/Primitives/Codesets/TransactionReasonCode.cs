@@ -35,7 +35,7 @@ public enum TransactionReasonCode
     [EnumMember(Value = "AC01")]
     [IsoId("_YsS_xtp-Ed-ak6NoX_4Aeg_-371166097")]
     [Description(@"Format of the account number specified is not correct.")]
-    IncorrectAccountNumber,
+    IncorrectAccountNumber = 1,
 
     /// <summary>
     /// Format of the account number specified is non-numeric.

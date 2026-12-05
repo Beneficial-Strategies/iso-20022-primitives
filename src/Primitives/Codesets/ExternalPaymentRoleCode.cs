@@ -27,7 +27,7 @@ public enum ExternalPaymentRoleCode
     [EnumMember(Value = "BKMG")]
     [IsoId("_umh3ifRYEeuLhpyIdtJzwg")]
     [Description(@"Party responsible for managing the recovery functions related to a system.")]
-    BackupManager,
+    BackupManager = 1,
 
     /// <summary>
     /// Party in a financial institution responsible for the management of the limits. This party is responsible for fixing, modifying, or suspending limits as relevant for the management of counterpart risk or systemic risk containment.

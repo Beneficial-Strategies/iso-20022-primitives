@@ -26,7 +26,7 @@ public enum CalculationMethodCode
     [Description(
         @"Calculation method by which interest is calculated on the original principal only. Accumulated interest from prior periods is not used in calculations for the following periods."
     )]
-    Simple,
+    Simple = 1,
 
     /// <summary>
     /// Calculation method by which interest is calculated each period on the original principal and all interest accumulated during past periods.

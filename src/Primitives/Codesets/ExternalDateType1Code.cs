@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalDateType1Code")]
+[IsoId("_UPTvIDHyEe6BxvG014AZzQ")]
 [Description(@"Defines the type of date, as published in an external date type code list.")]
 [DerivedFrom(typeof(ExternalDateTypeCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ExternalDateType1Code>))]

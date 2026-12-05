@@ -26,7 +26,7 @@ public enum CorporateActionMandatoryVoluntaryCode
     [Description(
         @"Participation in CA event is mandatory. Further instructions from the account owner are not required."
     )]
-    Mandatory,
+    Mandatory = 1,
 
     /// <summary>
     /// Participation in the corporate action is mandatory and further instructions from the account owner are required, unless a default option has been specified.

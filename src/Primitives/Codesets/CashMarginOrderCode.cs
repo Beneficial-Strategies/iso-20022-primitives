@@ -28,7 +28,7 @@ public enum CashMarginOrderCode
     [Description(
         @"The principal owns the cash in case of a purchase, or the securities in case of a sale so the execution, if it occurs, will not generate any margin account opening or margin call."
     )]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// The principal order, if executed, will generate a margin account opening or margin call because the principal does not have the cash in case of a purchase or the securities in case of a sale.

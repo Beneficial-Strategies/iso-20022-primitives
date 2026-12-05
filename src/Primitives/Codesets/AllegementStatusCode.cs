@@ -26,7 +26,7 @@ public enum AllegementStatusCode
     [Description(
         @"Allegement has been cancelled since the previous delta statement. The allegement was cancelled because of a mistake by the sender or because the alleging party cancelled its instruction."
     )]
-    Cancelled,
+    Cancelled = 1,
 
     /// <summary>
     /// Allegement has been removed since the previous delta statement. The allegement was removed because the alleged party sent its instruction.

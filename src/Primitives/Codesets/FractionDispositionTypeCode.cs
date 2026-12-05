@@ -33,7 +33,7 @@ public enum FractionDispositionTypeCode
     [EnumMember(Value = "BUYU")]
     [IsoId("_arsrtNp-Ed-ak6NoX_4Aeg_1809424364")]
     [Description(@"Buy securities up to next whole number.")]
-    BuyUp,
+    BuyUp = 1,
 
     /// <summary>
     /// Fractional part of cash. Take cash in lieu of fractions.

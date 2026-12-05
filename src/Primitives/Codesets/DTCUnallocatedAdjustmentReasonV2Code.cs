@@ -24,7 +24,7 @@ public enum DTCUnallocatedAdjustmentReasonV2Code
     [EnumMember(Value = "SAGA")]
     [IsoId("_n3w1i8MQEee-Vv_OVx0uAQ")]
     [Description(@"Company is taking a 30 day grace period.")]
-    GracePeriod,
+    GracePeriod = 1,
 
     /// <summary>
     /// Rate is not final. Rate is approximate.
@@ -54,12 +54,12 @@ public enum DTCUnallocatedAdjustmentReasonV2Code
     BadPayableDate,
 
     /// <summary>
-    /// Cash rate for allocation is zero.
+    /// Cash rate for allocation is unknown.
     /// Encoded/decoded by serializers as &quot;CSHR&quot;.
     /// </summary>
     [EnumMember(Value = "CSHR")]
     [IsoId("_n3w1kMMQEee-Vv_OVx0uAQ")]
-    [Description(@"Cash rate for allocation is zero.")]
+    [Description(@"Cash rate for allocation is unknown.")]
     CashRateUnknown,
 
     /// <summary>

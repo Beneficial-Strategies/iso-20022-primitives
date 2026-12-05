@@ -75,8 +75,7 @@ public enum FinancialPartySectorType1Code
     [Description(
         @"Institution for occupational retirement provision established for the purpose of providing retirement benefits in the context of an occupational activity."
     )]
-    OccupationalRetirementProvisionInstitution =
-        FinancialPartySectorTypeCode.OccupationalRetirementProvisionInstitution, // same ordinal as derivation source for type conversions
+    OccupationalRetirementProvisionInstitution = FinancialPartySectorTypeCode.OccupationalRetirementProvisionInstitution, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reinsurance undertaking performing the activity of accepting risks ceded by an insurance undertaking or by another reinsurance undertaking.

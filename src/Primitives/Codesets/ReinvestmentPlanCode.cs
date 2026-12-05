@@ -24,7 +24,7 @@ public enum ReinvestmentPlanCode
     [EnumMember(Value = "RETA")]
     [IsoId("_0FXc8Ff8EeOuDtoQo1qilA")]
     [Description(@"Reinvestment plan is for retail investors only.")]
-    ForRetailInvestorsOnly,
+    ForRetailInvestorsOnly = 1,
 
     /// <summary>
     /// Full reinvestment plan offered.

@@ -26,7 +26,7 @@ public enum MessageProtectionCode
     [Description(
         @"Messages contain an encrypted body and a MAC or a digital signature computed on the complete message (header plus body after encryption)."
     )]
-    EnvelopedMessage,
+    EnvelopedMessage = 1,
 
     /// <summary>
     /// Messages contain a MAC or a digital signature computed on the body only.

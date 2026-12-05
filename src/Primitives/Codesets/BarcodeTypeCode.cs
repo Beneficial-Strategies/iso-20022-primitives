@@ -24,7 +24,7 @@ public enum BarcodeTypeCode
     [EnumMember(Value = "EAN8")]
     [IsoId("_QG8Q4NuZEeiB5uLfkg9ZJA")]
     [Description(@"Barcode encoded according to the EAN8 standard.")]
-    BarcodeEncodedAsEAN8,
+    BarcodeEncodedAsEAN8 = 1,
 
     /// <summary>
     /// Barcode encoded according to the EAN13 standard.

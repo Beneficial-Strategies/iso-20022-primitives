@@ -24,7 +24,7 @@ public enum POIComponentStatusCode
     [EnumMember(Value = "WAIT")]
     [IsoId("_rAURoAxwEeKa_56Jbsi1RQ")]
     [Description(@"Component not yet activated.")]
-    WaitingActivation,
+    WaitingActivation = 1,
 
     /// <summary>
     /// Component activated and in operation.

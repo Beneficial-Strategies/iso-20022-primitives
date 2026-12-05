@@ -24,7 +24,7 @@ public enum CollateralisationIndicatorCode
     [EnumMember(Value = "FULL")]
     [IsoId("_Ze1M8C5TEeK7-OZOLIksSw")]
     [Description(@"Transaction is fully collateralised.")]
-    FullyCollateralised,
+    FullyCollateralised = 1,
 
     /// <summary>
     /// Transaction is one-way collateralised.

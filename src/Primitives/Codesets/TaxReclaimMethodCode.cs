@@ -26,7 +26,7 @@ public enum TaxReclaimMethodCode
     [Description(
         @"Invoice printed but treated as supplemental because electronic copy is used for tax reclaim"
     )]
-    InvoicePrintedSupplimental,
+    InvoicePrintedSupplimental = 1,
 
     /// <summary>
     /// Printed invoice suppressed because electronic master version is used for tax reclaim

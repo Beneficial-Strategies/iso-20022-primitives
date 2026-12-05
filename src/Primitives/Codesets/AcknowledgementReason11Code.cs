@@ -24,7 +24,7 @@ public enum AcknowledgementReason11Code
     [EnumMember(Value = "ADEA")]
     [IsoId("_k_NQEY5bEfC_4ZEXsY0Xyg")]
     [Description(@"Received after the account servicer's deadline. Processed on best effort basis.")]
-    AccountServicerDeadlineMissed = AcknowledgementReasonCode.AccountServicerDeadlineMissed,
+    AccountServicerDeadlineMissed = AcknowledgementReasonCode.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other. See Narrative.
@@ -33,7 +33,7 @@ public enum AcknowledgementReason11Code
     [EnumMember(Value = "OTHR")]
     [IsoId("_k_NQFY5bEfC_4ZEXsY0Xyg")]
     [Description(@"Other. See Narrative.")]
-    Other = AcknowledgementReasonCode.Other,
+    Other = AcknowledgementReasonCode.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction is accepted but does not comply with the market practice rule published for the concerned market or process.
@@ -42,5 +42,5 @@ public enum AcknowledgementReason11Code
     [EnumMember(Value = "SMPG")]
     [IsoId("_xuOgYI5bEfC_4ZEXsY0Xyg")]
     [Description(@"Instruction is accepted but does not comply with the market practice rule published for the concerned market or process.")]
-    MarketPracticeRuleDiscrepency = AcknowledgementReasonCode.MarketPracticeRuleDiscrepency,
+    MarketPracticeRuleDiscrepency = AcknowledgementReasonCode.MarketPracticeRuleDiscrepency, // same ordinal as derivation source for type conversions
 }

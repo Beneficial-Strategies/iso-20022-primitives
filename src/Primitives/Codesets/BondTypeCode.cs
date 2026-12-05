@@ -24,7 +24,7 @@ public enum BondTypeCode
     [EnumMember(Value = "EUSB")]
     [IsoId("_BKKTQM4mEeSc85GUbgBycw")]
     [Description(@"Bond of type sovereign bond.|")]
-    SovereignBond,
+    SovereignBond = 1,
 
     /// <summary>
     /// Bond of type non-european sovereign bond.

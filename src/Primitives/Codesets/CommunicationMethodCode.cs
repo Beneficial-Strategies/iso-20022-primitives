@@ -29,7 +29,7 @@ public enum CommunicationMethodCode
     [EnumMember(Value = "SWMT")]
     [IsoId("_bAtSYtp-Ed-ak6NoX_4Aeg_-197732743")]
     [Description(@"Transmission by Swift (FIN).")]
-    SWIFTMT,
+    SWIFTMT = 1,
 
     /// <summary>
     /// Transmission by SWIFTNET.

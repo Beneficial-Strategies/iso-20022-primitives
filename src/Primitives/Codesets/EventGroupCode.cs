@@ -29,7 +29,7 @@ public enum EventGroupCode
     [EnumMember(Value = "REDM")]
     [IsoId("_1oFf1DL3EeKU9IrkkToqcw_-934083267")]
     [Description(@"Redemption domain events.")]
-    Redemption,
+    Redemption = 1,
 
     /// <summary>
     /// Reorganization domain events.

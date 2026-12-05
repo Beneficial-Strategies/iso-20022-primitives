@@ -36,7 +36,7 @@ public enum FundOrderTypeCode
     [EnumMember(Value = "BEDB")]
     [IsoId("_atVqd9p-Ed-ak6NoX_4Aeg_1897052175")]
     [Description(@"Investment fund order is part of a bed and breakfast transaction.")]
-    BedAndBreakfast,
+    BedAndBreakfast = 1,
 
     /// <summary>
     /// Investment fund order is related to an investment plan (only applicable to a subscription).

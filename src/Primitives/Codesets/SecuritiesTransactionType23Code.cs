@@ -311,8 +311,7 @@ public enum SecuritiesTransactionType23Code
     [EnumMember(Value = "RELE")]
     [IsoId("_qK8DsdEkEeiO-eodGv5iKQ")]
     [Description(@"Relates to a release (into/from local) of depository receipt operation.")]
-    DepositoryReceiptReleaseCancellation =
-        SecuritiesTransactionTypeV4Code.DepositoryReceiptReleaseCancellation, // same ordinal as derivation source for type conversions
+    DepositoryReceiptReleaseCancellation = SecuritiesTransactionTypeV4Code.DepositoryReceiptReleaseCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Internal reallocation of a borrowed holding from one safekeeping account to another.

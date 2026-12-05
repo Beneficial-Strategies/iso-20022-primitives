@@ -27,7 +27,7 @@ public enum ReinvestmentIncomeClassificationCode
     [EnumMember(Value = "DVCA")]
     [IsoId("_1qUUcTL3EeKU9IrkkToqcw_1254015071")]
     [Description(@"Cash proceeds being reinvested is classified as cash dividend.")]
-    CashDividend,
+    CashDividend = 1,
 
     /// <summary>
     /// Cash proceeds being reinvested is classified as cash dividend on increased shares.

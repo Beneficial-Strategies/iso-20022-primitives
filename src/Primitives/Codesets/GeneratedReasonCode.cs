@@ -28,7 +28,7 @@ public enum GeneratedReasonCode
     [EnumMember(Value = "COLL")]
     [IsoId("_auFRVtp-Ed-ak6NoX_4Aeg_-353507088")]
     [Description(@"Transaction has been generated for collateral management purposes.")]
-    CollateralManagement,
+    CollateralManagement = 1,
 
     /// <summary>
     /// Relates to the return of financial instruments resulting from a rejected delivery without matching operation.

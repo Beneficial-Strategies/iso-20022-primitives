@@ -24,7 +24,7 @@ public enum ClearingSideCode
     [EnumMember(Value = "BUYI")]
     [IsoId("__1M6tNojEeC60axPepSq7g_1642995487")]
     [Description(@"Clearing member is on the buying side.")]
-    Buy,
+    Buy = 1,
 
     /// <summary>
     /// Clearing member is on the selling side.

@@ -24,7 +24,7 @@ public enum PeriodUnitCode
     [EnumMember(Value = "DAYS")]
     [IsoId("_XFiY0BfkEeS1K9gYCN87fQ")]
     [Description(@"Counted in days.")]
-    Days,
+    Days = 1,
 
     /// <summary>
     /// Counted in weeks.
@@ -115,13 +115,4 @@ public enum PeriodUnitCode
     [IsoId("__zIsDHyKEemHsOqJOzMVfg")]
     [Description(@"Other Private")]
     OtherPrivate,
-
-    /// <summary>
-    /// Period unit expressed in seconds.
-    /// Encoded/decoded by serializers as &quot;SECO&quot;.
-    /// </summary>
-    [EnumMember(Value = "SECO")]
-    [IsoId("__zIsDXyKEemHsOqJOzMVfg")]
-    [Description(@"Period unit expressed in seconds.")]
-    Seconds,
 }

@@ -109,8 +109,7 @@ public enum RejectionReason72Code
     [EnumMember(Value = "RTGS")]
     [IsoId("_9G0aQytYEeyF-PUIGuhxvA")]
     [Description(@"Not possible to use the RTGS system instructed (NRTG or YRTG).")]
-    ImpossibleToUseTheRTGSSystemInstructed =
-        RejectionReasonV3Code.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
+    ImpossibleToUseTheRTGSSystemInstructed = RejectionReasonV3Code.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement amount currency.

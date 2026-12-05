@@ -24,7 +24,7 @@ public enum ReceiptTypeCode
     [EnumMember(Value = "PAPR")]
     [IsoId("_sr7TwErGEeenp6hmNprBHg")]
     [Description(@"Receipt in a paper form.")]
-    Paper,
+    Paper = 1,
 
     /// <summary>
     /// Receipt transmitted by SMS message.

@@ -30,7 +30,7 @@ public enum SettlementStatusCode
     [EnumMember(Value = "AAUT")]
     [IsoId("_ZMoFoNp-Ed-ak6NoX_4Aeg_1554255343")]
     [Description(@"Settlement is awaiting authorisation.")]
-    AwaitingAuthorisation,
+    AwaitingAuthorisation = 1,
 
     /// <summary>
     /// Settlement is accepted for settlement.

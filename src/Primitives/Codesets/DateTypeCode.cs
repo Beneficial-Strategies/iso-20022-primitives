@@ -37,7 +37,7 @@ public enum DateTypeCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_aytSoNp-Ed-ak6NoX_4Aeg_-1994292043")]
     [Description(@"Open-dated, which indicates that the date has not been established.")]
-    Open,
+    Open = 1,
 
     /// <summary>
     /// Date is unknown by the sender or has not been established.

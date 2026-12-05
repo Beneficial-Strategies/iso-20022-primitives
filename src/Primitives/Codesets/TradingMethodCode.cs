@@ -24,7 +24,7 @@ public enum TradingMethodCode
     [EnumMember(Value = "ELEC")]
     [IsoId("_YrGs8dp-Ed-ak6NoX_4Aeg_627416883")]
     [Description(@"Trade executed through an electronic trading system.")]
-    Electronic,
+    Electronic = 1,
 
     /// <summary>
     /// Trade executed over the phone.

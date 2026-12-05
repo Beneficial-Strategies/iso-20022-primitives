@@ -26,7 +26,7 @@ public enum DTCAutoOfferProgramCode
     [EnumMember(Value = "OFFL")]
     [IsoId("_1oFf0TL3EeKU9IrkkToqcw_413864714")]
     [Description(@"No automated interface. Hardcopy reporting required.")]
-    Offine,
+    Offine = 1,
 
     /// <summary>
     /// Automated interface for instruction processing is present.

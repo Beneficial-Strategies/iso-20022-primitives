@@ -24,7 +24,7 @@ public enum AdministrativeTypeCode
     [EnumMember(Value = "TEXT")]
     [IsoId("_N79nkDNKEeylu6lH-gut-A")]
     [Description(@"Text message.")]
-    TextMessage,
+    TextMessage = 1,
 
     /// <summary>
     /// Other administrative type defined at private level.

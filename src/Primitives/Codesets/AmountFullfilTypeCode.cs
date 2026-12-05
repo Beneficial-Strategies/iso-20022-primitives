@@ -23,7 +23,7 @@ public enum AmountFullfilTypeCode
     [EnumMember(Value = "COMP")]
     [IsoId("_bo8XEtp-Ed-ak6NoX_4Aeg_-525318706")]
     [Description(@"Full redemption.")]
-    Completely,
+    Completely = 1,
 
     /// <summary>
     /// Partial redemption.

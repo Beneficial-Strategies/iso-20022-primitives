@@ -24,7 +24,7 @@ public enum DeviceIdentificationType2Code
     [EnumMember(Value = "IMEI")]
     [IsoId("_hjs9MXbbEfCmC4yYaU27Kg")]
     [Description(@"International Mobile Equipment Identity.")]
-    IMEI = DeviceIdentificationTypeCode.IMEI,
+    IMEI = DeviceIdentificationTypeCode.IMEI, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Secure element ID.
@@ -33,7 +33,7 @@ public enum DeviceIdentificationType2Code
     [EnumMember(Value = "SEID")]
     [IsoId("_hjs9N3bbEfCmC4yYaU27Kg")]
     [Description(@"Secure element ID.")]
-    SecureElementIdentification = DeviceIdentificationTypeCode.SecureElementIdentification,
+    SecureElementIdentification = DeviceIdentificationTypeCode.SecureElementIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Device serial number.
@@ -42,5 +42,5 @@ public enum DeviceIdentificationType2Code
     [EnumMember(Value = "SENU")]
     [IsoId("_hjs9OXbbEfCmC4yYaU27Kg")]
     [Description(@"Device serial number.")]
-    SerialNumber = DeviceIdentificationTypeCode.SerialNumber,
+    SerialNumber = DeviceIdentificationTypeCode.SerialNumber, // same ordinal as derivation source for type conversions
 }

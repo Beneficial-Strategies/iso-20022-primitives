@@ -28,7 +28,7 @@ public enum ExternalRatesAndTenorsCode
     [EnumMember(Value = "ESTR")]
     [IsoId("_Sbs9wATxEey95qpfbNuEwg")]
     [Description(@"Euro short-term rate.")]
-    EuroShortTermRate,
+    EuroShortTermRate = 1,
 
     /// <summary>
     /// Euro Overnight Index Swap (ESTROIS) 1 day, 1 week, other tenors.

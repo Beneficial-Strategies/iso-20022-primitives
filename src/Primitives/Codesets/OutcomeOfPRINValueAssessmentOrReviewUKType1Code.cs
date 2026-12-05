@@ -20,22 +20,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum OutcomeOfPRINValueAssessmentOrReviewUKType1Code
 {
     /// <summary>
-    /// Product expected to provide fair value for a reasonably foreseeable period.
-    /// Encoded/decoded by serializers as &quot;PRI1&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRI1")]
-    [IsoId("")]
-    [Description(@"Product expected to provide fair value for a reasonably foreseeable period.")]
-    FairValue = OutcomeOfPRINValueAssessmentOrReviewUKTypeCode.FairValue, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Review indicates significant changes are required in order to provide fair value.
     /// Encoded/decoded by serializers as &quot;PRI2&quot;.
     /// </summary>
     [EnumMember(Value = "PRI2")]
-    [IsoId("")]
+    [IsoId("_mOZXwSuYEe6GGqp7D_oKtA")]
     [Description(
         @"Review indicates significant changes are required in order to provide fair value."
     )]
     ChangesRequired = OutcomeOfPRINValueAssessmentOrReviewUKTypeCode.ChangesRequired, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Product expected to provide fair value for a reasonably foreseeable period.
+    /// Encoded/decoded by serializers as &quot;PRI1&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRI1")]
+    [IsoId("_mUzhwSuYEe6GGqp7D_oKtA")]
+    [Description(@"Product expected to provide fair value for a reasonably foreseeable period.")]
+    FairValue = OutcomeOfPRINValueAssessmentOrReviewUKTypeCode.FairValue, // same ordinal as derivation source for type conversions
 }

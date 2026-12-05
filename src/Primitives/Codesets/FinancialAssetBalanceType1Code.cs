@@ -69,8 +69,7 @@ public enum FinancialAssetBalanceType1Code
     [EnumMember(Value = "TIPS")]
     [IsoId("_m2sB4fNBEeCuA5Tr22BnwA_-1331831802")]
     [Description(@"Balance attributed to treasury inflated protected securities.")]
-    TreasuryInflatedProtectedSecurity =
-        FinancialAssetBalanceTypeCode.TreasuryInflatedProtectedSecurity, // same ordinal as derivation source for type conversions
+    TreasuryInflatedProtectedSecurity = FinancialAssetBalanceTypeCode.TreasuryInflatedProtectedSecurity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Balance attributed to equities.
@@ -295,8 +294,7 @@ public enum FinancialAssetBalanceType1Code
     [EnumMember(Value = "CMOO")]
     [IsoId("_m3Se0PNBEeCuA5Tr22BnwA_-1791739243")]
     [Description(@"Balance attributed to collateralised mortgage obligations.")]
-    CollateralisedMortgageObligation =
-        FinancialAssetBalanceTypeCode.CollateralisedMortgageObligation, // same ordinal as derivation source for type conversions
+    CollateralisedMortgageObligation = FinancialAssetBalanceTypeCode.CollateralisedMortgageObligation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Balance attributed to commercial paper.
@@ -359,8 +357,7 @@ public enum FinancialAssetBalanceType1Code
     [EnumMember(Value = "FNMA")]
     [IsoId("_m3bowvNBEeCuA5Tr22BnwA_-1135273507")]
     [Description(@"Balance attributed to federal national mortgage associations.")]
-    FederalNationalMortgageAssociation =
-        FinancialAssetBalanceTypeCode.FederalNationalMortgageAssociation, // same ordinal as derivation source for type conversions
+    FederalNationalMortgageAssociation = FinancialAssetBalanceTypeCode.FederalNationalMortgageAssociation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Balance attributed to floating rate notes.
@@ -378,8 +375,7 @@ public enum FinancialAssetBalanceType1Code
     [EnumMember(Value = "GNMA")]
     [IsoId("_m3boxPNBEeCuA5Tr22BnwA_-9641942")]
     [Description(@"Balance attributed to the government national mortgage association.")]
-    GovernmentNationalMortgageAssociation =
-        FinancialAssetBalanceTypeCode.GovernmentNationalMortgageAssociation, // same ordinal as derivation source for type conversions
+    GovernmentNationalMortgageAssociation = FinancialAssetBalanceTypeCode.GovernmentNationalMortgageAssociation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Balance attributed to treasuries and agencies debentures.
@@ -541,8 +537,7 @@ public enum FinancialAssetBalanceType1Code
     [EnumMember(Value = "RXRP")]
     [IsoId("_m34UsvNBEeCuA5Tr22BnwA_680752527")]
     [Description(@"Balance attributed to triparty reverse repurchase agreements.")]
-    TripartyReverseRepurchaseAgreement =
-        FinancialAssetBalanceTypeCode.TripartyReverseRepurchaseAgreement, // same ordinal as derivation source for type conversions
+    TripartyReverseRepurchaseAgreement = FinancialAssetBalanceTypeCode.TripartyReverseRepurchaseAgreement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Balance attributed to foreign exchange forwards.

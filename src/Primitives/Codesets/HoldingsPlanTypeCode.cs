@@ -24,7 +24,7 @@ public enum HoldingsPlanTypeCode
     [EnumMember(Value = "INVP")]
     [IsoId("_Hu7LgAnxEeGRcv5_yGDZOA")]
     [Description(@"Holding to be transferred belongs to an investment plan.")]
-    InvestmentPlan,
+    InvestmentPlan = 1,
 
     /// <summary>
     /// Holding to be transferred belongs to a switch plan.

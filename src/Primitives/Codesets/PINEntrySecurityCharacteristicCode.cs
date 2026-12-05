@@ -24,7 +24,7 @@ public enum PINEntrySecurityCharacteristicCode
     [EnumMember(Value = "SECH")]
     [IsoId("_ZexIcKH3EeuiuNcvKhXmNQ")]
     [Description(@"PIN entry is protected via a secure hardware solution.")]
-    SecureHardware,
+    SecureHardware = 1,
 
     /// <summary>
     /// PIN entry is protected via an approved software solution.

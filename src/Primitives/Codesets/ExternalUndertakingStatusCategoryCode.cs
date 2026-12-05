@@ -27,7 +27,7 @@ public enum ExternalUndertakingStatusCategoryCode
     [EnumMember(Value = "AMND")]
     [IsoId("_uRhQ2fRYEeuLhpyIdtJzwg")]
     [Description(@"Status is related to an undertaking amendment.")]
-    Amendment,
+    Amendment = 1,
 
     /// <summary>
     /// Status is related to a counter-undertaking amount.

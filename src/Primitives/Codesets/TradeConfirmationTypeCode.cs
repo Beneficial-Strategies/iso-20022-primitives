@@ -26,7 +26,7 @@ public enum TradeConfirmationTypeCode
     [EnumMember(Value = "YCNF")]
     [IsoId("_iuIaYA26EeWmAKKPnqYEVQ")]
     [Description(@"Non-electronically confirmed.")]
-    NonElectronicallyConfirmed,
+    NonElectronicallyConfirmed = 1,
 
     /// <summary>
     /// Electronically confirmed.

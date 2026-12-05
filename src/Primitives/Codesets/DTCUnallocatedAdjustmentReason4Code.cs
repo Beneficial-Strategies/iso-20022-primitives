@@ -72,12 +72,12 @@ public enum DTCUnallocatedAdjustmentReason4Code
     CanadianDepositoryInventory = DTCUnallocatedAdjustmentReasonV2Code.CanadianDepositoryInventory, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Cash rate for allocation is zero.
+    /// Cash rate for allocation is unknown.
     /// Encoded/decoded by serializers as &quot;CSHR&quot;.
     /// </summary>
     [EnumMember(Value = "CSHR")]
     [IsoId("_8DzmAcMSEee-Vv_OVx0uAQ")]
-    [Description(@"Cash rate for allocation is zero.")]
+    [Description(@"Cash rate for allocation is unknown.")]
     CashRateUnknown = DTCUnallocatedAdjustmentReasonV2Code.CashRateUnknown, // same ordinal as derivation source for type conversions
 
     /// <summary>
@@ -186,8 +186,7 @@ public enum DTCUnallocatedAdjustmentReason4Code
     [EnumMember(Value = "MSTK")]
     [IsoId("_87c_scMSEee-Vv_OVx0uAQ")]
     [Description(@"Reason is due to maturity for stock payment option.")]
-    MaturityForStockPaymentOption =
-        DTCUnallocatedAdjustmentReasonV2Code.MaturityForStockPaymentOption, // same ordinal as derivation source for type conversions
+    MaturityForStockPaymentOption = DTCUnallocatedAdjustmentReasonV2Code.MaturityForStockPaymentOption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Notional balance principal will not be paid.
@@ -205,8 +204,7 @@ public enum DTCUnallocatedAdjustmentReason4Code
     [EnumMember(Value = "MASF")]
     [IsoId("_9SXD0cMSEee-Vv_OVx0uAQ")]
     [Description(@"Reason is due to insufficient funds received from the agent.")]
-    InsufficientFundsReceivedFromAgent =
-        DTCUnallocatedAdjustmentReasonV2Code.InsufficientFundsReceivedFromAgent, // same ordinal as derivation source for type conversions
+    InsufficientFundsReceivedFromAgent = DTCUnallocatedAdjustmentReasonV2Code.InsufficientFundsReceivedFromAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reason is due to funds held at Chase for official foreign asset control.
@@ -224,8 +222,7 @@ public enum DTCUnallocatedAdjustmentReason4Code
     [EnumMember(Value = "FDIC")]
     [IsoId("_9fdEocMSEee-Vv_OVx0uAQ")]
     [Description(@"Reason is due to a failed bank; Federal Deposit Insurance Corporation assumed.")]
-    FederalDepositInsuranceCorporation =
-        DTCUnallocatedAdjustmentReasonV2Code.FederalDepositInsuranceCorporation, // same ordinal as derivation source for type conversions
+    FederalDepositInsuranceCorporation = DTCUnallocatedAdjustmentReasonV2Code.FederalDepositInsuranceCorporation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reason is due to a church bond not funded.
@@ -270,8 +267,7 @@ public enum DTCUnallocatedAdjustmentReason4Code
     [EnumMember(Value = "SPNF")]
     [IsoId("_-Zec4cMSEee-Vv_OVx0uAQ")]
     [Description(@"Reason is due to special distribution and the issue was not funded.")]
-    SpecialDistributionNotYetFunded =
-        DTCUnallocatedAdjustmentReasonV2Code.SpecialDistributionNotYetFunded, // same ordinal as derivation source for type conversions
+    SpecialDistributionNotYetFunded = DTCUnallocatedAdjustmentReasonV2Code.SpecialDistributionNotYetFunded, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reason is due to same day position capture.
@@ -307,8 +303,7 @@ public enum DTCUnallocatedAdjustmentReason4Code
     [EnumMember(Value = "RRNF")]
     [IsoId("_-uAiccMSEee-Vv_OVx0uAQ")]
     [Description(@"Reason is that due to redemption of rates, issue was not funded.")]
-    RedemptionOfRatesNotYetFunded =
-        DTCUnallocatedAdjustmentReasonV2Code.RedemptionOfRatesNotYetFunded, // same ordinal as derivation source for type conversions
+    RedemptionOfRatesNotYetFunded = DTCUnallocatedAdjustmentReasonV2Code.RedemptionOfRatesNotYetFunded, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Reason is due to recapitalisation and issue not funded.

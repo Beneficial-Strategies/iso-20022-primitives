@@ -89,8 +89,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "CIKB")]
     [IsoId("_Vtj9xNp-Ed-ak6NoX_4Aeg_335333621")]
     [Description(@"CIK - Caisse Interprofessionelle de Depots et de Virements de Titres S.A.")]
-    CaisseInterprofessionelleDepotsVirementsTitres =
-        IssuerCode.CaisseInterprofessionelleDepotsVirementsTitres, // same ordinal as derivation source for type conversions
+    CaisseInterprofessionelleDepotsVirementsTitres = IssuerCode.CaisseInterprofessionelleDepotsVirementsTitres, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Euroclear.
@@ -144,8 +143,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "CSDD")]
     [IsoId("_Vtj9ytp-Ed-ak6NoX_4Aeg_335333634")]
     [Description(@"Chile Central Securities Depository Deposito Central de Valores.")]
-    CentralSecuritiesDepositoryDepositoCentralValores =
-        IssuerCode.CentralSecuritiesDepositoryDepositoCentralValores, // same ordinal as derivation source for type conversions
+    CentralSecuritiesDepositoryDepositoCentralValores = IssuerCode.CentralSecuritiesDepositoryDepositoCentralValores, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Shanghai Securities Central Clearing &amp; Registration Company.
@@ -154,8 +152,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "SCRC")]
     [IsoId("_VttHsNp-Ed-ak6NoX_4Aeg_335333635")]
     [Description(@"Shanghai Securities Central Clearing & Registration Company.")]
-    ShanghaiSecuritiesCentralClearingRegistrationCompany =
-        IssuerCode.ShanghaiSecuritiesCentralClearingRegistrationCompany, // same ordinal as derivation source for type conversions
+    ShanghaiSecuritiesCentralClearingRegistrationCompany = IssuerCode.ShanghaiSecuritiesCentralClearingRegistrationCompany, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Shenzhen Securities Clearing Company.
@@ -247,8 +244,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "XFRA")]
     [IsoId("_Vt24sNp-Ed-ak6NoX_4Aeg_335333653")]
     [Description(@"Deutsche Boerse AG: Frankfurter Wertpapierborse.")]
-    DeutscheBoerseAGFrankfurterWertpapierborse =
-        IssuerCode.DeutscheBoerseAGFrankfurterWertpapierborse, // same ordinal as derivation source for type conversions
+    DeutscheBoerseAGFrankfurterWertpapierborse = IssuerCode.DeutscheBoerseAGFrankfurterWertpapierborse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Deutsche Boerse AG: XETRA (exchange electronic trading).
@@ -302,8 +298,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "CCAS")]
     [IsoId("_Vt24ttp-Ed-ak6NoX_4Aeg_335333666")]
     [Description(@"Hong KongCentral Clearing and Securities Settlement System.")]
-    HongKongCentralClearingSecuritiesSettlementSystem =
-        IssuerCode.HongKongCentralClearingSecuritiesSettlementSystem, // same ordinal as derivation source for type conversions
+    HongKongCentralClearingSecuritiesSettlementSystem = IssuerCode.HongKongCentralClearingSecuritiesSettlementSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Hong Kong National Clearing System.
@@ -757,8 +752,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "ISCC")]
     [IsoId("_VumflNp-Ed-ak6NoX_4Aeg_335333761")]
     [Description(@"International Securities Clearing Corporation.")]
-    InternationalSecuritiesClearingCorporation =
-        IssuerCode.InternationalSecuritiesClearingCorporation, // same ordinal as derivation source for type conversions
+    InternationalSecuritiesClearingCorporation = IssuerCode.InternationalSecuritiesClearingCorporation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Mortgage Backed Securities Clearing Corporation.
@@ -767,8 +761,7 @@ public enum PartyIssuerCode
     [EnumMember(Value = "MBSC")]
     [IsoId("_Vumfldp-Ed-ak6NoX_4Aeg_335333762")]
     [Description(@"Mortgage Backed Securities Clearing Corporation.")]
-    MortgageBackedSecuritiesClearingCorporation =
-        IssuerCode.MortgageBackedSecuritiesClearingCorporation, // same ordinal as derivation source for type conversions
+    MortgageBackedSecuritiesClearingCorporation = IssuerCode.MortgageBackedSecuritiesClearingCorporation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// National Association Securities Dealers.

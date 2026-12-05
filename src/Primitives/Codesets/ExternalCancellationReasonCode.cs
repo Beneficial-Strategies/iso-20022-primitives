@@ -27,7 +27,7 @@ public enum ExternalCancellationReasonCode
     [EnumMember(Value = "AC02")]
     [IsoId("_uXeu4PRYEeuLhpyIdtJzwg")]
     [Description(@"Debtor account number invalid or missing.")]
-    InvalidDebtorAccountNumber,
+    InvalidDebtorAccountNumber = 1,
 
     /// <summary>
     /// Wrong account number in Credit Transfer.

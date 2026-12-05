@@ -24,7 +24,7 @@ public enum FinancialAdviceCode
     [EnumMember(Value = "RECE")]
     [IsoId("_an-pVdp-Ed-ak6NoX_4Aeg_610878726")]
     [Description(@"Advice has been received from an independent financial advisor.")]
-    Received,
+    Received = 1,
 
     /// <summary>
     /// Advice has not been received from an independent financial advisor.

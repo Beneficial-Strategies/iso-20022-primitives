@@ -24,7 +24,7 @@ public enum NamePrefixCode
     [EnumMember(Value = "DOCT")]
     [IsoId("_aM_9hdp-Ed-ak6NoX_4Aeg_1978538845")]
     [Description(@"Title of the person is Doctor or Dr.")]
-    Doctor,
+    Doctor = 1,
 
     /// <summary>
     /// Title of the person is Mister or Mr.

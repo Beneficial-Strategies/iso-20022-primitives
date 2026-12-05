@@ -32,7 +32,7 @@ public enum PendingSettlementStatusReasonCode
     [Description(
         @"Securities have been delivered, but the settlement amount has not been received from the counterparty."
     )]
-    AwaitingMoney,
+    AwaitingMoney = 1,
 
     /// <summary>
     /// Awaiting securities from corporate action issue or other procedures, for example, conversion, dematerialisation, exchange, registration, stamping, splitting, etc.

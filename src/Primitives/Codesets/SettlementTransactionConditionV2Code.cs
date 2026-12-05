@@ -26,7 +26,7 @@ public enum SettlementTransactionConditionV2Code
     [Description(
         @"Transfer of ownership of the asset to another party during the closing of an option."
     )]
-    Assignment,
+    Assignment = 1,
 
     /// <summary>
     /// Transaction is a buy to cover.

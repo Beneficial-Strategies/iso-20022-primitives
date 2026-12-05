@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"The reason why a reversal of payment is taking place in corporate action processing."
 )]
-[Derivations(typeof(CorporateActionReversalReason2Code))]
+[Derivations(typeof(CorporateActionReversalReason2Code), typeof(CorporateActionReversalReason3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CorporateActionReversalReasonV2Code>))]
 public enum CorporateActionReversalReasonV2Code
 {
@@ -26,7 +26,7 @@ public enum CorporateActionReversalReasonV2Code
     [EnumMember(Value = "DCBD")]
     [IsoId("_DUt1SzQVEe2o-K1dwNg8Gg")]
     [Description(@"Difference in day count basis.")]
-    DayCountBasisDifference,
+    DayCountBasisDifference = 1,
 
     /// <summary>
     /// Value date is incorrect.
@@ -99,4 +99,13 @@ public enum CorporateActionReversalReasonV2Code
     [IsoId("_DUt1UzQVEe2o-K1dwNg8Gg")]
     [Description(@"Payment currency is incorrect.")]
     IncorrectPaymentCurrency,
+
+    /// <summary>
+    /// Other
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_jOLAcIYkEe-haozGYc1X7Q")]
+    [Description(@"Other")]
+    Other,
 }

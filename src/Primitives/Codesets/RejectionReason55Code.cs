@@ -78,8 +78,7 @@ public enum RejectionReason55Code
     [EnumMember(Value = "SSID")]
     [IsoId("_kHyicekLEemm4qhb2yFPOw")]
     [Description(@"Standing Settlement Instruction is unknown or invalid.")]
-    StandingSettlementInstructionRejection =
-        RejectionReasonV3Code.StandingSettlementInstructionRejection, // same ordinal as derivation source for type conversions
+    StandingSettlementInstructionRejection = RejectionReasonV3Code.StandingSettlementInstructionRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid financial instrument identification.

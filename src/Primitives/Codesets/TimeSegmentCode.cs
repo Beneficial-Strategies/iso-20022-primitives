@@ -24,7 +24,7 @@ public enum TimeSegmentCode
     [EnumMember(Value = "AMBN")]
     [IsoId("_ZeDJgF1lEeeu75xdwwAXQw")]
     [Description(@"Ante meridiem or before noon time period.")]
-    AM,
+    AM = 1,
 
     /// <summary>
     /// Post meridiem or after noon time period.

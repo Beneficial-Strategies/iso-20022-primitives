@@ -26,6 +26,5 @@ public enum ReorganisationWithdrawalTransactionType2Code
     [Description(
         @"The reorganisation instruction cancellation is a withdrawal protect transaction on behalf of another participant."
     )]
-    WithdrawalProtectOnBehalfOfAnotherParticipant =
-        ReorganisationWithdrawalTransactionTypeCode.WithdrawalProtectOnBehalfOfAnotherParticipant, // same ordinal as derivation source for type conversions
+    WithdrawalProtectOnBehalfOfAnotherParticipant = ReorganisationWithdrawalTransactionTypeCode.WithdrawalProtectOnBehalfOfAnotherParticipant, // same ordinal as derivation source for type conversions
 }

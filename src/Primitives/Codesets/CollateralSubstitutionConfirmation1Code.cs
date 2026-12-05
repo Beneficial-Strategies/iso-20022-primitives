@@ -26,8 +26,7 @@ public enum CollateralSubstitutionConfirmation1Code
     [Description(
         @"Notification that the collateral substitution, that is new piece(s) of collateral, have been released."
     )]
-    CollateralSubstitutionReleased =
-        CollateralSubstitutionConfirmationCode.CollateralSubstitutionReleased, // same ordinal as derivation source for type conversions
+    CollateralSubstitutionReleased = CollateralSubstitutionConfirmationCode.CollateralSubstitutionReleased, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Confirmation that the collateral substitution, that is new piece(s) of collateral, have been received.
@@ -38,6 +37,5 @@ public enum CollateralSubstitutionConfirmation1Code
     [Description(
         @"Confirmation that the collateral substitution, that is new piece(s) of collateral, have been received."
     )]
-    CollateralSubstitutionReturned =
-        CollateralSubstitutionConfirmationCode.CollateralSubstitutionReturned, // same ordinal as derivation source for type conversions
+    CollateralSubstitutionReturned = CollateralSubstitutionConfirmationCode.CollateralSubstitutionReturned, // same ordinal as derivation source for type conversions
 }

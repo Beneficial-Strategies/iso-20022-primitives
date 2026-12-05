@@ -30,7 +30,7 @@ public enum ExternalCashAccountTypeCode
     [Description(
         @"Account used to post debits and credits when no specific account has been nominated."
     )]
-    Current,
+    Current = 1,
 
     /// <summary>
     /// Account used for credit card payments.

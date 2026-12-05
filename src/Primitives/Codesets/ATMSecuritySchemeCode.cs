@@ -29,7 +29,7 @@ public enum ATMSecuritySchemeCode
     [EnumMember(Value = "APPK")]
     [IsoId("_2y_BYIr4EeSvuOJS0mmL0g")]
     [Description(@"Application key download protected by a share symmetric key.")]
-    ApplicationRemoteKeyLoading,
+    ApplicationRemoteKeyLoading = 1,
 
     /// <summary>
     /// Key download protected by asymmetric keys authenticated by a certificate.

@@ -42,7 +42,7 @@ public enum RejectedStatusReasonCode
     [EnumMember(Value = "DDAT")]
     [IsoId("_ZfQtydp-Ed-ak6NoX_4Aeg_1637617751")]
     [Description(@"Cash settlement date is not recognised or is invalid.")]
-    SettlementDate,
+    SettlementDate = 1,
 
     /// <summary>
     /// Acquisition date is not recognised or is invalid.

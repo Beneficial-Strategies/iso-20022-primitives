@@ -27,15 +27,6 @@ public enum InstalmentAmountDetailsType4Code
     AnnualFinancingCost = InstalmentAmountDetailsTypeCode.AnnualFinancingCost, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Discount.
-    /// Encoded/decoded by serializers as &quot;DCNT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DCNT")]
-    [IsoId("_j2thOT2BEfCQAqQ9lolFUg")]
-    [Description(@"Discount.")]
-    Discount = InstalmentAmountDetailsTypeCode.Discount, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Expense Amount
     /// Encoded/decoded by serializers as &quot;EXPN&quot;.
     /// </summary>
@@ -115,4 +106,13 @@ public enum InstalmentAmountDetailsType4Code
     [IsoId("_j2thNz2BEfCQAqQ9lolFUg")]
     [Description(@"Instalment amount tax")]
     Tax = InstalmentAmountDetailsTypeCode.Tax, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Discount.
+    /// Encoded/decoded by serializers as &quot;DCNT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DCNT")]
+    [IsoId("_j2thOT2BEfCQAqQ9lolFUg")]
+    [Description(@"Discount.")]
+    Discount = InstalmentAmountDetailsTypeCode.Discount, // same ordinal as derivation source for type conversions
 }

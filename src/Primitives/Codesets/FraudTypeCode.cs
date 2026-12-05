@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_aFPakHa6Eeef9c2nwgY9Xw")]
 [Description(@"Type of confirmed fraud.")]
-[Derivations(typeof(FraudType1Code))]
+[Derivations(typeof(FraudType1Code), typeof(FraudType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FraudTypeCode>))]
 public enum FraudTypeCode
 {
@@ -24,7 +24,7 @@ public enum FraudTypeCode
     [EnumMember(Value = "CRDL")]
     [IsoId("_fRdAwHa6Eeef9c2nwgY9Xw")]
     [Description(@"Fraudulent transaction with a card that has been reported as lost")]
-    LostCard,
+    LostCard = 1,
 
     /// <summary>
     /// Fraudulent transaction with a card that has been reported as stolen.

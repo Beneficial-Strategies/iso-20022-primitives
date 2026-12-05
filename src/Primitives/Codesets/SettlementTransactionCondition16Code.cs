@@ -36,15 +36,6 @@ public enum SettlementTransactionCondition16Code
     Assignement = SettlementTransactionConditionCode.Assignement, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Identification of settlement instructions created as a result of a partial successful buy-in.
-    /// Encoded/decoded by serializers as &quot;BPSS&quot;.
-    /// </summary>
-    [EnumMember(Value = "BPSS")]
-    [IsoId("_J5TDEfIOEfCMaqDZ_tShqQ")]
-    [Description(@"Identification of settlement instructions created as a result of a partial successful buy-in.")]
-    PartialSuccessfulBuyIn = SettlementTransactionConditionCode.PartialSuccessfulBuyIn, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Transaction is a buy to cover.
     /// Encoded/decoded by serializers as &quot;BUTC&quot;.
     /// </summary>
@@ -63,15 +54,6 @@ public enum SettlementTransactionCondition16Code
     Clean = SettlementTransactionConditionCode.Clean, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Taxable financial instruments are to be settled.
-    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DIRT")]
-    [IsoId("_GrtFsfIOEfCMaqDZ_tShqQ")]
-    [Description(@"Taxable financial instruments are to be settled.")]
-    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Matching receipt instruction not required (only for concerned international or national central securities depositories).
     /// Encoded/decoded by serializers as &quot;DLWM&quot;.
     /// </summary>
@@ -79,6 +61,15 @@ public enum SettlementTransactionCondition16Code
     [IsoId("_GnNAMfIOEfCMaqDZ_tShqQ")]
     [Description(@"Matching receipt instruction not required (only for concerned international or national central securities depositories).")]
     DeliveryWithoutMatching = SettlementTransactionConditionCode.DeliveryWithoutMatching, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Taxable financial instruments are to be settled.
+    /// Encoded/decoded by serializers as &quot;DIRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIRT")]
+    [IsoId("_GrtFsfIOEfCMaqDZ_tShqQ")]
+    [Description(@"Taxable financial instruments are to be settled.")]
+    Dirty = SettlementTransactionConditionCode.Dirty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement transactions relates to drawn securities.
@@ -144,6 +135,15 @@ public enum SettlementTransactionCondition16Code
     KnockedOut = SettlementTransactionConditionCode.KnockedOut, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// No market claim should be automatically generated.
+    /// Encoded/decoded by serializers as &quot;NOMC&quot;.
+    /// </summary>
+    [EnumMember(Value = "NOMC")]
+    [IsoId("_HmKi0fIOEfCMaqDZ_tShqQ")]
+    [Description(@"No market claim should be automatically generated.")]
+    NoAutomaticMarketClaim = SettlementTransactionConditionCode.NoAutomaticMarketClaim, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Security transaction is not for accounting.
     /// Encoded/decoded by serializers as &quot;NACT&quot;.
     /// </summary>
@@ -153,13 +153,13 @@ public enum SettlementTransactionCondition16Code
     NotAccountingRelated = SettlementTransactionConditionCode.NotAccountingRelated, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// No market claim should be automatically generated.
-    /// Encoded/decoded by serializers as &quot;NOMC&quot;.
+    /// Identification of settlement instructions created as a result of a partial successful buy-in.
+    /// Encoded/decoded by serializers as &quot;BPSS&quot;.
     /// </summary>
-    [EnumMember(Value = "NOMC")]
-    [IsoId("_HmKi0fIOEfCMaqDZ_tShqQ")]
-    [Description(@"No market claim should be automatically generated.")]
-    NoAutomaticMarketClaim = SettlementTransactionConditionCode.NoAutomaticMarketClaim, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "BPSS")]
+    [IsoId("_J5TDEfIOEfCMaqDZ_tShqQ")]
+    [Description(@"Identification of settlement instructions created as a result of a partial successful buy-in.")]
+    PartialSuccessfulBuyIn = SettlementTransactionConditionCode.PartialSuccessfulBuyIn, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Position to cover the pending sale will be available by contractual settlement date (accounting information).
@@ -180,15 +180,6 @@ public enum SettlementTransactionCondition16Code
     Physical = SettlementTransactionConditionCode.Physical, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
-    /// Encoded/decoded by serializers as &quot;RESI&quot;.
-    /// </summary>
-    [EnumMember(Value = "RESI")]
-    [IsoId("_KPjm8fIOEfCMaqDZ_tShqQ")]
-    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
-    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Collateral position is available for other purposes (for example, onwards delivery).
     /// Encoded/decoded by serializers as &quot;RHYP&quot;.
     /// </summary>
@@ -205,6 +196,15 @@ public enum SettlementTransactionCondition16Code
     [IsoId("_KLdxIfIOEfCMaqDZ_tShqQ")]
     [Description(@"Relates to a transaction that is for reporting purposes only.")]
     Reporting = SettlementTransactionConditionCode.Reporting, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.
+    /// Encoded/decoded by serializers as &quot;RESI&quot;.
+    /// </summary>
+    [EnumMember(Value = "RESI")]
+    [IsoId("_KPjm8fIOEfCMaqDZ_tShqQ")]
+    [Description(@"Relates to transaction on a security that is not eligible at the Central Security Depository (CSD) but for which the payment will be enacted by the central securities depository.")]
+    Residual = SettlementTransactionConditionCode.Residual, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is used for short sale orders.

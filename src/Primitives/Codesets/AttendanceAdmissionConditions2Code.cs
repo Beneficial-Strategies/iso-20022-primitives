@@ -33,8 +33,7 @@ public enum AttendanceAdmissionConditions2Code
     [EnumMember(Value = "MASL")]
     [IsoId("_YBXMQfNhEeqRfth943bvEA")]
     [Description(@"Attendee must be a shareholder registered in company stock ledger book.")]
-    AllowedIfRegisteredInStockLedger =
-        AttendanceAdmissionConditionsCode.AllowedIfRegisteredInStockLedger, // same ordinal as derivation source for type conversions
+    AllowedIfRegisteredInStockLedger = AttendanceAdmissionConditionsCode.AllowedIfRegisteredInStockLedger, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Attendees acting on behalf of registered holder must have a valid power of attorney (POA) and/or proof of holding.
@@ -67,8 +66,7 @@ public enum AttendanceAdmissionConditions2Code
     [Description(
         @"Attendees will be placed on a attendee list or issued with a letter of representation, and must bring photographic identification with them."
     )]
-    AllowedWithLetterOfRepresentation =
-        AttendanceAdmissionConditionsCode.AllowedWithLetterOfRepresentation, // same ordinal as derivation source for type conversions
+    AllowedWithLetterOfRepresentation = AttendanceAdmissionConditionsCode.AllowedWithLetterOfRepresentation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Attendees must request proof of holding and register for attendance directly with Issuer.
@@ -101,8 +99,7 @@ public enum AttendanceAdmissionConditions2Code
     [Description(
         @"Attendee must be a delegate of the shareholder registered in the company stock ledger book."
     )]
-    DelegateAllowedIfRegisteredInStockLedger =
-        AttendanceAdmissionConditionsCode.DelegateAllowedIfRegisteredInStockLedger, // same ordinal as derivation source for type conversions
+    DelegateAllowedIfRegisteredInStockLedger = AttendanceAdmissionConditionsCode.DelegateAllowedIfRegisteredInStockLedger, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Meeting attendance is not possible.

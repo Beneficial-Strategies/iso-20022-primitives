@@ -24,7 +24,7 @@ public enum ProcessingPosition1Code
     [EnumMember(Value = "AFTR")]
     [IsoId("_aKxI59p-Ed-ak6NoX_4Aeg_1050983994")]
     [Description(@"Indicates that the instruction is to be executed after the linked instruction.")]
-    After,
+    After = 1,
 
     /// <summary>
     /// Indicates that the instruction is to be executed with the linked instruction.

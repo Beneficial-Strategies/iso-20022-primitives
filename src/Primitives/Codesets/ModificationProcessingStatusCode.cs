@@ -24,7 +24,7 @@ public enum ModificationProcessingStatusCode
     [EnumMember(Value = "MODC")]
     [IsoId("_jQp0hO5NEeCisYr99QEiWA_152485139")]
     [Description(@"Modification has been completed.")]
-    Completed,
+    Completed = 1,
 
     /// <summary>
     /// Modification is pending. It is not known at this time whether modified can be executed.

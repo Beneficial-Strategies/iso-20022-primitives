@@ -15,13 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"The holder of the security has to irrevocably certify that it is a Qualified Institutional Buyer as defined in US Securities and Exchange Commission Rule 144A."
 )]
-[Derivations(
-    typeof(BeneficiaryCertificationType2Code),
-    typeof(BeneficiaryCertificationType5Code),
-    typeof(BeneficiaryCertificationType4Code),
-    typeof(BeneficiaryCertificationType1Code),
-    typeof(BeneficiaryCertificationType3Code)
-)]
+[Derivations(typeof(BeneficiaryCertificationType1Code), typeof(BeneficiaryCertificationType2Code), typeof(BeneficiaryCertificationType3Code), typeof(BeneficiaryCertificationType4Code), typeof(BeneficiaryCertificationType5Code), typeof(BeneficiaryCertificationType6Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<BeneficiaryCertificationTypeCode>))]
 public enum BeneficiaryCertificationTypeCode
 {
@@ -34,7 +28,7 @@ public enum BeneficiaryCertificationTypeCode
     [Description(
         @"The holder of the security has to irrevocably certify that it is an Accredited Investor as defined in US Securities and Exchange Commission Regulation D."
     )]
-    AccreditedInvestor,
+    AccreditedInvestor = 1,
 
     /// <summary>
     /// The holder of the security has to certify his domicile.
@@ -137,4 +131,13 @@ public enum BeneficiaryCertificationTypeCode
         @"Indicates that the rounding rule in the Fraction Disposition component at the option level can be offered at the beneficial owner level."
     )]
     FractionBreakdown,
+
+    /// <summary>
+    /// Documentation required on or prior to the documentation deadline date.
+    /// Encoded/decoded by serializers as &quot;DIOR&quot;.
+    /// </summary>
+    [EnumMember(Value = "DIOR")]
+    [IsoId("_7g4ogIFlEe-L4fccMJVoAw")]
+    [Description(@"Documentation required on or prior to the documentation deadline date.")]
+    IntermediaryDocumentationRequired,
 }

@@ -24,7 +24,7 @@ public enum RestrictionTypeCode
     [EnumMember(Value = "SELR")]
     [IsoId("_Y94fBtp-Ed-ak6NoX_4Aeg_-1008194444")]
     [Description(@"Selling restriction.")]
-    Selling,
+    Selling = 1,
 
     /// <summary>
     /// Buying restriction.

@@ -31,7 +31,7 @@ public enum PINFormatCode
     [Description(
         @"PIN diversified with the card account number, conforming to the standard ISO 9564-2."
     )]
-    ISO0,
+    ISO0 = 1,
 
     /// <summary>
     /// PIN completed with random padding characters, conforming to the standard ISO 9564-2.

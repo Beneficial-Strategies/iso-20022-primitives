@@ -30,7 +30,7 @@ public enum TypeOfIdentificationCode
     [EnumMember(Value = "ARNU")]
     [IsoId("_YwxQFtp-Ed-ak6NoX_4Aeg_905354351")]
     [Description(@"Number assigned by a government agency to identify foreign nationals.")]
-    AlienRegistrationNumber,
+    AlienRegistrationNumber = 1,
 
     /// <summary>
     /// Number assigned by a passport authority.

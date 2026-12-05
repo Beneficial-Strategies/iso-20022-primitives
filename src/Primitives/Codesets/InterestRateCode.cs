@@ -24,7 +24,7 @@ public enum InterestRateCode
     [EnumMember(Value = "GSRT")]
     [IsoId("_QDf_gduSEei2qvU6FBLZYA")]
     [Description(@"Gross interest rate of the instalment")]
-    GrossRate,
+    GrossRate = 1,
 
     /// <summary>
     /// Net interest rate of the instalment

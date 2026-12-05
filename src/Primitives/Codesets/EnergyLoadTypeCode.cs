@@ -24,7 +24,7 @@ public enum EnergyLoadTypeCode
     [EnumMember(Value = "OFFP")]
     [IsoId("_0JbZsBVnEeWXLoZC9OIRgg")]
     [Description(@"Off-Peak.|")]
-    Off_Peak,
+    Off_Peak = 1,
 
     /// <summary>
     /// Hour and block hours.

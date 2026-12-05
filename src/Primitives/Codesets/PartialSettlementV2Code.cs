@@ -26,7 +26,7 @@ public enum PartialSettlementV2Code
     [Description(
         @"Confirmation is for partial settlement. Part of the transaction remains unsettled."
     )]
-    PartialSettlement,
+    PartialSettlement = 1,
 
     /// <summary>
     /// Confirmation is for partial settlement. No additional settlement will take place.

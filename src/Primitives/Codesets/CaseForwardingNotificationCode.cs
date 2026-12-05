@@ -30,7 +30,7 @@ public enum CaseForwardingNotificationCode
     [EnumMember(Value = "FTHI")]
     [IsoId("_a2lGANp-Ed-ak6NoX_4Aeg_1336952025")]
     [Description(@"Case has been forwarded to the next party for further investigation.")]
-    FurtherInvestigation,
+    FurtherInvestigation = 1,
 
     /// <summary>
     /// Case has been forwarded to the next party for cancellation.

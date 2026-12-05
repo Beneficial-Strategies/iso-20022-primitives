@@ -26,7 +26,7 @@ public enum OriginatorRoleCode
     [Description(
         @"Firms which, on an organised, frequent and systematic basis deal on their own account by executing client orders outside a regulated market or a Multilateral Trading Facility. SI's will have the obligation to provide, and make public, a definite bid and offer quote for liquid securities. They act as ""mini""exchanges."
     )]
-    SystematicInternaliser,
+    SystematicInternaliser = 1,
 
     /// <summary>
     /// Multilateral system which brings together multiple third-party buying and selling interests in financial instruments in a way that results in a contract.
@@ -82,15 +82,6 @@ public enum OriginatorRoleCode
     TransfertAgent,
 
     /// <summary>
-    /// Trading platform designated under MiFID II that facilites trading between buyers and sellers.
-    /// Encoded/decoded by serializers as &quot;MSGM&quot;.
-    /// </summary>
-    [EnumMember(Value = "MSGM")]
-    [IsoId("_3kDHUFBtEfCpNoeDQdjnVw")]
-    [Description(@"Trading platform designated under MiFID II that facilites trading between buyers and sellers.")]
-    SMEGrowthMarketMultilateralTradingFacility,
-
-    /// <summary>
     /// Markert or platform that is restricted to a experienced investors designated as qualified.
     /// Encoded/decoded by serializers as &quot;RMQI&quot;.
     /// </summary>
@@ -98,4 +89,13 @@ public enum OriginatorRoleCode
     [IsoId("_2TSqEFBtEfCpNoeDQdjnVw")]
     [Description(@"Markert or platform that is restricted to a experienced investors designated as qualified.")]
     RegulatedMarketOrSegmentLimitedToQualifiedInvestors,
+
+    /// <summary>
+    /// Trading platform designated under MiFID II that facilites trading between buyers and sellers.
+    /// Encoded/decoded by serializers as &quot;MSGM&quot;.
+    /// </summary>
+    [EnumMember(Value = "MSGM")]
+    [IsoId("_3kDHUFBtEfCpNoeDQdjnVw")]
+    [Description(@"Trading platform designated under MiFID II that facilites trading between buyers and sellers.")]
+    SMEGrowthMarketMultilateralTradingFacility,
 }

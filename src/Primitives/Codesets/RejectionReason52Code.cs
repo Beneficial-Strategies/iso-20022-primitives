@@ -26,8 +26,7 @@ public enum RejectionReason52Code
     [EnumMember(Value = "IDRI")]
     [IsoId("_v9mNMcAWEembi_x1QDJfxw")]
     [Description(@"Disclosure request identification is invalid or unknown.")]
-    InvalidDisclosureRequestIdentification =
-        RejectionReasonV3Code.InvalidDisclosureRequestIdentification, // same ordinal as derivation source for type conversions
+    InvalidDisclosureRequestIdentification = RejectionReasonV3Code.InvalidDisclosureRequestIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Disclosure response identification is invalid or unknown.
@@ -36,8 +35,7 @@ public enum RejectionReason52Code
     [EnumMember(Value = "IDRJ")]
     [IsoId("_wFLb4cAWEembi_x1QDJfxw")]
     [Description(@"Disclosure response identification is invalid or unknown.")]
-    InvalidDisclosureResponseIdentification =
-        RejectionReasonV3Code.InvalidDisclosureResponseIdentification, // same ordinal as derivation source for type conversions
+    InvalidDisclosureResponseIdentification = RejectionReasonV3Code.InvalidDisclosureResponseIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Service for which the information was sent is not offered.

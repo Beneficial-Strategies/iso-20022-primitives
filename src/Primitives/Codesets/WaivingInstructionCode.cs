@@ -24,7 +24,7 @@ public enum WaivingInstructionCode
     [EnumMember(Value = "WICA")]
     [IsoId("_Y9uuAtp-Ed-ak6NoX_4Aeg_165921005")]
     [Description(@"Form of commission waived is cash.")]
-    WaiveInCash,
+    WaiveInCash = 1,
 
     /// <summary>
     /// Form of commission waived is additional units of a financial instrument.

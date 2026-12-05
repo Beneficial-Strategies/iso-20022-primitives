@@ -24,7 +24,7 @@ public enum ReportingWaiverTypeCode
     [EnumMember(Value = "LRGS")]
     [IsoId("_-1R8gO8UEeSLA89yUYsVSw")]
     [Description(@"Large-in-scale transactions. Applicable for all instruments.")]
-    LargeInScale,
+    LargeInScale = 1,
 
     /// <summary>
     /// Pre-trade waiver was for an above specific size transaction. Applicable to non-equity instruments.

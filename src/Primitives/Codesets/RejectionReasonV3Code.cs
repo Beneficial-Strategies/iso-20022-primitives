@@ -15,48 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason why the instruction/cancellation request has a rejected status."
 )]
-[Derivations(
-    typeof(RejectionReason71Code),
-    typeof(RejectionReason66Code),
-    typeof(RejectionReason76Code),
-    typeof(RejectionReason79Code),
-    typeof(RejectionReason54Code),
-    typeof(RejectionReason56Code),
-    typeof(RejectionReason46Code),
-    typeof(RejectionReason63Code),
-    typeof(RejectionReason48Code),
-    typeof(RejectionReason69Code),
-    typeof(RejectionReason75Code),
-    typeof(RejectionReason78Code),
-    typeof(PendingCancellationReason6Code),
-    typeof(RejectionReason55Code),
-    typeof(RejectionReason61Code),
-    typeof(RejectionReason77Code),
-    typeof(RejectionReason74Code),
-    typeof(RejectionReason67Code),
-    typeof(RejectionReason64Code),
-    typeof(RejectionReason70Code),
-    typeof(RejectionReason51Code),
-    typeof(RejectionReason73Code),
-    typeof(RejectionReason59Code),
-    typeof(RejectionReason72Code),
-    typeof(RejectionReason68Code),
-    typeof(RejectionReason62Code),
-    typeof(RejectionReason65Code),
-    typeof(PendingCancellationReason5Code),
-    typeof(RejectionReason49Code),
-    typeof(RejectionReason52Code),
-    typeof(RejectionReason50Code),
-    typeof(RejectionReason58Code),
-    typeof(RejectionReason57Code),
-    typeof(PendingCancellationReason8Code),
-    typeof(PendingCancellationReason9Code),
-    typeof(RejectionReason87Code),
-    typeof(RejectionReason88Code),
-    typeof(RejectionReason89Code),
-    typeof(RejectionReason90Code),
-    typeof(RejectionReason91Code)
-)]
+[Derivations(typeof(PendingCancellationReason5Code), typeof(PendingCancellationReason6Code), typeof(PendingCancellationReason8Code), typeof(PendingCancellationReason9Code), typeof(RejectionReason27Code), typeof(RejectionReason33Code), typeof(RejectionReason34Code), typeof(RejectionReason35Code), typeof(RejectionReason46Code), typeof(RejectionReason48Code), typeof(RejectionReason49Code), typeof(RejectionReason50Code), typeof(RejectionReason51Code), typeof(RejectionReason52Code), typeof(RejectionReason54Code), typeof(RejectionReason55Code), typeof(RejectionReason56Code), typeof(RejectionReason57Code), typeof(RejectionReason58Code), typeof(RejectionReason59Code), typeof(RejectionReason61Code), typeof(RejectionReason62Code), typeof(RejectionReason63Code), typeof(RejectionReason64Code), typeof(RejectionReason65Code), typeof(RejectionReason66Code), typeof(RejectionReason67Code), typeof(RejectionReason68Code), typeof(RejectionReason69Code), typeof(RejectionReason70Code), typeof(RejectionReason71Code), typeof(RejectionReason72Code), typeof(RejectionReason73Code), typeof(RejectionReason74Code), typeof(RejectionReason75Code), typeof(RejectionReason76Code), typeof(RejectionReason77Code), typeof(RejectionReason78Code), typeof(RejectionReason79Code), typeof(RejectionReason80Code), typeof(RejectionReason81Code), typeof(RejectionReason82Code), typeof(RejectionReason85Code), typeof(RejectionReason86Code), typeof(RejectionReason87Code), typeof(RejectionReason88Code), typeof(RejectionReason89Code), typeof(RejectionReason90Code), typeof(RejectionReason91Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RejectionReasonV3Code>))]
 public enum RejectionReasonV3Code
 {
@@ -67,7 +26,7 @@ public enum RejectionReasonV3Code
     [EnumMember(Value = "MONY")]
     [IsoId("__98hKYl5EeavwKddCbm3hg")]
     [Description(@"Insufficient money in your account.")]
-    InsufficientMoney,
+    InsufficientMoney = 1,
 
     /// <summary>
     /// Linked reference is unknown.
@@ -2337,245 +2296,83 @@ public enum RejectionReasonV3Code
     ParticipationMethodNotSupported,
 
     /// <summary>
-    /// Payout type is missing.
-    /// Encoded/decoded by serializers as &quot;PTYP&quot;.
+    /// Proration rate is missing.
+    /// Encoded/decoded by serializers as &quot;PROR&quot;.
     /// </summary>
-    [EnumMember(Value = "PTYP")]
-    [IsoId("")]
-    [Description(@"Payout type is missing.")]
-    MissingPayoutType,
-
-    /// <summary>
-    /// Rights transferrable flag is missing.
-    /// Encoded/decoded by serializers as &quot;RITR&quot;.
-    /// </summary>
-    [EnumMember(Value = "RITR")]
-    [IsoId("")]
-    [Description(@"Rights transferrable flag is missing.")]
-    MissingRightsTransferrableFlag,
-
-    /// <summary>
-    /// Rounding factor is missing.
-    /// Encoded/decoded by serializers as &quot;ROUN&quot;.
-    /// </summary>
-    [EnumMember(Value = "ROUN")]
-    [IsoId("")]
-    [Description(@"Rounding factor is missing.")]
-    MissingRoudingFactor,
-
-    /// <summary>
-    /// Securities rate is missing.
-    /// Encoded/decoded by serializers as &quot;SERT&quot;.
-    /// </summary>
-    [EnumMember(Value = "SERT")]
-    [IsoId("")]
-    [Description(@"Securities rate is missing.")]
-    MissingSecuritiesRate,
-
-    /// <summary>
-    /// Solicitation dealer fee flag is missing.
-    /// Encoded/decoded by serializers as &quot;SFEE&quot;.
-    /// </summary>
-    [EnumMember(Value = "SFEE")]
-    [IsoId("")]
-    [Description(@"Solicitation dealer fee flag is missing.")]
-    MissingSolicitationDealerFeeFlag,
-
-    /// <summary>
-    /// Subscription charge flag is missing.
-    /// Encoded/decoded by serializers as &quot;SUCH&quot;.
-    /// </summary>
-    [EnumMember(Value = "SUCH")]
-    [IsoId("")]
-    [Description(@"Subscription charge flag is missing.")]
-    MissingSubscriptionChargeFlag,
-
-    /// <summary>
-    /// Subscription price is missing.
-    /// Encoded/decoded by serializers as &quot;SUPR&quot;.
-    /// </summary>
-    [EnumMember(Value = "SUPR")]
-    [IsoId("")]
-    [Description(@"Subscription price is missing.")]
-    MissingSubscriptionPrice,
-
-    /// <summary>
-    /// Unspecified price allowed is missing.
-    /// Encoded/decoded by serializers as &quot;UNSP&quot;.
-    /// </summary>
-    [EnumMember(Value = "UNSP")]
-    [IsoId("")]
-    [Description(@"Unspecified price allowed is missing.")]
-    MissingUnspecifiedPriceAllowed,
-
-    /// <summary>
-    /// Instruction was received prior to entitlement date.
-    /// Encoded/decoded by serializers as &quot;IPED&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPED")]
-    [IsoId("")]
-    [Description(@"Instruction was received prior to entitlement date.")]
-    InstructionPriorToEntitlementDate,
-
-    /// <summary>
-    /// Back end odd lot quantity is missing.
-    /// Encoded/decoded by serializers as &quot;BACK&quot;.
-    /// </summary>
-    [EnumMember(Value = "BACK")]
-    [IsoId("")]
-    [Description(@"Back end odd lot quantity is missing.")]
-    MissingBackEndOddLotQuantity,
+    [EnumMember(Value = "PROR")]
+    [IsoId("_k7cDsVu_Ee6gDOpEK7Q4ig")]
+    [Description(@"Proration rate is missing.")]
+    MissingProrationRate,
 
     /// <summary>
     /// Bid interval is missing.
     /// Encoded/decoded by serializers as &quot;BIDI&quot;.
     /// </summary>
     [EnumMember(Value = "BIDI")]
-    [IsoId("")]
+    [IsoId("_yET-c1u_Ee6gDOpEK7Q4ig")]
     [Description(@"Bid interval is missing.")]
     MissingBidInterval,
-
-    /// <summary>
-    /// Cash in lieu price is missing.
-    /// Encoded/decoded by serializers as &quot;CINL&quot;.
-    /// </summary>
-    [EnumMember(Value = "CINL")]
-    [IsoId("")]
-    [Description(@"Cash in lieu price is missing.")]
-    MissingCashInLieuPrice,
-
-    /// <summary>
-    /// Conditional tenders accepted flag is missing.
-    /// Encoded/decoded by serializers as &quot;COND&quot;.
-    /// </summary>
-    [EnumMember(Value = "COND")]
-    [IsoId("")]
-    [Description(@"Conditional tenders accepted flag is missing.")]
-    MissingConditionalTendersAcceptedFlag,
-
-    /// <summary>
-    /// Cash rate is missing.
-    /// Encoded/decoded by serializers as &quot;CSRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "CSRT")]
-    [IsoId("")]
-    [Description(@"Cash rate is missing.")]
-    MissingCashRate,
-
-    /// <summary>
-    /// First bid increment is missing.
-    /// Encoded/decoded by serializers as &quot;FIRS&quot;.
-    /// </summary>
-    [EnumMember(Value = "FIRS")]
-    [IsoId("")]
-    [Description(@"First bid increment is missing.")]
-    MissingFirstBidIncrement,
-
-    /// <summary>
-    /// Fractional disposition is missing.
-    /// Encoded/decoded by serializers as &quot;FRAC&quot;.
-    /// </summary>
-    [EnumMember(Value = "FRAC")]
-    [IsoId("")]
-    [Description(@"Fractional disposition is missing.")]
-    MissingFractionalDisposition,
-
-    /// <summary>
-    /// Disbursed security identification is missing.
-    /// Encoded/decoded by serializers as &quot;IDIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "IDIS")]
-    [IsoId("")]
-    [Description(@"Disbursed security identification is missing.")]
-    InvalidDisbursedSecurityIdentification,
-
-    /// <summary>
-    /// Issuer agent contact information is invalid or missing.
-    /// Encoded/decoded by serializers as &quot;ISSC&quot;.
-    /// </summary>
-    [EnumMember(Value = "ISSC")]
-    [IsoId("")]
-    [Description(@"Issuer agent contact information is invalid or missing.")]
-    InvalidOrMissingIssuerAgentContactInformation,
-
-    /// <summary>
-    /// Issuer agent is missing.
-    /// Encoded/decoded by serializers as &quot;ISSR&quot;.
-    /// </summary>
-    [EnumMember(Value = "ISSR")]
-    [IsoId("")]
-    [Description(@"Issuer agent is missing.")]
-    MissingIssuerAgent,
-
-    /// <summary>
-    /// Last bid increment is missing.
-    /// Encoded/decoded by serializers as &quot;LAST&quot;.
-    /// </summary>
-    [EnumMember(Value = "LAST")]
-    [IsoId("")]
-    [Description(@"Last bid increment is missing.")]
-    MissingLastBidIncrement,
 
     /// <summary>
     /// Maximum price is missing.
     /// Encoded/decoded by serializers as &quot;MAXP&quot;.
     /// </summary>
     [EnumMember(Value = "MAXP")]
-    [IsoId("")]
+    [IsoId("_yET-dFu_Ee6gDOpEK7Q4ig")]
     [Description(@"Maximum price is missing.")]
     MissingMaximumPrice,
-
-    /// <summary>
-    /// Disbursed security identification is missing.
-    /// Encoded/decoded by serializers as &quot;MDIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "MDIS")]
-    [IsoId("")]
-    [Description(@"Disbursed security identification is missing.")]
-    MissingDisbursedSecurityIdentification,
-
-    /// <summary>
-    /// Full conditional flag is missing.
-    /// Encoded/decoded by serializers as &quot;MFCF&quot;.
-    /// </summary>
-    [EnumMember(Value = "MFCF")]
-    [IsoId("")]
-    [Description(@"Full conditional flag is missing.")]
-    MissingFullConditionalFlag,
 
     /// <summary>
     /// Minimum price is missing.
     /// Encoded/decoded by serializers as &quot;MINP&quot;.
     /// </summary>
     [EnumMember(Value = "MINP")]
-    [IsoId("")]
+    [IsoId("_yET-dVu_Ee6gDOpEK7Q4ig")]
     [Description(@"Minimum price is missing.")]
     MissingMinimumPrice,
 
     /// <summary>
-    /// Proration rounding indicator is missing.
-    /// Encoded/decoded by serializers as &quot;MPRI&quot;.
+    /// Back end odd lot quantity is missing.
+    /// Encoded/decoded by serializers as &quot;BACK&quot;.
     /// </summary>
-    [EnumMember(Value = "MPRI")]
-    [IsoId("")]
-    [Description(@"Proration rounding indicator is missing.")]
-    MissingProrationRoundingIndicator,
+    [EnumMember(Value = "BACK")]
+    [IsoId("_C2PqmVvAEe6gDOpEK7Q4ig")]
+    [Description(@"Back end odd lot quantity is missing.")]
+    MissingBackEndOddLotQuantity,
 
     /// <summary>
-    /// Odd lot priority flag is missing.
-    /// Encoded/decoded by serializers as &quot;ODLT&quot;.
+    /// Conditional tenders accepted flag is missing.
+    /// Encoded/decoded by serializers as &quot;COND&quot;.
     /// </summary>
-    [EnumMember(Value = "ODLT")]
-    [IsoId("")]
-    [Description(@"Odd lot priority flag is missing.")]
-    MissingOddLotPriorityFlag,
+    [EnumMember(Value = "COND")]
+    [IsoId("_C2PqmlvAEe6gDOpEK7Q4ig")]
+    [Description(@"Conditional tenders accepted flag is missing.")]
+    MissingConditionalTendersAcceptedFlag,
+
+    /// <summary>
+    /// First bid increment is missing.
+    /// Encoded/decoded by serializers as &quot;FIRS&quot;.
+    /// </summary>
+    [EnumMember(Value = "FIRS")]
+    [IsoId("_C2Pqm1vAEe6gDOpEK7Q4ig")]
+    [Description(@"First bid increment is missing.")]
+    MissingFirstBidIncrement,
+
+    /// <summary>
+    /// Last bid increment is missing.
+    /// Encoded/decoded by serializers as &quot;LAST&quot;.
+    /// </summary>
+    [EnumMember(Value = "LAST")]
+    [IsoId("_C2PqnFvAEe6gDOpEK7Q4ig")]
+    [Description(@"Last bid increment is missing.")]
+    MissingLastBidIncrement,
 
     /// <summary>
     /// Oversubscription charge flag is missing.
     /// Encoded/decoded by serializers as &quot;OVCH&quot;.
     /// </summary>
     [EnumMember(Value = "OVCH")]
-    [IsoId("")]
+    [IsoId("_C2PqnVvAEe6gDOpEK7Q4ig")]
     [Description(@"Oversubscription charge flag is missing.")]
     MissingOversubscriptionChargeFlag,
 
@@ -2584,7 +2381,7 @@ public enum RejectionReasonV3Code
     /// Encoded/decoded by serializers as &quot;OVFL&quot;.
     /// </summary>
     [EnumMember(Value = "OVFL")]
-    [IsoId("")]
+    [IsoId("_C2PqnlvAEe6gDOpEK7Q4ig")]
     [Description(@"Oversubscription flag is missing.")]
     MissingOversubscriptionFlag,
 
@@ -2593,16 +2390,133 @@ public enum RejectionReasonV3Code
     /// Encoded/decoded by serializers as &quot;OVPR&quot;.
     /// </summary>
     [EnumMember(Value = "OVPR")]
-    [IsoId("")]
+    [IsoId("_C2Pqn1vAEe6gDOpEK7Q4ig")]
     [Description(@"Oversubscription price is missing.")]
     MissingOversubscriptionPrice,
+
+    /// <summary>
+    /// Rights transferrable flag is missing.
+    /// Encoded/decoded by serializers as &quot;RITR&quot;.
+    /// </summary>
+    [EnumMember(Value = "RITR")]
+    [IsoId("_C2PqoFvAEe6gDOpEK7Q4ig")]
+    [Description(@"Rights transferrable flag is missing.")]
+    MissingRightsTransferrableFlag,
+
+    /// <summary>
+    /// Solicitation dealer fee flag is missing.
+    /// Encoded/decoded by serializers as &quot;SFEE&quot;.
+    /// </summary>
+    [EnumMember(Value = "SFEE")]
+    [IsoId("_C2PqoVvAEe6gDOpEK7Q4ig")]
+    [Description(@"Solicitation dealer fee flag is missing.")]
+    MissingSolicitationDealerFeeFlag,
+
+    /// <summary>
+    /// Full conditional flag is missing.
+    /// Encoded/decoded by serializers as &quot;MFCF&quot;.
+    /// </summary>
+    [EnumMember(Value = "MFCF")]
+    [IsoId("_N7_P8FvAEe6gDOpEK7Q4ig")]
+    [Description(@"Full conditional flag is missing.")]
+    MissingFullConditionalFlag,
+
+    /// <summary>
+    /// Odd lot priority flag is missing.
+    /// Encoded/decoded by serializers as &quot;ODLT&quot;.
+    /// </summary>
+    [EnumMember(Value = "ODLT")]
+    [IsoId("_WhshgVvAEe6gDOpEK7Q4ig")]
+    [Description(@"Odd lot priority flag is missing.")]
+    MissingOddLotPriorityFlag,
+
+    /// <summary>
+    /// Proration rounding indicator is missing.
+    /// Encoded/decoded by serializers as &quot;MPRI&quot;.
+    /// </summary>
+    [EnumMember(Value = "MPRI")]
+    [IsoId("_iqOZkFvAEe6gDOpEK7Q4ig")]
+    [Description(@"Proration rounding indicator is missing.")]
+    MissingProrationRoundingIndicator,
+
+    /// <summary>
+    /// Disbursed security identification is missing.
+    /// Encoded/decoded by serializers as &quot;IDIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "IDIS")]
+    [IsoId("_PWC9v1vBEe6gDOpEK7Q4ig")]
+    [Description(@"Disbursed security identification is missing.")]
+    InvalidDisbursedSecurityIdentification,
+
+    /// <summary>
+    /// Issuer agent contact information is invalid or missing.
+    /// Encoded/decoded by serializers as &quot;ISSC&quot;.
+    /// </summary>
+    [EnumMember(Value = "ISSC")]
+    [IsoId("_PWC9wFvBEe6gDOpEK7Q4ig")]
+    [Description(@"Issuer agent contact information is invalid or missing.")]
+    InvalidOrMissingIssuerAgentContactInformation,
+
+    /// <summary>
+    /// Cash in lieu price is missing.
+    /// Encoded/decoded by serializers as &quot;CINL&quot;.
+    /// </summary>
+    [EnumMember(Value = "CINL")]
+    [IsoId("_PWC9wVvBEe6gDOpEK7Q4ig")]
+    [Description(@"Cash in lieu price is missing.")]
+    MissingCashInLieuPrice,
+
+    /// <summary>
+    /// Cash rate is missing.
+    /// Encoded/decoded by serializers as &quot;CSRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CSRT")]
+    [IsoId("_PWC9wlvBEe6gDOpEK7Q4ig")]
+    [Description(@"Cash rate is missing.")]
+    MissingCashRate,
+
+    /// <summary>
+    /// Disbursed security identification is missing.
+    /// Encoded/decoded by serializers as &quot;MDIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "MDIS")]
+    [IsoId("_PWC9w1vBEe6gDOpEK7Q4ig")]
+    [Description(@"Disbursed security identification is missing.")]
+    MissingDisbursedSecurityIdentification,
+
+    /// <summary>
+    /// Fractional disposition is missing.
+    /// Encoded/decoded by serializers as &quot;FRAC&quot;.
+    /// </summary>
+    [EnumMember(Value = "FRAC")]
+    [IsoId("_PWC9xFvBEe6gDOpEK7Q4ig")]
+    [Description(@"Fractional disposition is missing.")]
+    MissingFractionalDisposition,
+
+    /// <summary>
+    /// Issuer agent is missing.
+    /// Encoded/decoded by serializers as &quot;ISSR&quot;.
+    /// </summary>
+    [EnumMember(Value = "ISSR")]
+    [IsoId("_PWC9xVvBEe6gDOpEK7Q4ig")]
+    [Description(@"Issuer agent is missing.")]
+    MissingIssuerAgent,
+
+    /// <summary>
+    /// Payout type is missing.
+    /// Encoded/decoded by serializers as &quot;PTYP&quot;.
+    /// </summary>
+    [EnumMember(Value = "PTYP")]
+    [IsoId("_PWC9xlvBEe6gDOpEK7Q4ig")]
+    [Description(@"Payout type is missing.")]
+    MissingPayoutType,
 
     /// <summary>
     /// Price basis is missing.
     /// Encoded/decoded by serializers as &quot;PBAS&quot;.
     /// </summary>
     [EnumMember(Value = "PBAS")]
-    [IsoId("")]
+    [IsoId("_PWC9x1vBEe6gDOpEK7Q4ig")]
     [Description(@"Price basis is missing.")]
     MissingPriceBasis,
 
@@ -2611,27 +2525,81 @@ public enum RejectionReasonV3Code
     /// Encoded/decoded by serializers as &quot;PRCH&quot;.
     /// </summary>
     [EnumMember(Value = "PRCH")]
-    [IsoId("")]
+    [IsoId("_PWC9yFvBEe6gDOpEK7Q4ig")]
     [Description(@"Protect charge indicator is missing.")]
     MissingProtectChargeIndicator,
 
     /// <summary>
-    /// Proration rate is missing.
-    /// Encoded/decoded by serializers as &quot;PROR&quot;.
+    /// Rounding factor is missing.
+    /// Encoded/decoded by serializers as &quot;ROUN&quot;.
     /// </summary>
-    [EnumMember(Value = "PROR")]
-    [IsoId("")]
-    [Description(@"Proration rate is missing.")]
-    MissingProrationRate,
+    [EnumMember(Value = "ROUN")]
+    [IsoId("_PWC9yVvBEe6gDOpEK7Q4ig")]
+    [Description(@"Rounding factor is missing.")]
+    MissingRoudingFactor,
 
     /// <summary>
-    /// Received after the election to counterparty response market deadline.
-    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
+    /// Securities rate is missing.
+    /// Encoded/decoded by serializers as &quot;SERT&quot;.
     /// </summary>
-    [EnumMember(Value = "ECRD")]
-    [IsoId("_JhAaIBXsEfCxL6UOgkdrJg")]
-    [Description(@"Received after the election to counterparty response market deadline.")]
-    ElectionToCounterpartyResponseDeadlineMissed,
+    [EnumMember(Value = "SERT")]
+    [IsoId("_PWC9ylvBEe6gDOpEK7Q4ig")]
+    [Description(@"Securities rate is missing.")]
+    MissingSecuritiesRate,
+
+    /// <summary>
+    /// Subscription charge flag is missing.
+    /// Encoded/decoded by serializers as &quot;SUCH&quot;.
+    /// </summary>
+    [EnumMember(Value = "SUCH")]
+    [IsoId("_PWC9y1vBEe6gDOpEK7Q4ig")]
+    [Description(@"Subscription charge flag is missing.")]
+    MissingSubscriptionChargeFlag,
+
+    /// <summary>
+    /// Subscription price is missing.
+    /// Encoded/decoded by serializers as &quot;SUPR&quot;.
+    /// </summary>
+    [EnumMember(Value = "SUPR")]
+    [IsoId("_PWC9zFvBEe6gDOpEK7Q4ig")]
+    [Description(@"Subscription price is missing.")]
+    MissingSubscriptionPrice,
+
+    /// <summary>
+    /// Unspecified price allowed is missing.
+    /// Encoded/decoded by serializers as &quot;UNSP&quot;.
+    /// </summary>
+    [EnumMember(Value = "UNSP")]
+    [IsoId("_PWC9zVvBEe6gDOpEK7Q4ig")]
+    [Description(@"Unspecified price allowed is missing.")]
+    MissingUnspecifiedPriceAllowed,
+
+    /// <summary>
+    /// Instruction was received prior to entitlement date.
+    /// Encoded/decoded by serializers as &quot;IPED&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPED")]
+    [IsoId("_puJGAFx1Ee6fgZt44_IqFA")]
+    [Description(@"Instruction was received prior to entitlement date.")]
+    InstructionPriorToEntitlementDate,
+
+    /// <summary>
+    /// Transaction type is incorrect.
+    /// Encoded/decoded by serializers as &quot;TRTY&quot;.
+    /// </summary>
+    [EnumMember(Value = "TRTY")]
+    [IsoId("_T2tzwN8EEe-NrtAAlrBEgQ")]
+    [Description(@"Transaction type is incorrect.")]
+    IncorrectTransactionType,
+
+    /// <summary>
+    /// Counterparty disagreement on the chosen corporate action outturn.
+    /// Encoded/decoded by serializers as &quot;BUMM&quot;.
+    /// </summary>
+    [EnumMember(Value = "BUMM")]
+    [IsoId("_G-cnMd8MEe-NrtAAlrBEgQ")]
+    [Description(@"Counterparty disagreement on the chosen corporate action outturn.")]
+    BuyerProtectionMismatch,
 
     /// <summary>
     /// Pending acceptance from the counterparty.
@@ -2643,112 +2611,13 @@ public enum RejectionReasonV3Code
     PendingCounterpartyAcceptance,
 
     /// <summary>
-    /// Instruction is not supported or not allowed.
-    /// Encoded/decoded by serializers as &quot;INSA&quot;.
+    /// Received after the election to counterparty response market deadline.
+    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
     /// </summary>
-    [EnumMember(Value = "INSA")]
-    [IsoId("_8OXx4K22EfCN-rGCydxGUA")]
-    [Description(@"Instruction is not supported or not allowed.")]
-    InstructionNotSupportedOrAllowed,
-
-    /// <summary>
-    /// Additional disclosure information is missing.
-    /// Encoded/decoded by serializers as &quot;ADIM&quot;.
-    /// </summary>
-    [EnumMember(Value = "ADIM")]
-    [IsoId("_5C3NQKjWEfCzuLlmLrhIvA")]
-    [Description(@"Additional disclosure information is missing.")]
-    AdditionalDisclosureInformationMissing,
-
-    /// <summary>
-    /// Missing or incorrect entitlement fixing date.
-    /// Encoded/decoded by serializers as &quot;EFDM&quot;.
-    /// </summary>
-    [EnumMember(Value = "EFDM")]
-    [IsoId("_hDTc0KjWEfCzuLlmLrhIvA")]
-    [Description(@"Missing or incorrect entitlement fixing date.")]
-    MissingOrIncorrectEntitlementFixingDate,
-
-    /// <summary>
-    /// Missing investor classification details.
-    /// Encoded/decoded by serializers as &quot;MINC&quot;.
-    /// </summary>
-    [EnumMember(Value = "MINC")]
-    [IsoId("_JsqREKjXEfCzuLlmLrhIvA")]
-    [Description(@"Missing investor classification details.")]
-    MissingInvestorClassificationDetails,
-
-    /// <summary>
-    /// Email address is missing or not accepted.
-    /// Encoded/decoded by serializers as &quot;NACD&quot;.
-    /// </summary>
-    [EnumMember(Value = "NACD")]
-    [IsoId("_wB9OcKjLEfCzuLlmLrhIvA")]
-    [Description(@"Email address is missing or not accepted.")]
-    NotAcceptedEmailAddressMissing,
-
-    /// <summary>
-    /// Certificate Amount must be greater than zero.
-    /// Encoded/decoded by serializers as &quot;CER0&quot;.
-    /// </summary>
-    [EnumMember(Value = "CER0")]
-    [IsoId("_TLa5wKUiEfCnE_wCEfCqTA")]
-    [Description(@"Certificate Amount must be greater than zero.")]
-    CertificateAmountGreaterZero,
-
-    /// <summary>
-    /// Invalid Defeased Security Identifier.
-    /// Encoded/decoded by serializers as &quot;DEFE&quot;.
-    /// </summary>
-    [EnumMember(Value = "DEFE")]
-    [IsoId("_BxqYoKUiEfCnE_wCEfCqTA")]
-    [Description(@"Invalid Defeased Security Identifier.")]
-    InvalidDefeasedSecurityIdentifier,
-
-    /// <summary>
-    /// Depository Called Amount must be greater than zero and must be equal to Security Called Amount.
-    /// Encoded/decoded by serializers as &quot;DEPO&quot;.
-    /// </summary>
-    [EnumMember(Value = "DEPO")]
-    [IsoId("_Ck9BUKUjEfCnE_wCEfCqTA")]
-    [Description(@"Depository Called Amount must be greater than zero and must be equal to Security Called Amount.")]
-    DepositoryCalledAmountEqualSecurityCalledAmount,
-
-    /// <summary>
-    /// Underlying transaction type/status does not allow for a buyer protection.
-    /// Encoded/decoded by serializers as &quot;DSNA&quot;.
-    /// </summary>
-    [EnumMember(Value = "DSNA")]
-    [IsoId("_Z-LKYDPsEfCIZLORDJsr-g")]
-    [Description(@"Underlying transaction type/status does not allow for a buyer protection.")]
-    NoBuyerProtectionAllowed,
-
-    /// <summary>
-    /// Buyer Protection instruction rejected since underlying settlement transaction has been cancelled.
-    /// Encoded/decoded by serializers as &quot;DUCK&quot;.
-    /// </summary>
-    [EnumMember(Value = "DUCK")]
-    [IsoId("_-YFYIDPrEfCIZLORDJsr-g")]
-    [Description(@"Buyer Protection instruction rejected since underlying settlement transaction has been cancelled.")]
-    UnderlyingTransactionCancelled,
-
-    /// <summary>
-    /// Duplicate event exists.
-    /// Encoded/decoded by serializers as &quot;DUEV&quot;.
-    /// </summary>
-    [EnumMember(Value = "DUEV")]
-    [IsoId("_Q0nlAKUjEfCnE_wCEfCqTA")]
-    [Description(@"Duplicate event exists.")]
-    DuplicateEvent,
-
-    /// <summary>
-    /// Buyer Protection instruction was rejected, because the underlying settlement transaction has already been settled.
-    /// Encoded/decoded by serializers as &quot;DUST&quot;.
-    /// </summary>
-    [EnumMember(Value = "DUST")]
-    [IsoId("_sIDWUDPrEfCIZLORDJsr-g")]
-    [Description(@"Buyer Protection instruction was rejected, because the underlying settlement transaction has already been settled.")]
-    UnderlyingTransactionAlreadySettled,
+    [EnumMember(Value = "ECRD")]
+    [IsoId("_JhAaIBXsEfCxL6UOgkdrJg")]
+    [Description(@"Received after the election to counterparty response market deadline.")]
+    ElectionToCounterpartyResponseDeadlineMissed,
 
     /// <summary>
     /// Received after the election to counterparty market deadline.
@@ -2760,6 +2629,60 @@ public enum RejectionReasonV3Code
     ElectionToCounterpartyMarketDeadlineMissed,
 
     /// <summary>
+    /// Buyer Protection instruction was rejected, because the underlying settlement transaction has already been settled.
+    /// Encoded/decoded by serializers as &quot;DUST&quot;.
+    /// </summary>
+    [EnumMember(Value = "DUST")]
+    [IsoId("_sIDWUDPrEfCIZLORDJsr-g")]
+    [Description(@"Buyer Protection instruction was rejected, because the underlying settlement transaction has already been settled.")]
+    UnderlyingTransactionAlreadySettled,
+
+    /// <summary>
+    /// Buyer Protection instruction rejected since underlying settlement transaction has been cancelled.
+    /// Encoded/decoded by serializers as &quot;DUCK&quot;.
+    /// </summary>
+    [EnumMember(Value = "DUCK")]
+    [IsoId("_-YFYIDPrEfCIZLORDJsr-g")]
+    [Description(@"Buyer Protection instruction rejected since underlying settlement transaction has been cancelled.")]
+    UnderlyingTransactionCancelled,
+
+    /// <summary>
+    /// Underlying transaction type/status does not allow for a buyer protection.
+    /// Encoded/decoded by serializers as &quot;DSNA&quot;.
+    /// </summary>
+    [EnumMember(Value = "DSNA")]
+    [IsoId("_Z-LKYDPsEfCIZLORDJsr-g")]
+    [Description(@"Underlying transaction type/status does not allow for a buyer protection.")]
+    NoBuyerProtectionAllowed,
+
+    /// <summary>
+    /// Inactive Underlying Security.
+    /// Encoded/decoded by serializers as &quot;UNDI&quot;.
+    /// </summary>
+    [EnumMember(Value = "UNDI")]
+    [IsoId("_ujEc0KUhEfCnE_wCEfCqTA")]
+    [Description(@"Inactive Underlying Security.")]
+    InactiveUnderlyingSecurity,
+
+    /// <summary>
+    /// Invalid Defeased Security Identifier.
+    /// Encoded/decoded by serializers as &quot;DEFE&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEFE")]
+    [IsoId("_BxqYoKUiEfCnE_wCEfCqTA")]
+    [Description(@"Invalid Defeased Security Identifier.")]
+    InvalidDefeasedSecurityIdentifier,
+
+    /// <summary>
+    /// Certificate Amount must be greater than zero.
+    /// Encoded/decoded by serializers as &quot;CER0&quot;.
+    /// </summary>
+    [EnumMember(Value = "CER0")]
+    [IsoId("_TLa5wKUiEfCnE_wCEfCqTA")]
+    [Description(@"Certificate Amount must be greater than zero.")]
+    CertificateAmountGreaterZero,
+
+    /// <summary>
     /// Depository Called Amount must be greater than zero.
     /// Encoded/decoded by serializers as &quot;FAS0&quot;.
     /// </summary>
@@ -2767,6 +2690,24 @@ public enum RejectionReasonV3Code
     [IsoId("_prHZ8KUiEfCnE_wCEfCqTA")]
     [Description(@"Depository Called Amount must be greater than zero.")]
     DepositoryCalledAmountGreaterZero,
+
+    /// <summary>
+    /// Depository Called Amount must be greater than zero and must be equal to Security Called Amount.
+    /// Encoded/decoded by serializers as &quot;DEPO&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEPO")]
+    [IsoId("_Ck9BUKUjEfCnE_wCEfCqTA")]
+    [Description(@"Depository Called Amount must be greater than zero and must be equal to Security Called Amount.")]
+    DepositoryCalledAmountEqualSecurityCalledAmount,
+
+    /// <summary>
+    /// Duplicate event exists
+    /// Encoded/decoded by serializers as &quot;DUEV&quot;.
+    /// </summary>
+    [EnumMember(Value = "DUEV")]
+    [IsoId("_Q0nlAKUjEfCnE_wCEfCqTA")]
+    [Description(@"Duplicate event exists")]
+    DuplicateEvent,
 
     /// <summary>
     /// Underlying Security has a global lock.
@@ -2796,6 +2737,15 @@ public enum RejectionReasonV3Code
     InvalidNonDefeasedSecurityIdentifier,
 
     /// <summary>
+    /// Underlying Security is not eligible at Depository.
+    /// Encoded/decoded by serializers as &quot;UNDM&quot;.
+    /// </summary>
+    [EnumMember(Value = "UNDM")]
+    [IsoId("_vFC2kKUjEfCnE_wCEfCqTA")]
+    [Description(@"Underlying Security is not eligible at Depository.")]
+    UnderlyingSecurityNotEligible,
+
+    /// <summary>
     /// Cancelled event cannot be modified.
     /// Encoded/decoded by serializers as &quot;NMOD&quot;.
     /// </summary>
@@ -2805,21 +2755,21 @@ public enum RejectionReasonV3Code
     CancelledEvent,
 
     /// <summary>
-    /// Invalid Non-Refunded Security Identifier.
+    /// Invalid Non-Refunded Security Identifier
     /// Encoded/decoded by serializers as &quot;NREF&quot;.
     /// </summary>
     [EnumMember(Value = "NREF")]
     [IsoId("_FzeWUKUkEfCnE_wCEfCqTA")]
-    [Description(@"Invalid Non-Refunded Security Identifier.")]
+    [Description(@"Invalid Non-Refunded Security Identifier")]
     InvalidNonRefundedSecurityIdentifier,
 
     /// <summary>
-    /// Ongoing Conversion Event Exists.
+    /// Ongoing Conversion Event Exists
     /// Encoded/decoded by serializers as &quot;ONCV&quot;.
     /// </summary>
     [EnumMember(Value = "ONCV")]
     [IsoId("_UuZdgKUkEfCnE_wCEfCqTA")]
-    [Description(@"Ongoing Conversion Event Exists.")]
+    [Description(@"Ongoing Conversion Event Exists")]
     OngoingConversionEventExists,
 
     /// <summary>
@@ -2877,38 +2827,47 @@ public enum RejectionReasonV3Code
     InvalidEquitySecurityType,
 
     /// <summary>
-    /// Inactive Underlying Security.
-    /// Encoded/decoded by serializers as &quot;UNDI&quot;.
+    /// Instruction to virtually attend meeting is rejected due to missing attendee email address.
+    /// Encoded/decoded by serializers as &quot;NACD&quot;.
     /// </summary>
-    [EnumMember(Value = "UNDI")]
-    [IsoId("_ujEc0KUhEfCnE_wCEfCqTA")]
-    [Description(@"Inactive Underlying Security.")]
-    InactiveUnderlyingSecurity,
+    [EnumMember(Value = "NACD")]
+    [IsoId("_wB9OcKjLEfCzuLlmLrhIvA")]
+    [Description(@"Instruction to virtually attend meeting is rejected due to missing attendee email address.")]
+    NotAcceptedEmailAddressMissing,
 
     /// <summary>
-    /// Underlying Security is not eligible at Depository.
-    /// Encoded/decoded by serializers as &quot;UNDM&quot;.
+    /// Entitlement fixing date is missing or incorrect.
+    /// Encoded/decoded by serializers as &quot;EFDM&quot;.
     /// </summary>
-    [EnumMember(Value = "UNDM")]
-    [IsoId("_vFC2kKUjEfCnE_wCEfCqTA")]
-    [Description(@"Underlying Security is not eligible at Depository.")]
-    UnderlyingSecurityNotEligible,
+    [EnumMember(Value = "EFDM")]
+    [IsoId("_hDTc0KjWEfCzuLlmLrhIvA")]
+    [Description(@"Entitlement fixing date is missing or incorrect.")]
+    MissingOrIncorrectEntitlementFixingDate,
 
     /// <summary>
-    /// Counterparty disagreement on the chosen corporate action outturn.
-    /// Encoded/decoded by serializers as &quot;BUMM&quot;.
+    /// (I)CSD failed to receive (from underlying) or provide (to the issuer agent) the disclosure information required.
+    /// Encoded/decoded by serializers as &quot;ADIM&quot;.
     /// </summary>
-    [EnumMember(Value = "BUMM")]
-    [IsoId("_G-cnMd8MEe-NrtAAlrBEgQ")]
-    [Description(@"Counterparty disagreement on the chosen corporate action outturn.")]
-    BuyerProtectionMismatch,
+    [EnumMember(Value = "ADIM")]
+    [IsoId("_5C3NQKjWEfCzuLlmLrhIvA")]
+    [Description(@"(I)CSD failed to receive (from underlying) or provide (to the issuer agent) the disclosure information required.")]
+    AdditionalDisclosureInformationMissing,
 
     /// <summary>
-    /// Transaction type is incorrect.
-    /// Encoded/decoded by serializers as &quot;TRTY&quot;.
+    /// Classification submitted in the instruction does not match the investor classification in the notification.
+    /// Encoded/decoded by serializers as &quot;MINC&quot;.
     /// </summary>
-    [EnumMember(Value = "TRTY")]
-    [IsoId("_T2tzwN8EEe-NrtAAlrBEgQ")]
-    [Description(@"Transaction type is incorrect.")]
-    IncorrectTransactionType,
+    [EnumMember(Value = "MINC")]
+    [IsoId("_JsqREKjXEfCzuLlmLrhIvA")]
+    [Description(@"Classification submitted in the instruction does not match the investor classification in the notification.")]
+    MissingInvestorClassificationDetails,
+
+    /// <summary>
+    /// Instruction is not supported or allowed.
+    /// Encoded/decoded by serializers as &quot;INSA&quot;.
+    /// </summary>
+    [EnumMember(Value = "INSA")]
+    [IsoId("_8OXx4K22EfCN-rGCydxGUA")]
+    [Description(@"Instruction is not supported or allowed.")]
+    InstructionNotSupportedOrAllowed,
 }

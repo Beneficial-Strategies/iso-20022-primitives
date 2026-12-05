@@ -24,7 +24,7 @@ public enum TaxWrapperAmountTypeCode
     [EnumMember(Value = "BONU")]
     [IsoId("_yDkVcF24EeiFXdiLi_Nf4A")]
     [Description(@"Type of amount is a bonus, for example, a government bonus.")]
-    Bonus,
+    Bonus = 1,
 
     /// <summary>
     /// Type of amount is a withdrawal, for example, a withdrawal for a first time residential purchase.

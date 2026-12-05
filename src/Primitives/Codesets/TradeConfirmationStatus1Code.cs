@@ -75,8 +75,7 @@ public enum TradeConfirmationStatus1Code
     [EnumMember(Value = "SCCN")]
     [IsoId("_hijYQYBFEeSUJZYcWGKkkw")]
     [Description(@"Home party has confirmed, but couterparty is unrecognized.")]
-    SelfConfirmedAndCouterpartyNotConfirmed =
-        TradeConfirmationStatusCode.SelfConfirmedAndCouterpartyNotConfirmed, // same ordinal as derivation source for type conversions
+    SelfConfirmedAndCouterpartyNotConfirmed = TradeConfirmationStatusCode.SelfConfirmedAndCouterpartyNotConfirmed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Home party has not confirmed, but couterparty is recognized.
@@ -85,8 +84,7 @@ public enum TradeConfirmationStatus1Code
     [EnumMember(Value = "SNCC")]
     [IsoId("_hnzrsYBFEeSUJZYcWGKkkw")]
     [Description(@"Home party has not confirmed, but couterparty is recognized.")]
-    SelfNotConfirmedAndCouterpartyConfirmed =
-        TradeConfirmationStatusCode.SelfNotConfirmedAndCouterpartyConfirmed, // same ordinal as derivation source for type conversions
+    SelfNotConfirmedAndCouterpartyConfirmed = TradeConfirmationStatusCode.SelfNotConfirmedAndCouterpartyConfirmed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Both the two parties are not confirmed.
@@ -95,8 +93,7 @@ public enum TradeConfirmationStatus1Code
     [EnumMember(Value = "SNCN")]
     [IsoId("_hszgcYBFEeSUJZYcWGKkkw")]
     [Description(@"Both the two parties are not confirmed.")]
-    SelfNotConfirmedAndCouterpartyNotConfirmed =
-        TradeConfirmationStatusCode.SelfNotConfirmedAndCouterpartyNotConfirmed, // same ordinal as derivation source for type conversions
+    SelfNotConfirmedAndCouterpartyNotConfirmed = TradeConfirmationStatusCode.SelfNotConfirmedAndCouterpartyNotConfirmed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trades are not confirmed by Central Matching Utility(analogous to virtual matching utility).

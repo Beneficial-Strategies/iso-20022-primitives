@@ -26,7 +26,7 @@ public enum StayOnSideTypeCode
     [EnumMember(Value = "OFFR")]
     [IsoId("_ZQpqAdp-Ed-ak6NoX_4Aeg_1520979426")]
     [Description(@"An order pegged against the offer price.")]
-    Offer,
+    Offer = 1,
 
     /// <summary>
     /// An order pegged against the bid price.

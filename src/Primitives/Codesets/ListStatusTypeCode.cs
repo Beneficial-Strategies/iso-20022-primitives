@@ -24,7 +24,7 @@ public enum ListStatusTypeCode
     [EnumMember(Value = "ACKN")]
     [IsoId("_afe0pNp-Ed-ak6NoX_4Aeg_-113022536")]
     [Description(@"Status is an acknowledgement of the ListOrder.")]
-    Acknowledgement,
+    Acknowledgement = 1,
 
     /// <summary>
     /// Status is a response to a previously sent StatusRequest.

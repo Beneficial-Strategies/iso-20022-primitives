@@ -26,7 +26,7 @@ public enum PriceMethodCode
     [Description(
         @"Price will be calculated after the close of the dealing period. An investor, therefore, does not know the exact buy or sell price."
     )]
-    ForwardPrice,
+    ForwardPrice = 1,
 
     /// <summary>
     /// Price is calculated at an earlier valuation point preceding the dealing period. An investor, therefore, knows the exact buy or sell price.

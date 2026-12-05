@@ -26,7 +26,7 @@ public enum CardProductTypeCode
     [Description(
         @"Cards issued as a means of business expenditure, for instance business card or corporate card. The user could be a company, an individual for business expenses or a self employed for business purposes."
     )]
-    CommercialCard,
+    CommercialCard = 1,
 
     /// <summary>
     /// Cards issued as a means of personal expenditure. The user is always an individual.

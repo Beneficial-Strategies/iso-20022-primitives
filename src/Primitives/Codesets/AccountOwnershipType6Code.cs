@@ -126,8 +126,7 @@ public enum AccountOwnershipType6Code
     [Description(
         @"Two or more individuals own shares of the same account. Upon the death of one of the account owners, the entire account ownership is passed onto the surviving owners."
     )]
-    JointAccountWithSurvivorshipRights =
-        AccountOwnershipTypeCode.JointAccountWithSurvivorshipRights, // same ordinal as derivation source for type conversions
+    JointAccountWithSurvivorshipRights = AccountOwnershipTypeCode.JointAccountWithSurvivorshipRights, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is for a limited liability company.
@@ -215,11 +214,11 @@ public enum AccountOwnershipType6Code
     Unincorporated = AccountOwnershipTypeCode.Unincorporated, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// The person is ...
+    /// Person having the temporary right to use and derive income or benefit from someone else's property.
     /// Encoded/decoded by serializers as &quot;USUF&quot;.
     /// </summary>
     [EnumMember(Value = "USUF")]
     [IsoId("_SFqqMTOQEeqjy7_SkdcoGg")]
-    [Description(@"The person is ...")]
+    [Description(@"Person having the temporary right to use and derive income or benefit from someone else's property.")]
     Usufructuary = AccountOwnershipTypeCode.Usufructuary, // same ordinal as derivation source for type conversions
 }

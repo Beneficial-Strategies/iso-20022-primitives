@@ -110,8 +110,7 @@ public enum OrderRestrictions1Code
     [EnumMember(Value = "MALI")]
     [IsoId("_aRn-09p-Ed-ak6NoX_4Aeg_1960362828")]
     [Description(@"Participating entity linked but not registered on an exchange.")]
-    ExternalInterConnectedMarketLinkage =
-        OrderClassificationCode.ExternalInterConnectedMarketLinkage, // same ordinal as derivation source for type conversions
+    ExternalInterConnectedMarketLinkage = OrderClassificationCode.ExternalInterConnectedMarketLinkage, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Risk-free transaction consisting of purchasing an asset at one price and simultaneously selling that same asset at a higher|price, generating a profit on the difference.

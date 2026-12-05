@@ -26,7 +26,7 @@ public enum DTCAdjustmentPaymentSubReasonV2Code
     [Description(
         @"Adjustment sub-reason is for reorganisation related adjustment on user defined date."
     )]
-    ReorganisationRelatedAdjustment,
+    ReorganisationRelatedAdjustment = 1,
 
     /// <summary>
     /// Adjustment sub-reason is that the interest due on the above CUSIP was erroneously paid to you by the issuer although the certificate of deposit was transferred to CEDE (DTCC) prior to the interest payment date.

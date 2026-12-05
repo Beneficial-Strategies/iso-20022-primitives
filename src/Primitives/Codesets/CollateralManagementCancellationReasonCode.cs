@@ -24,7 +24,7 @@ public enum CollateralManagementCancellationReasonCode
     [EnumMember(Value = "PRER")]
     [IsoId("_YbwCUdp-Ed-ak6NoX_4Aeg_577621422")]
     [Description(@"Cancellation due to message being sent in error.")]
-    ProcessingError,
+    ProcessingError = 1,
 
     /// <summary>
     /// Cancellation due to a change in exposure or collateral or independent amount or margin terms. For collateral proposal submitting new/different collateral.

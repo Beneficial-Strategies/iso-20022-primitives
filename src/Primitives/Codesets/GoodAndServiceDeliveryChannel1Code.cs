@@ -69,8 +69,7 @@ public enum GoodAndServiceDeliveryChannel1Code
     [EnumMember(Value = "SCBA")]
     [IsoId("_UvaiwT5KEeyHI64WSlzTlg")]
     [Description(@"Shipping to cardholder billing address")]
-    ShippingToCardholderBillingAddress =
-        GoodAndServiceDeliveryChannelCode.ShippingToCardholderBillingAddress, // same ordinal as derivation source for type conversions
+    ShippingToCardholderBillingAddress = GoodAndServiceDeliveryChannelCode.ShippingToCardholderBillingAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Shipping to consumer specified shipping address
@@ -79,6 +78,5 @@ public enum GoodAndServiceDeliveryChannel1Code
     [EnumMember(Value = "SCSA")]
     [IsoId("_Uz-5sT5KEeyHI64WSlzTlg")]
     [Description(@"Shipping to consumer specified shipping address")]
-    ShippingToConsumerSpecifiedShippingAddress =
-        GoodAndServiceDeliveryChannelCode.ShippingToConsumerSpecifiedShippingAddress, // same ordinal as derivation source for type conversions
+    ShippingToConsumerSpecifiedShippingAddress = GoodAndServiceDeliveryChannelCode.ShippingToConsumerSpecifiedShippingAddress, // same ordinal as derivation source for type conversions
 }

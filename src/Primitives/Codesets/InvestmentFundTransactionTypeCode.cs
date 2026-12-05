@@ -32,7 +32,7 @@ public enum InvestmentFundTransactionTypeCode
     [EnumMember(Value = "REDM")]
     [IsoId("_ac8eANp-Ed-ak6NoX_4Aeg_-1414014899")]
     [Description(@"Transaction is a redemption of an investment fund.")]
-    Redemption,
+    Redemption = 1,
 
     /// <summary>
     /// Transaction is a subscription to an investment fund.

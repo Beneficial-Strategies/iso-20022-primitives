@@ -24,7 +24,7 @@ public enum BorrowingReasonCode
     [EnumMember(Value = "SFCT")]
     [IsoId("__0dT1NojEeC60axPepSq7g_-1791555155")]
     [Description(@"The borrowing reason is for Self consumption.")]
-    SelfConsumption,
+    SelfConsumption = 1,
 
     /// <summary>
     /// The borrowing reason is for Transfer to thrid party.

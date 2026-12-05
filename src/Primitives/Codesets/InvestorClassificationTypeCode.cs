@@ -24,7 +24,7 @@ public enum InvestorClassificationTypeCode
     [EnumMember(Value = "ELIG")]
     [IsoId("_paBAIK5oEfCUHaCK5HWOhg")]
     [Description(@"Investors eligible for participation in the event.")]
-    Eligible,
+    Eligible = 1,
 
     /// <summary>
     /// Investors not eligible for participation in the event.
@@ -34,6 +34,15 @@ public enum InvestorClassificationTypeCode
     [IsoId("_tltkgK5oEfCUHaCK5HWOhg")]
     [Description(@"Investors not eligible for participation in the event.")]
     NonEligible,
+
+    /// <summary>
+    /// Investors eligible for participation in the event as deemed qualified under US regulation.
+    /// Encoded/decoded by serializers as &quot;QUIB&quot;.
+    /// </summary>
+    [EnumMember(Value = "QUIB")]
+    [IsoId("_ydeksK5oEfCUHaCK5HWOhg")]
+    [Description(@"Investors eligible for participation in the event as deemed qualified under US regulation.")]
+    QIB,
 
     /// <summary>
     /// Investors not eligible for participation in the event under US regulation.
@@ -52,13 +61,4 @@ public enum InvestorClassificationTypeCode
     [IsoId("_-Ik54K5oEfCUHaCK5HWOhg")]
     [Description(@"Investors that may/may not be eligible to participate in the event as described by the issuer.")]
     Other,
-
-    /// <summary>
-    /// Investors eligible for participation in the event as deemed qualified under US regulation.
-    /// Encoded/decoded by serializers as &quot;QUIB&quot;.
-    /// </summary>
-    [EnumMember(Value = "QUIB")]
-    [IsoId("_ydeksK5oEfCUHaCK5HWOhg")]
-    [Description(@"Investors eligible for participation in the event as deemed qualified under US regulation.")]
-    QIB,
 }

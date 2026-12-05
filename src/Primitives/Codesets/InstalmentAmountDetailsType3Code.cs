@@ -18,31 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum InstalmentAmountDetailsType3Code
 {
     /// <summary>
-    /// Insurance amount
-    /// Encoded/decoded by serializers as &quot;INSU&quot;.
+    /// Total financing cost per annum.
+    /// Encoded/decoded by serializers as &quot;AFCO&quot;.
     /// </summary>
-    [EnumMember(Value = "INSU")]
-    [IsoId("_-D-_GZqBEe6bZt44gtg6XQ")]
-    [Description(@"Insurance amount")]
-    Insurance = InstalmentAmountDetailsTypeCode.Insurance, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Requested amount
-    /// Encoded/decoded by serializers as &quot;RQST&quot;.
-    /// </summary>
-    [EnumMember(Value = "RQST")]
-    [IsoId("_-D-_JZqBEe6bZt44gtg6XQ")]
-    [Description(@"Requested amount")]
-    Requested = InstalmentAmountDetailsTypeCode.Requested, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instalment amount tax
-    /// Encoded/decoded by serializers as &quot;TAXX&quot;.
-    /// </summary>
-    [EnumMember(Value = "TAXX")]
-    [IsoId("_-D-_J5qBEe6bZt44gtg6XQ")]
-    [Description(@"Instalment amount tax")]
-    Tax = InstalmentAmountDetailsTypeCode.Tax, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "AFCO")]
+    [IsoId("_-D-_EZqBEe6bZt44gtg6XQ")]
+    [Description(@"Total financing cost per annum.")]
+    AnnualFinancingCost = InstalmentAmountDetailsTypeCode.AnnualFinancingCost, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Expense Amount
@@ -52,6 +34,51 @@ public enum InstalmentAmountDetailsType3Code
     [IsoId("_-D-_E5qBEe6bZt44gtg6XQ")]
     [Description(@"Expense Amount")]
     Expense = InstalmentAmountDetailsTypeCode.Expense, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Fees amount
+    /// Encoded/decoded by serializers as &quot;FEES&quot;.
+    /// </summary>
+    [EnumMember(Value = "FEES")]
+    [IsoId("_-D-_FZqBEe6bZt44gtg6XQ")]
+    [Description(@"Fees amount")]
+    Fees = InstalmentAmountDetailsTypeCode.Fees, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Funded amount
+    /// Encoded/decoded by serializers as &quot;FUNA&quot;.
+    /// </summary>
+    [EnumMember(Value = "FUNA")]
+    [IsoId("_-D-_F5qBEe6bZt44gtg6XQ")]
+    [Description(@"Funded amount")]
+    Funded = InstalmentAmountDetailsTypeCode.Funded, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Insurance amount
+    /// Encoded/decoded by serializers as &quot;INSU&quot;.
+    /// </summary>
+    [EnumMember(Value = "INSU")]
+    [IsoId("_-D-_GZqBEe6bZt44gtg6XQ")]
+    [Description(@"Insurance amount")]
+    Insurance = InstalmentAmountDetailsTypeCode.Insurance, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Interest amount.
+    /// Encoded/decoded by serializers as &quot;INTR&quot;.
+    /// </summary>
+    [EnumMember(Value = "INTR")]
+    [IsoId("_-D-_G5qBEe6bZt44gtg6XQ")]
+    [Description(@"Interest amount.")]
+    Interest = InstalmentAmountDetailsTypeCode.Interest, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Other amounts
+    /// Encoded/decoded by serializers as &quot;OTHC&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHC")]
+    [IsoId("_-D-_HZqBEe6bZt44gtg6XQ")]
+    [Description(@"Other amounts")]
+    OtherCharges = InstalmentAmountDetailsTypeCode.OtherCharges, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Grace period unit type
@@ -72,51 +99,6 @@ public enum InstalmentAmountDetailsType3Code
     OtherPrivate = InstalmentAmountDetailsTypeCode.OtherPrivate, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Other amounts
-    /// Encoded/decoded by serializers as &quot;OTHC&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHC")]
-    [IsoId("_-D-_HZqBEe6bZt44gtg6XQ")]
-    [Description(@"Other amounts")]
-    OtherCharges = InstalmentAmountDetailsTypeCode.OtherCharges, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Funded amount
-    /// Encoded/decoded by serializers as &quot;FUNA&quot;.
-    /// </summary>
-    [EnumMember(Value = "FUNA")]
-    [IsoId("_-D-_F5qBEe6bZt44gtg6XQ")]
-    [Description(@"Funded amount")]
-    Funded = InstalmentAmountDetailsTypeCode.Funded, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fees amount
-    /// Encoded/decoded by serializers as &quot;FEES&quot;.
-    /// </summary>
-    [EnumMember(Value = "FEES")]
-    [IsoId("_-D-_FZqBEe6bZt44gtg6XQ")]
-    [Description(@"Fees amount")]
-    Fees = InstalmentAmountDetailsTypeCode.Fees, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Total financing cost per annum.
-    /// Encoded/decoded by serializers as &quot;AFCO&quot;.
-    /// </summary>
-    [EnumMember(Value = "AFCO")]
-    [IsoId("_-D-_EZqBEe6bZt44gtg6XQ")]
-    [Description(@"Total financing cost per annum.")]
-    AnnualFinancingCost = InstalmentAmountDetailsTypeCode.AnnualFinancingCost, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Interest amount.
-    /// Encoded/decoded by serializers as &quot;INTR&quot;.
-    /// </summary>
-    [EnumMember(Value = "INTR")]
-    [IsoId("_-D-_G5qBEe6bZt44gtg6XQ")]
-    [Description(@"Interest amount.")]
-    Interest = InstalmentAmountDetailsTypeCode.Interest, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Principal amount.
     /// Encoded/decoded by serializers as &quot;PRNC&quot;.
     /// </summary>
@@ -124,6 +106,24 @@ public enum InstalmentAmountDetailsType3Code
     [IsoId("_-D-_I5qBEe6bZt44gtg6XQ")]
     [Description(@"Principal amount.")]
     Principal = InstalmentAmountDetailsTypeCode.Principal, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Requested amount
+    /// Encoded/decoded by serializers as &quot;RQST&quot;.
+    /// </summary>
+    [EnumMember(Value = "RQST")]
+    [IsoId("_-D-_JZqBEe6bZt44gtg6XQ")]
+    [Description(@"Requested amount")]
+    Requested = InstalmentAmountDetailsTypeCode.Requested, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Instalment amount tax
+    /// Encoded/decoded by serializers as &quot;TAXX&quot;.
+    /// </summary>
+    [EnumMember(Value = "TAXX")]
+    [IsoId("_-D-_J5qBEe6bZt44gtg6XQ")]
+    [Description(@"Instalment amount tax")]
+    Tax = InstalmentAmountDetailsTypeCode.Tax, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Discount.

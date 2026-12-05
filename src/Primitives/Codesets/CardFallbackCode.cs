@@ -24,7 +24,7 @@ public enum CardFallbackCode
     [EnumMember(Value = "NFLB")]
     [IsoId("_WDZrUGkCEeS7zPBpvm732w")]
     [Description(@"No card fall-back during the transaction in progress.")]
-    NoFallback,
+    NoFallback = 1,
 
     /// <summary>
     /// Card fall-back occurred during the transaction in progress. The previous transaction on the terminal was successful.

@@ -26,8 +26,7 @@ public enum ReorganisationWithdrawalTransactionType1Code
     [Description(
         @"The reorganisation instruction cancellation is a protect withdrawal transaction."
     )]
-    ProtectWithdrawalTransaction =
-        ReorganisationWithdrawalTransactionTypeCode.ProtectWithdrawalTransaction, // same ordinal as derivation source for type conversions
+    ProtectWithdrawalTransaction = ReorganisationWithdrawalTransactionTypeCode.ProtectWithdrawalTransaction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The reorganisation instruction cancellation is a voluntary offer instruction withdrawal transaction.
@@ -38,8 +37,7 @@ public enum ReorganisationWithdrawalTransactionType1Code
     [Description(
         @"The reorganisation instruction cancellation is a voluntary offer instruction withdrawal transaction."
     )]
-    VoluntaryOfferInstructionWithdrawal =
-        ReorganisationWithdrawalTransactionTypeCode.VoluntaryOfferInstructionWithdrawal, // same ordinal as derivation source for type conversions
+    VoluntaryOfferInstructionWithdrawal = ReorganisationWithdrawalTransactionTypeCode.VoluntaryOfferInstructionWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The reorganisation instruction cancellation is a withdrawal protect transaction on behalf of another participant.
@@ -50,6 +48,5 @@ public enum ReorganisationWithdrawalTransactionType1Code
     [Description(
         @"The reorganisation instruction cancellation is a withdrawal protect transaction on behalf of another participant."
     )]
-    WithdrawalProtectOnBehalfOfAnotherParticipant =
-        ReorganisationWithdrawalTransactionTypeCode.WithdrawalProtectOnBehalfOfAnotherParticipant, // same ordinal as derivation source for type conversions
+    WithdrawalProtectOnBehalfOfAnotherParticipant = ReorganisationWithdrawalTransactionTypeCode.WithdrawalProtectOnBehalfOfAnotherParticipant, // same ordinal as derivation source for type conversions
 }

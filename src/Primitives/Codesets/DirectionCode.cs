@@ -24,7 +24,7 @@ public enum DirectionCode
     [EnumMember(Value = "DRDW")]
     [IsoId("_awK8Bdp-Ed-ak6NoX_4Aeg_1863385879")]
     [Description(@"Down.")]
-    Down,
+    Down = 1,
 
     /// <summary>
     /// Up.

@@ -18,6 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum Status11Code
 {
     /// <summary>
+    /// Instruction has been accepted and is validated for further processing.
+    /// Encoded/decoded by serializers as &quot;PACK&quot;.
+    /// </summary>
+    [EnumMember(Value = "PACK")]
+    [IsoId("_9MqHcYY_Ee-5eN4DwJpixA")]
+    [Description(@"Instruction has been accepted and is validated for further processing.")]
+    Accepted = StatusV2Code.Accepted, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Attendance is confirmed at the meeting.
     /// Encoded/decoded by serializers as &quot;ATTC&quot;.
     /// </summary>
@@ -45,15 +54,6 @@ public enum Status11Code
     CancelledBySubcustodian = StatusV2Code.CancelledBySubcustodian, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Rights holder has been deregistered from the meeting participants list.
-    /// Encoded/decoded by serializers as &quot;DREG&quot;.
-    /// </summary>
-    [EnumMember(Value = "DREG")]
-    [IsoId("_-7x7sYY_Ee-5eN4DwJpixA")]
-    [Description(@"Rights holder has been deregistered from the meeting participants list.")]
-    DeregistrationCompleted = StatusV2Code.DeregistrationCompleted, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Accepted and sent along the chain.
     /// Encoded/decoded by serializers as &quot;FRWD&quot;.
     /// </summary>
@@ -61,15 +61,6 @@ public enum Status11Code
     [IsoId("_9MqHeYY_Ee-5eN4DwJpixA")]
     [Description(@"Accepted and sent along the chain.")]
     Forwarded = StatusV2Code.Forwarded, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instruction has been accepted and is validated for further processing.
-    /// Encoded/decoded by serializers as &quot;PACK&quot;.
-    /// </summary>
-    [EnumMember(Value = "PACK")]
-    [IsoId("_9MqHcYY_Ee-5eN4DwJpixA")]
-    [Description(@"Instruction has been accepted and is validated for further processing.")]
-    Accepted = StatusV2Code.Accepted, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has been received by Issuer, equivalent to the confirmation of receipt of votes cast electronically.
@@ -97,4 +88,13 @@ public enum Status11Code
     [IsoId("_9MqHf4Y_Ee-5eN4DwJpixA")]
     [Description(@"Standing instruction is applied.")]
     StandingInstruction = StatusV2Code.StandingInstruction, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Rights holder has been deregistered from the meeting participants list.
+    /// Encoded/decoded by serializers as &quot;DREG&quot;.
+    /// </summary>
+    [EnumMember(Value = "DREG")]
+    [IsoId("_-7x7sYY_Ee-5eN4DwJpixA")]
+    [Description(@"Rights holder has been deregistered from the meeting participants list.")]
+    DeregistrationCompleted = StatusV2Code.DeregistrationCompleted, // same ordinal as derivation source for type conversions
 }

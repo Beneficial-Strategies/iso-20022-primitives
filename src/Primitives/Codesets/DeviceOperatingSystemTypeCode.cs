@@ -24,7 +24,7 @@ public enum DeviceOperatingSystemTypeCode
     [EnumMember(Value = "DROI")]
     [IsoId("_V5SYgJfQEeuqNYk2TG3bTg")]
     [Description(@"Android operating system.")]
-    Android,
+    Android = 1,
 
     /// <summary>
     /// iOS operating system.

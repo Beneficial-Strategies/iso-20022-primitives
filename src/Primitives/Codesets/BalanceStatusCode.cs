@@ -24,7 +24,7 @@ public enum BalanceStatusCode
     [EnumMember(Value = "PDNG")]
     [IsoId("_bkLL09p-Ed-ak6NoX_4Aeg_1047073637")]
     [Description(@"Balance corresponding to the pending transactions.")]
-    Pending,
+    Pending = 1,
 
     /// <summary>
     /// Final status of a transaction when the associated transfer of cash has been successfully processed.

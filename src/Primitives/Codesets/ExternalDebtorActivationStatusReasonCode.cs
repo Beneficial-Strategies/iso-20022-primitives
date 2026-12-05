@@ -27,7 +27,7 @@ public enum ExternalDebtorActivationStatusReasonCode
     [EnumMember(Value = "ACRD")]
     [IsoId("_uvoJJvRYEeuLhpyIdtJzwg")]
     [Description(@"Already existing creditor.")]
-    AlreadyExistingCreditor,
+    AlreadyExistingCreditor = 1,
 
     /// <summary>
     /// Duplication.

@@ -24,8 +24,7 @@ public enum InvestorType2Code
     [EnumMember(Value = "BOT3")]
     [IsoId("_Rk308ddbEeibyvRfU9vJ7w")]
     [Description(@"Investor is both professional per se and elective professional.")]
-    BothProfessionalPerSeAndElectiveProfessional =
-        InvestorTypeCode.BothProfessionalPerSeAndElectiveProfessional, // same ordinal as derivation source for type conversions
+    BothProfessionalPerSeAndElectiveProfessional = InvestorTypeCode.BothProfessionalPerSeAndElectiveProfessional, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Investor is an elective professional.

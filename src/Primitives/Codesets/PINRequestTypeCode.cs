@@ -24,7 +24,7 @@ public enum PINRequestTypeCode
     [EnumMember(Value = "PIAV")]
     [IsoId("_L2uhMN7AEeiwsev40qZGEQ")]
     [Description(@"The Cardholder enters the PIN and the POI verifies it.")]
-    PINAcquisitionVerification,
+    PINAcquisitionVerification = 1,
 
     /// <summary>
     /// The Sale System send a previous keyed PIN and the POI verifies it.

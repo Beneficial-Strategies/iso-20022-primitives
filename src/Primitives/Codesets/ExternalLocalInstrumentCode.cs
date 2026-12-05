@@ -30,7 +30,7 @@ public enum ExternalLocalInstrumentCode
     [Description(
         @"Transaction is related to a direct debit instruction authorized under a confirmed electronic mandate."
     )]
-    DirectDebitConfirmedElectronicMandate,
+    DirectDebitConfirmedElectronicMandate = 1,
 
     /// <summary>
     /// Transaction is related to a direct debit instruction authorized under a paper based mandate, supported by paper authorization signed by the debtor.

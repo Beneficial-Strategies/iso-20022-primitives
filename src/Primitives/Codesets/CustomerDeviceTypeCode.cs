@@ -24,7 +24,7 @@ public enum CustomerDeviceTypeCode
     [EnumMember(Value = "SECR")]
     [IsoId("_YSJjAEesEee9r7QjOdsbFw")]
     [Description(@"Secure card reader attached to the customer device")]
-    SecureCardReader,
+    SecureCardReader = 1,
 
     /// <summary>
     /// Non-secure card reader attached to the customer device.
@@ -162,6 +162,15 @@ public enum CustomerDeviceTypeCode
     Unknown,
 
     /// <summary>
+    /// Television.
+    /// Encoded/decoded by serializers as &quot;TLVN&quot;.
+    /// </summary>
+    [EnumMember(Value = "TLVN")]
+    [IsoId("_HeyRgDJ5EfCLfeKcVPKw8g")]
+    [Description(@"Television.")]
+    Television,
+
+    /// <summary>
     /// Headless voice.
     /// Encoded/decoded by serializers as &quot;HDST&quot;.
     /// </summary>
@@ -178,13 +187,4 @@ public enum CustomerDeviceTypeCode
     [IsoId("_oP4wEDJ5EfCLfeKcVPKw8g")]
     [Description(@"Internet of things")]
     InternetOfThings,
-
-    /// <summary>
-    /// Television.
-    /// Encoded/decoded by serializers as &quot;TLVN&quot;.
-    /// </summary>
-    [EnumMember(Value = "TLVN")]
-    [IsoId("_HeyRgDJ5EfCLfeKcVPKw8g")]
-    [Description(@"Television.")]
-    Television,
 }

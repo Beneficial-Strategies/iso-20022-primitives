@@ -33,8 +33,7 @@ public enum AssetClassDetailedSubProductType16Code
     [EnumMember(Value = "FXEM")]
     [IsoId("_VRF4wRYHEeejf-cbr8l5qw")]
     [Description(@"Commodity attribute of type foreign exchange emerging markets.")]
-    ForeignExchangeEmergingMarket =
-        AssetClassDetailedSubProductTypeCode.ForeignExchangeEmergingMarket, // same ordinal as derivation source for type conversions
+    ForeignExchangeEmergingMarket = AssetClassDetailedSubProductTypeCode.ForeignExchangeEmergingMarket, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Commodity attribute of type foreign exchange majors.

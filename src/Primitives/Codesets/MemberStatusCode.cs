@@ -24,7 +24,7 @@ public enum MemberStatusCode
     [EnumMember(Value = "ENBL")]
     [IsoId("_aLqgw9p-Ed-ak6NoX_4Aeg_-1869032550")]
     [Description(@"Member is live on the system.")]
-    Enabled,
+    Enabled = 1,
 
     /// <summary>
     /// Member is temporarily not live on the system.

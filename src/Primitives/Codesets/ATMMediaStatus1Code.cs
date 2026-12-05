@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ATMMediaStatus1Code")]
+[IsoId("_icvJMJwtEe-XpuX9q9xjLg")]
 [Description(@"Type of result after a media processing.")]
 [DerivedFrom(typeof(ATMMediaStatusCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMMediaStatus1Code>))]
@@ -22,16 +22,16 @@ public enum ATMMediaStatus1Code
     /// Encoded/decoded by serializers as &quot;ACPT&quot;.
     /// </summary>
     [EnumMember(Value = "ACPT")]
-    [IsoId("_ATMMediaStatus1Code_Accepted")]
+    [IsoId("_neHA4aDZEe-MRKYsaX6JDg")]
     [Description(@"Item (such as a check) has been accepted.")]
-    Accepted = ATMMediaStatusCode.Accepted,
+    Accepted = ATMMediaStatusCode.Accepted, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Item (such as a check) has been rejected.
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("_ATMMediaStatus1Code_Rejected")]
+    [IsoId("_ni7PcaDZEe-MRKYsaX6JDg")]
     [Description(@"Item (such as a check) has been rejected.")]
-    Rejected = ATMMediaStatusCode.Rejected,
+    Rejected = ATMMediaStatusCode.Rejected, // same ordinal as derivation source for type conversions
 }

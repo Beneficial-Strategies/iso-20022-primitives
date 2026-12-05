@@ -24,8 +24,7 @@ public enum TaxIdentificationNumberType1Code
     [EnumMember(Value = "GIIN")]
     [IsoId("_i_F3EQhJEeSUPbC7DbLJpQ")]
     [Description(@"Global intermediary tax identification number.")]
-    GlobalIntermediaryIdentificationNumber =
-        TaxIdentificationNumberTypeCode.GlobalIntermediaryIdentificationNumber, // same ordinal as derivation source for type conversions
+    GlobalIntermediaryIdentificationNumber = TaxIdentificationNumberTypeCode.GlobalIntermediaryIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Tax identification number.

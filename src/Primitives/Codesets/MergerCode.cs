@@ -25,7 +25,7 @@ public enum MergerCode
     [EnumMember(Value = "UKWN")]
     [IsoId("_98CTsFOzEeGs_NnqHXQZkw")]
     [Description(@"The merger regulatory condition is unknown.")]
-    MergerClassificationIsUnknown,
+    MergerClassificationIsUnknown = 1,
 
     /// <summary>
     /// The merger regulatory condition is: no general shareholders meeting at discontinued company or subsidiary to be acquired.

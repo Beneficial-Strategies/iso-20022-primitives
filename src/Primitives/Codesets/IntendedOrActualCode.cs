@@ -24,7 +24,7 @@ public enum IntendedOrActualCode
     [EnumMember(Value = "ANTE")]
     [IsoId("_nCEhADcjEeidBoT_PugKiA")]
     [Description(@"Ex ante (intended).")]
-    ExAnte,
+    ExAnte = 1,
 
     /// <summary>
     /// Ex post (actual).

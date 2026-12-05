@@ -20,24 +20,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ProcessedStatus7Code
 {
     /// <summary>
-    /// The request is accepted.
-    /// Encoded/decoded by serializers as &quot;PACK&quot;.
-    /// </summary>
-    [EnumMember(Value = "PACK")]
-    [IsoId("_ORVysluxEe6gDOpEK7Q4ig")]
-    [Description(@"The request is accepted.")]
-    Accepted = CorporateActionProcessedStatusCode.Accepted, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// The processing of the request is pending.
-    /// Encoded/decoded by serializers as &quot;PEND&quot;.
-    /// </summary>
-    [EnumMember(Value = "PEND")]
-    [IsoId("_PwRO0luxEe6gDOpEK7Q4ig")]
-    [Description(@"The processing of the request is pending.")]
-    Pending = CorporateActionProcessedStatusCode.Pending, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// The instruction/request has been received.
     /// Encoded/decoded by serializers as &quot;RECE&quot;.
     /// </summary>
@@ -74,4 +56,22 @@ public enum ProcessedStatus7Code
         @"The announcement has been accepted but another source has provided different information."
     )]
     AcceptedWithWarning = CorporateActionProcessedStatusCode.AcceptedWithWarning, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// The request is accepted.
+    /// Encoded/decoded by serializers as &quot;PACK&quot;.
+    /// </summary>
+    [EnumMember(Value = "PACK")]
+    [IsoId("_ORVysluxEe6gDOpEK7Q4ig")]
+    [Description(@"The request is accepted.")]
+    Accepted = CorporateActionProcessedStatusCode.Accepted, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// The processing of the request is pending.
+    /// Encoded/decoded by serializers as &quot;PEND&quot;.
+    /// </summary>
+    [EnumMember(Value = "PEND")]
+    [IsoId("_PwRO0luxEe6gDOpEK7Q4ig")]
+    [Description(@"The processing of the request is pending.")]
+    Pending = CorporateActionProcessedStatusCode.Pending, // same ordinal as derivation source for type conversions
 }

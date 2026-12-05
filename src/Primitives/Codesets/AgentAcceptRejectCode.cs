@@ -24,16 +24,16 @@ public enum AgentAcceptRejectCode
     /// Encoded/decoded by serializers as &quot;ACPT&quot;.
     /// </summary>
     [EnumMember(Value = "ACPT")]
-    [IsoId("")]
+    [IsoId("_tTzZoHG0Ee6S2Llv74R19w")]
     [Description(@"Offer approved by agent.")]
-    Accept,
+    Accept = 1,
 
     /// <summary>
     /// Offer rejected by agent.
     /// Encoded/decoded by serializers as &quot;REJT&quot;.
     /// </summary>
     [EnumMember(Value = "REJT")]
-    [IsoId("")]
+    [IsoId("_0LGBkHG0Ee6S2Llv74R19w")]
     [Description(@"Offer rejected by agent.")]
     Reject,
 }

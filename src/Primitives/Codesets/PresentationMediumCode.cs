@@ -24,7 +24,7 @@ public enum PresentationMediumCode
     [EnumMember(Value = "PAPR")]
     [IsoId("_FoZMkHyfEeGWJuGCfvwOsQ")]
     [Description(@"Presentation is made on paper.")]
-    Paper,
+    Paper = 1,
 
     /// <summary>
     /// Presentation is made electronically.

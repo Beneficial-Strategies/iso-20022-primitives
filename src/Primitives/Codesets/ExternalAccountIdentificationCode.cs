@@ -30,7 +30,7 @@ public enum ExternalAccountIdentificationCode
     [Description(
         @"Issuer Identification Number (IIN) - identifies a card issuing institution in an international interchange environment. Issued by ABA (American Bankers Association)."
     )]
-    IssuerIdentificationNumber,
+    IssuerIdentificationNumber = 1,
 
     /// <summary>
     /// Basic Bank Account Number (BBAN) - identifier used nationally by financial institutions, ie, in individual countries, generally as part of a National Account Numbering Scheme(s), to uniquely identify the account of a customer.

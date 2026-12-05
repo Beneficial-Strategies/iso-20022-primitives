@@ -24,7 +24,7 @@ public enum ConversionTypeCode
     [EnumMember(Value = "FINL")]
     [IsoId("_bCWRIdp-Ed-ak6NoX_4Aeg_1809241362")]
     [Description(@"This is a final conversion.")]
-    Final,
+    Final = 1,
 
     /// <summary>
     /// This is an interim conversion.

@@ -26,7 +26,7 @@ public enum TradeRegulatoryConditionsCode
     [Description(
         @"Trade was solicited by the executing broker. The broker has suggested to his client to buy/sell financial instruments."
     )]
-    Solicited,
+    Solicited = 1,
 
     /// <summary>
     /// Trade was unsolicited. The client acts on its own without advice from the executing broker.

@@ -34,7 +34,7 @@ public enum ExtendedEventTypeV2Code
     [Description(
         @"Meeting of a company's share or bond holders to address resolutions put forth by the issuer. Note: this is information only event. Pending deprecation and migration to ISO Proxy Message suite."
     )]
-    Meeting,
+    Meeting = 1,
 
     /// <summary>
     /// General information provided by the issuer that should not result in material changes to the security.

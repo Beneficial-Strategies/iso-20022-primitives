@@ -33,6 +33,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PendingFailingReasonV4Code
 {
     /// <summary>
+    /// Your account is blocked, no instruction can settle over the account.
+    /// Encoded/decoded by serializers as &quot;BLOC&quot;.
+    /// </summary>
+    [EnumMember(Value = "BLOC")]
+    [IsoId("_fsokprMUEfCEXew4g5B5oA")]
+    [Description(@"Your account is blocked, no instruction can settle over the account.")]
+    AccountBlocked = 1,
+
+    /// <summary>
     /// Account must already be opened in order to process the transfer.
     /// Encoded/decoded by serializers as &quot;ACOP&quot;.
     /// </summary>
@@ -40,15 +49,6 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fsokp7MUEfCEXew4g5B5oA")]
     [Description(@"Account must already be opened in order to process the transfer.")]
     AccountNotOpen,
-
-    /// <summary>
-    /// Additional documents requested missing.
-    /// Encoded/decoded by serializers as &quot;ADDM&quot;.
-    /// </summary>
-    [EnumMember(Value = "ADDM")]
-    [IsoId("_fspLcbMUEfCEXew4g5B5oA")]
-    [Description(@"Additional documents requested missing.")]
-    AdditionalDocumentationMissing,
 
     /// <summary>
     /// Instruction was received after the account servicer's deadline.
@@ -60,6 +60,15 @@ public enum PendingFailingReasonV4Code
         @"Instruction was received after the account servicer's deadline. It will be managed as per the bilateral service agreement between the account servicer and account owner."
     )]
     AccountServicerDeadlineMissed,
+
+    /// <summary>
+    /// Additional documents requested missing.
+    /// Encoded/decoded by serializers as &quot;ADDM&quot;.
+    /// </summary>
+    [EnumMember(Value = "ADDM")]
+    [IsoId("_fspLcbMUEfCEXew4g5B5oA")]
+    [Description(@"Additional documents requested missing.")]
+    AdditionalDocumentationMissing,
 
     /// <summary>
     /// Additional documents have been requested by the transfer agent.
@@ -100,33 +109,60 @@ public enum PendingFailingReasonV4Code
     ApplicationFormSent,
 
     /// <summary>
-    /// Transfer agent is investigating.
-    /// Encoded/decoded by serializers as &quot;AINV&quot;.
+    /// Awaiting confirmation from the counterparty.
+    /// Encoded/decoded by serializers as &quot;CONF&quot;.
     /// </summary>
-    [EnumMember(Value = "AINV")]
-    [IsoId("_fsqZoLMUEfCEXew4g5B5oA")]
-    [Description(@"Transfer agent is investigating.")]
-    UnderTransferAgentInvestigation,
+    [EnumMember(Value = "CONF")]
+    [IsoId("_fspLdrMUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting confirmation from the counterparty.")]
+    AwaitingConfirmation,
 
     /// <summary>
-    /// At your request, the Intermediary is checking the status of your instruction with the transfer agent.
-    /// Encoded/decoded by serializers as &quot;ASTA&quot;.
+    /// Counterparty has not sent an instruction to deliver or delivered the shares.
+    /// Encoded/decoded by serializers as &quot;CYDV&quot;.
     /// </summary>
-    [EnumMember(Value = "ASTA")]
-    [IsoId("_fspLgrMUEfCEXew4g5B5oA")]
+    [EnumMember(Value = "CYDV")]
+    [IsoId("_fspLd7MUEfCEXew4g5B5oA")]
     [Description(
-        @"At your request, the Intermediary is checking the status of your instruction with the transfer agent."
+        @"Counterparty has not sent an instruction to deliver or delivered the shares. Check with counterparty."
     )]
-    AwaitingStatus,
+    AwaitingCounterpartyDelivery,
 
     /// <summary>
-    /// Instruction/event is pending because the reclaim is sent to the tax authorities.
-    /// Encoded/decoded by serializers as &quot;AUTH&quot;.
+    /// Counterparty has not sent an instruction to receive.
+    /// Encoded/decoded by serializers as &quot;CYIN&quot;.
     /// </summary>
-    [EnumMember(Value = "AUTH")]
-    [IsoId("_fsqZkrMUEfCEXew4g5B5oA")]
-    [Description(@"Instruction/event is pending because the reclaim is sent to the tax authorities.")]
-    SentToTaxAuthorities,
+    [EnumMember(Value = "CYIN")]
+    [IsoId("_fspLeLMUEfCEXew4g5B5oA")]
+    [Description(@"Counterparty has not sent an instruction to receive. Check with counterparty.")]
+    AwaitingCounterpartyReceipt,
+
+    /// <summary>
+    /// Allegement has been sent out to counterparty. Waiting for their response.
+    /// Encoded/decoded by serializers as &quot;WCTF&quot;.
+    /// </summary>
+    [EnumMember(Value = "WCTF")]
+    [IsoId("_fspLebMUEfCEXew4g5B5oA")]
+    [Description(@"Allegement has been sent out to counterparty. Waiting for their response.")]
+    AwaitingCounterpartyResponse,
+
+    /// <summary>
+    /// Awaiting documents or endorsements from counterparty.
+    /// Encoded/decoded by serializers as &quot;DOCC&quot;.
+    /// </summary>
+    [EnumMember(Value = "DOCC")]
+    [IsoId("_fspLerMUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting documents or endorsements from counterparty.")]
+    AwaitingDocumentsOrEndorsementsFromCounterparty,
+
+    /// <summary>
+    /// Awaiting documents or endorsements from you.
+    /// Encoded/decoded by serializers as &quot;DOCY&quot;.
+    /// </summary>
+    [EnumMember(Value = "DOCY")]
+    [IsoId("_fspLe7MUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting documents or endorsements from you.")]
+    AwaitingDocumentsOrEndorsementsFromYou,
 
     /// <summary>
     /// Financial instruments are delivered, but still awaiting money from counterparty.
@@ -136,6 +172,37 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fspLfLMUEfCEXew4g5B5oA")]
     [Description(@"Financial instruments are delivered, but still awaiting money from counterparty.")]
     AwaitingMoney,
+
+    /// <summary>
+    /// Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.
+    /// Encoded/decoded by serializers as &quot;CYCL&quot;.
+    /// </summary>
+    [EnumMember(Value = "CYCL")]
+    [IsoId("_fspLfbMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle."
+    )]
+    AwaitingNextSettlementCycle,
+
+    /// <summary>
+    /// Awaiting settlement of a purchase to cover failing positions.
+    /// Encoded/decoded by serializers as &quot;LAAW&quot;.
+    /// </summary>
+    [EnumMember(Value = "LAAW")]
+    [IsoId("_fspLfrMUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting settlement of a purchase to cover failing positions.")]
+    AwaitingOtherTransaction,
+
+    /// <summary>
+    /// Awaiting financial instruments from a corporate action or other procedure.
+    /// Encoded/decoded by serializers as &quot;CAIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CAIS")]
+    [IsoId("_fspLf7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Awaiting financial instruments from a corporate action or other procedure, for example, conversion, dematerialisation, exchange, registration, stamping, splitting."
+    )]
+    AwaitingSecurities,
 
     /// <summary>
     /// Financial instruments have not yet been received from the counterparty, the money has been delivered.
@@ -149,15 +216,44 @@ public enum PendingFailingReasonV4Code
     AwaitingSecuritiesFromCounterparty,
 
     /// <summary>
-    /// Processing batch differs in the counterparty's instruction.
-    /// Encoded/decoded by serializers as &quot;BATC&quot;.
+    /// Awaiting settlement date.
+    /// Encoded/decoded by serializers as &quot;FUTU&quot;.
     /// </summary>
-    [EnumMember(Value = "BATC")]
-    [IsoId("_fspyrrMUEfCEXew4g5B5oA")]
+    [EnumMember(Value = "FUTU")]
+    [IsoId("_fspLgbMUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting settlement date. No settlement problems to be reported.")]
+    AwaitingSettlementDate,
+
+    /// <summary>
+    /// At your request, the Intermediary is checking the status of your instruction with the transfer agent.
+    /// Encoded/decoded by serializers as &quot;ASTA&quot;.
+    /// </summary>
+    [EnumMember(Value = "ASTA")]
+    [IsoId("_fspLgrMUEfCEXew4g5B5oA")]
     [Description(
-        @"Processing batch differs in the counterparty's instruction, for example, daytime/real-time versus overnight."
+        @"At your request, the Intermediary is checking the status of your instruction with the transfer agent."
     )]
-    ProcessingBatchDifference,
+    AwaitingStatus,
+
+    /// <summary>
+    /// Transfer is being processed by the transfer agent, awaiting status from transfer agent.
+    /// Encoded/decoded by serializers as &quot;WTRF&quot;.
+    /// </summary>
+    [EnumMember(Value = "WTRF")]
+    [IsoId("_fspLg7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Transfer is being processed by the transfer agent, awaiting status from transfer agent."
+    )]
+    AwaitingTransferAgentStatus,
+
+    /// <summary>
+    /// Instruction is submitted before instruction start date.
+    /// Encoded/decoded by serializers as &quot;BSTR&quot;.
+    /// </summary>
+    [EnumMember(Value = "BSTR")]
+    [IsoId("_fspLhLMUEfCEXew4g5B5oA")]
+    [Description(@"Instruction is submitted before instruction start date.")]
+    BeforeInstructionPeriod,
 
     /// <summary>
     /// Disagreement in beneficial ownership.
@@ -169,15 +265,6 @@ public enum PendingFailingReasonV4Code
     BeneficialOwnershipDisagreement,
 
     /// <summary>
-    /// Your account is blocked, no instruction can settle over the account.
-    /// Encoded/decoded by serializers as &quot;BLOC&quot;.
-    /// </summary>
-    [EnumMember(Value = "BLOC")]
-    [IsoId("_fsokprMUEfCEXew4g5B5oA")]
-    [Description(@"Your account is blocked, no instruction can settle over the account.")]
-    AccountBlocked,
-
-    /// <summary>
     /// Counterparty's instruction and your instruction are on hold/frozen/in a preadvice mode.
     /// Encoded/decoded by serializers as &quot;BOTH&quot;.
     /// </summary>
@@ -185,15 +272,6 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fspLhrMUEfCEXew4g5B5oA")]
     [Description(@"Counterparty's instruction and your instruction are on hold/frozen/ in a preadvice mode.")]
     BothInstructionsOnHold,
-
-    /// <summary>
-    /// Instruction is submitted before instruction start date.
-    /// Encoded/decoded by serializers as &quot;BSTR&quot;.
-    /// </summary>
-    [EnumMember(Value = "BSTR")]
-    [IsoId("_fspLhLMUEfCEXew4g5B5oA")]
-    [Description(@"Instruction is submitted before instruction start date.")]
-    BeforeInstructionPeriod,
 
     /// <summary>
     /// Counterparty disagreement on the chosen corporate action outturn.
@@ -216,17 +294,6 @@ public enum PendingFailingReasonV4Code
     BuyInProcedure,
 
     /// <summary>
-    /// Awaiting financial instruments from a corporate action or other procedure.
-    /// Encoded/decoded by serializers as &quot;CAIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "CAIS")]
-    [IsoId("_fspLf7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Awaiting financial instruments from a corporate action or other procedure, for example, conversion, dematerialisation, exchange, registration, stamping, splitting."
-    )]
-    AwaitingSecurities,
-
-    /// <summary>
     /// Instruction was in suspense. Suspense period is finished so your cancellation or confirmation of instruction is required.
     /// Encoded/decoded by serializers as &quot;CANR&quot;.
     /// </summary>
@@ -238,13 +305,44 @@ public enum PendingFailingReasonV4Code
     CancellationConfirmationRequested,
 
     /// <summary>
-    /// Awaiting cancellation of one of the party.
-    /// Encoded/decoded by serializers as &quot;CDAC&quot;.
+    /// Instruction has been processed and cannot be cancelled.
+    /// Encoded/decoded by serializers as &quot;IPNC&quot;.
     /// </summary>
-    [EnumMember(Value = "CDAC")]
-    [IsoId("_fspLkLMUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting cancellation of one of the party.")]
-    ConditionalDeliveryAwaitingCancellation,
+    [EnumMember(Value = "IPNC")]
+    [IsoId("_fspLirMUEfCEXew4g5B5oA")]
+    [Description(@"Instruction has been processed and cannot be cancelled.")]
+    CancelNotPossible,
+
+    /// <summary>
+    /// Certificates have been lodged with the registrar but rejected due to incomplete documentation or foreign ownership limitation reached.
+    /// Encoded/decoded by serializers as &quot;REGT&quot;.
+    /// </summary>
+    [EnumMember(Value = "REGT")]
+    [IsoId("_fspLi7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Certificates have been lodged with the registrar but rejected due to incomplete documentation or foreign ownership limitation reached."
+    )]
+    CertificatesRejected,
+
+    /// <summary>
+    /// Instructed settlement date does not agree with the settlement date on the clearing house trade.
+    /// Encoded/decoded by serializers as &quot;CLHT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLHT")]
+    [IsoId("_fspLjLMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Instructed settlement date does not agree with the settlement date on the clearing house trade, that is, a specific type of trade in India."
+    )]
+    ClearingHouseTrade,
+
+    /// <summary>
+    /// Insufficient collateral in your account to execute the instruction.
+    /// Encoded/decoded by serializers as &quot;YCOL&quot;.
+    /// </summary>
+    [EnumMember(Value = "YCOL")]
+    [IsoId("_fspLjbMUEfCEXew4g5B5oA")]
+    [Description(@"Insufficient collateral in your account to execute the instruction.")]
+    CollateralShortage,
 
     /// <summary>
     /// Execution is conditional to the execution of a process linked to the currency of the transaction.
@@ -269,15 +367,13 @@ public enum PendingFailingReasonV4Code
     ConditionalDelivery,
 
     /// <summary>
-    /// Conditional Delivery is still pending awaiting the cancellation from at least another party.
-    /// Encoded/decoded by serializers as &quot;CDLC&quot;.
+    /// Awaiting cancellation of one of the party.
+    /// Encoded/decoded by serializers as &quot;CDAC&quot;.
     /// </summary>
-    [EnumMember(Value = "CDLC")]
-    [IsoId("_fspLkrMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Conditional Delivery is still pending awaiting the cancellation from at least another party."
-    )]
-    ConditionalDeliveryCancellationPending,
+    [EnumMember(Value = "CDAC")]
+    [IsoId("_fspLkLMUEfCEXew4g5B5oA")]
+    [Description(@"Awaiting cancellation of one of the party.")]
+    ConditionalDeliveryAwaitingCancellation,
 
     /// <summary>
     /// Instruction is in a hold/frozen/preadvice mode. Market infrastructure platform is awaiting release.
@@ -289,6 +385,17 @@ public enum PendingFailingReasonV4Code
         @"Instruction is in a hold/frozen/preadvice mode. Market infrastructure platform is awaiting release."
     )]
     ConditionalDeliveryAwaitingRelease,
+
+    /// <summary>
+    /// Conditional Delivery is still pending awaiting the cancellation from at least another party.
+    /// Encoded/decoded by serializers as &quot;CDLC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CDLC")]
+    [IsoId("_fspLkrMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Conditional Delivery is still pending awaiting the cancellation from at least another party."
+    )]
+    ConditionalDeliveryCancellationPending,
 
     /// <summary>
     /// Execution is conditional to the execution of a process of realignment at the issuer CSD.
@@ -311,31 +418,62 @@ public enum PendingFailingReasonV4Code
     ConditionalRegistrar,
 
     /// <summary>
-    /// Certificate number error.
-    /// Encoded/decoded by serializers as &quot;CERT&quot;.
+    /// Discrepancy in the settlement confirmation.
+    /// Encoded/decoded by serializers as &quot;STCD&quot;.
     /// </summary>
-    [EnumMember(Value = "CERT")]
-    [IsoId("_fsqZo7MUEfCEXew4g5B5oA")]
-    [Description(@"Certificate number error.")]
-    WrongCertificatesNumbers,
+    [EnumMember(Value = "STCD")]
+    [IsoId("_fspLlbMUEfCEXew4g5B5oA")]
+    [Description(@"Discrepancy in the settlement confirmation.")]
+    ConfirmationDiscrepency,
 
     /// <summary>
-    /// A chaser/enquiry has been sent.
-    /// Encoded/decoded by serializers as &quot;CHAS&quot;.
+    /// Confirmation of settlement has not yet been received.
+    /// Encoded/decoded by serializers as &quot;NCON&quot;.
     /// </summary>
-    [EnumMember(Value = "CHAS")]
-    [IsoId("_fspLpLMUEfCEXew4g5B5oA")]
-    [Description(@"A chaser/enquiry has been sent.")]
-    EnquirySent,
+    [EnumMember(Value = "NCON")]
+    [IsoId("_fspLlrMUEfCEXew4g5B5oA")]
+    [Description(@"Confirmation of settlement has not yet been received.")]
+    ConfirmationNotReceived,
 
     /// <summary>
-    /// Client has been informed of a problem and is investigating.
-    /// Encoded/decoded by serializers as &quot;CINV&quot;.
+    /// Prior payment credited to account based contractual income collection agreement has been collected from issuer.
+    /// Encoded/decoded by serializers as &quot;PCNF&quot;.
     /// </summary>
-    [EnumMember(Value = "CINV")]
-    [IsoId("_fsqZnbMUEfCEXew4g5B5oA")]
-    [Description(@"Client has been informed of a problem and is investigating.")]
-    UnderClientInvestigation,
+    [EnumMember(Value = "PCNF")]
+    [IsoId("_fspLl7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Prior payment credited to account based contractual income collection agreement has been collected from issuer."
+    )]
+    ConfirmationOfPayment,
+
+    /// <summary>
+    /// Counterparty is in receivership.
+    /// Encoded/decoded by serializers as &quot;CPEC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CPEC")]
+    [IsoId("_fspLmLMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Counterparty is in receivership (form of bankruptcy where a court appointed person - the receiver - manages the affairs of the business)."
+    )]
+    CounterpartyInReceivership,
+
+    /// <summary>
+    /// Counterparty's instruction is a preadvice, that is, for matching only.
+    /// Encoded/decoded by serializers as &quot;PRCY&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRCY")]
+    [IsoId("_fspLmbMUEfCEXew4g5B5oA")]
+    [Description(@"Counterparty's instruction is a preadvice, that is, for matching only.")]
+    CounterpartyInstructionOnHold,
+
+    /// <summary>
+    /// Insufficient money in counterparty's account.
+    /// Encoded/decoded by serializers as &quot;CMON&quot;.
+    /// </summary>
+    [EnumMember(Value = "CMON")]
+    [IsoId("_fspLmrMUEfCEXew4g5B5oA")]
+    [Description(@"Insufficient money in counterparty's account.")]
+    CounterpartyInsufficientMoney,
 
     /// <summary>
     /// Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments.
@@ -349,6 +487,15 @@ public enum PendingFailingReasonV4Code
     CounterpartyInsufficientSecurities,
 
     /// <summary>
+    /// Counterparty has returned or refuses the securities.
+    /// Encoded/decoded by serializers as &quot;DKNY&quot;.
+    /// </summary>
+    [EnumMember(Value = "DKNY")]
+    [IsoId("_fspLnLMUEfCEXew4g5B5oA")]
+    [Description(@"Counterparty has returned or refuses the securities.")]
+    CounterpartyReturnedShares,
+
+    /// <summary>
     /// Counterparty's instruction was too late for settlement.
     /// Encoded/decoded by serializers as &quot;CLAT&quot;.
     /// </summary>
@@ -358,55 +505,6 @@ public enum PendingFailingReasonV4Code
         @"Counterparty's instruction was too late for settlement, that is the matching or settlement problems was solved too late."
     )]
     CounterpartyTooLateForSettlement,
-
-    /// <summary>
-    /// Instructed settlement date does not agree with the settlement date on the clearing house trade.
-    /// Encoded/decoded by serializers as &quot;CLHT&quot;.
-    /// </summary>
-    [EnumMember(Value = "CLHT")]
-    [IsoId("_fspLjLMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Instructed settlement date does not agree with the settlement date on the clearing house trade, that is, a specific type of trade in India."
-    )]
-    ClearingHouseTrade,
-
-    /// <summary>
-    /// Insufficient money in counterparty's account.
-    /// Encoded/decoded by serializers as &quot;CMON&quot;.
-    /// </summary>
-    [EnumMember(Value = "CMON")]
-    [IsoId("_fspLmrMUEfCEXew4g5B5oA")]
-    [Description(@"Insufficient money in counterparty's account.")]
-    CounterpartyInsufficientMoney,
-
-    /// <summary>
-    /// Financial instruments are not deliverable as they are pledged as collateral.
-    /// Encoded/decoded by serializers as &quot;COLL&quot;.
-    /// </summary>
-    [EnumMember(Value = "COLL")]
-    [IsoId("_fsqZkbMUEfCEXew4g5B5oA")]
-    [Description(@"Financial instruments are not deliverable as they are pledged as collateral.")]
-    SecuritiesPledgedAsCollateral,
-
-    /// <summary>
-    /// Awaiting confirmation from the counterparty.
-    /// Encoded/decoded by serializers as &quot;CONF&quot;.
-    /// </summary>
-    [EnumMember(Value = "CONF")]
-    [IsoId("_fspLdrMUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting confirmation from the counterparty.")]
-    AwaitingConfirmation,
-
-    /// <summary>
-    /// Counterparty is in receivership.
-    /// Encoded/decoded by serializers as &quot;CPEC&quot;.
-    /// </summary>
-    [EnumMember(Value = "CPEC")]
-    [IsoId("_fspLmLMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Counterparty is in receivership (form of bankruptcy where a court appointed person - the receiver - manages the affairs of the business)."
-    )]
-    CounterpartyInReceivership,
 
     /// <summary>
     /// Central securities depository sets the instruction in a hold/frozen/preadvice mode.
@@ -431,95 +529,13 @@ public enum PendingFailingReasonV4Code
     CSDValidation,
 
     /// <summary>
-    /// Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.
-    /// Encoded/decoded by serializers as &quot;CYCL&quot;.
+    /// Deadline to register is missed.
+    /// Encoded/decoded by serializers as &quot;DREM&quot;.
     /// </summary>
-    [EnumMember(Value = "CYCL")]
-    [IsoId("_fspLfbMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle."
-    )]
-    AwaitingNextSettlementCycle,
-
-    /// <summary>
-    /// Counterparty has not sent an instruction to deliver or delivered the shares.
-    /// Encoded/decoded by serializers as &quot;CYDV&quot;.
-    /// </summary>
-    [EnumMember(Value = "CYDV")]
-    [IsoId("_fspLd7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Counterparty has not sent an instruction to deliver or delivered the shares. Check with counterparty."
-    )]
-    AwaitingCounterpartyDelivery,
-
-    /// <summary>
-    /// Counterparty has not sent an instruction to receive.
-    /// Encoded/decoded by serializers as &quot;CYIN&quot;.
-    /// </summary>
-    [EnumMember(Value = "CYIN")]
-    [IsoId("_fspLeLMUEfCEXew4g5B5oA")]
-    [Description(@"Counterparty has not sent an instruction to receive. Check with counterparty.")]
-    AwaitingCounterpartyReceipt,
-
-    /// <summary>
-    /// Quantity instructed does not match the denomination available/deliverable.
-    /// Encoded/decoded by serializers as &quot;DENO&quot;.
-    /// </summary>
-    [EnumMember(Value = "DENO")]
-    [IsoId("_fsqZnLMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
-    )]
-    UnavailableDeliverableDenominatedQuantity,
-
-    /// <summary>
-    /// Deposit of shares for the issuing of depositary receipts has been refused.
-    /// Encoded/decoded by serializers as &quot;DEPO&quot;.
-    /// </summary>
-    [EnumMember(Value = "DEPO")]
-    [IsoId("_fspysbMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Deposit of shares for the issuing of depositary receipts has been refused. The allotment granted by the issuer is exceeded by your transaction."
-    )]
-    RefusedDepositForIssueOfDepositaryReceipts,
-
-    /// <summary>
-    /// Exceptional closing of all financial institutions due to natural disaster.
-    /// Encoded/decoded by serializers as &quot;DISA&quot;.
-    /// </summary>
-    [EnumMember(Value = "DISA")]
-    [IsoId("_fspym7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Exceptional closing of all financial institutions due to natural disaster, for example, earthquake."
-    )]
-    NaturalDisaster,
-
-    /// <summary>
-    /// Counterparty has returned or refuses the securities.
-    /// Encoded/decoded by serializers as &quot;DKNY&quot;.
-    /// </summary>
-    [EnumMember(Value = "DKNY")]
-    [IsoId("_fspLnLMUEfCEXew4g5B5oA")]
-    [Description(@"Counterparty has returned or refuses the securities.")]
-    CounterpartyReturnedShares,
-
-    /// <summary>
-    /// Awaiting documents or endorsements from counterparty.
-    /// Encoded/decoded by serializers as &quot;DOCC&quot;.
-    /// </summary>
-    [EnumMember(Value = "DOCC")]
-    [IsoId("_fspLerMUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting documents or endorsements from counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty,
-
-    /// <summary>
-    /// Awaiting documents or endorsements from you.
-    /// Encoded/decoded by serializers as &quot;DOCY&quot;.
-    /// </summary>
-    [EnumMember(Value = "DOCY")]
-    [IsoId("_fspLe7MUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou,
+    [EnumMember(Value = "DREM")]
+    [IsoId("_fspLoLMUEfCEXew4g5B5oA")]
+    [Description(@"Deadline to register is missed.")]
+    DeadlineToRegisterMissed,
 
     /// <summary>
     /// Unrecognised or invalid instructed cash amount.
@@ -529,24 +545,6 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fspLobMUEfCEXew4g5B5oA")]
     [Description(@"Unrecognised or invalid instructed cash amount.")]
     DisagreementOnCashAmount,
-
-    /// <summary>
-    /// Quantity of financial instruments does not match.
-    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
-    /// </summary>
-    [EnumMember(Value = "DQUA")]
-    [IsoId("_fspysLMUEfCEXew4g5B5oA")]
-    [Description(@"Quantity of financial instruments does not match.")]
-    QuantityDisagreement,
-
-    /// <summary>
-    /// Deadline to register is missed.
-    /// Encoded/decoded by serializers as &quot;DREM&quot;.
-    /// </summary>
-    [EnumMember(Value = "DREM")]
-    [IsoId("_fspLoLMUEfCEXew4g5B5oA")]
-    [Description(@"Deadline to register is missed.")]
-    DeadlineToRegisterMissed,
 
     /// <summary>
     /// Documents are rejected by the transfer agent.
@@ -567,6 +565,15 @@ public enum PendingFailingReasonV4Code
     ElectionToCounterpartyResponseDeadlineMissed,
 
     /// <summary>
+    /// A chaser/enquiry has been sent.
+    /// Encoded/decoded by serializers as &quot;CHAS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CHAS")]
+    [IsoId("_fspLpLMUEfCEXew4g5B5oA")]
+    [Description(@"A chaser/enquiry has been sent.")]
+    EnquirySent,
+
+    /// <summary>
     /// Special follow-up is taking place.
     /// Encoded/decoded by serializers as &quot;ESCA&quot;.
     /// </summary>
@@ -576,44 +583,13 @@ public enum PendingFailingReasonV4Code
     Escalation,
 
     /// <summary>
-    /// Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached.
-    /// Encoded/decoded by serializers as &quot;FLIM&quot;.
+    /// Confirmation is expected from transfer agent.
+    /// Encoded/decoded by serializers as &quot;XCNF&quot;.
     /// </summary>
-    [EnumMember(Value = "FLIM")]
-    [IsoId("_fspyk7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached."
-    )]
-    MaximumForeignLimitReached,
-
-    /// <summary>
-    /// Financial instruments are blocked at the Central Security Depository (CSD) following a corporate event.
-    /// Encoded/decoded by serializers as &quot;FROZ&quot;.
-    /// </summary>
-    [EnumMember(Value = "FROZ")]
-    [IsoId("_fspytLMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Financial instruments are blocked at the Central Security Depository (CSD) following a corporate event."
-    )]
-    SecuritiesFrozenAtCSD,
-
-    /// <summary>
-    /// Pending receipt of beneficiary owner details.
-    /// Encoded/decoded by serializers as &quot;FULL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FULL")]
-    [IsoId("_fspyqLMUEfCEXew4g5B5oA")]
-    [Description(@"Pending receipt of beneficiary owner details.")]
-    PendingBeneficiaryOwnerDetails,
-
-    /// <summary>
-    /// Awaiting settlement date.
-    /// Encoded/decoded by serializers as &quot;FUTU&quot;.
-    /// </summary>
-    [EnumMember(Value = "FUTU")]
-    [IsoId("_fspLgbMUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting settlement date. No settlement problems to be reported.")]
-    AwaitingSettlementDate,
+    [EnumMember(Value = "XCNF")]
+    [IsoId("_fspygbMUEfCEXew4g5B5oA")]
+    [Description(@"Confirmation is expected from transfer agent.")]
+    ExpectedConfirmation,
 
     /// <summary>
     /// Confirmed but finality is to be verified.
@@ -643,33 +619,6 @@ public enum PendingFailingReasonV4Code
     GuaranteedDeliveryIndicatorDifference,
 
     /// <summary>
-    /// Pending reason being investigated.
-    /// Encoded/decoded by serializers as &quot;IAAD&quot;.
-    /// </summary>
-    [EnumMember(Value = "IAAD")]
-    [IsoId("_fsqZlLMUEfCEXew4g5B5oA")]
-    [Description(@"Pending reason being investigated.")]
-    StatusReasonInvestigation,
-
-    /// <summary>
-    /// Intermediary is investigating the reason why the transfer is pending.
-    /// Encoded/decoded by serializers as &quot;IINV&quot;.
-    /// </summary>
-    [EnumMember(Value = "IINV")]
-    [IsoId("_fsqZnrMUEfCEXew4g5B5oA")]
-    [Description(@"Intermediary is investigating the reason why the transfer is pending.")]
-    UnderInvestigation,
-
-    /// <summary>
-    /// Not all the instructions part of a pool have been received.
-    /// Encoded/decoded by serializers as &quot;INBC&quot;.
-    /// </summary>
-    [EnumMember(Value = "INBC")]
-    [IsoId("_fspyhrMUEfCEXew4g5B5oA")]
-    [Description(@"Not all the instructions part of a pool have been received.")]
-    IncompleteNumberCount,
-
-    /// <summary>
     /// Financial instruments require income adjustment, for example, dividend or interest.
     /// Encoded/decoded by serializers as &quot;INCA&quot;.
     /// </summary>
@@ -681,58 +630,22 @@ public enum PendingFailingReasonV4Code
     IncomeAdjustementRequired,
 
     /// <summary>
-    /// Required paperwork is invalid, incomplete or missing.
-    /// Encoded/decoded by serializers as &quot;IPAW&quot;.
+    /// Not all the instructions part of a pool have been received.
+    /// Encoded/decoded by serializers as &quot;INBC&quot;.
     /// </summary>
-    [EnumMember(Value = "IPAW")]
-    [IsoId("_fspyjrMUEfCEXew4g5B5oA")]
-    [Description(@"Required paperwork is invalid, incomplete or missing.")]
-    InvalidPaperwork,
+    [EnumMember(Value = "INBC")]
+    [IsoId("_fspyhrMUEfCEXew4g5B5oA")]
+    [Description(@"Not all the instructions part of a pool have been received.")]
+    IncompleteNumberCount,
 
     /// <summary>
-    /// Instruction was received prior to entitlement date.
-    /// Encoded/decoded by serializers as &quot;IPED&quot;.
+    /// Tax rate is not consistent with the documentation in place.
+    /// Encoded/decoded by serializers as &quot;NTAX&quot;.
     /// </summary>
-    [EnumMember(Value = "IPED")]
-    [IsoId("_fspyibMUEfCEXew4g5B5oA")]
-    [Description(@"Instruction was received prior to entitlement date.")]
-    InstructionPriorToEntitlementDate,
-
-    /// <summary>
-    /// Instruction has been processed and cannot be cancelled.
-    /// Encoded/decoded by serializers as &quot;IPNC&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPNC")]
-    [IsoId("_fspLirMUEfCEXew4g5B5oA")]
-    [Description(@"Instruction has been processed and cannot be cancelled.")]
-    CancelNotPossible,
-
-    /// <summary>
-    /// Missing or invalid power of attorney.
-    /// Encoded/decoded by serializers as &quot;IPOA&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPOA")]
-    [IsoId("_fspyl7MUEfCEXew4g5B5oA")]
-    [Description(@"Missing or invalid power of attorney.")]
-    MissingOrInvalidPOA,
-
-    /// <summary>
-    /// Position is less than required threshold.
-    /// Encoded/decoded by serializers as &quot;IPOS&quot;.
-    /// </summary>
-    [EnumMember(Value = "IPOS")]
-    [IsoId("_fspyjbMUEfCEXew4g5B5oA")]
-    [Description(@"Position is less than required threshold.")]
-    InsufficientThresholdPosition,
-
-    /// <summary>
-    /// Invalid registration discrepancy.
-    /// Encoded/decoded by serializers as &quot;IREG&quot;.
-    /// </summary>
-    [EnumMember(Value = "IREG")]
-    [IsoId("_fspysrMUEfCEXew4g5B5oA")]
-    [Description(@"Invalid registration discrepancy.")]
-    RegistrationDiscrepancy,
+    [EnumMember(Value = "NTAX")]
+    [IsoId("_fspyh7MUEfCEXew4g5B5oA")]
+    [Description(@"Tax rate is not consistent with the documentation in place.")]
+    InconsistentTaxRate,
 
     /// <summary>
     /// Tax rate provided is incorrect.
@@ -746,51 +659,24 @@ public enum PendingFailingReasonV4Code
     IncorrectTaxRate,
 
     /// <summary>
-    /// Awaiting settlement of a purchase to cover failing positions.
-    /// Encoded/decoded by serializers as &quot;LAAW&quot;.
+    /// Instruction was received prior to entitlement date.
+    /// Encoded/decoded by serializers as &quot;IPED&quot;.
     /// </summary>
-    [EnumMember(Value = "LAAW")]
-    [IsoId("_fspLfrMUEfCEXew4g5B5oA")]
-    [Description(@"Awaiting settlement of a purchase to cover failing positions.")]
-    AwaitingOtherTransaction,
+    [EnumMember(Value = "IPED")]
+    [IsoId("_fspyibMUEfCEXew4g5B5oA")]
+    [Description(@"Instruction was received prior to entitlement date.")]
+    InstructionPriorToEntitlementDate,
 
     /// <summary>
-    /// Insufficient financial instruments in your account.
-    /// Encoded/decoded by serializers as &quot;LACK&quot;.
+    /// Instruction has been refused or not recognised and is represented automatically.
+    /// Encoded/decoded by serializers as &quot;REFU&quot;.
     /// </summary>
-    [EnumMember(Value = "LACK")]
-    [IsoId("_fspyj7MUEfCEXew4g5B5oA")]
-    [Description(@"Insufficient financial instruments in your account.")]
-    LackOfSecurities,
-
-    /// <summary>
-    /// Financial instruments are out on loan.
-    /// Encoded/decoded by serializers as &quot;LALO&quot;.
-    /// </summary>
-    [EnumMember(Value = "LALO")]
-    [IsoId("_fsqZkLMUEfCEXew4g5B5oA")]
-    [Description(@"Financial instruments are out on loan.")]
-    SecuritiesLoanedOut,
-
-    /// <summary>
-    /// Instruction was received after market deadline.
-    /// Encoded/decoded by serializers as &quot;LATE&quot;.
-    /// </summary>
-    [EnumMember(Value = "LATE")]
-    [IsoId("_fspykrMUEfCEXew4g5B5oA")]
-    [Description(@"Instruction was received after market deadline.")]
-    MarketDeadlineMissed,
-
-    /// <summary>
-    /// Your instruction is pending settlement because the instruction linked to it is pending.
-    /// Encoded/decoded by serializers as &quot;LINK&quot;.
-    /// </summary>
-    [EnumMember(Value = "LINK")]
-    [IsoId("_fspyqrMUEfCEXew4g5B5oA")]
+    [EnumMember(Value = "REFU")]
+    [IsoId("_fspyirMUEfCEXew4g5B5oA")]
     [Description(
-        @"Your instruction is pending settlement because the instruction linked to it is pending."
+        @"Instruction has been refused or not recognised and is represented automatically."
     )]
-    PendingLinkedInstruction,
+    InstructionRefusedOrNotRecognised,
 
     /// <summary>
     /// Central bank liquidity is insufficient.
@@ -802,6 +688,51 @@ public enum PendingFailingReasonV4Code
     InsufficientCentralBankLiquidity,
 
     /// <summary>
+    /// Insufficient money in your account.
+    /// Encoded/decoded by serializers as &quot;MONY&quot;.
+    /// </summary>
+    [EnumMember(Value = "MONY")]
+    [IsoId("_fspyjLMUEfCEXew4g5B5oA")]
+    [Description(@"Insufficient money in your account.")]
+    InsufficientMoney,
+
+    /// <summary>
+    /// Position is less than required threshold.
+    /// Encoded/decoded by serializers as &quot;IPOS&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPOS")]
+    [IsoId("_fspyjbMUEfCEXew4g5B5oA")]
+    [Description(@"Position is less than required threshold.")]
+    InsufficientThresholdPosition,
+
+    /// <summary>
+    /// Required paperwork is invalid, incomplete or missing.
+    /// Encoded/decoded by serializers as &quot;IPAW&quot;.
+    /// </summary>
+    [EnumMember(Value = "IPAW")]
+    [IsoId("_fspyjrMUEfCEXew4g5B5oA")]
+    [Description(@"Required paperwork is invalid, incomplete or missing.")]
+    InvalidPaperwork,
+
+    /// <summary>
+    /// Insufficient financial instruments in your account.
+    /// Encoded/decoded by serializers as &quot;LACK&quot;.
+    /// </summary>
+    [EnumMember(Value = "LACK")]
+    [IsoId("_fspyj7MUEfCEXew4g5B5oA")]
+    [Description(@"Insufficient financial instruments in your account.")]
+    LackOfSecurities,
+
+    /// <summary>
+    /// Stamp duty information is missing.
+    /// Encoded/decoded by serializers as &quot;SDUT&quot;.
+    /// </summary>
+    [EnumMember(Value = "SDUT")]
+    [IsoId("_fspykLMUEfCEXew4g5B5oA")]
+    [Description(@"Stamp duty information is missing.")]
+    LackOfStampDutyInformation,
+
+    /// <summary>
     /// Longer processing timeframe for this type of transfer, due to documentation requirements.
     /// Encoded/decoded by serializers as &quot;LPRO&quot;.
     /// </summary>
@@ -811,6 +742,37 @@ public enum PendingFailingReasonV4Code
         @"Longer processing timeframe for this type of transfer, due to documentation requirements."
     )]
     LongerProcessing,
+
+    /// <summary>
+    /// Instruction was received after market deadline.
+    /// Encoded/decoded by serializers as &quot;LATE&quot;.
+    /// </summary>
+    [EnumMember(Value = "LATE")]
+    [IsoId("_fspykrMUEfCEXew4g5B5oA")]
+    [Description(@"Instruction was received after market deadline.")]
+    MarketDeadlineMissed,
+
+    /// <summary>
+    /// Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached.
+    /// Encoded/decoded by serializers as &quot;FLIM&quot;.
+    /// </summary>
+    [EnumMember(Value = "FLIM")]
+    [IsoId("_fspyk7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached."
+    )]
+    MaximumForeignLimitReached,
+
+    /// <summary>
+    /// Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument.
+    /// Encoded/decoded by serializers as &quot;MINO&quot;.
+    /// </summary>
+    [EnumMember(Value = "MINO")]
+    [IsoId("_fspylLMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument."
+    )]
+    MinimumSettlementAmount,
 
     /// <summary>
     /// Awaiting receipt of adequate certification.
@@ -833,15 +795,22 @@ public enum PendingFailingReasonV4Code
     MissingInformation,
 
     /// <summary>
-    /// Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument.
-    /// Encoded/decoded by serializers as &quot;MINO&quot;.
+    /// Missing or invalid power of attorney.
+    /// Encoded/decoded by serializers as &quot;IPOA&quot;.
     /// </summary>
-    [EnumMember(Value = "MINO")]
-    [IsoId("_fspylLMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Quantity instructed is lower than the minimum existing settlement quantity for the financial instrument."
-    )]
-    MinimumSettlementAmount,
+    [EnumMember(Value = "IPOA")]
+    [IsoId("_fspyl7MUEfCEXew4g5B5oA")]
+    [Description(@"Missing or invalid power of attorney.")]
+    MissingOrInvalidPOA,
+
+    /// <summary>
+    /// Tax rate is missing.
+    /// Encoded/decoded by serializers as &quot;MTAX&quot;.
+    /// </summary>
+    [EnumMember(Value = "MTAX")]
+    [IsoId("_fspymLMUEfCEXew4g5B5oA")]
+    [Description(@"Tax rate is missing.")]
+    MissingTaxRate,
 
     /// <summary>
     /// Covering money/financial instruments were received too late for completing settlement on a same day basis.
@@ -855,24 +824,6 @@ public enum PendingFailingReasonV4Code
     MoneySecuritiesTooLateForSettlement,
 
     /// <summary>
-    /// Insufficient money in your account.
-    /// Encoded/decoded by serializers as &quot;MONY&quot;.
-    /// </summary>
-    [EnumMember(Value = "MONY")]
-    [IsoId("_fspyjLMUEfCEXew4g5B5oA")]
-    [Description(@"Insufficient money in your account.")]
-    InsufficientMoney,
-
-    /// <summary>
-    /// Tax rate is missing.
-    /// Encoded/decoded by serializers as &quot;MTAX&quot;.
-    /// </summary>
-    [EnumMember(Value = "MTAX")]
-    [IsoId("_fspymLMUEfCEXew4g5B5oA")]
-    [Description(@"Tax rate is missing.")]
-    MissingTaxRate,
-
-    /// <summary>
     /// Quantity instructed is not a multiple of an existing settlement quantity lot for the financial instrument.
     /// Encoded/decoded by serializers as &quot;MUNO&quot;.
     /// </summary>
@@ -884,13 +835,15 @@ public enum PendingFailingReasonV4Code
     MultipleSettlementAmount,
 
     /// <summary>
-    /// Confirmation of settlement has not yet been received.
-    /// Encoded/decoded by serializers as &quot;NCON&quot;.
+    /// Exceptional closing of all financial institutions due to natural disaster.
+    /// Encoded/decoded by serializers as &quot;DISA&quot;.
     /// </summary>
-    [EnumMember(Value = "NCON")]
-    [IsoId("_fspLlrMUEfCEXew4g5B5oA")]
-    [Description(@"Confirmation of settlement has not yet been received.")]
-    ConfirmationNotReceived,
+    [EnumMember(Value = "DISA")]
+    [IsoId("_fspym7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Exceptional closing of all financial institutions due to natural disaster, for example, earthquake."
+    )]
+    NaturalDisaster,
 
     /// <summary>
     /// Financial instrument is a new issue and not yet available/tradable.
@@ -911,15 +864,6 @@ public enum PendingFailingReasonV4Code
     NextProcess,
 
     /// <summary>
-    /// Instruction has not been matched; matching process is not required.
-    /// Encoded/decoded by serializers as &quot;NMAS&quot;.
-    /// </summary>
-    [EnumMember(Value = "NMAS")]
-    [IsoId("_fspyn7MUEfCEXew4g5B5oA")]
-    [Description(@"Instruction has not been matched; matching process is not required.")]
-    NoMatchingRequired,
-
-    /// <summary>
     /// A foreign exchange instruction from you is missing.
     /// Encoded/decoded by serializers as &quot;NOFX&quot;.
     /// </summary>
@@ -927,6 +871,15 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fspynrMUEfCEXew4g5B5oA")]
     [Description(@"A foreign exchange instruction from you is missing.")]
     NoForeignExchangeInstruction,
+
+    /// <summary>
+    /// Instruction has not been matched; matching process is not required.
+    /// Encoded/decoded by serializers as &quot;NMAS&quot;.
+    /// </summary>
+    [EnumMember(Value = "NMAS")]
+    [IsoId("_fspyn7MUEfCEXew4g5B5oA")]
+    [Description(@"Instruction has not been matched; matching process is not required.")]
+    NoMatchingRequired,
 
     /// <summary>
     /// Payment has not been made by issuer.
@@ -947,51 +900,6 @@ public enum PendingFailingReasonV4Code
     NoRegisteredPosition,
 
     /// <summary>
-    /// Transfer agent claims non-receipt of physical shares.
-    /// Encoded/decoded by serializers as &quot;NRCP&quot;.
-    /// </summary>
-    [EnumMember(Value = "NRCP")]
-    [IsoId("_fsqZmrMUEfCEXew4g5B5oA")]
-    [Description(@"Transfer agent claims non-receipt of physical shares.")]
-    TransferAgentNonReceipt,
-
-    /// <summary>
-    /// Financial instruments have not been delivered by the issuer.
-    /// Encoded/decoded by serializers as &quot;NSEC&quot;.
-    /// </summary>
-    [EnumMember(Value = "NSEC")]
-    [IsoId("_fspyo7MUEfCEXew4g5B5oA")]
-    [Description(@"Financial instruments have not been delivered by the issuer.")]
-    NotDelivered,
-
-    /// <summary>
-    /// Tax rate is not consistent with the documentation in place.
-    /// Encoded/decoded by serializers as &quot;NTAX&quot;.
-    /// </summary>
-    [EnumMember(Value = "NTAX")]
-    [IsoId("_fspyh7MUEfCEXew4g5B5oA")]
-    [Description(@"Tax rate is not consistent with the documentation in place.")]
-    InconsistentTaxRate,
-
-    /// <summary>
-    /// Financial instruments are stolen, in dispute, under objection etc.
-    /// Encoded/decoded by serializers as &quot;OBJT&quot;.
-    /// </summary>
-    [EnumMember(Value = "OBJT")]
-    [IsoId("_fsqZn7MUEfCEXew4g5B5oA")]
-    [Description(@"Financial instruments are stolen, in dispute, under objection etc.")]
-    UnderObjection,
-
-    /// <summary>
-    /// Other. See Narrative.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_fspypbMUEfCEXew4g5B5oA")]
-    [Description(@"Other. See Narrative.")]
-    Other,
-
-    /// <summary>
     /// The instructed position exceeds the eligible balance.
     /// Encoded/decoded by serializers as &quot;OVER&quot;.
     /// </summary>
@@ -1001,120 +909,13 @@ public enum PendingFailingReasonV4Code
     NormalProcessingPeriodLapsed,
 
     /// <summary>
-    /// Trade will settle in partials.
-    /// Encoded/decoded by serializers as &quot;PART&quot;.
+    /// Financial instruments have not been delivered by the issuer.
+    /// Encoded/decoded by serializers as &quot;NSEC&quot;.
     /// </summary>
-    [EnumMember(Value = "PART")]
-    [IsoId("_fsqZmbMUEfCEXew4g5B5oA")]
-    [Description(@"Trade will settle in partials.")]
-    TradeSettlesInPartials,
-
-    /// <summary>
-    /// Disagreement on partial indicator preventing partial settlement.
-    /// Encoded/decoded by serializers as &quot;PATD&quot;.
-    /// </summary>
-    [EnumMember(Value = "PATD")]
-    [IsoId("_fspyprMUEfCEXew4g5B5oA")]
-    [Description(@"Disagreement on partial indicator preventing partial settlement.")]
-    PartialDiffer,
-
-    /// <summary>
-    /// Payment is pending, and does not settle because the actual use of the risk management limit on the counterpart prevents settlement.
-    /// Encoded/decoded by serializers as &quot;PCAP&quot;.
-    /// </summary>
-    [EnumMember(Value = "PCAP")]
-    [IsoId("_fspyqbMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Payment is pending, and does not settle because the actual use of the risk management limit on the counterpart (bilateral limit) prevents settlement."
-    )]
-    PendingCAP,
-
-    /// <summary>
-    /// Prior payment credited to account based contractual income collection agreement has been collected from issuer.
-    /// Encoded/decoded by serializers as &quot;PCNF&quot;.
-    /// </summary>
-    [EnumMember(Value = "PCNF")]
-    [IsoId("_fspLl7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Prior payment credited to account based contractual income collection agreement has been collected from issuer."
-    )]
-    ConfirmationOfPayment,
-
-    /// <summary>
-    /// Instruction is pending receipt of securities, for example, from a purchase or loan.
-    /// Encoded/decoded by serializers as &quot;PENR&quot;.
-    /// </summary>
-    [EnumMember(Value = "PENR")]
-    [IsoId("_fspyq7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Instruction is pending receipt of securities, for example, from a purchase or loan."
-    )]
-    PendingReceipt,
-
-    /// <summary>
-    /// Physical financial instruments have been received and are being checked for authenticity.
-    /// Encoded/decoded by serializers as &quot;PHCK&quot;.
-    /// </summary>
-    [EnumMember(Value = "PHCK")]
-    [IsoId("_fspyrbMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Physical financial instruments have been received and are being checked for authenticity."
-    )]
-    PhysicalSecuritiesVerification,
-
-    /// <summary>
-    /// Settlement is physical. Financial instruments are being delivered.
-    /// Encoded/decoded by serializers as &quot;PHSE&quot;.
-    /// </summary>
-    [EnumMember(Value = "PHSE")]
-    [IsoId("_fspyrLMUEfCEXew4g5B5oA")]
-    [Description(@"Settlement is physical. Financial instruments are being delivered.")]
-    PhysicalDeliveryDelay,
-
-    /// <summary>
-    /// Counterparty's instruction is a preadvice, that is, for matching only.
-    /// Encoded/decoded by serializers as &quot;PRCY&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRCY")]
-    [IsoId("_fspLmbMUEfCEXew4g5B5oA")]
-    [Description(@"Counterparty's instruction is a preadvice, that is, for matching only.")]
-    CounterpartyInstructionOnHold,
-
-    /// <summary>
-    /// Your instruction is a preadvice, that is, for matching only.
-    /// Encoded/decoded by serializers as &quot;PREA&quot;.
-    /// </summary>
-    [EnumMember(Value = "PREA")]
-    [IsoId("_fsqZpbMUEfCEXew4g5B5oA")]
-    [Description(@"Your instruction is a preadvice, that is, for matching only.")]
-    YourInstructionOnHold,
-
-    /// <summary>
-    /// Transaction has been partially released.
-    /// Encoded/decoded by serializers as &quot;PREL&quot;.
-    /// </summary>
-    [EnumMember(Value = "PREL")]
-    [IsoId("_fspyp7MUEfCEXew4g5B5oA")]
-    [Description(@"Transaction has been partially released.")]
-    PartiallyReleased,
-
-    /// <summary>
-    /// Transaction was put on hold/frozen by the system.
-    /// Encoded/decoded by serializers as &quot;PRSY&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRSY")]
-    [IsoId("_fsqZl7MUEfCEXew4g5B5oA")]
-    [Description(@"Transaction was put on hold/frozen by the system.")]
-    SystemOnHold,
-
-    /// <summary>
-    /// Invalid Proxy Information.
-    /// Encoded/decoded by serializers as &quot;PRXY&quot;.
-    /// </summary>
-    [EnumMember(Value = "PRXY")]
-    [IsoId("_fspyr7MUEfCEXew4g5B5oA")]
-    [Description(@"Invalid Proxy Information.")]
-    ProxyCardDiscrepancy,
+    [EnumMember(Value = "NSEC")]
+    [IsoId("_fspyo7MUEfCEXew4g5B5oA")]
+    [Description(@"Financial instruments have not been delivered by the issuer.")]
+    NotDelivered,
 
     /// <summary>
     /// Delivery/receipt was refused because physical financial instruments are not in good order.
@@ -1128,26 +929,142 @@ public enum PendingFailingReasonV4Code
     NotInGoodOrder,
 
     /// <summary>
-    /// Instruction has been refused or not recognised and is represented automatically.
-    /// Encoded/decoded by serializers as &quot;REFU&quot;.
+    /// Other. See Narrative.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
-    [EnumMember(Value = "REFU")]
-    [IsoId("_fspyirMUEfCEXew4g5B5oA")]
-    [Description(
-        @"Instruction has been refused or not recognised and is represented automatically."
-    )]
-    InstructionRefusedOrNotRecognised,
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_fspypbMUEfCEXew4g5B5oA")]
+    [Description(@"Other. See Narrative.")]
+    Other,
 
     /// <summary>
-    /// Certificates have been lodged with the registrar but rejected due to incomplete documentation or foreign ownership limitation reached.
-    /// Encoded/decoded by serializers as &quot;REGT&quot;.
+    /// Disagreement on partial indicator preventing partial settlement.
+    /// Encoded/decoded by serializers as &quot;PATD&quot;.
     /// </summary>
-    [EnumMember(Value = "REGT")]
-    [IsoId("_fspLi7MUEfCEXew4g5B5oA")]
+    [EnumMember(Value = "PATD")]
+    [IsoId("_fspyprMUEfCEXew4g5B5oA")]
+    [Description(@"Disagreement on partial indicator preventing partial settlement.")]
+    PartialDiffer,
+
+    /// <summary>
+    /// Transaction has been partially released.
+    /// Encoded/decoded by serializers as &quot;PREL&quot;.
+    /// </summary>
+    [EnumMember(Value = "PREL")]
+    [IsoId("_fspyp7MUEfCEXew4g5B5oA")]
+    [Description(@"Transaction has been partially released.")]
+    PartiallyReleased,
+
+    /// <summary>
+    /// Pending receipt of beneficiary owner details.
+    /// Encoded/decoded by serializers as &quot;FULL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FULL")]
+    [IsoId("_fspyqLMUEfCEXew4g5B5oA")]
+    [Description(@"Pending receipt of beneficiary owner details.")]
+    PendingBeneficiaryOwnerDetails,
+
+    /// <summary>
+    /// Payment is pending, and does not settle because the actual use of the risk management limit on the counterpart prevents settlement.
+    /// Encoded/decoded by serializers as &quot;PCAP&quot;.
+    /// </summary>
+    [EnumMember(Value = "PCAP")]
+    [IsoId("_fspyqbMUEfCEXew4g5B5oA")]
     [Description(
-        @"Certificates have been lodged with the registrar but rejected due to incomplete documentation or foreign ownership limitation reached."
+        @"Payment is pending, and does not settle because the actual use of the risk management limit on the counterpart (bilateral limit) prevents settlement."
     )]
-    CertificatesRejected,
+    PendingCAP,
+
+    /// <summary>
+    /// Your instruction is pending settlement because the instruction linked to it is pending.
+    /// Encoded/decoded by serializers as &quot;LINK&quot;.
+    /// </summary>
+    [EnumMember(Value = "LINK")]
+    [IsoId("_fspyqrMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Your instruction is pending settlement because the instruction linked to it is pending."
+    )]
+    PendingLinkedInstruction,
+
+    /// <summary>
+    /// Instruction is pending receipt of securities, for example, from a purchase or loan.
+    /// Encoded/decoded by serializers as &quot;PENR&quot;.
+    /// </summary>
+    [EnumMember(Value = "PENR")]
+    [IsoId("_fspyq7MUEfCEXew4g5B5oA")]
+    [Description(
+        @"Instruction is pending receipt of securities, for example, from a purchase or loan."
+    )]
+    PendingReceipt,
+
+    /// <summary>
+    /// Settlement is physical. Financial instruments are being delivered.
+    /// Encoded/decoded by serializers as &quot;PHSE&quot;.
+    /// </summary>
+    [EnumMember(Value = "PHSE")]
+    [IsoId("_fspyrLMUEfCEXew4g5B5oA")]
+    [Description(@"Settlement is physical. Financial instruments are being delivered.")]
+    PhysicalDeliveryDelay,
+
+    /// <summary>
+    /// Physical financial instruments have been received and are being checked for authenticity.
+    /// Encoded/decoded by serializers as &quot;PHCK&quot;.
+    /// </summary>
+    [EnumMember(Value = "PHCK")]
+    [IsoId("_fspyrbMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Physical financial instruments have been received and are being checked for authenticity."
+    )]
+    PhysicalSecuritiesVerification,
+
+    /// <summary>
+    /// Processing batch differs in the counterparty's instruction.
+    /// Encoded/decoded by serializers as &quot;BATC&quot;.
+    /// </summary>
+    [EnumMember(Value = "BATC")]
+    [IsoId("_fspyrrMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Processing batch differs in the counterparty's instruction, for example, daytime/real-time versus overnight."
+    )]
+    ProcessingBatchDifference,
+
+    /// <summary>
+    /// Invalid Proxy Information.
+    /// Encoded/decoded by serializers as &quot;PRXY&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRXY")]
+    [IsoId("_fspyr7MUEfCEXew4g5B5oA")]
+    [Description(@"Invalid Proxy Information.")]
+    ProxyCardDiscrepancy,
+
+    /// <summary>
+    /// Quantity of financial instruments does not match.
+    /// Encoded/decoded by serializers as &quot;DQUA&quot;.
+    /// </summary>
+    [EnumMember(Value = "DQUA")]
+    [IsoId("_fspysLMUEfCEXew4g5B5oA")]
+    [Description(@"Quantity of financial instruments does not match.")]
+    QuantityDisagreement,
+
+    /// <summary>
+    /// Deposit of shares for the issuing of depositary receipts has been refused.
+    /// Encoded/decoded by serializers as &quot;DEPO&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEPO")]
+    [IsoId("_fspysbMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Deposit of shares for the issuing of depositary receipts has been refused. The allotment granted by the issuer is exceeded by your transaction."
+    )]
+    RefusedDepositForIssueOfDepositaryReceipts,
+
+    /// <summary>
+    /// Invalid registration discrepancy.
+    /// Encoded/decoded by serializers as &quot;IREG&quot;.
+    /// </summary>
+    [EnumMember(Value = "IREG")]
+    [IsoId("_fspysrMUEfCEXew4g5B5oA")]
+    [Description(@"Invalid registration discrepancy.")]
+    RegistrationDiscrepancy,
 
     /// <summary>
     /// Financial instruments are blocked due to a corporate action event, realignment, etc.
@@ -1161,13 +1078,42 @@ public enum PendingFailingReasonV4Code
     SecuritiesBlocked,
 
     /// <summary>
-    /// Stamp duty information is missing.
-    /// Encoded/decoded by serializers as &quot;SDUT&quot;.
+    /// Financial instruments are blocked at the Central Security Depository (CSD) following a corporate event.
+    /// Encoded/decoded by serializers as &quot;FROZ&quot;.
     /// </summary>
-    [EnumMember(Value = "SDUT")]
-    [IsoId("_fspykLMUEfCEXew4g5B5oA")]
-    [Description(@"Stamp duty information is missing.")]
-    LackOfStampDutyInformation,
+    [EnumMember(Value = "FROZ")]
+    [IsoId("_fspytLMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Financial instruments are blocked at the Central Security Depository (CSD) following a corporate event."
+    )]
+    SecuritiesFrozenAtCSD,
+
+    /// <summary>
+    /// Financial instruments are out on loan.
+    /// Encoded/decoded by serializers as &quot;LALO&quot;.
+    /// </summary>
+    [EnumMember(Value = "LALO")]
+    [IsoId("_fsqZkLMUEfCEXew4g5B5oA")]
+    [Description(@"Financial instruments are out on loan.")]
+    SecuritiesLoanedOut,
+
+    /// <summary>
+    /// Financial instruments are not deliverable as they are pledged as collateral.
+    /// Encoded/decoded by serializers as &quot;COLL&quot;.
+    /// </summary>
+    [EnumMember(Value = "COLL")]
+    [IsoId("_fsqZkbMUEfCEXew4g5B5oA")]
+    [Description(@"Financial instruments are not deliverable as they are pledged as collateral.")]
+    SecuritiesPledgedAsCollateral,
+
+    /// <summary>
+    /// Instruction/event is pending because the reclaim is sent to the tax authorities.
+    /// Encoded/decoded by serializers as &quot;AUTH&quot;.
+    /// </summary>
+    [EnumMember(Value = "AUTH")]
+    [IsoId("_fsqZkrMUEfCEXew4g5B5oA")]
+    [Description(@"Instruction/event is pending because the reclaim is sent to the tax authorities.")]
+    SentToTaxAuthorities,
 
     /// <summary>
     /// Settlement system/method has been modified at central securities depository to allow settlement.
@@ -1181,22 +1127,13 @@ public enum PendingFailingReasonV4Code
     SettlementSystemMethodModified,
 
     /// <summary>
-    /// System is not available. Instruction is sent outside of business hours.
-    /// Encoded/decoded by serializers as &quot;SNAV&quot;.
+    /// Pending reason being investigated.
+    /// Encoded/decoded by serializers as &quot;IAAD&quot;.
     /// </summary>
-    [EnumMember(Value = "SNAV")]
-    [IsoId("_fsqZlrMUEfCEXew4g5B5oA")]
-    [Description(@"System is not available. Instruction is sent outside of business hours.")]
-    SystemNotAvailable,
-
-    /// <summary>
-    /// Discrepancy in the settlement confirmation.
-    /// Encoded/decoded by serializers as &quot;STCD&quot;.
-    /// </summary>
-    [EnumMember(Value = "STCD")]
-    [IsoId("_fspLlbMUEfCEXew4g5B5oA")]
-    [Description(@"Discrepancy in the settlement confirmation.")]
-    ConfirmationDiscrepency,
+    [EnumMember(Value = "IAAD")]
+    [IsoId("_fsqZlLMUEfCEXew4g5B5oA")]
+    [Description(@"Pending reason being investigated.")]
+    StatusReasonInvestigation,
 
     /// <summary>
     /// Stock transfer form has been sent to the counterparty to sign and forward to the transfer agent.
@@ -1210,6 +1147,24 @@ public enum PendingFailingReasonV4Code
     StockTransferFormSent,
 
     /// <summary>
+    /// System is not available. Instruction is sent outside of business hours.
+    /// Encoded/decoded by serializers as &quot;SNAV&quot;.
+    /// </summary>
+    [EnumMember(Value = "SNAV")]
+    [IsoId("_fsqZlrMUEfCEXew4g5B5oA")]
+    [Description(@"System is not available. Instruction is sent outside of business hours.")]
+    SystemNotAvailable,
+
+    /// <summary>
+    /// Transaction was put on hold/frozen by the system.
+    /// Encoded/decoded by serializers as &quot;PRSY&quot;.
+    /// </summary>
+    [EnumMember(Value = "PRSY")]
+    [IsoId("_fsqZl7MUEfCEXew4g5B5oA")]
+    [Description(@"Transaction was put on hold/frozen by the system.")]
+    SystemOnHold,
+
+    /// <summary>
     /// Trade is being amended in the market.
     /// Encoded/decoded by serializers as &quot;TAMM&quot;.
     /// </summary>
@@ -1219,6 +1174,24 @@ public enum PendingFailingReasonV4Code
     TradeAmendedInMarket,
 
     /// <summary>
+    /// Trade will settle in partials.
+    /// Encoded/decoded by serializers as &quot;PART&quot;.
+    /// </summary>
+    [EnumMember(Value = "PART")]
+    [IsoId("_fsqZmbMUEfCEXew4g5B5oA")]
+    [Description(@"Trade will settle in partials.")]
+    TradeSettlesInPartials,
+
+    /// <summary>
+    /// Transfer agent claims non-receipt of physical shares.
+    /// Encoded/decoded by serializers as &quot;NRCP&quot;.
+    /// </summary>
+    [EnumMember(Value = "NRCP")]
+    [IsoId("_fsqZmrMUEfCEXew4g5B5oA")]
+    [Description(@"Transfer agent claims non-receipt of physical shares.")]
+    TransferAgentNonReceipt,
+
+    /// <summary>
     /// Transfer is being processed by transfer agent.
     /// Encoded/decoded by serializers as &quot;TAPR&quot;.
     /// </summary>
@@ -1226,6 +1199,53 @@ public enum PendingFailingReasonV4Code
     [IsoId("_fsqZm7MUEfCEXew4g5B5oA")]
     [Description(@"Transfer is being processed by transfer agent.")]
     TransferAgentProcessing,
+
+    /// <summary>
+    /// Quantity instructed does not match the denomination available/deliverable.
+    /// Encoded/decoded by serializers as &quot;DENO&quot;.
+    /// </summary>
+    [EnumMember(Value = "DENO")]
+    [IsoId("_fsqZnLMUEfCEXew4g5B5oA")]
+    [Description(
+        @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
+    )]
+    UnavailableDeliverableDenominatedQuantity,
+
+    /// <summary>
+    /// Client has been informed of a problem and is investigating.
+    /// Encoded/decoded by serializers as &quot;CINV&quot;.
+    /// </summary>
+    [EnumMember(Value = "CINV")]
+    [IsoId("_fsqZnbMUEfCEXew4g5B5oA")]
+    [Description(@"Client has been informed of a problem and is investigating.")]
+    UnderClientInvestigation,
+
+    /// <summary>
+    /// Intermediary is investigating the reason why the transfer is pending.
+    /// Encoded/decoded by serializers as &quot;IINV&quot;.
+    /// </summary>
+    [EnumMember(Value = "IINV")]
+    [IsoId("_fsqZnrMUEfCEXew4g5B5oA")]
+    [Description(@"Intermediary is investigating the reason why the transfer is pending.")]
+    UnderInvestigation,
+
+    /// <summary>
+    /// Financial instruments are stolen, in dispute, under objection etc.
+    /// Encoded/decoded by serializers as &quot;OBJT&quot;.
+    /// </summary>
+    [EnumMember(Value = "OBJT")]
+    [IsoId("_fsqZn7MUEfCEXew4g5B5oA")]
+    [Description(@"Financial instruments are stolen, in dispute, under objection etc.")]
+    UnderObjection,
+
+    /// <summary>
+    /// Transfer agent is investigating.
+    /// Encoded/decoded by serializers as &quot;AINV&quot;.
+    /// </summary>
+    [EnumMember(Value = "AINV")]
+    [IsoId("_fsqZoLMUEfCEXew4g5B5oA")]
+    [Description(@"Transfer agent is investigating.")]
+    UnderTransferAgentInvestigation,
 
     /// <summary>
     /// Usual transfer agent's processing timeframe.
@@ -1248,6 +1268,15 @@ public enum PendingFailingReasonV4Code
     ValidForTaxAuthorities,
 
     /// <summary>
+    /// Certificate number error.
+    /// Encoded/decoded by serializers as &quot;CERT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CERT")]
+    [IsoId("_fsqZo7MUEfCEXew4g5B5oA")]
+    [Description(@"Certificate number error.")]
+    WrongCertificatesNumbers,
+
+    /// <summary>
     /// Wrong counterparty account details.
     /// Encoded/decoded by serializers as &quot;WCPA&quot;.
     /// </summary>
@@ -1257,40 +1286,11 @@ public enum PendingFailingReasonV4Code
     WrongCounterpartyAccount,
 
     /// <summary>
-    /// Allegement has been sent out to counterparty. Waiting for their response.
-    /// Encoded/decoded by serializers as &quot;WCTF&quot;.
+    /// Your instruction is a preadvice, that is, for matching only.
+    /// Encoded/decoded by serializers as &quot;PREA&quot;.
     /// </summary>
-    [EnumMember(Value = "WCTF")]
-    [IsoId("_fspLebMUEfCEXew4g5B5oA")]
-    [Description(@"Allegement has been sent out to counterparty. Waiting for their response.")]
-    AwaitingCounterpartyResponse,
-
-    /// <summary>
-    /// Transfer is being processed by the transfer agent, awaiting status from transfer agent.
-    /// Encoded/decoded by serializers as &quot;WTRF&quot;.
-    /// </summary>
-    [EnumMember(Value = "WTRF")]
-    [IsoId("_fspLg7MUEfCEXew4g5B5oA")]
-    [Description(
-        @"Transfer is being processed by the transfer agent, awaiting status from transfer agent."
-    )]
-    AwaitingTransferAgentStatus,
-
-    /// <summary>
-    /// Confirmation is expected from transfer agent.
-    /// Encoded/decoded by serializers as &quot;XCNF&quot;.
-    /// </summary>
-    [EnumMember(Value = "XCNF")]
-    [IsoId("_fspygbMUEfCEXew4g5B5oA")]
-    [Description(@"Confirmation is expected from transfer agent.")]
-    ExpectedConfirmation,
-
-    /// <summary>
-    /// Insufficient collateral in your account to execute the instruction.
-    /// Encoded/decoded by serializers as &quot;YCOL&quot;.
-    /// </summary>
-    [EnumMember(Value = "YCOL")]
-    [IsoId("_fspLjbMUEfCEXew4g5B5oA")]
-    [Description(@"Insufficient collateral in your account to execute the instruction.")]
-    CollateralShortage,
+    [EnumMember(Value = "PREA")]
+    [IsoId("_fsqZpbMUEfCEXew4g5B5oA")]
+    [Description(@"Your instruction is a preadvice, that is, for matching only.")]
+    YourInstructionOnHold,
 }

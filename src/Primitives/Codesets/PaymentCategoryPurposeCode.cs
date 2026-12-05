@@ -26,7 +26,7 @@ public enum PaymentCategoryPurposeCode
     [Description(
         @"Transaction is an intra-company payment, ie, a payment between two companies belonging to the same group."
     )]
-    IntraCompanyPayment,
+    IntraCompanyPayment = 1,
 
     /// <summary>
     /// Transaction is related to settlement of a trade, eg a foreign exchange deal or a securities transaction.

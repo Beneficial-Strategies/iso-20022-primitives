@@ -26,7 +26,7 @@ public enum RegulatoryReportingTypeCode
     [EnumMember(Value = "CRED")]
     [IsoId("_ZbPJY9p-Ed-ak6NoX_4Aeg_314621931")]
     [Description(@"Regulatory information applies to the credit side.")]
-    Credit,
+    Credit = 1,
 
     /// <summary>
     /// Regulatory information applies to the debit side.

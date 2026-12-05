@@ -26,7 +26,7 @@ public enum BillingSubServiceQualifierCode
     [Description(
         @"Subservice code contains a lockbox number which identifies the lockbox using the service."
     )]
-    Lockbox,
+    Lockbox = 1,
 
     /// <summary>
     /// Subservice code contains a store number which identifies the store using the service.

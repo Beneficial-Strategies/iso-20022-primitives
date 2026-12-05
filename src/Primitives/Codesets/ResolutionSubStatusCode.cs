@@ -24,7 +24,7 @@ public enum ResolutionSubStatusCode
     [EnumMember(Value = "NEWR")]
     [IsoId("_6ZWt0DUGEe2tRf29bleifQ")]
     [Description(@"Resolution voted at the meeting is new. ")]
-    NewResolution,
+    NewResolution = 1,
 
     /// <summary>
     /// Resolution voted at the meeting was amended.

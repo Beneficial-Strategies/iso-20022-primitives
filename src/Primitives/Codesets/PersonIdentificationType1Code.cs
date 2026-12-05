@@ -55,8 +55,7 @@ public enum PersonIdentificationType1Code
     [Description(
         @"National registration identification number. In Singapore this is known as the NRIC."
     )]
-    NationalRegistrationIdentificationNumber =
-        PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
+    NationalRegistrationIdentificationNumber = PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Another type of identification type.

@@ -26,8 +26,7 @@ public enum PartyIdentificationType7Code
     [EnumMember(Value = "ATIN")]
     [IsoId("_VAo8cSCOEeWJd9HF2tO7BA")]
     [Description(@"Temporary tax processing number (used in the domestic adoption of a child).")]
-    AdoptionTaxpayerIdentificationNumber =
-        PersonIdentificationTypeCode.AdoptionTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
+    AdoptionTaxpayerIdentificationNumber = PersonIdentificationTypeCode.AdoptionTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number assigned by a national authority to an identity card.
@@ -47,8 +46,7 @@ public enum PartyIdentificationType7Code
     [Description(
         @"National registration identification number. In Singapore this is known as the NRIC."
     )]
-    NationalRegistrationIdentificationNumber =
-        PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
+    NationalRegistrationIdentificationNumber = PersonIdentificationTypeCode.NationalRegistrationIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Another type of identification type.
@@ -120,8 +118,7 @@ public enum PartyIdentificationType7Code
     [EnumMember(Value = "ITIN")]
     [IsoId("_fCyW0SCOEeWJd9HF2tO7BA")]
     [Description(@"Tax processing number.")]
-    IndividualTaxpayerIdentificationNumber =
-        PersonIdentificationTypeCode.IndividualTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
+    IndividualTaxpayerIdentificationNumber = PersonIdentificationTypeCode.IndividualTaxpayerIdentificationNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account issued by the Central Provident Fund Board (Singapore).
@@ -188,6 +185,5 @@ public enum PartyIdentificationType7Code
     [EnumMember(Value = "GIIN")]
     [IsoId("_bodkMTa3EeWxoIK_IhudJg")]
     [Description(@"Global intermediary tax identification number.")]
-    GlobalIntermediaryIdentificationNumber =
-        PersonIdentificationTypeCode.GlobalIntermediaryIdentificationNumber, // same ordinal as derivation source for type conversions
+    GlobalIntermediaryIdentificationNumber = PersonIdentificationTypeCode.GlobalIntermediaryIdentificationNumber, // same ordinal as derivation source for type conversions
 }

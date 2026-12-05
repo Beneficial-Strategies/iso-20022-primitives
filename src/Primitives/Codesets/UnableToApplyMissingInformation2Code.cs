@@ -24,8 +24,7 @@ public enum UnableToApplyMissingInformation2Code
     [EnumMember(Value = "MS01")]
     [IsoId("_Y1rlQNp-Ed-ak6NoX_4Aeg_871704646")]
     [Description(@"RemittanceInformation is missing.")]
-    MissingRemittanceInformation =
-        UnableToApplyMissingInformationV2Code.MissingRemittanceInformation, // same ordinal as derivation source for type conversions
+    MissingRemittanceInformation = UnableToApplyMissingInformationV2Code.MissingRemittanceInformation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction for next agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information).
@@ -36,8 +35,7 @@ public enum UnableToApplyMissingInformation2Code
     [Description(
         @"Instruction for next agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information)."
     )]
-    MissingInstructionForNextAgent =
-        UnableToApplyMissingInformationV2Code.MissingInstructionForNextAgent, // same ordinal as derivation source for type conversions
+    MissingInstructionForNextAgent = UnableToApplyMissingInformationV2Code.MissingInstructionForNextAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Debtor is missing.
@@ -100,8 +98,7 @@ public enum UnableToApplyMissingInformation2Code
     [EnumMember(Value = "MS09")]
     [IsoId("_Y1rlSNp-Ed-ak6NoX_4Aeg_871704739")]
     [Description(@"InstructingReimbursementAgent is missing (former MissingReimbursementAgent1).")]
-    MissingInstructingReimbursementAgent =
-        UnableToApplyMissingInformationV2Code.MissingInstructingReimbursementAgent, // same ordinal as derivation source for type conversions
+    MissingInstructingReimbursementAgent = UnableToApplyMissingInformationV2Code.MissingInstructingReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// InstructedReimbursementAgent is missing (former MissingReimbursementAgent2).
@@ -110,8 +107,7 @@ public enum UnableToApplyMissingInformation2Code
     [EnumMember(Value = "MS10")]
     [IsoId("_Y1rlSdp-Ed-ak6NoX_4Aeg_871704985")]
     [Description(@"InstructedReimbursementAgent is missing (former MissingReimbursementAgent2).")]
-    MissingInstructedReimbursementAgent =
-        UnableToApplyMissingInformationV2Code.MissingInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
+    MissingInstructedReimbursementAgent = UnableToApplyMissingInformationV2Code.MissingInstructedReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Third reimbursement agent is missing (former MissingReimbursementAgent).
@@ -120,8 +116,7 @@ public enum UnableToApplyMissingInformation2Code
     [EnumMember(Value = "MS11")]
     [IsoId("_Y11WQNp-Ed-ak6NoX_4Aeg_871704986")]
     [Description(@"Third reimbursement agent is missing (former MissingReimbursementAgent).")]
-    MissingThirdReimbursementAgent =
-        UnableToApplyMissingInformationV2Code.MissingThirdReimbursementAgent, // same ordinal as derivation source for type conversions
+    MissingThirdReimbursementAgent = UnableToApplyMissingInformationV2Code.MissingThirdReimbursementAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Creditor is missing.
@@ -168,8 +163,7 @@ public enum UnableToApplyMissingInformation2Code
     [Description(
         @"Instruction for creditor agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information)."
     )]
-    MissingInstructionForCreditorAgent =
-        UnableToApplyMissingInformationV2Code.MissingInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
+    MissingInstructionForCreditorAgent = UnableToApplyMissingInformationV2Code.MissingInstructionForCreditorAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction for debtor agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information).
@@ -180,6 +174,5 @@ public enum UnableToApplyMissingInformation2Code
     [Description(
         @"Instruction for debtor agent is missing (former MissingSenderToReceiverInformation split into debtor, credit and next agent information)."
     )]
-    MissingInstructionForDebtorAgent =
-        UnableToApplyMissingInformationV2Code.MissingInstructionForDebtorAgent, // same ordinal as derivation source for type conversions
+    MissingInstructionForDebtorAgent = UnableToApplyMissingInformationV2Code.MissingInstructionForDebtorAgent, // same ordinal as derivation source for type conversions
 }

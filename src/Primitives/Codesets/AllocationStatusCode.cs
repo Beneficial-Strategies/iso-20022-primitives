@@ -24,7 +24,7 @@ public enum AllocationStatusCode
     [EnumMember(Value = "AOLF")]
     [IsoId("_boymE9p-Ed-ak6NoX_4Aeg_-1510657003")]
     [Description(@"Instruction has been fully covered by collateral.")]
-    FullyAllocated,
+    FullyAllocated = 1,
 
     /// <summary>
     /// Instruction has been partially covered by collateral.

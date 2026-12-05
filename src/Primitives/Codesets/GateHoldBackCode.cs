@@ -24,7 +24,7 @@ public enum GateHoldBackCode
     [EnumMember(Value = "HOLD")]
     [IsoId("_AmK5YDwwEeaFzejt0Yw_3A")]
     [Description(@"Hold back of redemption proceeds.")]
-    HoldBack,
+    HoldBack = 1,
 
     /// <summary>
     /// Gating of redemption proceeds.

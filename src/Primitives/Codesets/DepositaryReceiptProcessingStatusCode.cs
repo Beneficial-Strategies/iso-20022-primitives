@@ -24,7 +24,7 @@ public enum DepositaryReceiptProcessingStatusCode
     [EnumMember(Value = "NORE")]
     [IsoId("_av4BGNp-Ed-ak6NoX_4Aeg_-2060352164")]
     [Description(@"No record of the transaction for which a status is requested.")]
-    NoRecordFound,
+    NoRecordFound = 1,
 
     /// <summary>
     /// Depositary receipt is pending completion.

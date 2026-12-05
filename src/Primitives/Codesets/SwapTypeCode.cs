@@ -26,7 +26,7 @@ public enum SwapTypeCode
     [EnumMember(Value = "FFMC")]
     [IsoId("_lG-OQCSpEeWsI5Sp3-B3zg")]
     [Description(@"Float to Float Multi Currency Swap.")]
-    FloatToFloatMultiCurrencySwap,
+    FloatToFloatMultiCurrencySwap = 1,
 
     /// <summary>
     /// Inflation Multi Currency Swap.
@@ -110,11 +110,11 @@ public enum SwapTypeCode
     InflationSingleCurrencySwap,
 
     /// <summary>
-    /// Fixed to Face Value
+    /// Fixed to Face Value Currency Swap.
     /// Encoded/decoded by serializers as &quot;FTFV&quot;.
     /// </summary>
     [EnumMember(Value = "FTFV")]
     [IsoId("_82X2wNW3EeyVKLlq2-NhyA")]
-    [Description(@"Fixed to Face Value")]
+    [Description(@"Fixed to Face Value Currency Swap.")]
     FixedToFaceValue,
 }

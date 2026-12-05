@@ -24,7 +24,7 @@ public enum SystemSecuritiesAccountTypeCode
     [EnumMember(Value = "CSDP")]
     [IsoId("_hjeiU2liEeGaMcKyqKNRfQ_1872191376")]
     [Description(@"Account owned by a CSD Participant|.")]
-    CSDParticipantAccount,
+    CSDParticipantAccount = 1,
 
     /// <summary>
     /// Account operated by CSD for mirroring positions|.

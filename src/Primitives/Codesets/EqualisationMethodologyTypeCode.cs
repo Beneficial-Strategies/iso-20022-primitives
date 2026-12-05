@@ -18,35 +18,35 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum EqualisationMethodologyTypeCode
 {
     /// <summary>
-    /// Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date.
-    /// Encoded/decoded by serializers as &quot;COLI&quot;.
+    /// Prepayment amount to be paid by the investor at the moment of the subscription.  The amount is based on the positive difference between the gross asset value at subscription and the high-watermark, when the investment fund units are subscribed to above their high-watermark.
+    /// Encoded/decoded by serializers as &quot;EQCR&quot;.
     /// </summary>
-    [EnumMember(Value = "COLI")]
-    [IsoId("")]
+    [EnumMember(Value = "EQCR")]
+    [IsoId("_vSbfkBvrEe6BvtAMnhq3zw")]
     [Description(
-        @"Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date."
+        @"Prepayment amount to be paid by the investor at the moment of the subscription.  The amount is based on the positive difference between the gross asset value at subscription and the high-watermark, when the investment fund units are subscribed to above their high-watermark."
     )]
-    ContingentLiquidation,
+    EqualisationCredit = 1,
 
     /// <summary>
     /// Performance fee to be paid by the investor when the net asset value reaches the high-watermark if the net asset value was under the high-watermark on subscription date.
     /// Encoded/decoded by serializers as &quot;DDEP&quot;.
     /// </summary>
     [EnumMember(Value = "DDEP")]
-    [IsoId("")]
+    [IsoId("_IFtL8BvsEe6BvtAMnhq3zw")]
     [Description(
         @"Performance fee to be paid by the investor when the net asset value reaches the high-watermark if the net asset value was under the high-watermark on subscription date."
     )]
     DepreciationDeposit,
 
     /// <summary>
-    /// Prepayment amount to be paid by the investor at the moment of the subscription.  The amount is based on the positive difference between the gross asset value at subscription and the high-watermark, when the investment fund units are subscribed to above their high-watermark.
-    /// Encoded/decoded by serializers as &quot;EQCR&quot;.
+    /// Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date.
+    /// Encoded/decoded by serializers as &quot;COLI&quot;.
     /// </summary>
-    [EnumMember(Value = "EQCR")]
-    [IsoId("")]
+    [EnumMember(Value = "COLI")]
+    [IsoId("_xV59wBvsEe6BvtAMnhq3zw")]
     [Description(
-        @"Prepayment amount to be paid by the investor at the moment of the subscription.  The amount is based on the positive difference between the gross asset value at subscription and the high-watermark, when the investment fund units are subscribed to above their high-watermark."
+        @"Mandatory redemption of units processed either at redemption or crystallization, whose proceeds are due to the asset manager as performance fee. Performance fee to be paid by the investor when the value of the investment fund units were below their applicable high-watermark on subscription date, and above the high-watermark on redemption date."
     )]
-    EqualisationCredit,
+    ContingentLiquidation,
 }

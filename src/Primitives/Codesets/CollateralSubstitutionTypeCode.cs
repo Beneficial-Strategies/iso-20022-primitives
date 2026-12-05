@@ -28,7 +28,7 @@ public enum CollateralSubstitutionTypeCode
     [Description(
         @"Specifies if the collateral that is substituted was posted against the variation margin."
     )]
-    AgainstVariationMargin,
+    AgainstVariationMargin = 1,
 
     /// <summary>
     /// Specifies if the collateral that is substituted was posted against the independent amount.

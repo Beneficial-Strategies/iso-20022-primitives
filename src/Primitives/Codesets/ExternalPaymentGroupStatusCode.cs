@@ -29,7 +29,7 @@ public enum ExternalPaymentGroupStatusCode
     [Description(
         @"Preceding check of technical validation was successful. Customer profile check was also successful."
     )]
-    AcceptedCustomerProfile,
+    AcceptedCustomerProfile = 1,
 
     /// <summary>
     /// Settlement on the creditor&apos;s account has been completed.

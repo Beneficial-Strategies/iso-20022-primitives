@@ -18,6 +18,24 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PartyType35Code
 {
     /// <summary>
+    /// Point Of Interaction initiating the card payment transaction.
+    /// Encoded/decoded by serializers as &quot;OPOI&quot;.
+    /// </summary>
+    [EnumMember(Value = "OPOI")]
+    [IsoId("_7IhQIZ_sEfC4Q_xhaK1hdQ")]
+    [Description(@"Point Of Interaction initiating the card payment transaction.")]
+    OriginatingPOI = PartyTypeCode.OriginatingPOI, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Merchant providing goods and service in the card payment transaction.
+    /// Encoded/decoded by serializers as &quot;MERC&quot;.
+    /// </summary>
+    [EnumMember(Value = "MERC")]
+    [IsoId("_7IhQI5_sEfC4Q_xhaK1hdQ")]
+    [Description(@"Merchant providing goods and service in the card payment transaction.")]
+    Merchant = PartyTypeCode.Merchant, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Card acceptor, party accepting the card and presenting transaction data to the acquirer.
     /// Encoded/decoded by serializers as &quot;ACCP&quot;.
     /// </summary>
@@ -25,6 +43,15 @@ public enum PartyType35Code
     [IsoId("_7IhQJZ_sEfC4Q_xhaK1hdQ")]
     [Description(@"Card acceptor, party accepting the card and presenting transaction data to the acquirer.")]
     Acceptor = PartyTypeCode.Acceptor, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Party acting on behalf of other parties to process or forward data to other parties.
+    /// Encoded/decoded by serializers as &quot;ITAG&quot;.
+    /// </summary>
+    [EnumMember(Value = "ITAG")]
+    [IsoId("_7IhQJ5_sEfC4Q_xhaK1hdQ")]
+    [Description(@"Party acting on behalf of other parties to process or forward data to other parties.")]
+    IntermediaryAgent = PartyTypeCode.IntermediaryAgent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Entity acquiring card transactions.
@@ -54,24 +81,6 @@ public enum PartyType35Code
     DelegateIssuer = PartyTypeCode.DelegateIssuer, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Party acting on behalf of other parties to process or forward data to other parties.
-    /// Encoded/decoded by serializers as &quot;ITAG&quot;.
-    /// </summary>
-    [EnumMember(Value = "ITAG")]
-    [IsoId("_7IhQJ5_sEfC4Q_xhaK1hdQ")]
-    [Description(@"Party acting on behalf of other parties to process or forward data to other parties.")]
-    IntermediaryAgent = PartyTypeCode.IntermediaryAgent, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Merchant providing goods and service in the card payment transaction.
-    /// Encoded/decoded by serializers as &quot;MERC&quot;.
-    /// </summary>
-    [EnumMember(Value = "MERC")]
-    [IsoId("_7IhQI5_sEfC4Q_xhaK1hdQ")]
-    [Description(@"Merchant providing goods and service in the card payment transaction.")]
-    Merchant = PartyTypeCode.Merchant, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Marketplace providing payment acceptance services on behalf of a merchant.
     /// Encoded/decoded by serializers as &quot;MKTP&quot;.
     /// </summary>
@@ -79,15 +88,6 @@ public enum PartyType35Code
     [IsoId("_Ic52UZ_4EfC4Q_xhaK1hdQ")]
     [Description(@"Marketplace providing payment acceptance services on behalf of a merchant.")]
     Marketplace = PartyTypeCode.Marketplace, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Point Of Interaction initiating the card payment transaction.
-    /// Encoded/decoded by serializers as &quot;OPOI&quot;.
-    /// </summary>
-    [EnumMember(Value = "OPOI")]
-    [IsoId("_7IhQIZ_sEfC4Q_xhaK1hdQ")]
-    [Description(@"Point Of Interaction initiating the card payment transaction.")]
-    OriginatingPOI = PartyTypeCode.OriginatingPOI, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment facilitator providing payment acceptance services on behalf of a merchant.

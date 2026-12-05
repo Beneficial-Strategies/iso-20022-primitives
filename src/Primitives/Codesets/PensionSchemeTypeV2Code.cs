@@ -24,7 +24,7 @@ public enum PensionSchemeTypeV2Code
     [EnumMember(Value = "GPPS")]
     [IsoId("_BGikxzOSEeqKY_RYlDm6Pw")]
     [Description(@"Pension is a group personal pension.")]
-    GroupPersonalPension,
+    GroupPersonalPension = 1,
 
     /// <summary>
     /// Pension is a personal pension plan.

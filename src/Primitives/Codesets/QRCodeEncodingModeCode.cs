@@ -24,7 +24,7 @@ public enum QRCodeEncodingModeCode
     [EnumMember(Value = "NUME")]
     [IsoId("_P-7H4NuaEeiB5uLfkg9ZJA")]
     [Description(@"Numeric value provided in Barcode field.")]
-    Numeric,
+    Numeric = 1,
 
     /// <summary>
     /// Alphanumeric value provided in Barcode field.

@@ -39,7 +39,7 @@ public enum PaymentStatusCode
     [EnumMember(Value = "ACTC")]
     [IsoId("_Z7RUWNp-Ed-ak6NoX_4Aeg_-451704730")]
     [Description(@"Authentication and syntactical and semantical validation are successful.")]
-    AcceptedTechnicalValidation,
+    AcceptedTechnicalValidation = 1,
 
     /// <summary>
     /// Payment initiation has been received by the receiving agent.

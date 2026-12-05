@@ -24,7 +24,7 @@ public enum PenaltyStatusCode
     [EnumMember(Value = "ACTV")]
     [IsoId("_O4n-MDkQEem897H7zB2RJg")]
     [Description(@"Penalty is active for the party.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// Penalty could not be computed.
@@ -36,22 +36,22 @@ public enum PenaltyStatusCode
     NotComputed,
 
     /// <summary>
-    /// Other. See Narrative.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_WFXRsDkQEem897H7zB2RJg")]
-    [Description(@"Other. See Narrative.")]
-    Other,
-
-    /// <summary>
-    /// Penalty has been re-included.
+    /// Re-inclusion of a previously removed cash penalty, to cater for mistakes in the removal of penalties.
     /// Encoded/decoded by serializers as &quot;REIC&quot;.
     /// </summary>
     [EnumMember(Value = "REIC")]
     [IsoId("_PJ57cDkQEem897H7zB2RJg")]
-    [Description(@"Penalty has been re-included.")]
+    [Description(@"Re-inclusion of a previously removed cash penalty, to cater for mistakes in the removal of penalties.")]
     ReIncluded,
+
+    /// <summary>
+    /// Other status.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_WFXRsDkQEem897H7zB2RJg")]
+    [Description(@"Other status.")]
+    Other,
 
     /// <summary>
     /// Removal of a cash penalty where settlement cannot be performed for reasons that are independent from any of the CSD participants or the CSD.
@@ -65,20 +65,20 @@ public enum PenaltyStatusCode
     Removed,
 
     /// <summary>
-    /// Penalty has been reallocated.
+    /// Re-allocation of a late matching fail penalty  from the instructing party to the delivering/receiving party.
     /// Encoded/decoded by serializers as &quot;RLOC&quot;.
     /// </summary>
     [EnumMember(Value = "RLOC")]
     [IsoId("_bYEhcDkQEem897H7zB2RJg")]
-    [Description(@"Penalty has been reallocated.")]
+    [Description(@"Re-allocation of a late matching fail penalty  from the instructing party to the delivering/receiving party.")]
     Reallocated,
 
     /// <summary>
-    /// Penalty has been switched.
+    /// Switch between the failing and non-failing party of a cash penalty.
     /// Encoded/decoded by serializers as &quot;SWIC&quot;.
     /// </summary>
     [EnumMember(Value = "SWIC")]
     [IsoId("_dzCvEDkQEem897H7zB2RJg")]
-    [Description(@"Penalty has been switched.")]
+    [Description(@"Switch between the failing and non-failing party of a cash penalty.")]
     Switched,
 }

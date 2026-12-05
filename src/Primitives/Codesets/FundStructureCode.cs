@@ -23,7 +23,7 @@ public enum FundStructureCode
     [EnumMember(Value = "MFUN")]
     [IsoId("_atyWZdp-Ed-ak6NoX_4Aeg_-1363507035")]
     [Description(@"Investment fund that contains more than one investment fund class.")]
-    MultiClassFund,
+    MultiClassFund = 1,
 
     /// <summary>
     /// Investment fund that contains only one investment fund class.

@@ -27,7 +27,7 @@ public enum ExternalEffectiveDateParameterCode
     [EnumMember(Value = "SETT")]
     [IsoId("_uU8YQ_RYEeuLhpyIdtJzwg")]
     [Description(@"Relates to the settlement date.")]
-    SettlementDate,
+    SettlementDate = 1,
 
     /// <summary>
     /// Relates to the trade date.

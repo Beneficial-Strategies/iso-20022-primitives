@@ -16,24 +16,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies all codes that are to be used in the formal validation rules.||Usage: those codes must not be used in message definitions, as the code set is used when the formal validation rules make reference of an external code sets."
 )]
-[Derivations(
-    typeof(ValidationRuleStatus1Code),
-    typeof(ValidationRuleCreditSettlement1Code),
-    typeof(ValidationRuleConfirmation1Code),
-    typeof(ValidationRuleSettlementInProcess1Code),
-    typeof(ValidationRuleAnyBank1Code),
-    typeof(ValidationRuleStatus2Code),
-    typeof(ValidationRuleSpecifiedAddress1Code),
-    typeof(ValidationRulePending1Code),
-    typeof(ValidationRuleStatus3Code),
-    typeof(ValidationRulePendingAndRejected1Code),
-    typeof(ValidationRuleReceived1Code),
-    typeof(ValidationRulePayCreditorByCheque1Code),
-    typeof(ValidationRuleRejected1Code),
-    typeof(ValidationRuleInstruction1Code),
-    typeof(ValidationRuleNarrative1Code),
-    typeof(ValidationRuleIssuanceType1Code)
-)]
+[Derivations(typeof(ValidationRuleAnyBank1Code), typeof(ValidationRuleConfirmation1Code), typeof(ValidationRuleCreditSettlement1Code), typeof(ValidationRuleInstruction1Code), typeof(ValidationRuleIssuanceType1Code), typeof(ValidationRuleNarrative1Code), typeof(ValidationRulePayCreditorByCheque1Code), typeof(ValidationRulePending1Code), typeof(ValidationRulePendingAndRejected1Code), typeof(ValidationRuleReceived1Code), typeof(ValidationRuleRejected1Code), typeof(ValidationRuleRequestObjection1Code), typeof(ValidationRuleSettlementInProcess1Code), typeof(ValidationRuleSpecifiedAddress1Code), typeof(ValidationRuleStatus1Code), typeof(ValidationRuleStatus2Code), typeof(ValidationRuleStatus3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ValidationRuleCode>))]
 public enum ValidationRuleCode
 {
@@ -44,7 +27,7 @@ public enum ValidationRuleCode
     [EnumMember(Value = "ACCR")]
     [IsoId("_h-RVMh-yEeuxStysDTgLiw")]
     [Description(@"Accepted cancellation request.")]
-    AcceptedCancellationRequest,
+    AcceptedCancellationRequest = 1,
 
     /// <summary>
     /// Accepted customer profile.
@@ -253,9 +236,36 @@ public enum ValidationRuleCode
     /// Encoded/decoded by serializers as &quot;RQOB&quot;.
     /// </summary>
     [EnumMember(Value = "RQOB")]
-    [IsoId("")]
+    [IsoId("_jNIVgC1hEe6HRte6_ypWeQ")]
     [Description(
         @"Responder is requested to review an earlier response as the requestor objects to it."
     )]
     RequestObjection,
+
+    /// <summary>
+    /// Amount is due payable.
+    /// Encoded/decoded by serializers as &quot;DUPA&quot;.
+    /// </summary>
+    [EnumMember(Value = "DUPA")]
+    [IsoId("_8tdNYF3uEe6aotWpFSvDfw")]
+    [Description(@"Amount is due payable.")]
+    DuePayable,
+
+    /// <summary>
+    /// Amount is a credit note.
+    /// Encoded/decoded by serializers as &quot;CREN&quot;.
+    /// </summary>
+    [EnumMember(Value = "CREN")]
+    [IsoId("_iWr4gF3vEe6aotWpFSvDfw")]
+    [Description(@"Amount is a credit note.")]
+    CreditNote,
+
+    /// <summary>
+    /// Amount remitted.
+    /// Encoded/decoded by serializers as &quot;REMI&quot;.
+    /// </summary>
+    [EnumMember(Value = "REMI")]
+    [IsoId("_tJWw4F3vEe6aotWpFSvDfw")]
+    [Description(@"Amount remitted.")]
+    Remitted,
 }

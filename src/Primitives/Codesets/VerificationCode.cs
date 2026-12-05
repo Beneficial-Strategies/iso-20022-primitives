@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_Subc8GjpEeSDR-pyia6Xtg")]
 [Description(@"Result of a verification.")]
-[Derivations(typeof(Verification1Code), typeof(Verification2Code), typeof(Verification3Code))]
+[Derivations(typeof(Verification1Code), typeof(Verification2Code), typeof(Verification3Code), typeof(Verification4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<VerificationCode>))]
 public enum VerificationCode
 {
@@ -24,7 +24,7 @@ public enum VerificationCode
     [EnumMember(Value = "ERRR")]
     [IsoId("_XGJrIGjpEeSDR-pyia6Xtg")]
     [Description(@"Device or entity to perform the verification was unavailable.")]
-    TechnicalError,
+    TechnicalError = 1,
 
     /// <summary>
     /// Verification was successful.

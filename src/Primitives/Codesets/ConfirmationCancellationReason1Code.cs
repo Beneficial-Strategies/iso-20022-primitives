@@ -71,8 +71,7 @@ public enum ConfirmationCancellationReason1Code
     [Description(
         @"Confirmation is cancelled because the discount amount has an incorrect currency."
     )]
-    IncorrectDiscountAmountCurrency =
-        ConfirmationCancellationReasonCode.IncorrectDiscountAmountCurrency, // same ordinal as derivation source for type conversions
+    IncorrectDiscountAmountCurrency = ConfirmationCancellationReasonCode.IncorrectDiscountAmountCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Confirmation is cancelled because the exchange rate is incorrect.
@@ -101,8 +100,7 @@ public enum ConfirmationCancellationReason1Code
     [Description(
         @"Confirmation is cancelled because the financial instrument quantity is incorrect."
     )]
-    IncorrectFinancialInstrumentQuantity =
-        ConfirmationCancellationReasonCode.IncorrectFinancialInstrumentQuantity, // same ordinal as derivation source for type conversions
+    IncorrectFinancialInstrumentQuantity = ConfirmationCancellationReasonCode.IncorrectFinancialInstrumentQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Confirmation is cancelled because the front end load amount is incorrect.
@@ -187,8 +185,7 @@ public enum ConfirmationCancellationReason1Code
     [Description(
         @"Confirmation is cancelled because the settlement amount has an incorrect currency."
     )]
-    IncorrectSettlementAmountCurrency =
-        ConfirmationCancellationReasonCode.IncorrectSettlementAmountCurrency, // same ordinal as derivation source for type conversions
+    IncorrectSettlementAmountCurrency = ConfirmationCancellationReasonCode.IncorrectSettlementAmountCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Confirmation is cancelled because the settlement date is incorrect.

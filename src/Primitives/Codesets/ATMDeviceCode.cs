@@ -24,7 +24,7 @@ public enum ATMDeviceCode
     [EnumMember(Value = "CDIS")]
     [IsoId("__h-cIIqHEeSRT5rEzcAHEw")]
     [Description(@"Customer display and keyboard.")]
-    CustomerConsole,
+    CustomerConsole = 1,
 
     /// <summary>
     /// Printer for full-size forms documents and supporting the printing of text and graphic.

@@ -26,7 +26,7 @@ public enum ERISAEligibilityCode
     [EnumMember(Value = "ELIG")]
     [IsoId("_ah3aQdp-Ed-ak6NoX_4Aeg_-672768064")]
     [Description(@"Investor is subject to an ERISA declaration.")]
-    ERISAEligible,
+    ERISAEligible = 1,
 
     /// <summary>
     /// Investment is not subject to an ERISA declaration.

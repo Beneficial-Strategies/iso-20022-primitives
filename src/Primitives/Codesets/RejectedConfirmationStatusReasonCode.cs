@@ -24,7 +24,7 @@ public enum RejectedConfirmationStatusReasonCode
     [EnumMember(Value = "DSAF")]
     [IsoId("_ZcRrMNp-Ed-ak6NoX_4Aeg_-1704775209")]
     [Description(@"Investment account information not the same as instructed.")]
-    DifferentInvestmentAccountDetails,
+    DifferentInvestmentAccountDetails = 1,
 
     /// <summary>
     /// Financial instrument information not the same as instructed.

@@ -26,7 +26,7 @@ public enum TradingMethodTypeCode
     [Description(
         @"Members submit orders, and trading system uses matchmaking mechanism of Centralized Price Bidding to match orders.|"
     )]
-    CentralizedPriceBidding,
+    CentralizedPriceBidding = 1,
 
     /// <summary>
     /// Members submit orders, and trading system uses continuous matchmaking mechanism to match orders.

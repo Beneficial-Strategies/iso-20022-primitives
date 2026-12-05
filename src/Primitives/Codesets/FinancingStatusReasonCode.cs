@@ -26,7 +26,7 @@ public enum FinancingStatusReasonCode
     [Description(
         @"Cancellation request message was received after the end of the financing process previously activated."
     )]
-    CancellationRequestOutOfTime,
+    CancellationRequestOutOfTime = 1,
 
     /// <summary>
     /// Cancellation request does not match with an invoice financing request received previously.

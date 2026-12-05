@@ -24,7 +24,7 @@ public enum OperationCode
     [EnumMember(Value = "TILL")]
     [IsoId("_aPFoMNp-Ed-ak6NoX_4Aeg_336257262")]
     [Description(@"Indicates a range delimited by two variables.")]
-    Till,
+    Till = 1,
 
     /// <summary>
     /// Indicates either of two variables is valid, but not both.

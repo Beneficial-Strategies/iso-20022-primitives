@@ -24,7 +24,7 @@ public enum TypeOfDiscretionPriceCode
     [EnumMember(Value = "DISP")]
     [IsoId("_YwduF9p-Ed-ak6NoX_4Aeg_337179699")]
     [Description(@"Indicates that the offset value is related to displayed price.")]
-    DisplayedPrice,
+    DisplayedPrice = 1,
 
     /// <summary>
     /// Indicates that the offset value is related to market price.

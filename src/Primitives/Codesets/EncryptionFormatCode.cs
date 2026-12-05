@@ -28,7 +28,7 @@ public enum EncryptionFormatCode
     [EnumMember(Value = "TR31")]
     [IsoId("_wFGHsGi3EeS87LmvcA55sg")]
     [Description(@"Format of a cryptographic key specified by the ANSI X9 TR-31 standard.")]
-    TR31,
+    TR31 = 1,
 
     /// <summary>
     /// Format of a cryptographic key specified by the ANSI X9 TR-34 standard.

@@ -26,7 +26,7 @@ public enum AmountConsistencyTypeCode
     [EnumMember(Value = "CONS")]
     [IsoId("_k5v2UASsEeusZ4O-nsxv_w")]
     [Description(@"Amount information matches the reference data record.")]
-    ConsistentAmount,
+    ConsistentAmount = 1,
 
     /// <summary>
     /// Amount information does not match the reference data record.

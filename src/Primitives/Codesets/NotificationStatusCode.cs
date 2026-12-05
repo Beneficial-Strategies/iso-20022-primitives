@@ -26,7 +26,7 @@ public enum NotificationStatusCode
     [EnumMember(Value = "COMP")]
     [IsoId("_aN5VZtp-Ed-ak6NoX_4Aeg_-2057646880")]
     [Description(@"The notification contains all the details.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Notification may not contain complete details, however, the occurrence of the event has been confirmed by the issuer or other official source.

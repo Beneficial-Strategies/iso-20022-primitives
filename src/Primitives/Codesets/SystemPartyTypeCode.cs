@@ -26,7 +26,7 @@ public enum SystemPartyTypeCode
     [Description(
         @"Infrastructure that holds or controls the holding of physical or dematerialised financial instruments belonging to all, or a large portion of, the investors in a securities market. This effects the centralised transfer of ownership of such securities by entries on its books and records."
     )]
-    CentralSecuritiesDepository,
+    CentralSecuritiesDepository = 1,
 
     /// <summary>
     /// As system participant, the national central bank is the principal monetary authority of a nation and performs several key functions, including issuing currency and regulating the supply of credit in the economy.

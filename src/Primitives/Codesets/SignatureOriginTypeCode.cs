@@ -24,7 +24,7 @@ public enum SignatureOriginTypeCode
     [EnumMember(Value = "CTRC")]
     [IsoId("_suYoQMnAEeWI4cSIO9foRA")]
     [Description(@"Signature is provided for the contract validation of the file.")]
-    Contract,
+    Contract = 1,
 
     /// <summary>
     /// Signature is provided for the technical validation of the file.

@@ -24,7 +24,7 @@ public enum POIComponentAssessmentCode
     [EnumMember(Value = "EVAL")]
     [IsoId("_xXWtYAyKEeKa_56Jbsi1RQ")]
     [Description(@"Evaluation by a lab or a tool.")]
-    Evaluation,
+    Evaluation = 1,
 
     /// <summary>
     /// Certification number delivered by a certification body.

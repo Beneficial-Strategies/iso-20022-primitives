@@ -24,7 +24,7 @@ public enum SupportDocumentTypeCode
     [EnumMember(Value = "SUPP")]
     [IsoId("_5BhhANnSEeS--7IJLPC9lw")]
     [Description(@"Document is a supporting document.")]
-    SupportingDocument,
+    SupportingDocument = 1,
 
     /// <summary>
     /// Document is a letter from the bank.

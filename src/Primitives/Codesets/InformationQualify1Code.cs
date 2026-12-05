@@ -51,14 +51,12 @@ public enum InformationQualify1Code
     Document = InformationQualifyCode.Document, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// The information is related to an error situation occurring on the message sender.
+    /// Information is related to an error situation occurring on the message sender.
     /// Encoded/decoded by serializers as &quot;ERRO&quot;.
     /// </summary>
     [EnumMember(Value = "ERRO")]
     [IsoId("_Gwn0wdwoEeioifFt1dhnJA")]
-    [Description(
-        @"The information is related to an error situation occurring on the message sender."
-    )]
+    [Description(@"Information is related to an error situation occurring on the message sender.")]
     Error = InformationQualifyCode.Error, // same ordinal as derivation source for type conversions
 
     /// <summary>
@@ -104,14 +102,12 @@ public enum InformationQualify1Code
     Sound = InformationQualifyCode.Sound, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// The information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.
+    /// Information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.
     /// Encoded/decoded by serializers as &quot;STAT&quot;.
     /// </summary>
     [EnumMember(Value = "STAT")]
     [IsoId("_HGsLYdwoEeioifFt1dhnJA")]
-    [Description(
-        @"The information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer."
-    )]
+    [Description(@"Information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.")]
     Status = InformationQualifyCode.Status, // same ordinal as derivation source for type conversions
 
     /// <summary>

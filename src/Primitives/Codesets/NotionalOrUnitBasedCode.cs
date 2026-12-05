@@ -24,7 +24,7 @@ public enum NotionalOrUnitBasedCode
     [EnumMember(Value = "UNIT")]
     [IsoId("_gfcZQJ9WEeqxTNfi5y7ywQ")]
     [Description(@"Basis of a financial instrument is unit.")]
-    Unit,
+    Unit = 1,
 
     /// <summary>
     /// Basis of a financial instrument is notional.

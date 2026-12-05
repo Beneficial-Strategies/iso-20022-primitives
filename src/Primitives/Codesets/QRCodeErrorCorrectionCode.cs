@@ -24,7 +24,7 @@ public enum QRCodeErrorCorrectionCode
     [EnumMember(Value = "L007")]
     [IsoId("_-CY0YNuaEeiB5uLfkg9ZJA")]
     [Description(@"Reed-Solomon error correction  7%")]
-    ErrorCorrection7Percent,
+    ErrorCorrection7Percent = 1,
 
     /// <summary>
     /// Reed-Solomon error correction 15%

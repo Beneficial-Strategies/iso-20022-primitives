@@ -98,8 +98,7 @@ public enum TransactionRejectReason4Code
     [EnumMember(Value = "MD02")]
     [IsoId("_YtyNhtp-Ed-ak6NoX_4Aeg_702219412")]
     [Description(@"Mandate related information data required by the scheme is missing.")]
-    MissingMandatoryInformationInMandate =
-        TransactionReasonCode.MissingMandatoryInformationInMandate, // same ordinal as derivation source for type conversions
+    MissingMandatoryInformationInMandate = TransactionReasonCode.MissingMandatoryInformationInMandate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// File format incomplete or invalid.
@@ -108,8 +107,7 @@ public enum TransactionRejectReason4Code
     [EnumMember(Value = "MD03")]
     [IsoId("_YtyNh9p-Ed-ak6NoX_4Aeg_702219456")]
     [Description(@"File format incomplete or invalid.")]
-    InvalidFileFormatForOtherReasonThanGroupingIndicator =
-        TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
+    InvalidFileFormatForOtherReasonThanGroupingIndicator = TransactionReasonCode.InvalidFileFormatForOtherReasonThanGroupingIndicator, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Bank identifier code specified in the message has an incorrect format (formerly IncorrectFormatForRoutingCode).

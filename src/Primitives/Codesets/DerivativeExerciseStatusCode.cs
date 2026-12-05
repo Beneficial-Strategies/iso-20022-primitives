@@ -24,7 +24,7 @@ public enum DerivativeExerciseStatusCode
     [EnumMember(Value = "EXEC")]
     [IsoId("_yRPZcCKKEeSbDuI5b0sFEQ")]
     [Description(@"Derivative is exercised.")]
-    Exercised,
+    Exercised = 1,
 
     /// <summary>
     /// Derivative is expired and will not be exercised.

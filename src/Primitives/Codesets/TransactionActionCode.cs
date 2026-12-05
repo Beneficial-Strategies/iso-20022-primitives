@@ -26,7 +26,7 @@ public enum TransactionActionCode
     [Description(
         @"Start a transaction by a swipe ahead mechanism, with the services which are enabled."
     )]
-    StartTransaction,
+    StartTransaction = 1,
 
     /// <summary>
     /// Keep quite after a swipe ahead mechanism.

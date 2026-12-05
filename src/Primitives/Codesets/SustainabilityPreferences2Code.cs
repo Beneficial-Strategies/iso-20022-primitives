@@ -24,7 +24,7 @@ public enum SustainabilityPreferences2Code
     /// Encoded/decoded by serializers as &quot;NEUT&quot;.
     /// </summary>
     [EnumMember(Value = "NEUT")]
-    [IsoId("")]
+    [IsoId("_hjR_Q8QYEe2pvZQ_33Qz1Q")]
     [Description(@"Neutral or has no impact.")]
     Neutral = SustainabilityPreferencesCode.Neutral, // same ordinal as derivation source for type conversions
 
@@ -33,7 +33,7 @@ public enum SustainabilityPreferences2Code
     /// Encoded/decoded by serializers as &quot;YSCO&quot;.
     /// </summary>
     [EnumMember(Value = "YSCO")]
-    [IsoId("")]
+    [IsoId("_AUQZIcQZEe2pvZQ_33Qz1Q")]
     [Description(@"Yes, is applicable.")]
     InScope = SustainabilityPreferencesCode.InScope, // same ordinal as derivation source for type conversions
 }

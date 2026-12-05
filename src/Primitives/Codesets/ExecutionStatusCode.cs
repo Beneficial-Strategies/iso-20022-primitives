@@ -26,7 +26,7 @@ public enum ExecutionStatusCode
     [EnumMember(Value = "INTD")]
     [IsoId("_9-YvcMX0EeiSF9q-coWegA")]
     [Description(@"Transaction which has been initiated and has not yet closed.")]
-    Initiated,
+    Initiated = 1,
 
     /// <summary>
     /// Pending Initiation.

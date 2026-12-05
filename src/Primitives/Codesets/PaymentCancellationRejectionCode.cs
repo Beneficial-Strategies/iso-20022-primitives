@@ -24,7 +24,7 @@ public enum PaymentCancellationRejectionCode
     [EnumMember(Value = "LEGL")]
     [IsoId("_ZzFBoNp-Ed-ak6NoX_4Aeg_1672949066")]
     [Description(@"Reported when the cancellation cannot be accepted because of regulatory rules.")]
-    LegalDecision,
+    LegalDecision = 1,
 
     /// <summary>
     /// Reported when the cancellation cannot be accepted because of an agent refuses to cancel.

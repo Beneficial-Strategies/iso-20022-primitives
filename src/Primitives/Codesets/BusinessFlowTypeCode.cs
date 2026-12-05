@@ -26,7 +26,7 @@ public enum BusinessFlowTypeCode
     [EnumMember(Value = "SLDP")]
     [IsoId("_HgklF_sMEeCZF5_uug7xyA")]
     [Description(@"Single leg process initiated by the delivering party.")]
-    SingleLegDeliveringParty,
+    SingleLegDeliveringParty = 1,
 
     /// <summary>
     /// Single leg process initiated by the receiving party.

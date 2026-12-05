@@ -24,7 +24,7 @@ public enum ESGLabelOrStandardCode
     [EnumMember(Value = "A001")]
     [IsoId("_Rmxy8M2xEeuAE-cYsQdwHQ")]
     [Description(@"International Capital Markets Association (ICMA) Green Bond Principles.")]
-    ICMAGreenBond,
+    ICMAGreenBond = 1,
 
     /// <summary>
     /// EU Green Bond Standard.

@@ -26,7 +26,7 @@ public enum AccountOwnerTypeCode
     [Description(
         @"Owner of the property. The ownership can be split among several owners, and the primary owner is the one giving its address and account details for the registration."
     )]
-    PrimaryOwner,
+    PrimaryOwner = 1,
 
     /// <summary>
     /// Legal owners of the property. However, the beneficiary has the equitable or beneficial ownership.

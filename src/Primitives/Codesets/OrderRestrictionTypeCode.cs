@@ -24,7 +24,7 @@ public enum OrderRestrictionTypeCode
     [EnumMember(Value = "SESR")]
     [IsoId("_nzWvgGseEe25qph5Y8_eYQ")]
     [Description(@"Order qualifying for the closing price crossing session. ")]
-    GoodForClosingPriceCrossingSession,
+    GoodForClosingPriceCrossingSession = 1,
 
     /// <summary>
     /// Order being only active and can only be executed at auction phases.

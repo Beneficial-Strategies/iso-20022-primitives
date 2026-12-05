@@ -37,8 +37,7 @@ public enum AMFDoctrine1Code
     [Description(
         @"Approach not meeting central communication standards or based on limited communication standards."
     )]
-    NotMeetingCentralCommunicationStandards =
-        AMFDoctrineCode.NotMeetingCentralCommunicationStandards, // same ordinal as derivation source for type conversions
+    NotMeetingCentralCommunicationStandards = AMFDoctrineCode.NotMeetingCentralCommunicationStandards, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Approach based on a non-significantly engaging methodology.

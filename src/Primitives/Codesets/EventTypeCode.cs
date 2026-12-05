@@ -26,7 +26,7 @@ public enum EventTypeCode
     [Description(
         @"In fixed income this is the put provision on the bond allowing the investor the right to ""redeem the bond at a specified price prior to maturity""."
     )]
-    Put,
+    Put = 1,
 
     /// <summary>
     /// In fixed income this is the call provision on the bond allowing the bond issuer &quot;the right to redeem [the bond] prior to its maturity date, under certain conditions.&quot;.

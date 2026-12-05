@@ -24,7 +24,7 @@ public enum InvestigationRejectionCode
     [EnumMember(Value = "NFND")]
     [IsoId("_ab58M9p-Ed-ak6NoX_4Aeg_-1172368219")]
     [Description(@"Underlying instruction can not be found.")]
-    UnderlyingPaymentNotFound,
+    UnderlyingPaymentNotFound = 1,
 
     /// <summary>
     /// Case assignee is not allowed to investigate on this instruction or a party has been by-passed in the payment chain or no bilateral agreement has been established for this type of query.

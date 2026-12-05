@@ -24,7 +24,7 @@ public enum PlanOwnerCode
     [EnumMember(Value = "ACQR")]
     [IsoId("_79-8YNuJEei2qvU6FBLZYA")]
     [Description(@"Plan owner is an acquirer.")]
-    Acquirer,
+    Acquirer = 1,
 
     /// <summary>
     /// Plan owner is an acceptor.

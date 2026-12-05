@@ -13,18 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_bItp4IogEeSirOZJBRz_nA")]
 [Description(@"Describes the type of transaction available for a customer on an ATM.")]
-[Derivations(
-    typeof(ATMServiceType10Code),
-    typeof(ATMServiceType2Code),
-    typeof(ATMServiceType7Code),
-    typeof(ATMServiceType6Code),
-    typeof(ATMServiceType8Code),
-    typeof(ATMServiceType1Code),
-    typeof(ATMServiceType5Code),
-    typeof(ATMServiceType4Code),
-    typeof(ATMServiceType3Code),
-    typeof(ATMServiceType9Code)
-)]
+[Derivations(typeof(ATMServiceType10Code), typeof(ATMServiceType2Code), typeof(ATMServiceType3Code), typeof(ATMServiceType4Code), typeof(ATMServiceType8Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMServiceTypeCode>))]
 public enum ATMServiceTypeCode
 {
@@ -35,7 +24,7 @@ public enum ATMServiceTypeCode
     [EnumMember(Value = "CHSN")]
     [IsoId("_fd3FMIogEeSirOZJBRz_nA")]
     [Description(@"Amount and notes values are chosen by the customer.")]
-    ChosenWithdrawal,
+    ChosenWithdrawal = 1,
 
     /// <summary>
     /// Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message.
@@ -236,4 +225,22 @@ public enum ATMServiceTypeCode
     [IsoId("_J3VTcK4tEeWLdt0vLARX2Q")]
     [Description(@"Funds transfer to pay a third party.")]
     Payment,
+
+    /// <summary>
+    /// Request a mini-statement (i.e. partial statement) related to a customer account.
+    /// Encoded/decoded by serializers as &quot;MINI&quot;.
+    /// </summary>
+    [EnumMember(Value = "MINI")]
+    [IsoId("_GClqgJwyEe--557UVrMuSQ")]
+    [Description(@"Request a mini-statement (i.e. partial statement) related to a customer account.")]
+    MiniStatement,
+
+    /// <summary>
+    /// Download accounts associated to the customer card.
+    /// Encoded/decoded by serializers as &quot;ACCD&quot;.
+    /// </summary>
+    [EnumMember(Value = "ACCD")]
+    [IsoId("_KQ8hUJwyEe--557UVrMuSQ")]
+    [Description(@"Download accounts associated to the customer card.")]
+    AccountDownload,
 }

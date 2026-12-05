@@ -28,7 +28,7 @@ public enum SafekeepingPlaceCode
     [EnumMember(Value = "CUST")]
     [IsoId("_Y-xP0dp-Ed-ak6NoX_4Aeg_-385698735")]
     [Description(@"Financial instruments held at a local custodian.")]
-    SharesHeldAtLocalCustodian,
+    SharesHeldAtLocalCustodian = 1,
 
     /// <summary>
     /// Financial instruments held at an International Central Securities Depository.

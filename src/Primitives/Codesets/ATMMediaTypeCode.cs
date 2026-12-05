@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_jtniYIqdEeS4a4abTJTSSw")]
 [Description(@"Type or category of media inside an ATM cassette.")]
-[Derivations(typeof(ATMMediaType1Code), typeof(ATMMediaType3Code), typeof(ATMMediaType2Code))]
+[Derivations(typeof(ATMMediaType1Code), typeof(ATMMediaType2Code), typeof(ATMMediaType3Code), typeof(ATMMediaType4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMMediaTypeCode>))]
 public enum ATMMediaTypeCode
 {
@@ -24,7 +24,7 @@ public enum ATMMediaTypeCode
     [EnumMember(Value = "CARD")]
     [IsoId("_n4p_cIqdEeS4a4abTJTSSw")]
     [Description(@"Card media.")]
-    Cards,
+    Cards = 1,
 
     /// <summary>
     /// Coin media.
@@ -142,4 +142,22 @@ public enum ATMMediaTypeCode
     [IsoId("_PKQ-wK4DEeWL1uap3dNhCQ")]
     [Description(@"Unrecognised media.")]
     Unrecognised,
+
+    /// <summary>
+    /// One envelope containing unknown amounts of unknown items.
+    /// Encoded/decoded by serializers as &quot;ENVP&quot;.
+    /// </summary>
+    [EnumMember(Value = "ENVP")]
+    [IsoId("_VXXRkJwxEe--557UVrMuSQ")]
+    [Description(@"One envelope containing unknown amounts of unknown items.")]
+    Envelope,
+
+    /// <summary>
+    /// Multiple items either outside of envelope or in multiple envelopes.
+    /// Encoded/decoded by serializers as &quot;MLTP&quot;.
+    /// </summary>
+    [EnumMember(Value = "MLTP")]
+    [IsoId("_Zl0PAJwxEe--557UVrMuSQ")]
+    [Description(@"Multiple items either outside of envelope or in multiple envelopes.")]
+    Multiple,
 }

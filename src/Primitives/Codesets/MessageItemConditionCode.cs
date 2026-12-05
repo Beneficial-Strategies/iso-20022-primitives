@@ -24,7 +24,7 @@ public enum MessageItemConditionCode
     [EnumMember(Value = "MNDT")]
     [IsoId("_KTB_wH1DEeCF8NjrBemJWQ_763935229")]
     [Description(@"Message item must be present.")]
-    Mandatory,
+    Mandatory = 1,
 
     /// <summary>
     /// Message item must be present with the configured value.

@@ -26,7 +26,7 @@ public enum AutoRoutingCode
     [Description(
         @"Indicates the Designated Order Turnaround system: computerized order routing system (used at the New York Stock Exchange) is to be used."
     )]
-    DOTSystem,
+    DOTSystem = 1,
 
     /// <summary>
     /// Indicates the evolution of the DOT system, a Designated Order Turnaround system: computerized order routing system (used at the New York Stock Exchange) is to be used.

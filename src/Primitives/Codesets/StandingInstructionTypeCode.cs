@@ -24,7 +24,7 @@ public enum StandingInstructionTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_ZP6DIdp-Ed-ak6NoX_4Aeg_1046801721")]
     [Description(@"Standing instruction for a cash distribution.")]
-    CashDistribution,
+    CashDistribution = 1,
 
     /// <summary>
     /// Standing instruction for the payment modality, gross or net.

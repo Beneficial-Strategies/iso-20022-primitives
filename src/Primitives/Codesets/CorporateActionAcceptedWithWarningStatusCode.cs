@@ -24,7 +24,7 @@ public enum CorporateActionAcceptedWithWarningStatusCode
     [EnumMember(Value = "SCAL")]
     [IsoId("_elGBYKUaEfCIzrotrg4VRw")]
     [Description(@"Invalid Security Called Amount.")]
-    InvalidSecurityCalledAmount,
+    InvalidSecurityCalledAmount = 1,
 
     /// <summary>
     /// Payable Date outside of applicable date range.

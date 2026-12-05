@@ -18,22 +18,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum SecurityCharacteristics2Code
 {
     /// <summary>
-    /// Encryption initiated by the acquirer to secure end-to-end communication channel.
-    /// Encoded/decoded by serializers as &quot;AETE&quot;.
+    /// Encryption initiated by the cardholder to secure end-to-end communication channel.
+    /// Encoded/decoded by serializers as &quot;CETE&quot;.
     /// </summary>
-    [EnumMember(Value = "AETE")]
-    [IsoId("_BGgdPyd-EfCJ9IDAfAjwLA")]
-    [Description(@"Encryption initiated by the acquirer to secure end-to-end communication channel.")]
-    AcquirerEndToEndEncryption = SecurityCharacteristicsCode.AcquirerEndToEndEncryption, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CETE")]
+    [IsoId("_BGgdISd-EfCJ9IDAfAjwLA")]
+    [Description(@"Encryption initiated by the cardholder to secure end-to-end communication channel.")]
+    CardholderEndToEndEncryption = SecurityCharacteristicsCode.CardholderEndToEndEncryption, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Encryption initiated by the acquirer to secure point-to-point communication channel.
-    /// Encoded/decoded by serializers as &quot;APTE&quot;.
+    /// Encryption initiated by the cardholder to secure point-to-point communication channel.
+    /// Encoded/decoded by serializers as &quot;CPTE&quot;.
     /// </summary>
-    [EnumMember(Value = "APTE")]
-    [IsoId("_BGgdPSd-EfCJ9IDAfAjwLA")]
-    [Description(@"Encryption initiated by the acquirer to secure point-to-point communication channel.")]
-    AcquirerPointToPointEncryption = SecurityCharacteristicsCode.AcquirerPointToPointEncryption, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CPTE")]
+    [IsoId("_BGgdIyd-EfCJ9IDAfAjwLA")]
+    [Description(@"Encryption initiated by the cardholder to secure point-to-point communication channel.")]
+    CardholderPointToPointEncryption = SecurityCharacteristicsCode.CardholderPointToPointEncryption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Encryption used to secure the communication channel.
@@ -45,15 +45,6 @@ public enum SecurityCharacteristics2Code
     ChannelEncryption = SecurityCharacteristicsCode.ChannelEncryption, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Encryption initiated by the cardholder to secure end-to-end communication channel.
-    /// Encoded/decoded by serializers as &quot;CETE&quot;.
-    /// </summary>
-    [EnumMember(Value = "CETE")]
-    [IsoId("_BGgdISd-EfCJ9IDAfAjwLA")]
-    [Description(@"Encryption initiated by the cardholder to secure end-to-end communication channel.")]
-    CardholderEndToEndEncryption = SecurityCharacteristicsCode.CardholderEndToEndEncryption, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Usage of MAC to secure a communication channel
     /// Encoded/decoded by serializers as &quot;CMAC&quot;.
     /// </summary>
@@ -61,15 +52,6 @@ public enum SecurityCharacteristics2Code
     [IsoId("_BGgdJyd-EfCJ9IDAfAjwLA")]
     [Description(@"Usage of MAC to secure a communication channel")]
     ChannelMAC = SecurityCharacteristicsCode.ChannelMAC, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Encryption initiated by the cardholder to secure point-to-point communication channel.
-    /// Encoded/decoded by serializers as &quot;CPTE&quot;.
-    /// </summary>
-    [EnumMember(Value = "CPTE")]
-    [IsoId("_BGgdIyd-EfCJ9IDAfAjwLA")]
-    [Description(@"Encryption initiated by the cardholder to secure point-to-point communication channel.")]
-    CardholderPointToPointEncryption = SecurityCharacteristicsCode.CardholderPointToPointEncryption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Encryption used from one end to the other end of the communication channel.
@@ -108,15 +90,6 @@ public enum SecurityCharacteristics2Code
     OpenNetwork = SecurityCharacteristicsCode.OpenNetwork, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Encryption using PKI to secure the communication channel.
-    /// Encoded/decoded by serializers as &quot;PKIE&quot;.
-    /// </summary>
-    [EnumMember(Value = "PKIE")]
-    [IsoId("_BGgdMyd-EfCJ9IDAfAjwLA")]
-    [Description(@"Encryption using PKI to secure the communication channel.")]
-    PKIEncryption = SecurityCharacteristicsCode.PKIEncryption, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// MAC used in a pass-through communication mode
     /// Encoded/decoded by serializers as &quot;PMAC&quot;.
     /// </summary>
@@ -124,6 +97,15 @@ public enum SecurityCharacteristics2Code
     [IsoId("_BGgdMSd-EfCJ9IDAfAjwLA")]
     [Description(@"MAC used in a pass-through communication mode")]
     PassthroughMAC = SecurityCharacteristicsCode.PassthroughMAC, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Encryption using PKI to secure the communication channel.
+    /// Encoded/decoded by serializers as &quot;PKIE&quot;.
+    /// </summary>
+    [EnumMember(Value = "PKIE")]
+    [IsoId("_BGgdMyd-EfCJ9IDAfAjwLA")]
+    [Description(@"Encryption using PKI to secure the communication channel.")]
+    PKIEncryption = SecurityCharacteristicsCode.PKIEncryption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Encryption using a private algorithm to secure a communication channel.
@@ -160,4 +142,22 @@ public enum SecurityCharacteristics2Code
     [IsoId("_BGgdOyd-EfCJ9IDAfAjwLA")]
     [Description(@"Standard algorithm used for MAC")]
     StandardAlgorithmMAC = SecurityCharacteristicsCode.StandardAlgorithmMAC, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Encryption initiated by the acquirer to secure point-to-point communication channel.
+    /// Encoded/decoded by serializers as &quot;APTE&quot;.
+    /// </summary>
+    [EnumMember(Value = "APTE")]
+    [IsoId("_BGgdPSd-EfCJ9IDAfAjwLA")]
+    [Description(@"Encryption initiated by the acquirer to secure point-to-point communication channel.")]
+    AcquirerPointToPointEncryption = SecurityCharacteristicsCode.AcquirerPointToPointEncryption, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Encryption initiated by the acquirer to secure end-to-end communication channel.
+    /// Encoded/decoded by serializers as &quot;AETE&quot;.
+    /// </summary>
+    [EnumMember(Value = "AETE")]
+    [IsoId("_BGgdPyd-EfCJ9IDAfAjwLA")]
+    [Description(@"Encryption initiated by the acquirer to secure end-to-end communication channel.")]
+    AcquirerEndToEndEncryption = SecurityCharacteristicsCode.AcquirerEndToEndEncryption, // same ordinal as derivation source for type conversions
 }

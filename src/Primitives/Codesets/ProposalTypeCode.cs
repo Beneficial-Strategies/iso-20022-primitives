@@ -24,7 +24,7 @@ public enum ProposalTypeCode
     [EnumMember(Value = "INIT")]
     [IsoId("_YdGGJ9p-Ed-ak6NoX_4Aeg_1552099762")]
     [Description(@"Specifies this is an initial proposal.")]
-    Initial,
+    Initial = 1,
 
     /// <summary>
     /// Specifies this is a counter proposal.

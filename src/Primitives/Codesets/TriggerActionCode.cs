@@ -24,7 +24,7 @@ public enum TriggerActionCode
     [EnumMember(Value = "ACTI")]
     [IsoId("_Yv34M9p-Ed-ak6NoX_4Aeg_-556071238")]
     [Description(@"Trigger action is activate.")]
-    Activate,
+    Activate = 1,
 
     /// <summary>
     /// Trigger action is modify.

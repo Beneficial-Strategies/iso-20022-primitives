@@ -24,7 +24,7 @@ public enum ElectionTypeCode
     [EnumMember(Value = "NEWM")]
     [IsoId("_ahHzYtp-Ed-ak6NoX_4Aeg_-1876817891")]
     [Description(@"New election advice.")]
-    NewElection,
+    NewElection = 1,
 
     /// <summary>
     /// Election advice which is the result of an option change.

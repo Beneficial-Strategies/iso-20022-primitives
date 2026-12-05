@@ -24,7 +24,7 @@ public enum DrawdownEventTypeCode
     [EnumMember(Value = "UFPL")]
     [IsoId("_Tk4SwFNiEeijdq8ilaxyOA")]
     [Description(@"Event is an uncrystallised funds pension lump sum (UFPLS).")]
-    UncrystallisedFundsPensionLumpSum,
+    UncrystallisedFundsPensionLumpSum = 1,
 
     /// <summary>
     /// Event is a drawdown.

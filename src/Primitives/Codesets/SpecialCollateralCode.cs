@@ -28,7 +28,7 @@ public enum SpecialCollateralCode
     [Description(
         @"Identifies that all repurchase agreements are conducted against general collateral."
     )]
-    GeneralCollateral,
+    GeneralCollateral = 1,
 
     /// <summary>
     /// Identifies that all repurchase agreements are conducted against special collateral.

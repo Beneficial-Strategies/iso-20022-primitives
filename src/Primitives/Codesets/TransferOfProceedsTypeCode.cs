@@ -24,7 +24,7 @@ public enum TransferOfProceedsTypeCode
     [EnumMember(Value = "CLFT")]
     [IsoId("_4MwUMIYZEe-haozGYc1X7Q")]
     [Description(@"Market Claim is to transfer proceeds received from the issuer to the entitled party.")]
-    FullTransferOfReceivedProceeds,
+    FullTransferOfReceivedProceeds = 1,
 
     /// <summary>
     /// Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.

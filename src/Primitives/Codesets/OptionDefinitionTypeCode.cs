@@ -26,7 +26,7 @@ public enum OptionDefinitionTypeCode
     [EnumMember(Value = "CALL")]
     [IsoId("_AD7GkLcQEeKuGrOch6U_ZQ_-1963859091")]
     [Description(@"Right to buy a quantity of an asset for an agreed price at exercise date.")]
-    Call,
+    Call = 1,
 
     /// <summary>
     /// Right to sell a quantity of an asset for an agreed price at exercise date.

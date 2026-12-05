@@ -34,7 +34,7 @@ public enum PersonIdentificationTypeCode
     [EnumMember(Value = "PASS")]
     [IsoId("_aG5Vhdp-Ed-ak6NoX_4Aeg_1218140653")]
     [Description(@"Number assigned by a passport authority to a passport.")]
-    PassportNumber,
+    PassportNumber = 1,
 
     /// <summary>
     /// Account issued by the Central Provident Fund Board (Singapore).

@@ -24,7 +24,7 @@ public enum ClearingMethod3Code
     [EnumMember(Value = "DAYC")]
     [IsoId("_U61BUW79EfC68Y4jZPNEug")]
     [Description(@"Day clearing.")]
-    Day = ClearingMethodCode.Day,
+    Day = ClearingMethodCode.Day, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Clearing to be deferred in time.
@@ -33,7 +33,7 @@ public enum ClearingMethod3Code
     [EnumMember(Value = "DFRD")]
     [IsoId("_U61BU279EfC68Y4jZPNEug")]
     [Description(@"Clearing to be deferred in time.")]
-    Deferred = ClearingMethodCode.Deferred,
+    Deferred = ClearingMethodCode.Deferred, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Clearing for instant payments and transfers.
@@ -42,7 +42,7 @@ public enum ClearingMethod3Code
     [EnumMember(Value = "INST")]
     [IsoId("_U61BVW79EfC68Y4jZPNEug")]
     [Description(@"Clearing for instant payments and transfers.")]
-    Instant = ClearingMethodCode.Instant,
+    Instant = ClearingMethodCode.Instant, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Clearing done in real time.
@@ -51,5 +51,5 @@ public enum ClearingMethod3Code
     [EnumMember(Value = "RLTM")]
     [IsoId("_U61BW279EfC68Y4jZPNEug")]
     [Description(@"Clearing done in real time.")]
-    RealTime = ClearingMethodCode.RealTime,
+    RealTime = ClearingMethodCode.RealTime, // same ordinal as derivation source for type conversions
 }

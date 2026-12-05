@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_zpu8sHdjEeeKH6vrEwvLHA")]
 [Description(@"Type of action taken as a disposition of a reported card payment fraud.")]
-[Derivations(typeof(ActionTaken1Code))]
+[Derivations(typeof(ActionTaken1Code), typeof(ActionTaken2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ActionTakenCode>))]
 public enum ActionTakenCode
 {
@@ -24,7 +24,7 @@ public enum ActionTakenCode
     [EnumMember(Value = "ACCP")]
     [IsoId("_8QpIIHdjEeeKH6vrEwvLHA")]
     [Description(@"Reported fraud was accepted")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Reported fraud was rejected.

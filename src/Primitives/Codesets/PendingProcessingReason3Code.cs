@@ -88,8 +88,7 @@ public enum PendingProcessingReason3Code
     [Description(
         @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
     )]
-    UnavailableDeliverableDenominatedQuantity =
-        PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
+    UnavailableDeliverableDenominatedQuantity = PendingFailingReasonCode.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Certificate number error.

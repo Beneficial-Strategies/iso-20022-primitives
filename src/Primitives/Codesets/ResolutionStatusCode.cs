@@ -26,7 +26,7 @@ public enum ResolutionStatusCode
     [Description(
         @"Meeting resolution has to be voted for by the participants to a general meeting."
     )]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// Meeting resolution has been withdrawn.

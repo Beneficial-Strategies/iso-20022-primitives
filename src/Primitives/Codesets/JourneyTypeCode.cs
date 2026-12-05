@@ -24,7 +24,7 @@ public enum JourneyTypeCode
     [EnumMember(Value = "EARL")]
     [IsoId("_SeCVUF1jEeeu75xdwwAXQw")]
     [Description(@"Early arrival or departure")]
-    Early,
+    Early = 1,
 
     /// <summary>
     /// Late arrival or departure.

@@ -26,7 +26,7 @@ public enum PositionEffectV2Code
     [EnumMember(Value = "OPEN")]
     [IsoId("__tJx89ojEeC60axPepSq7g_1727155259")]
     [Description(@"Position after the trade the position should be open.")]
-    OpenPosition,
+    OpenPosition = 1,
 
     /// <summary>
     /// Position after the trade the position should be closed.

@@ -26,7 +26,7 @@ public enum PreferenceToIncomeCode
     [EnumMember(Value = "ORDN")]
     [IsoId("_aIOyQdp-Ed-ak6NoX_4Aeg_-1713290906")]
     [Description(@"Indicates an ordinary/common preference to income.")]
-    Ordinary,
+    Ordinary = 1,
 
     /// <summary>
     /// Indicates a preferred claim upon income and assets.

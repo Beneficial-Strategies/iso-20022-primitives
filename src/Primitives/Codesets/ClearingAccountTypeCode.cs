@@ -30,7 +30,7 @@ public enum ClearingAccountTypeCode
     [Description(
         @"Specifies that the account is used to register trades executed for either the clearing member or its subsidiaries."
     )]
-    House,
+    House = 1,
 
     /// <summary>
     /// Specifies that the account is used to register trades executed for the clearing member&apos;s customers.

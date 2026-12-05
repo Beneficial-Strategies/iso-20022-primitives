@@ -24,7 +24,7 @@ public enum DepositTypeCode
     [EnumMember(Value = "FITE")]
     [IsoId("_YcWfQ9p-Ed-ak6NoX_4Aeg_-1782295847")]
     [Description(@"Specifies that it is a fixed term deposit.")]
-    FixedTerm,
+    FixedTerm = 1,
 
     /// <summary>
     /// Specifies that it is a call/notice deposit.

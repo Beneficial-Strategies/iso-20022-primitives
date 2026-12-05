@@ -27,7 +27,7 @@ public enum QRCodePresentmentModeCode
     [EnumMember(Value = "CPMD")]
     [IsoId("_Y7sgAMV3Eeua2vd9tJAtHg")]
     [Description(@"The consumer presented a QR Code at the point of service for the transaction.")]
-    ConsumerPresented,
+    ConsumerPresented = 1,
 
     /// <summary>
     /// The acceptor presented a QR Code to the consumer for the transaction.

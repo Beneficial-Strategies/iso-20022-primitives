@@ -24,7 +24,7 @@ public enum CardTransactionRiskReasonCode
     [EnumMember(Value = "APDL")]
     [IsoId("_5Op-oHsKEeSR68OJvMfxJQ")]
     [Description(@"Suspicious sequence of approve and decline messages.")]
-    ApproveDeclineSequence,
+    ApproveDeclineSequence = 1,
 
     /// <summary>
     /// Suspicious authorization activity.

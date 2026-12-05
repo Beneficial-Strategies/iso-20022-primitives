@@ -27,7 +27,7 @@ public enum ExternalUndertakingAmountTypeCode
     [EnumMember(Value = "INCR")]
     [IsoId("_uQxp-fRYEeuLhpyIdtJzwg")]
     [Description(@"Amount is an increase.")]
-    Increase,
+    Increase = 1,
 
     /// <summary>
     /// Amount is a reduction.

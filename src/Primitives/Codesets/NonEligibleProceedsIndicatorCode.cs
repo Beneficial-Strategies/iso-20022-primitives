@@ -24,7 +24,7 @@ public enum NonEligibleProceedsIndicatorCode
     [EnumMember(Value = "NELS")]
     [IsoId("_aNmac9p-Ed-ak6NoX_4Aeg_-1729563943")]
     [Description(@"Security not eligible in the Central Securities Depository (CSD).")]
-    NonEligibleSecurity,
+    NonEligibleSecurity = 1,
 
     /// <summary>
     /// Currency not eligible for settlement in the Central Securities Depository (CSD).

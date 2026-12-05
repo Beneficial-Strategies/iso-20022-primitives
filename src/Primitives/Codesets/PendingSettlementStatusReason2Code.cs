@@ -26,8 +26,7 @@ public enum PendingSettlementStatusReason2Code
     [EnumMember(Value = "AWSH")]
     [IsoId("_aDxJBNp-Ed-ak6NoX_4Aeg_-1233849291")]
     [Description(@"Securities have not yet been received from the counterparty.")]
-    AwaitingSharesFromCounterparty =
-        PendingSettlementStatusReasonCode.AwaitingSharesFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingSharesFromCounterparty = PendingSettlementStatusReasonCode.AwaitingSharesFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your account is blocked, no instruction can settle over the account.
@@ -58,8 +57,7 @@ public enum PendingSettlementStatusReason2Code
     [Description(
         @"Insufficient deliverable securities in the counterparty's account, or counterparty does not hold the securities."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingSettlementStatusReasonCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingSettlementStatusReasonCode.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting documents or endorsements from the counterparty.
@@ -68,8 +66,7 @@ public enum PendingSettlementStatusReason2Code
     [EnumMember(Value = "DOCC")]
     [IsoId("_aDxJCNp-Ed-ak6NoX_4Aeg_-1233849215")]
     [Description(@"Awaiting documents or endorsements from the counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty =
-        PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromCounterparty = PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting documents or endorsements from you.
@@ -78,8 +75,7 @@ public enum PendingSettlementStatusReason2Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_aDxJCdp-Ed-ak6NoX_4Aeg_-1233849196")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingSettlementStatusReasonCode.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pending reason is being investigated.
@@ -117,8 +113,7 @@ public enum PendingSettlementStatusReason2Code
     [EnumMember(Value = "PHCK")]
     [IsoId("_aD6S89p-Ed-ak6NoX_4Aeg_-1233848853")]
     [Description(@"Physical shares have been received and are being checked for authenticity.")]
-    PhysicalSecuritiesVerification =
-        PendingSettlementStatusReasonCode.PhysicalSecuritiesVerification, // same ordinal as derivation source for type conversions
+    PhysicalSecuritiesVerification = PendingSettlementStatusReasonCode.PhysicalSecuritiesVerification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement is physical and securities are being delivered.
@@ -183,8 +178,7 @@ public enum PendingSettlementStatusReason2Code
     [EnumMember(Value = "AINV")]
     [IsoId("_aEED8Np-Ed-ak6NoX_4Aeg_1868323412")]
     [Description(@"Transfer agent is investigating.")]
-    UnderTransferAgentInvestigation =
-        PendingSettlementStatusReasonCode.UnderTransferAgentInvestigation, // same ordinal as derivation source for type conversions
+    UnderTransferAgentInvestigation = PendingSettlementStatusReasonCode.UnderTransferAgentInvestigation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transfer is being processed by the transfer agent, awaiting status from transfer agent.

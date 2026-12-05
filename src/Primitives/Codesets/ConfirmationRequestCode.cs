@@ -24,7 +24,7 @@ public enum ConfirmationRequestCode
     [EnumMember(Value = "STAT")]
     [IsoId("_4Cs50AJhEeS2H9l84F_isg")]
     [Description(@"To inquire about the status of the trade confirmation.")]
-    Status,
+    Status = 1,
 
     /// <summary>
     /// To confirm the trade.

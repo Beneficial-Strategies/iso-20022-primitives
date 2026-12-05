@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_Hq2KwDHJEeyTT91yHXSlSQ")]
 [Description(@"A code that provides the reason of ICC fallback.")]
-[Derivations(typeof(ICCFallbackReason1Code))]
+[Derivations(typeof(ICCFallbackReason1Code), typeof(ICCFallbackReason2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ICCFallbackReasonCode>))]
 public enum ICCFallbackReasonCode
 {
@@ -24,7 +24,7 @@ public enum ICCFallbackReasonCode
     [EnumMember(Value = "CIIA")]
     [IsoId("_UmgI4DHJEeyTT91yHXSlSQ")]
     [Description(@"Choosing incorrect IC application.")]
-    ChoosingIncorrectICApplication,
+    ChoosingIncorrectICApplication = 1,
 
     /// <summary>
     /// Error during IC app processing.

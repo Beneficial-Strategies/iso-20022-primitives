@@ -32,7 +32,7 @@ public enum CorporateActionProcessedStatusCode
     [EnumMember(Value = "RECE")]
     [IsoId("_bR2FtNp-Ed-ak6NoX_4Aeg_-720484994")]
     [Description(@"The instruction/request has been received.")]
-    Received,
+    Received = 1,
 
     /// <summary>
     /// The request is accepted.

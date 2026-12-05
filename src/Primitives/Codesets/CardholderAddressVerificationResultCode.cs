@@ -26,7 +26,7 @@ public enum CardholderAddressVerificationResultCode
     [EnumMember(Value = "AMCH")]
     [IsoId("_TWF26wEcEeCQm6a_G2yO_w_-126591173")]
     [Description(@"Address numeric match.")]
-    AddressMatch,
+    AddressMatch = 1,
 
     /// <summary>
     /// Address numerics do not match.

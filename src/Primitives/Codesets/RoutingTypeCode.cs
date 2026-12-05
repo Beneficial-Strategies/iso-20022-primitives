@@ -24,7 +24,7 @@ public enum RoutingTypeCode
     [EnumMember(Value = "ALLO")]
     [IsoId("_Y-eU4dp-Ed-ak6NoX_4Aeg_-713294906")]
     [Description(@"Indicates that routing is allowed.")]
-    Allowed,
+    Allowed = 1,
 
     /// <summary>
     /// Indicates that routing is blocked.

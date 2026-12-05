@@ -27,7 +27,7 @@ public enum ExternalChannelCode
     [EnumMember(Value = "COUR")]
     [IsoId("_uOZEXPRYEeuLhpyIdtJzwg")]
     [Description(@"Delivery by courier.")]
-    Courier,
+    Courier = 1,
 
     /// <summary>
     /// Transmission by e-mail.

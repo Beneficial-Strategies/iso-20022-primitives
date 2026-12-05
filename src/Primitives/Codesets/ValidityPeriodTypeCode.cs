@@ -24,43 +24,7 @@ public enum ValidityPeriodTypeCode
     [EnumMember(Value = "DAVY")]
     [IsoId("_nfnmEGscEe25qph5Y8_eYQ")]
     [Description(@"Order expiring at the end of the trading day on which it was entered in the order book.")]
-    GoodForDay,
-
-    /// <summary>
-    /// Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).
-    /// Encoded/decoded by serializers as &quot;FOKV&quot;.
-    /// </summary>
-    [EnumMember(Value = "FOKV")]
-    [IsoId("_ANhqQGsdEe25qph5Y8_eYQ")]
-    [Description(@"Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).")]
-    FillOrKill,
-
-    /// <summary>
-    /// Order being active only from the beginning of a pre-determined date.
-    /// Encoded/decoded by serializers as &quot;GADV&quot;.
-    /// </summary>
-    [EnumMember(Value = "GADV")]
-    [IsoId("_2dbCIGscEe25qph5Y8_eYQ")]
-    [Description(@"Order being active only from the beginning of a pre-determined date.")]
-    GoodAfterDate,
-
-    /// <summary>
-    /// Order being active only from a pre-determined time on a pre-determined date.
-    /// Encoded/decoded by serializers as &quot;GASV&quot;.
-    /// </summary>
-    [EnumMember(Value = "GASV")]
-    [IsoId("_4XjzkGscEe25qph5Y8_eYQ")]
-    [Description(@"Order being active only from a pre-determined time on a pre-determined date.")]
-    GoodAfterSpecifiedDateTime,
-
-    /// <summary>
-    /// Order being active only after a pre-determined time within the current trading session.
-    /// Encoded/decoded by serializers as &quot;GATV&quot;.
-    /// </summary>
-    [EnumMember(Value = "GATV")]
-    [IsoId("_zeQiUGscEe25qph5Y8_eYQ")]
-    [Description(@"Order being active only after a pre-determined time within the current trading session.")]
-    GoodAfterTime,
+    GoodForDay = 1,
 
     /// <summary>
     /// Order remaining active in the order book and be executable until it is actually cancelled
@@ -70,6 +34,15 @@ public enum ValidityPeriodTypeCode
     [IsoId("_qLWzkGscEe25qph5Y8_eYQ")]
     [Description(@"Order remaining active in the order book and be executable until it is actually cancelled")]
     GoodTillCancelled,
+
+    /// <summary>
+    /// Order expiring at the latest at a pre-determined time within the current trading session.
+    /// Encoded/decoded by serializers as &quot;GTTV&quot;.
+    /// </summary>
+    [EnumMember(Value = "GTTV")]
+    [IsoId("_tGhkMGscEe25qph5Y8_eYQ")]
+    [Description(@"Order expiring at the latest at a pre-determined time within the current trading session.")]
+    GoodTillTime,
 
     /// <summary>
     /// Order expiring at the end of a specified date.
@@ -90,13 +63,31 @@ public enum ValidityPeriodTypeCode
     GoodTillSpecifiedDateTime,
 
     /// <summary>
-    /// Order expiring at the latest at a pre-determined time within the current trading session.
-    /// Encoded/decoded by serializers as &quot;GTTV&quot;.
+    /// Order being active only after a pre-determined time within the current trading session.
+    /// Encoded/decoded by serializers as &quot;GATV&quot;.
     /// </summary>
-    [EnumMember(Value = "GTTV")]
-    [IsoId("_tGhkMGscEe25qph5Y8_eYQ")]
-    [Description(@"Order expiring at the latest at a pre-determined time within the current trading session.")]
-    GoodTillTime,
+    [EnumMember(Value = "GATV")]
+    [IsoId("_zeQiUGscEe25qph5Y8_eYQ")]
+    [Description(@"Order being active only after a pre-determined time within the current trading session.")]
+    GoodAfterTime,
+
+    /// <summary>
+    /// Order being active only from the beginning of a pre-determined date.
+    /// Encoded/decoded by serializers as &quot;GADV&quot;.
+    /// </summary>
+    [EnumMember(Value = "GADV")]
+    [IsoId("_2dbCIGscEe25qph5Y8_eYQ")]
+    [Description(@"Order being active only from the beginning of a pre-determined date.")]
+    GoodAfterDate,
+
+    /// <summary>
+    /// Order being active only from a pre-determined time on a pre-determined date.
+    /// Encoded/decoded by serializers as &quot;GASV&quot;.
+    /// </summary>
+    [EnumMember(Value = "GASV")]
+    [IsoId("_4XjzkGscEe25qph5Y8_eYQ")]
+    [Description(@"Order being active only from a pre-determined time on a pre-determined date.")]
+    GoodAfterSpecifiedDateTime,
 
     /// <summary>
     /// Order executed upon its entering into the order book (for the quantity that can be executed) and which does not remain in the order book for the remaining quantity (if any) that has not been executed.
@@ -106,4 +97,13 @@ public enum ValidityPeriodTypeCode
     [IsoId("_8a2C0GscEe25qph5Y8_eYQ")]
     [Description(@"Order executed upon its entering into the order book (for the quantity that can be executed) and which does not remain in the order book for the remaining quantity (if any) that has not been executed.")]
     ImmediateOrCancel,
+
+    /// <summary>
+    /// Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).
+    /// Encoded/decoded by serializers as &quot;FOKV&quot;.
+    /// </summary>
+    [EnumMember(Value = "FOKV")]
+    [IsoId("_ANhqQGsdEe25qph5Y8_eYQ")]
+    [Description(@"Orde executed upon its entering into the order book provided that it can be fully filled (e.g. in the event the order can only be partially executed, then it is automatically rejected and cannot therefore be executed).")]
+    FillOrKill,
 }

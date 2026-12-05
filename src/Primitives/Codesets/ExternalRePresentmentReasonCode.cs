@@ -26,7 +26,7 @@ public enum ExternalRePresentmentReasonCode
     [EnumMember(Value = "AMCR")]
     [IsoId("_uOP6afRYEeuLhpyIdtJzwg")]
     [Description(@"Amount corrected due to proof of transaction")]
-    AmountCorrected,
+    AmountCorrected = 1,
 
     /// <summary>
     /// Liability Shift to acquirer due to missing card authentication method denied

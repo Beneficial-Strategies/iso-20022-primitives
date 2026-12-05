@@ -24,7 +24,7 @@ public enum DisplayMethodCode
     [EnumMember(Value = "INIT")]
     [IsoId("_awUtA9p-Ed-ak6NoX_4Aeg_751651641")]
     [Description(@"Indicates that original quantity must be used.")]
-    Initial,
+    Initial = 1,
 
     /// <summary>
     /// Indicates that Quantity must be refreshed.

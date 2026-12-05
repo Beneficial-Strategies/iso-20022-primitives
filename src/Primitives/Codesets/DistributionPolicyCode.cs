@@ -24,7 +24,7 @@ public enum DistributionPolicyCode
     [EnumMember(Value = "DIST")]
     [IsoId("_awwx5tp-Ed-ak6NoX_4Aeg_1041617774")]
     [Description(@"Income is distributed to the investors in the fund.")]
-    Distribution,
+    Distribution = 1,
 
     /// <summary>
     /// Income is added to the capital of the fund.

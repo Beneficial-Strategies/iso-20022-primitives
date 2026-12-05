@@ -27,7 +27,7 @@ public enum ExternalCollateralReferenceDataStatusReasonCode
     [EnumMember(Value = "COMB")]
     [IsoId("_G4Ak8KkwEeynsLtPxJMJTQ")]
     [Description(@"Instructing party/counterparty combination is not configured for the instruction type.")]
-    InstructingPartyCounterpartyCombination,
+    InstructingPartyCounterpartyCombination = 1,
 
     /// <summary>
     /// Eligibility set profile not found.

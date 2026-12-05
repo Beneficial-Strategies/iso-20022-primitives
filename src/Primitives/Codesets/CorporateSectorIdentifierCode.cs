@@ -28,7 +28,7 @@ public enum CorporateSectorIdentifierCode
     [Description(
         @"Assurance undertaking authorised in accordance with European Securities and Markets Authority (ESMA) Directive 2002/83/EC."
     )]
-    Assurance,
+    Assurance = 1,
 
     /// <summary>
     /// Credit Institution authorised in accordance with European Securities and Markets Authority (ESMA) Directive 2006/48/EC.

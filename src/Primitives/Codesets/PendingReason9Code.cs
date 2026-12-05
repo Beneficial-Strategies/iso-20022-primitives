@@ -86,8 +86,7 @@ public enum PendingReason9Code
     [EnumMember(Value = "CDAC")]
     [IsoId("_PMeU4hqJEeG38P9Gj2JZJw")]
     [Description(@"Awaiting cancellation of one of the party.")]
-    ConditionalDeliveryAwaitingCancellation =
-        PendingFailingReasonCode.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
+    ConditionalDeliveryAwaitingCancellation = PendingFailingReasonCode.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Not all the instructions part of a pool have been received.

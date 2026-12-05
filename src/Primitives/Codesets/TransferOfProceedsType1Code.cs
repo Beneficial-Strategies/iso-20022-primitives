@@ -27,15 +27,6 @@ public enum TransferOfProceedsType1Code
     FullTransferOfReceivedProceeds = TransferOfProceedsTypeCode.FullTransferOfReceivedProceeds, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.
-    /// Encoded/decoded by serializers as &quot;CLNT&quot;.
-    /// </summary>
-    [EnumMember(Value = "CLNT")]
-    [IsoId("_cXlHoYYaEe-haozGYc1X7Q")]
-    [Description(@"Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.")]
-    PartialTransferOfReceivedProceeds = TransferOfProceedsTypeCode.PartialTransferOfReceivedProceeds, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Market Claim is to compensate the entitled party in cash by the party that failed to fulfil its obligation. No proceeds have been received from the issuer.
     /// Encoded/decoded by serializers as &quot;CLPT&quot;.
     /// </summary>
@@ -43,4 +34,13 @@ public enum TransferOfProceedsType1Code
     [IsoId("_cUFHsYYaEe-haozGYc1X7Q")]
     [Description(@"Market Claim is to compensate the entitled party in cash by the party that failed to fulfil its obligation. No proceeds have been received from the issuer.")]
     NoTransferOfReceivedProceeds = TransferOfProceedsTypeCode.NoTransferOfReceivedProceeds, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.
+    /// Encoded/decoded by serializers as &quot;CLNT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CLNT")]
+    [IsoId("_cXlHoYYaEe-haozGYc1X7Q")]
+    [Description(@"Market Claim is to transfer proceeds partially received from the issuer to the entitled party. Part is compensated in cash by the party that failed to fulfil its obligation.")]
+    PartialTransferOfReceivedProceeds = TransferOfProceedsTypeCode.PartialTransferOfReceivedProceeds, // same ordinal as derivation source for type conversions
 }

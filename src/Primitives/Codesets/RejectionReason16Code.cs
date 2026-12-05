@@ -64,8 +64,7 @@ public enum RejectionReason16Code
     [EnumMember(Value = "RTGS")]
     [IsoId("_ZhMnedp-Ed-ak6NoX_4Aeg_-863283324")]
     [Description(@"Not possible to use the RTGS system instructed (NRTG or YRTG).")]
-    ImpossibleToUseTheRTGSSystemInstructed =
-        RejectionReasonV2Code.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
+    ImpossibleToUseTheRTGSSystemInstructed = RejectionReasonV2Code.ImpossibleToUseTheRTGSSystemInstructed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid settlement amount currency.
@@ -633,8 +632,7 @@ public enum RejectionReason16Code
     [EnumMember(Value = "DORD")]
     [IsoId("_ZiPJQdp-Ed-ak6NoX_4Aeg_2126456815")]
     [Description(@"Disagreement between the data on the registration request and the order.")]
-    RegistrationRequestDataAndOrderRejection =
-        RejectionReasonV2Code.RegistrationRequestDataAndOrderRejection, // same ordinal as derivation source for type conversions
+    RegistrationRequestDataAndOrderRejection = RejectionReasonV2Code.RegistrationRequestDataAndOrderRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid fee or commission.

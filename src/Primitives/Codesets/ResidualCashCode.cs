@@ -24,7 +24,7 @@ public enum ResidualCashCode
     [EnumMember(Value = "RCTR")]
     [IsoId("_rpeD8fpeEeCLMa5EIHtDrg")]
     [Description(@"Residual cash to be transferred.")]
-    ResidualCashTransfer,
+    ResidualCashTransfer = 1,
 
     /// <summary>
     /// Residual Cash not to be transferred.

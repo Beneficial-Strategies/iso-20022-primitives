@@ -27,7 +27,7 @@ public enum FinancialInstrumentContractTypeCode
     [EnumMember(Value = "CFDS")]
     [IsoId("_CN864AOBEeWs3sTa9Sj6Lg")]
     [Description(@"Contract of type contracts for difference.")]
-    ContractForDifference,
+    ContractForDifference = 1,
 
     /// <summary>
     /// Contract of type forward rate agreement.

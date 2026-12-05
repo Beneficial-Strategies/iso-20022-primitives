@@ -24,7 +24,7 @@ public enum TargetMarketCode
     [EnumMember(Value = "NSCO")]
     [IsoId("_wXbtwNdcEeibyvRfU9vJ7w")]
     [Description(@"No, is not applicable.")]
-    NotInScope,
+    NotInScope = 1,
 
     /// <summary>
     /// Yes, is applicable.

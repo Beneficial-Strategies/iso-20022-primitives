@@ -26,7 +26,7 @@ public enum CustodianRecordAgreementTypeCode
     [EnumMember(Value = "AGRE")]
     [IsoId("_11V4tTL3EeKU9IrkkToqcw_1633271504")]
     [Description(@"Custodian record agrees with the composite record.")]
-    Agree,
+    Agree = 1,
 
     /// <summary>
     /// Custodian record disagrees with the composite record.

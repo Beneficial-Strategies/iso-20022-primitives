@@ -48,8 +48,7 @@ public enum RejectionReason62Code
     [EnumMember(Value = "CCIX")]
     [IsoId("_XhXClRIvEeyHZKWo4KVxBw")]
     [Description(@"Unrecognised or invalid client collateral instruction identification.")]
-    ClientCollateralInstructionIdentification =
-        RejectionReasonV3Code.ClientCollateralInstructionIdentification, // same ordinal as derivation source for type conversions
+    ClientCollateralInstructionIdentification = RejectionReasonV3Code.ClientCollateralInstructionIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid Client Collateral Transaction Identification.
@@ -58,8 +57,7 @@ public enum RejectionReason62Code
     [EnumMember(Value = "CCTI")]
     [IsoId("_XhXClxIvEeyHZKWo4KVxBw")]
     [Description(@"Unrecognised or invalid Client Collateral Transaction Identification.")]
-    ClientCollateralTransactionIdentification =
-        RejectionReasonV3Code.ClientCollateralTransactionIdentification, // same ordinal as derivation source for type conversions
+    ClientCollateralTransactionIdentification = RejectionReasonV3Code.ClientCollateralTransactionIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised, invalid or missing common reference.
@@ -167,8 +165,7 @@ public enum RejectionReason62Code
     [EnumMember(Value = "CSAC")]
     [IsoId("_XhXCrxIvEeyHZKWo4KVxBw")]
     [Description(@"Compound simple accrual calculation is not supported.||")]
-    CompoundSimpleAccrualCalculationRejection =
-        RejectionReasonV3Code.CompoundSimpleAccrualCalculationRejection, // same ordinal as derivation source for type conversions
+    CompoundSimpleAccrualCalculationRejection = RejectionReasonV3Code.CompoundSimpleAccrualCalculationRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid closing date/time.
@@ -235,8 +232,7 @@ public enum RejectionReason62Code
     [EnumMember(Value = "IPBI")]
     [IsoId("_XhXCvRIvEeyHZKWo4KVxBw")]
     [Description(@"Unrecognised or invalid Preferential Basket identification.")]
-    InvalidPreferentialBasketIdentification =
-        RejectionReasonV3Code.InvalidPreferentialBasketIdentification, // same ordinal as derivation source for type conversions
+    InvalidPreferentialBasketIdentification = RejectionReasonV3Code.InvalidPreferentialBasketIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid Rate Index Type (used when a proprietary code is sent).
@@ -314,8 +310,7 @@ public enum RejectionReason62Code
     [Description(
         @"Cancellation, modification or termination request has been rejected since the instruction could not be found."
     )]
-    NotFoundRejectionForCancellationModificationOrTermination =
-        RejectionReasonV3Code.NotFoundRejectionForCancellationModificationOrTermination, // same ordinal as derivation source for type conversions
+    NotFoundRejectionForCancellationModificationOrTermination = RejectionReasonV3Code.NotFoundRejectionForCancellationModificationOrTermination, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has been rejected as the corresponding allegement was cancelled.

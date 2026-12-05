@@ -28,7 +28,7 @@ public enum UndertakingStatusCode
     [EnumMember(Value = "ACTC")]
     [IsoId("_Wf67oHylEeGWJuGCfvwOsQ")]
     [Description(@"Accepted in accordance with technical validation.")]
-    AcceptedTechnicalValidation,
+    AcceptedTechnicalValidation = 1,
 
     /// <summary>
     /// Accepted.

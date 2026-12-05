@@ -24,7 +24,7 @@ public enum RefreshTimeCode
     [EnumMember(Value = "IMME")]
     [IsoId("_Za7nYdp-Ed-ak6NoX_4Aeg_-1468432665")]
     [Description(@"After each fill.")]
-    Immediate,
+    Immediate = 1,
 
     /// <summary>
     /// When quantity to be displayed equals 0.

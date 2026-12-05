@@ -24,8 +24,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DSAF")]
     [IsoId("_ZbYTUtp-Ed-ak6NoX_4Aeg_-695958995")]
     [Description(@"Investment account information not the same as instructed.")]
-    DifferentInvestmentAccountDetails =
-        RejectedConfirmationStatusReasonCode.DifferentInvestmentAccountDetails, // same ordinal as derivation source for type conversions
+    DifferentInvestmentAccountDetails = RejectedConfirmationStatusReasonCode.DifferentInvestmentAccountDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Financial instrument information not the same as instructed.
@@ -34,8 +33,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DFIN")]
     [IsoId("_ZbYTU9p-Ed-ak6NoX_4Aeg_-695958376")]
     [Description(@"Financial instrument information not the same as instructed.")]
-    DifferentFinancialInstrumentDetails =
-        RejectedConfirmationStatusReasonCode.DifferentFinancialInstrumentDetails, // same ordinal as derivation source for type conversions
+    DifferentFinancialInstrumentDetails = RejectedConfirmationStatusReasonCode.DifferentFinancialInstrumentDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Beneficiary details is not the same as instructed.
@@ -125,8 +123,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DHRR")]
     [IsoId("_ZbiEU9p-Ed-ak6NoX_4Aeg_-687648777")]
     [Description(@"Holdings redemption rate not the same as instructed.")]
-    DifferentHoldingsRedemptionRate =
-        RejectedConfirmationStatusReasonCode.DifferentHoldingsRedemptionRate, // same ordinal as derivation source for type conversions
+    DifferentHoldingsRedemptionRate = RejectedConfirmationStatusReasonCode.DifferentHoldingsRedemptionRate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Group 1 or 2 units not the same as instructed.
@@ -153,8 +150,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DLIR")]
     [IsoId("_ZbiEVtp-Ed-ak6NoX_4Aeg_-687647572")]
     [Description(@"Letter Intent reference information not the same as instructed.")]
-    DifferentLetterIntentReference =
-        RejectedConfirmationStatusReasonCode.DifferentLetterIntentReference, // same ordinal as derivation source for type conversions
+    DifferentLetterIntentReference = RejectedConfirmationStatusReasonCode.DifferentLetterIntentReference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Accumulation right reference information not the same as instructed.
@@ -163,8 +159,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DARR")]
     [IsoId("_ZbiEV9p-Ed-ak6NoX_4Aeg_-687647165")]
     [Description(@"Accumulation right reference information not the same as instructed.")]
-    DifferentAccumulationRightReference =
-        RejectedConfirmationStatusReasonCode.DifferentAccumulationRightReference, // same ordinal as derivation source for type conversions
+    DifferentAccumulationRightReference = RejectedConfirmationStatusReasonCode.DifferentAccumulationRightReference, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Physical delivery indicator information not the same as instructed.
@@ -173,8 +168,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DPDI")]
     [IsoId("_ZbiEWNp-Ed-ak6NoX_4Aeg_-687646892")]
     [Description(@"Physical delivery indicator information not the same as instructed.")]
-    DifferentPhysicalDeliveryIndicator =
-        RejectedConfirmationStatusReasonCode.DifferentPhysicalDeliveryIndicator, // same ordinal as derivation source for type conversions
+    DifferentPhysicalDeliveryIndicator = RejectedConfirmationStatusReasonCode.DifferentPhysicalDeliveryIndicator, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Requested settlement currency information not the same as instructed.
@@ -183,8 +177,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DRSC")]
     [IsoId("_ZbiEWdp-Ed-ak6NoX_4Aeg_-687646624")]
     [Description(@"Requested settlement currency information not the same as instructed.")]
-    DifferentRequestedSettlementCurrency =
-        RejectedConfirmationStatusReasonCode.DifferentRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
+    DifferentRequestedSettlementCurrency = RejectedConfirmationStatusReasonCode.DifferentRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Requested NAV currency information not the same as instructed.
@@ -193,8 +186,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DNAV")]
     [IsoId("_ZbiEWtp-Ed-ak6NoX_4Aeg_-686726255")]
     [Description(@"Requested NAV currency information not the same as instructed.")]
-    DifferentRequestedNAVCurrency =
-        RejectedConfirmationStatusReasonCode.DifferentRequestedNAVCurrency, // same ordinal as derivation source for type conversions
+    DifferentRequestedNAVCurrency = RejectedConfirmationStatusReasonCode.DifferentRequestedNAVCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Foreign exchange details information not the same as instructed.
@@ -203,8 +195,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DFXD")]
     [IsoId("_Zbr1UNp-Ed-ak6NoX_4Aeg_-686726238")]
     [Description(@"Foreign exchange details information not the same as instructed.")]
-    DifferentForeignExchangeDetails =
-        RejectedConfirmationStatusReasonCode.DifferentForeignExchangeDetails, // same ordinal as derivation source for type conversions
+    DifferentForeignExchangeDetails = RejectedConfirmationStatusReasonCode.DifferentForeignExchangeDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Charge details information not the same as instructed.
@@ -240,8 +231,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DPDD")]
     [IsoId("_Zbr1VNp-Ed-ak6NoX_4Aeg_-686725195")]
     [Description(@"Physical delivery details information not the same as instructed.")]
-    DifferentPhysicalDeliveryDetails =
-        RejectedConfirmationStatusReasonCode.DifferentPhysicalDeliveryDetails, // same ordinal as derivation source for type conversions
+    DifferentPhysicalDeliveryDetails = RejectedConfirmationStatusReasonCode.DifferentPhysicalDeliveryDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement and custody details information not the same as instructed.
@@ -250,8 +240,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DSCA")]
     [IsoId("_Zbr1Vdp-Ed-ak6NoX_4Aeg_-686724668")]
     [Description(@"Settlement and custody details information not the same as instructed.")]
-    DifferentSettlementAndCustodyDetails =
-        RejectedConfirmationStatusReasonCode.DifferentSettlementAndCustodyDetails, // same ordinal as derivation source for type conversions
+    DifferentSettlementAndCustodyDetails = RejectedConfirmationStatusReasonCode.DifferentSettlementAndCustodyDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payment Instrument details information not the same as instructed.
@@ -260,8 +249,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DPID")]
     [IsoId("_Zbr1Vtp-Ed-ak6NoX_4Aeg_-686724222")]
     [Description(@"Payment Instrument details information not the same as instructed.")]
-    DifferentPaymentInstrumentDetails =
-        RejectedConfirmationStatusReasonCode.DifferentPaymentInstrumentDetails, // same ordinal as derivation source for type conversions
+    DifferentPaymentInstrumentDetails = RejectedConfirmationStatusReasonCode.DifferentPaymentInstrumentDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement amount not the same as instructed.
@@ -297,8 +285,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DIMD")]
     [IsoId("_Zb0_QNp-Ed-ak6NoX_4Aeg_-685802206")]
     [Description(@"Intermediary information not the same as instructed.")]
-    DifferentIntermediaryDetails =
-        RejectedConfirmationStatusReasonCode.DifferentIntermediaryDetails, // same ordinal as derivation source for type conversions
+    DifferentIntermediaryDetails = RejectedConfirmationStatusReasonCode.DifferentIntermediaryDetails, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total redemption amount not the same as instructed.
@@ -307,8 +294,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DTRA")]
     [IsoId("_Zb0_Qdp-Ed-ak6NoX_4Aeg_-685801492")]
     [Description(@"Total redemption amount not the same as instructed.")]
-    DifferentTotalRedemptionAmount =
-        RejectedConfirmationStatusReasonCode.DifferentTotalRedemptionAmount, // same ordinal as derivation source for type conversions
+    DifferentTotalRedemptionAmount = RejectedConfirmationStatusReasonCode.DifferentTotalRedemptionAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Total subscription amount not the same as instructed.
@@ -317,8 +303,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DTSA")]
     [IsoId("_Zb0_Qtp-Ed-ak6NoX_4Aeg_-685800812")]
     [Description(@"Total subscription amount not the same as instructed.")]
-    DifferentTotalSubscriptionAmount =
-        RejectedConfirmationStatusReasonCode.DifferentTotalSubscriptionAmount, // same ordinal as derivation source for type conversions
+    DifferentTotalSubscriptionAmount = RejectedConfirmationStatusReasonCode.DifferentTotalSubscriptionAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Additional cash in not the same as instructed.
@@ -345,8 +330,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DPSA")]
     [IsoId("_Zb0_Rdp-Ed-ak6NoX_4Aeg_-685799319")]
     [Description(@"Percentage of total subscription amount not the same as instructed.")]
-    DifferentPercentageOfTotalSubscriptionAmount =
-        RejectedConfirmationStatusReasonCode.DifferentPercentageOfTotalSubscriptionAmount, // same ordinal as derivation source for type conversions
+    DifferentPercentageOfTotalSubscriptionAmount = RejectedConfirmationStatusReasonCode.DifferentPercentageOfTotalSubscriptionAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Percentage of total redemption amount not the same as instructed.
@@ -355,8 +339,7 @@ public enum RejectedConfirmationStatusReason1Code
     [EnumMember(Value = "DPRA")]
     [IsoId("_Zb0_Rtp-Ed-ak6NoX_4Aeg_-684879098")]
     [Description(@"Percentage of total redemption amount not the same as instructed.")]
-    DifferentPercentageOfTotalRedemptionAmount =
-        RejectedConfirmationStatusReasonCode.DifferentPercentageOfTotalRedemptionAmount, // same ordinal as derivation source for type conversions
+    DifferentPercentageOfTotalRedemptionAmount = RejectedConfirmationStatusReasonCode.DifferentPercentageOfTotalRedemptionAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Leg Identification not the same as instructed.

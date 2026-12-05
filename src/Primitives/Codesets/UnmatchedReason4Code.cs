@@ -386,8 +386,7 @@ public enum UnmatchedReason4Code
     [EnumMember(Value = "OTHI")]
     [IsoId("__rqkNtojEeC60axPepSq7g_1927844033")]
     [Description(@"OtherIdentification of financial instrument identification does not match.")]
-    OtherFinancialInstrumentIdentification =
-        UnmatchedReasonCode.OtherFinancialInstrumentIdentification, // same ordinal as derivation source for type conversions
+    OtherFinancialInstrumentIdentification = UnmatchedReasonCode.OtherFinancialInstrumentIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Borrowing fee does not match.

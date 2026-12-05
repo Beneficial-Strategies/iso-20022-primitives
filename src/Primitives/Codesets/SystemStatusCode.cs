@@ -24,7 +24,7 @@ public enum SystemStatusCode
     [EnumMember(Value = "SUSP")]
     [IsoId("_ZSSowNp-Ed-ak6NoX_4Aeg_1625331815")]
     [Description(@"System is suspended, that is, not operational.")]
-    Suspended,
+    Suspended = 1,
 
     /// <summary>
     /// System is functioning normally, that is, operational.

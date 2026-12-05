@@ -30,7 +30,7 @@ public enum ExternalDiscountAmountTypeCode
     [Description(
         @"Addition discount based on third-party agreed business promotional activity, i.e., extra 10 percent discount for 15 days)"
     )]
-    AdditionalPromotionalDiscount,
+    AdditionalPromotionalDiscount = 1,
 
     /// <summary>
     /// Discount based on volume purchased.

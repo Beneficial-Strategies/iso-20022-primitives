@@ -26,7 +26,7 @@ public enum ExternalDebtorAgentInstructionCode
     [EnumMember(Value = "CHQB")]
     [IsoId("_hokV_ssaEemxFbEZK-FMzw")]
     [Description(@"(Ultimate) creditor must be paid by cheque.")]
-    PayCreditorByCheque,
+    PayCreditorByCheque = 1,
 
     /// <summary>
     /// Amount of money must be held for the (ultimate) creditor, who will call. Pay on identification.

@@ -24,7 +24,7 @@ public enum FinancialAssetTypeCategoryCode
     [EnumMember(Value = "EQTY")]
     [IsoId("_m9ZG0fNBEeCuA5Tr22BnwA_1512048060")]
     [Description(@"Balance attributed to equities.")]
-    Equities,
+    Equities = 1,
 
     /// <summary>
     /// Balance attributed to debt instruments.

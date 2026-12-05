@@ -24,5 +24,5 @@ public enum PortfolioWithdrawalReasonCode
     [EnumMember(Value = "FTRS")]
     [IsoId("_aXNDQF23EeiFXdiLi_Nf4A")]
     [Description(@"Withdrawal is for a first time residential property.||")]
-    FirstTimeResidentialProperty,
+    FirstTimeResidentialProperty = 1,
 }

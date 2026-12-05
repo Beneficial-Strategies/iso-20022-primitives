@@ -24,7 +24,7 @@ public enum InformationDistributionCode
     [EnumMember(Value = "PAPR")]
     [IsoId("_LZJgIBOCEeKjmvxNCObNeQ")]
     [Description(@"Paper distribution.")]
-    Paper,
+    Paper = 1,
 
     /// <summary>
     /// Electronic distribution.

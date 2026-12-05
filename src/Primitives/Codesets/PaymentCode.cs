@@ -28,7 +28,7 @@ public enum PaymentCode
     [Description(
         @"The cash payment occurs or will occur upon receipt of proceeds from the issuer."
     )]
-    ActualPayment,
+    ActualPayment = 1,
 
     /// <summary>
     /// The cash payment occurs or will occur in advance of receipt of proceeds from the issuer and based on a contractual agreement established with the account servicer.

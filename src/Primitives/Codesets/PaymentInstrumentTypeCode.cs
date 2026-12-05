@@ -27,7 +27,7 @@ public enum PaymentInstrumentTypeCode
     [EnumMember(Value = "CARD")]
     [IsoId("_SadrQNxgEeioifFt1dhnJA")]
     [Description(@"Payment card (credit or debit).")]
-    Card,
+    Card = 1,
 
     /// <summary>
     /// Paper check.
@@ -66,17 +66,6 @@ public enum PaymentInstrumentTypeCode
     LoyaltyAccount,
 
     /// <summary>
-    /// Payment made by transferring an amount of money from a debtor to a creditor.
-    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
-    /// </summary>
-    [EnumMember(Value = "CRTF")]
-    [IsoId("_Yi8f8Jw1Ee--557UVrMuSQ")]
-    [Description(
-        @"Payment made by transferring an amount of money from a debtor to a creditor. The payment flows through one or more financial institutions or systems."
-    )]
-    CreditTransfer,
-
-    /// <summary>
     /// Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor.
     /// Encoded/decoded by serializers as &quot;DRDT&quot;.
     /// </summary>
@@ -86,6 +75,17 @@ public enum PaymentInstrumentTypeCode
         @"Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor. A direct debit can be pre-authorised or not. In most countries, authorisation is in the form of a mandate between the debtor and creditor."
     )]
     DirectDebit,
+
+    /// <summary>
+    /// Payment made by transferring an amount of money from a debtor to a creditor.
+    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
+    /// </summary>
+    [EnumMember(Value = "CRTF")]
+    [IsoId("_Yi8f8Jw1Ee--557UVrMuSQ")]
+    [Description(
+        @"Payment made by transferring an amount of money from a debtor to a creditor. The payment flows through one or more financial institutions or systems."
+    )]
+    CreditTransfer,
 
     /// <summary>
     /// Bond of the redeemable transaction type which is worth a certain monetary value and which may be spent only for specific reasons or on specific goods.

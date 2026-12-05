@@ -26,7 +26,7 @@ public enum SettlementInstructionGenerationCode
     [EnumMember(Value = "GENS")]
     [IsoId("__wuqYtojEeC60axPepSq7g_1870680241")]
     [Description(@"Specifies if the ETC service provider is to generate a settlement instruction.")]
-    InstructionGenerationByETCProvider,
+    InstructionGenerationByETCProvider = 1,
 
     /// <summary>
     /// Specifies if the ETC service provider is not to generate a settlement instruction where a previous agreement to do so exists.

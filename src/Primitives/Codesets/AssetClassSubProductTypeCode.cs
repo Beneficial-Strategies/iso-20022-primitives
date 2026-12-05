@@ -13,55 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_KADecc49EeSc85GUbgBycw")]
 [Description(@"Defines the sub-product types for specific asset classes.")]
-[Derivations(
-    typeof(AssetClassSubProductType10Code),
-    typeof(AssetClassSubProductType3Code),
-    typeof(AssetClassSubProductType39Code),
-    typeof(AssetClassSubProductType29Code),
-    typeof(AssetClassSubProductType35Code),
-    typeof(AssetClassSubProductType7Code),
-    typeof(AssetClassSubProductType6Code),
-    typeof(AssetClassSubProductType43Code),
-    typeof(AssetClassSubProductType28Code),
-    typeof(AssetClassSubProductEnergyType1Code),
-    typeof(AssetClassSubProductType21Code),
-    typeof(AssetClassSubProductType41Code),
-    typeof(AssetClassSubProductType45Code),
-    typeof(AssetClassSubProductType25Code),
-    typeof(AssetClassSubProductType33Code),
-    typeof(AssetClassSubProductType1Code),
-    typeof(AssetClassSubProductType2Code),
-    typeof(AssetClassSubProductType36Code),
-    typeof(AssetClassSubProductType37Code),
-    typeof(AssetClassSubProductType18Code),
-    typeof(AssetClassSubProductFreight1Code),
-    typeof(AssetClassSubProductType15Code),
-    typeof(AssetClassSubProductType34Code),
-    typeof(AssetClassSubProductType44Code),
-    typeof(AssetClassSubProductType32Code),
-    typeof(AssetClassSubProductType30Code),
-    typeof(AssetClassSubProductType22Code),
-    typeof(AssetClassSubProductType38Code),
-    typeof(AssetClassSubProductType8Code),
-    typeof(AssetClassSubProductMetal1Code),
-    typeof(AssetClassSubProductType24Code),
-    typeof(AssetClassSubProductType26Code),
-    typeof(AssetClassSubProductType42Code),
-    typeof(AssetClassSubProductType19Code),
-    typeof(AssetClassSubProductAgriculturalType1Code),
-    typeof(AssetClassSubProductType23Code),
-    typeof(AssetClassSubProductType47Code),
-    typeof(AssetClassSubProductType20Code),
-    typeof(AssetClassSubProductEnvironmentalType1Code),
-    typeof(AssetClassSubProductType40Code),
-    typeof(AssetClassSubProductType5Code),
-    typeof(AssetClassSubProductType48Code),
-    typeof(AssetClassSubProductType49Code),
-    typeof(AssetClassSubProductType46Code),
-    typeof(AssetClassSubProductType16Code),
-    typeof(AssetClassSubProductType27Code),
-    typeof(AssetClassSubProductType31Code)
-)]
+[Derivations(typeof(AssetClassSubProductAgriculturalType1Code), typeof(AssetClassSubProductEnergyType1Code), typeof(AssetClassSubProductEnvironmentalType1Code), typeof(AssetClassSubProductFreight1Code), typeof(AssetClassSubProductMetal1Code), typeof(AssetClassSubProductType10Code), typeof(AssetClassSubProductType15Code), typeof(AssetClassSubProductType16Code), typeof(AssetClassSubProductType18Code), typeof(AssetClassSubProductType19Code), typeof(AssetClassSubProductType1Code), typeof(AssetClassSubProductType20Code), typeof(AssetClassSubProductType21Code), typeof(AssetClassSubProductType22Code), typeof(AssetClassSubProductType23Code), typeof(AssetClassSubProductType24Code), typeof(AssetClassSubProductType25Code), typeof(AssetClassSubProductType26Code), typeof(AssetClassSubProductType27Code), typeof(AssetClassSubProductType28Code), typeof(AssetClassSubProductType29Code), typeof(AssetClassSubProductType2Code), typeof(AssetClassSubProductType30Code), typeof(AssetClassSubProductType31Code), typeof(AssetClassSubProductType32Code), typeof(AssetClassSubProductType33Code), typeof(AssetClassSubProductType34Code), typeof(AssetClassSubProductType35Code), typeof(AssetClassSubProductType36Code), typeof(AssetClassSubProductType37Code), typeof(AssetClassSubProductType38Code), typeof(AssetClassSubProductType39Code), typeof(AssetClassSubProductType3Code), typeof(AssetClassSubProductType40Code), typeof(AssetClassSubProductType41Code), typeof(AssetClassSubProductType42Code), typeof(AssetClassSubProductType43Code), typeof(AssetClassSubProductType44Code), typeof(AssetClassSubProductType45Code), typeof(AssetClassSubProductType46Code), typeof(AssetClassSubProductType47Code), typeof(AssetClassSubProductType48Code), typeof(AssetClassSubProductType49Code), typeof(AssetClassSubProductType50Code), typeof(AssetClassSubProductType5Code), typeof(AssetClassSubProductType6Code), typeof(AssetClassSubProductType7Code), typeof(AssetClassSubProductType8Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<AssetClassSubProductTypeCode>))]
 public enum AssetClassSubProductTypeCode
 {
@@ -72,7 +24,7 @@ public enum AssetClassSubProductTypeCode
     [EnumMember(Value = "DIRY")]
     [IsoId("_SMFEsM49EeSc85GUbgBycw")]
     [Description(@"Commodity of type dairy.")]
-    Dairy,
+    Dairy = 1,
 
     /// <summary>
     /// Commodity of type forestry.

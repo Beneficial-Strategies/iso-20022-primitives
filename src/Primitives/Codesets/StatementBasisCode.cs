@@ -26,7 +26,7 @@ public enum StatementBasisCode
     [Description(
         @"The statement is based on contractual settlement date irrespective of settled data positions."
     )]
-    Contractual,
+    Contractual = 1,
 
     /// <summary>
     /// The statement is based on settled date positions to the knowledge of the sender at the time of the statement preparation.

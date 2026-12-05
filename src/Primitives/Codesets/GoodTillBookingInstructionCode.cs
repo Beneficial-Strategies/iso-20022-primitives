@@ -26,7 +26,7 @@ public enum GoodTillBookingInstructionCode
     [EnumMember(Value = "BOEX")]
     [IsoId("_auYMRtp-Ed-ak6NoX_4Aeg_336256132")]
     [Description(@"Book out all trades on day of execution.")]
-    BookOnExecutionDay,
+    BookOnExecutionDay = 1,
 
     /// <summary>
     /// Accumulate executions until order is filled or expires.

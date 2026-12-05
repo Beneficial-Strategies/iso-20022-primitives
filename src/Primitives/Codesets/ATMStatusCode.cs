@@ -24,7 +24,7 @@ public enum ATMStatusCode
     [EnumMember(Value = "INSV")]
     [IsoId("_a2vtgIqLEeSRT5rEzcAHEw")]
     [Description(@"Component is in service.")]
-    InService,
+    InService = 1,
 
     /// <summary>
     /// ATM out of service.

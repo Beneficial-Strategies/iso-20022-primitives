@@ -24,7 +24,7 @@ public enum FinancialAssetBalanceTypeCode
     [EnumMember(Value = "OINT")]
     [IsoId("_m4CFsPNBEeCuA5Tr22BnwA_1499281326")]
     [Description(@"Balance attributed to other financial instruments.")]
-    OtherFinancialInstruments,
+    OtherFinancialInstruments = 1,
 
     /// <summary>
     /// Balance attributed to settled cash.

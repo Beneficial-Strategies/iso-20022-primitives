@@ -26,5 +26,5 @@ public enum TradingVenue5Code
     [Description(
         @"Investment firm which, on an organised, frequent systematic and substantial basis, deals on own account when executing client orders outside a regulated market, an multilateral trading facility or an organised trading facility without operating a multilateral system."
     )]
-    SystematicInternaliser = TradingVenueCode.SystematicInternaliser,
+    SystematicInternaliser = TradingVenueCode.SystematicInternaliser, // same ordinal as derivation source for type conversions
 }

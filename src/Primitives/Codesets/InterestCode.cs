@@ -24,7 +24,7 @@ public enum InterestCode
     [EnumMember(Value = "INDY")]
     [IsoId("_aZ-Chdp-Ed-ak6NoX_4Aeg_-376656461")]
     [Description(@"During or within a business day.")]
-    IntraDay,
+    IntraDay = 1,
 
     /// <summary>
     /// Period of time between the end of a business day and the start of the next business day (usually the day after).

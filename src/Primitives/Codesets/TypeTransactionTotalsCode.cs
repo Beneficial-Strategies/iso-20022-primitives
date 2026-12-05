@@ -28,7 +28,7 @@ public enum TypeTransactionTotalsCode
     [EnumMember(Value = "DEBT")]
     [IsoId("_TVfZ-wEcEeCQm6a_G2yO_w_847668388")]
     [Description(@"Debit transactions on the cardholder account.")]
-    Debit,
+    Debit = 1,
 
     /// <summary>
     /// Reversal of debit transactions (cancellation).

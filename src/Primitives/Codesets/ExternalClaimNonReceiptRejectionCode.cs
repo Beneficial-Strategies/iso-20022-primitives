@@ -27,7 +27,7 @@ public enum ExternalClaimNonReceiptRejectionCode
     [EnumMember(Value = "NOOR")]
     [IsoId("_ubNYVvRYEeuLhpyIdtJzwg")]
     [Description(@"Original credit transfer never received.")]
-    NoOriginalTransactionReceived,
+    NoOriginalTransactionReceived = 1,
 
     /// <summary>
     /// Original credit transfer was received but is not processable.

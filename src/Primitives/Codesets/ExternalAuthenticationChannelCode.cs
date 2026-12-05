@@ -27,7 +27,7 @@ public enum ExternalAuthenticationChannelCode
     [EnumMember(Value = "ATMA")]
     [IsoId("_uZHtoPRYEeuLhpyIdtJzwg")]
     [Description(@"Authentication provided through ATM")]
-    ATM,
+    ATM = 1,
 
     /// <summary>
     /// Authentication provided through Card

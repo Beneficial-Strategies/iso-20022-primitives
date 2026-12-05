@@ -33,7 +33,7 @@ public enum ProcessingPositionCode
     [Description(
         @"Specifies that the transaction/instruction is to be executed after the linked transaction/instruction."
     )]
-    After,
+    After = 1,
 
     /// <summary>
     /// Specifies that the transaction/instruction is to be executed with the linked transaction/instruction.

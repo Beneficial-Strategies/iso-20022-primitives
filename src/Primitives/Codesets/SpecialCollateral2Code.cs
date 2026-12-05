@@ -50,6 +50,5 @@ public enum SpecialCollateral2Code
     [Description(
         @"Identifies that this is a securities lending transaction, made of repurchase agreements and reverse repurchase agreements versus cash."
     )]
-    MatchedAndReverseRepurchaseAgreement =
-        SpecialCollateralCode.MatchedAndReverseRepurchaseAgreement, // same ordinal as derivation source for type conversions
+    MatchedAndReverseRepurchaseAgreement = SpecialCollateralCode.MatchedAndReverseRepurchaseAgreement, // same ordinal as derivation source for type conversions
 }

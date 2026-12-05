@@ -24,7 +24,7 @@ public enum CompanyAssignerCode
     [EnumMember(Value = "ACCR")]
     [IsoId("__paNMFyoEeeve7Je9cXtkQ")]
     [Description(@"Associated Canadian Car Rental Operators")]
-    ACCRO,
+    ACCRO = 1,
 
     /// <summary>
     /// American Car Rental Association.

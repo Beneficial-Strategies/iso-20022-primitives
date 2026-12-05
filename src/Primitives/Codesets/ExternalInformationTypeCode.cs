@@ -27,7 +27,7 @@ public enum ExternalInformationTypeCode
     [EnumMember(Value = "INST")]
     [IsoId("_uIbmQPRYEeuLhpyIdtJzwg")]
     [Description(@"Instructions used to ease automatic request processing.")]
-    ProcessingInstructions,
+    ProcessingInstructions = 1,
 
     /// <summary>
     /// Additional information not otherwise specified.

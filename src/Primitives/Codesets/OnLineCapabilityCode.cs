@@ -24,7 +24,7 @@ public enum OnLineCapabilityCode
     [EnumMember(Value = "OFLN")]
     [IsoId("_TU5kHQEcEeCQm6a_G2yO_w_-1739377471")]
     [Description(@"Off-line only capable.")]
-    OffLine,
+    OffLine = 1,
 
     /// <summary>
     /// On-line only capable.

@@ -29,7 +29,7 @@ public enum ExternalContractClosureReasonCode
     [Description(
         @"The parties have fulfilled all liabilities under the contract (loan agreement), including fulfillment of the liabilities by a resident third party (by another resident party)."
     )]
-    CompletedContract,
+    CompletedContract = 1,
 
     /// <summary>
     /// If the liabilities under the contract (loan agreement) are fulfilled (stopped) on other grounds, not mentioned in the currency control regulation.

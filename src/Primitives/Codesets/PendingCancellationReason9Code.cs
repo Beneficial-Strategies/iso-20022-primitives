@@ -27,15 +27,6 @@ public enum PendingCancellationReason9Code
     AccountServicerDeadlineMissed = RejectionReasonV3Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Unrecognised or invalid instructed cash amount.
-    /// Encoded/decoded by serializers as &quot;DQCS&quot;.
-    /// </summary>
-    [EnumMember(Value = "DQCS")]
-    [IsoId("_OsiJFaKwEfCHi7w3_0pcpw")]
-    [Description(@"Unrecognised or invalid instructed cash amount.")]
-    AmountRejection = RejectionReasonV3Code.AmountRejection, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Unrecognised or invalid instructed quantity.
     /// Encoded/decoded by serializers as &quot;DQUA&quot;.
     /// </summary>
@@ -45,13 +36,13 @@ public enum PendingCancellationReason9Code
     QuantityRejection = RejectionReasonV3Code.QuantityRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Received after the election to counterparty response deadline.
-    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
+    /// Unrecognised or invalid instructed cash amount.
+    /// Encoded/decoded by serializers as &quot;DQCS&quot;.
     /// </summary>
-    [EnumMember(Value = "ECRD")]
-    [IsoId("_X_4jwaKwEfCHi7w3_0pcpw")]
-    [Description(@"Received after the election to counterparty response deadline.")]
-    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "DQCS")]
+    [IsoId("_OsiJFaKwEfCHi7w3_0pcpw")]
+    [Description(@"Unrecognised or invalid instructed cash amount.")]
+    AmountRejection = RejectionReasonV3Code.AmountRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Received after market deadline.
@@ -70,4 +61,13 @@ public enum PendingCancellationReason9Code
     [IsoId("_OsiwIaKwEfCHi7w3_0pcpw")]
     [Description(@"Other. See Narrative.")]
     Other = RejectionReasonV3Code.Other, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Received after the election to counterparty response market deadline.
+    /// Encoded/decoded by serializers as &quot;ECRD&quot;.
+    /// </summary>
+    [EnumMember(Value = "ECRD")]
+    [IsoId("_X_4jwaKwEfCHi7w3_0pcpw")]
+    [Description(@"Received after the election to counterparty response market deadline.")]
+    ElectionToCounterpartyResponseDeadlineMissed = RejectionReasonV3Code.ElectionToCounterpartyResponseDeadlineMissed, // same ordinal as derivation source for type conversions
 }

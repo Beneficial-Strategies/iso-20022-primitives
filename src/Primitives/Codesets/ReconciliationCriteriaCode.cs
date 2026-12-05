@@ -26,7 +26,7 @@ public enum ReconciliationCriteriaCode
     [Description(
         @"The set is defined by transactions processed by POIs identified with the same POIGroup."
     )]
-    PoiGroup,
+    PoiGroup = 1,
 
     /// <summary>
     /// The set is defined by transactions made with cards sharing the same CardProductProfile.

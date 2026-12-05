@@ -24,7 +24,7 @@ public enum CalculationBasisCode
     [EnumMember(Value = "AVER")]
     [IsoId("_bVa-Idp-Ed-ak6NoX_4Aeg_-1432837646")]
     [Description(@"Average basis.")]
-    Average,
+    Average = 1,
 
     /// <summary>
     /// Daily basis.

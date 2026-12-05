@@ -29,7 +29,7 @@ public enum TransactionChannelCode
     [EnumMember(Value = "MAIL")]
     [IsoId("_TVWQBwEcEeCQm6a_G2yO_w_977545378")]
     [Description(@"Mail order.")]
-    MailOrder,
+    MailOrder = 1,
 
     /// <summary>
     /// Telephone order.

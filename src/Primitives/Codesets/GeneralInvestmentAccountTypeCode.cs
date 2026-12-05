@@ -24,7 +24,7 @@ public enum GeneralInvestmentAccountTypeCode
     [EnumMember(Value = "EQUI")]
     [IsoId("_sSL2YF2cEeiFXdiLi_Nf4A")]
     [Description(@"General shares or equity savings account.")]
-    ShareSavingsAccount,
+    ShareSavingsAccount = 1,
 
     /// <summary>
     /// Any type of general investment account.

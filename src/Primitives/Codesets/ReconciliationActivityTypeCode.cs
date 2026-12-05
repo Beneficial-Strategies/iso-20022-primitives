@@ -27,7 +27,7 @@ public enum ReconciliationActivityTypeCode
     [EnumMember(Value = "ACQG")]
     [IsoId("_wAVlMCX_Eeym0KcvJF9aDQ")]
     [Description(@"Acquiring activity.")]
-    Acquiring,
+    Acquiring = 1,
 
     /// <summary>
     /// Issuing activity

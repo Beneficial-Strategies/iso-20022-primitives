@@ -31,7 +31,7 @@ public enum RepurchaseTypeCode
     [EnumMember(Value = "CADJ")]
     [IsoId("_ZT7ngdp-Ed-ak6NoX_4Aeg_605345257")]
     [Description(@"Relates to a Swap/Substitution.")]
-    Swap,
+    Swap = 1,
 
     /// <summary>
     /// Relates to a change in the closing or maturity date.

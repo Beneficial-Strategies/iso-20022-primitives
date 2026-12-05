@@ -24,7 +24,7 @@ public enum CustomerAssignerCode
     [EnumMember(Value = "TRAY")]
     [IsoId("_eW7w0FyxEeeve7Je9cXtkQ")]
     [Description(@"Travel agency assigning an identification.")]
-    TravelAgency,
+    TravelAgency = 1,
 
     /// <summary>
     /// Legal authority assigning an identification.

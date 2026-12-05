@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_q1VvAF1xEeeu75xdwwAXQw")]
 [Description(@"Car rental service in addition to main car rental.")]
-[Derivations(typeof(CarRentalServiceType2Code))]
+[Derivations(typeof(CarRentalServiceType2Code), typeof(CarRentalServiceType3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CarRentalServiceTypeCode>))]
 public enum CarRentalServiceTypeCode
 {
@@ -24,7 +24,7 @@ public enum CarRentalServiceTypeCode
     [EnumMember(Value = "BAST")]
     [IsoId("_xFrrsF1xEeeu75xdwwAXQw")]
     [Description(@"Baby seat.")]
-    BabySeat,
+    BabySeat = 1,
 
     /// <summary>
     /// Global Positioning System (GPS)

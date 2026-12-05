@@ -24,7 +24,7 @@ public enum FreightChargesCode
     [EnumMember(Value = "CLCT")]
     [IsoId("_ar_mpdp-Ed-ak6NoX_4Aeg_-915354796")]
     [Description(@"Freight charges are to collect from consignee.")]
-    Collect,
+    Collect = 1,
 
     /// <summary>
     /// Freight charges are paid by shipper.

@@ -27,7 +27,7 @@ public enum ExternalUnderlyingTradeTransactionTypeCode
     [EnumMember(Value = "CONT")]
     [IsoId("_uQn48PRYEeuLhpyIdtJzwg")]
     [Description(@"Underlying transaction is a contract.")]
-    Contract,
+    Contract = 1,
 
     /// <summary>
     /// Underlying transaction is a delivery order.

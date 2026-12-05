@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_CAPEExchangeMode1Code")]
+[IsoId("_P-RX4JwvEe-XpuX9q9xjLg")]
 [Description(@"Type of exchange supported by a host.")]
 [DerivedFrom(typeof(CAPEExchangeModeCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CAPEExchangeMode1Code>))]
@@ -22,16 +22,16 @@ public enum CAPEExchangeMode1Code
     /// Encoded/decoded by serializers as &quot;APIE&quot;.
     /// </summary>
     [EnumMember(Value = "APIE")]
-    [IsoId("_CAPEExchangeMode1Code_ExchangeByAPI")]
+    [IsoId("__XlXcaDZEe-MRKYsaX6JDg")]
     [Description(@"With this protocol, the communication is done through calls to API.")]
-    ExchangeByAPI = CAPEExchangeModeCode.ExchangeByAPI,
+    ExchangeByAPI = CAPEExchangeModeCode.ExchangeByAPI, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// With this protocol, the communication is done through message exchanges.
     /// Encoded/decoded by serializers as &quot;MSGE&quot;.
     /// </summary>
     [EnumMember(Value = "MSGE")]
-    [IsoId("_CAPEExchangeMode1Code_ExchangeByMessage")]
+    [IsoId("__X6HkaDZEe-MRKYsaX6JDg")]
     [Description(@"With this protocol, the communication is done through message exchanges.")]
-    ExchangeByMessage = CAPEExchangeModeCode.ExchangeByMessage,
+    ExchangeByMessage = CAPEExchangeModeCode.ExchangeByMessage, // same ordinal as derivation source for type conversions
 }

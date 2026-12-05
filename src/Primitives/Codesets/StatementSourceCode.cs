@@ -24,7 +24,7 @@ public enum StatementSourceCode
     [EnumMember(Value = "ACCT")]
     [IsoId("_m5hTcPNBEeCuA5Tr22BnwA_699577492")]
     [Description(@"Accounting.")]
-    Accounting,
+    Accounting = 1,
 
     /// <summary>
     /// Custody.

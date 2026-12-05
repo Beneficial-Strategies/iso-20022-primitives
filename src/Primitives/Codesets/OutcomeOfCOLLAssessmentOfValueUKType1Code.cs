@@ -24,7 +24,7 @@ public enum OutcomeOfCOLLAssessmentOfValueUKType1Code
     /// Encoded/decoded by serializers as &quot;COL1&quot;.
     /// </summary>
     [EnumMember(Value = "COL1")]
-    [IsoId("")]
+    [IsoId("_aK4_ESuXEe6GGqp7D_oKtA")]
     [Description(
         @"Charges are justified based on assessment and any action identified or, where the first assessment is not yet due, based on initial product design."
     )]
@@ -35,7 +35,7 @@ public enum OutcomeOfCOLLAssessmentOfValueUKType1Code
     /// Encoded/decoded by serializers as &quot;COL2&quot;.
     /// </summary>
     [EnumMember(Value = "COL2")]
-    [IsoId("")]
+    [IsoId("_aURkkSuXEe6GGqp7D_oKtA")]
     [Description(@"Charges are not justified, significant action is required.")]
     ChargesNotJustified = OutcomeOfCOLLAssessmentOfValueUKTypeCode.ChargesNotJustified, // same ordinal as derivation source for type conversions
 }

@@ -15,13 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Cardholder verification capabilities of the POI (Personal Identification Number) performing the transaction."
 )]
-[Derivations(
-    typeof(CardholderVerificationCapability5Code),
-    typeof(CardholderVerificationCapability2Code),
-    typeof(CardholderVerificationCapability1Code),
-    typeof(CardholderVerificationCapability3Code),
-    typeof(CardholderVerificationCapability4Code)
-)]
+[Derivations(typeof(CardholderVerificationCapability1Code), typeof(CardholderVerificationCapability2Code), typeof(CardholderVerificationCapability3Code), typeof(CardholderVerificationCapability4Code), typeof(CardholderVerificationCapability5Code), typeof(CardholderVerificationCapability6Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardholderVerificationCapabilityCode>))]
 public enum CardholderVerificationCapabilityCode
 {
@@ -32,7 +26,7 @@ public enum CardholderVerificationCapabilityCode
     [EnumMember(Value = "MNSG")]
     [IsoId("_TWPA1QEcEeCQm6a_G2yO_w_1195784045")]
     [Description(@"Manual signature verification.")]
-    ManualSignature,
+    ManualSignature = 1,
 
     /// <summary>
     /// Online PIN (Personal Identification Number).

@@ -24,7 +24,7 @@ public enum InstalmentAmountDetailsTypeCode
     [EnumMember(Value = "INSU")]
     [IsoId("_J01PFNuYEei2qvU6FBLZYA")]
     [Description(@"Insurance amount")]
-    Insurance,
+    Insurance = 1,
 
     /// <summary>
     /// Requested amount

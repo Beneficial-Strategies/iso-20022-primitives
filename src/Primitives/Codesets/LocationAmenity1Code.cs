@@ -179,6 +179,5 @@ public enum LocationAmenity1Code
     [EnumMember(Value = "VMRA")]
     [IsoId("_24GKYTEtEemzCpWiCwK4aQ")]
     [Description(@"Vehicle maintenance/repair bays available")]
-    VehicleMaintenanceRepairBaysAvailable =
-        LocationAmenityCode.VehicleMaintenanceRepairBaysAvailable, // same ordinal as derivation source for type conversions
+    VehicleMaintenanceRepairBaysAvailable = LocationAmenityCode.VehicleMaintenanceRepairBaysAvailable, // same ordinal as derivation source for type conversions
 }

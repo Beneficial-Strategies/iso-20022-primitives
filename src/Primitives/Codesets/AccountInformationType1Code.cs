@@ -24,8 +24,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBND")]
     [IsoId("_5uluIX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of intermediary bank for dealt currency.")]
-    IntermediaryBankNameOfDealtCurrency =
-        AccountInformationTypeCode.IntermediaryBankNameOfDealtCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankNameOfDealtCurrency = AccountInformationTypeCode.IntermediaryBankNameOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of intermediary bank for contra currency.
@@ -34,8 +33,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBCC")]
     [IsoId("_50Dc8X6HEeSAlrUr1Vow5g")]
     [Description(@"Number of intermediary bank for contra currency.")]
-    IntermediaryBankNumberOfContraCurrency =
-        AccountInformationTypeCode.IntermediaryBankNumberOfContraCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankNumberOfContraCurrency = AccountInformationTypeCode.IntermediaryBankNumberOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of intermediary bank for dealt currency.
@@ -44,8 +42,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBDC")]
     [IsoId("_55bsMX6HEeSAlrUr1Vow5g")]
     [Description(@"Number of intermediary bank for dealt currency.")]
-    IntermediaryBankNumberOfDealtCurrency =
-        AccountInformationTypeCode.IntermediaryBankNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankNumberOfDealtCurrency = AccountInformationTypeCode.IntermediaryBankNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// BIC code of beneficiary institution for contra currency.
@@ -54,8 +51,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BIBC")]
     [IsoId("_6MzUIX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of beneficiary institution for contra currency.")]
-    BeneficiaryInstitutionBICCodeOfContraCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionBICCodeOfContraCurrency = AccountInformationTypeCode.BeneficiaryInstitutionBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// BIC code of beneficiary institution for dealt currency.
@@ -64,8 +60,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BIBD")]
     [IsoId("_6SMxgX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of beneficiary institution for dealt currency.")]
-    BeneficiaryInstitutionBICCodeOfDealtCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionBICCodeOfDealtCurrency = AccountInformationTypeCode.BeneficiaryInstitutionBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of beneficiary institution for contra currency.
@@ -74,8 +69,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BINC")]
     [IsoId("_6XsVgX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of beneficiary institution for contra currency.")]
-    BeneficiaryInstitutionNameOfContraCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionNameOfContraCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionNameOfContraCurrency = AccountInformationTypeCode.BeneficiaryInstitutionNameOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of beneficiary institution for dealt currency.
@@ -84,8 +78,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BIND")]
     [IsoId("_6dCvkX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of beneficiary institution for dealt currency.")]
-    BeneficiaryInstitutionNameOfDealtCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionNameOfDealtCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionNameOfDealtCurrency = AccountInformationTypeCode.BeneficiaryInstitutionNameOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of beneficiary institution for contra currency.
@@ -94,8 +87,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BICC")]
     [IsoId("_6ocHQX6HEeSAlrUr1Vow5g")]
     [Description(@"Number of beneficiary institution for contra currency.")]
-    BeneficiaryInstitutionNumberOfContraCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionNumberOfContraCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionNumberOfContraCurrency = AccountInformationTypeCode.BeneficiaryInstitutionNumberOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of beneficiary institution for dealt currency.
@@ -104,8 +96,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "BIDC")]
     [IsoId("_6tx6QX6HEeSAlrUr1Vow5g")]
     [Description(@"Number of beneficiary institution for dealt currency.")]
-    BeneficiaryInstitutionNumberOfDealtCurrency =
-        AccountInformationTypeCode.BeneficiaryInstitutionNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
+    BeneficiaryInstitutionNumberOfDealtCurrency = AccountInformationTypeCode.BeneficiaryInstitutionNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Margin settlement account number of CFETS.
@@ -114,8 +105,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CMSA")]
     [IsoId("_6zI7YX6HEeSAlrUr1Vow5g")]
     [Description(@"Margin settlement account number of CFETS.")]
-    CFETSMarginSettlementAccountNumber =
-        AccountInformationTypeCode.CFETSMarginSettlementAccountNumber, // same ordinal as derivation source for type conversions
+    CFETSMarginSettlementAccountNumber = AccountInformationTypeCode.CFETSMarginSettlementAccountNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// BIC code of correspondent bank for contra currency.
@@ -124,8 +114,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBBC")]
     [IsoId("_606dAX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of correspondent bank for contra currency.")]
-    CorrespondentBankBICCodeOfContraCurrency =
-        AccountInformationTypeCode.CorrespondentBankBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankBICCodeOfContraCurrency = AccountInformationTypeCode.CorrespondentBankBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// BIC code of correspondent bank for dealt currency.
@@ -134,8 +123,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBBD")]
     [IsoId("_66MloX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of correspondent bank for dealt currency.")]
-    CorrespondentBankBICCodeOfDealtCurrency =
-        AccountInformationTypeCode.CorrespondentBankBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankBICCodeOfDealtCurrency = AccountInformationTypeCode.CorrespondentBankBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of correspondent bank for contra currency.
@@ -144,8 +132,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBNC")]
     [IsoId("_6_eHMX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of correspondent bank for contra currency.")]
-    CorrespondentBankNameOfContraCurrency =
-        AccountInformationTypeCode.CorrespondentBankNameOfContraCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankNameOfContraCurrency = AccountInformationTypeCode.CorrespondentBankNameOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of correspondent bank for dealt currency.
@@ -154,8 +141,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBND")]
     [IsoId("_7BSsIX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of correspondent bank for dealt currency.")]
-    CorrespondentBankNameOfDealtCurrency =
-        AccountInformationTypeCode.CorrespondentBankNameOfDealtCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankNameOfDealtCurrency = AccountInformationTypeCode.CorrespondentBankNameOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of correspondent bank for contra currency.
@@ -164,8 +150,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBCC")]
     [IsoId("_7GofIX6HEeSAlrUr1Vow5g")]
     [Description(@"Number of correspondent bank for contra currency.")]
-    CorrespondentBankNumberOfContraCurrency =
-        AccountInformationTypeCode.CorrespondentBankNumberOfContraCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankNumberOfContraCurrency = AccountInformationTypeCode.CorrespondentBankNumberOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number of correspondent bank for dealt currency.
@@ -174,8 +159,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "CBDC")]
     [IsoId("_7L6nwX6HEeSAlrUr1Vow5g")]
     [Description(@"Number of correspondent bank for dealt currency.")]
-    CorrespondentBankNumberOfDealtCurrency =
-        AccountInformationTypeCode.CorrespondentBankNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
+    CorrespondentBankNumberOfDealtCurrency = AccountInformationTypeCode.CorrespondentBankNumberOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Specifies the current account.
@@ -229,8 +213,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBBC")]
     [IsoId("_7rv-YX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of intermediary bank for contra currency.")]
-    IntermediaryBankBICCodeOfContraCurrency =
-        AccountInformationTypeCode.IntermediaryBankBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankBICCodeOfContraCurrency = AccountInformationTypeCode.IntermediaryBankBICCodeOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// BIC code of intermediary bank for dealt currency.
@@ -239,8 +222,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBBD")]
     [IsoId("_7xCuEX6HEeSAlrUr1Vow5g")]
     [Description(@"BIC code of intermediary bank for dealt currency.")]
-    IntermediaryBankBICCodeOfDealtCurrency =
-        AccountInformationTypeCode.IntermediaryBankBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankBICCodeOfDealtCurrency = AccountInformationTypeCode.IntermediaryBankBICCodeOfDealtCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of intermediary bank for contra currency.
@@ -249,8 +231,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "IBNC")]
     [IsoId("_72UPoX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of intermediary bank for contra currency.")]
-    IntermediaryBankNameOfContraCurrency =
-        AccountInformationTypeCode.IntermediaryBankNameOfContraCurrency, // same ordinal as derivation source for type conversions
+    IntermediaryBankNameOfContraCurrency = AccountInformationTypeCode.IntermediaryBankNameOfContraCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Custodian account name of margin.
@@ -331,8 +312,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "SCAC")]
     [IsoId("_9OrJsX6HEeSAlrUr1Vow5g")]
     [Description(@"Account chinese name of securities custodians.")]
-    SecuritiesCustodianAccountChineseName =
-        AccountInformationTypeCode.SecuritiesCustodianAccountChineseName, // same ordinal as derivation source for type conversions
+    SecuritiesCustodianAccountChineseName = AccountInformationTypeCode.SecuritiesCustodianAccountChineseName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account name of securities custodians.
@@ -350,8 +330,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "OMSA")]
     [IsoId("_9ZggsX6HEeSAlrUr1Vow5g")]
     [Description(@"Margin settlement account number of other institutions.")]
-    OtherMarginSettlementAccountNumber =
-        AccountInformationTypeCode.OtherMarginSettlementAccountNumber, // same ordinal as derivation source for type conversions
+    OtherMarginSettlementAccountNumber = AccountInformationTypeCode.OtherMarginSettlementAccountNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Note for contra currency.
@@ -396,8 +375,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "SCIC")]
     [IsoId("_-QS-wX6HEeSAlrUr1Vow5g")]
     [Description(@"Code of securities custodian institution.")]
-    SecuritiesCustodianInstitutionCode =
-        AccountInformationTypeCode.SecuritiesCustodianInstitutionCode, // same ordinal as derivation source for type conversions
+    SecuritiesCustodianInstitutionCode = AccountInformationTypeCode.SecuritiesCustodianInstitutionCode, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Name of securities custodian institution.
@@ -406,8 +384,7 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "SCIN")]
     [IsoId("_-VoKsX6HEeSAlrUr1Vow5g")]
     [Description(@"Name of securities custodian institution.")]
-    SecuritiesCustodianInstitutionName =
-        AccountInformationTypeCode.SecuritiesCustodianInstitutionName, // same ordinal as derivation source for type conversions
+    SecuritiesCustodianInstitutionName = AccountInformationTypeCode.SecuritiesCustodianInstitutionName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Status of cash account.
@@ -425,6 +402,5 @@ public enum AccountInformationType1Code
     [EnumMember(Value = "SSCA")]
     [IsoId("_-gORIX6HEeSAlrUr1Vow5g")]
     [Description(@"Status of securities custodian account.")]
-    StatusOfSecuritiesCustodianAccount =
-        AccountInformationTypeCode.StatusOfSecuritiesCustodianAccount, // same ordinal as derivation source for type conversions
+    StatusOfSecuritiesCustodianAccount = AccountInformationTypeCode.StatusOfSecuritiesCustodianAccount, // same ordinal as derivation source for type conversions
 }

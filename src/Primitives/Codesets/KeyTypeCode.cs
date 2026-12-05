@@ -24,7 +24,7 @@ public enum KeyTypeCode
     [EnumMember(Value = "PTKI")]
     [IsoId("_uPcTDf8bEeic54G0fOJNMg")]
     [Description(@"PIN translation key applicable to the issuer")]
-    PINTranslationKeyIssuer,
+    PINTranslationKeyIssuer = 1,
 
     /// <summary>
     /// PIN translation key applicable to the acquirer

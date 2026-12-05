@@ -35,7 +35,7 @@ public enum OrderStatusCode
     [EnumMember(Value = "NEWW")]
     [IsoId("_aSXltdp-Ed-ak6NoX_4Aeg_336257669")]
     [Description(@"Outstanding order with no executions.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Outstanding order with executions and remaining quantity.

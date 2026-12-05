@@ -28,7 +28,7 @@ public enum ExternalUnitOfMeasureCode
     [EnumMember(Value = "KILO")]
     [IsoId("_KGFO8DNmEe2UWZuK9pqFtg")]
     [Description(@"Basic unit of mass in the SI system, 1000 grams.")]
-    Kilogram,
+    Kilogram = 1,
 
     /// <summary>
     /// Standard length of cloth, wallpaper, as an item for sale or amount of a substance.

@@ -26,7 +26,7 @@ public enum ClearingChannelCode
     [EnumMember(Value = "RTGS")]
     [IsoId("_a_X1odp-Ed-ak6NoX_4Aeg_349344962")]
     [Description(@"Clearing channel is a real-time gross settlement system.")]
-    RealTimeGrossSettlementSystem,
+    RealTimeGrossSettlementSystem = 1,
 
     /// <summary>
     /// Clearing channel is a real-time net settlement system.

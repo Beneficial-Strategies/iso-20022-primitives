@@ -32,7 +32,7 @@ public enum DistributionTypeCode
     [Description(
         @"Event will have a number of acceptance and payment dates until further announcement by the Issuer or its agent."
     )]
-    RollingBasis,
+    RollingBasis = 1,
 
     /// <summary>
     /// Final payment.

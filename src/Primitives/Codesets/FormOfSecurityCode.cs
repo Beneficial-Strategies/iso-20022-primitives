@@ -26,7 +26,7 @@ public enum FormOfSecurityCode
     [Description(
         @"Shareholder name of the financial instrument appears in the corporation/funds books."
     )]
-    Registered,
+    Registered = 1,
 
     /// <summary>
     /// The financial instrument does not specify any registration of ownership, and is payable to whomever possesses the certificate.
@@ -38,6 +38,15 @@ public enum FormOfSecurityCode
         @"The financial instrument does not specify any registration of ownership, and is payable to whomever possesses the certificate."
     )]
     Bearer,
+
+    /// <summary>
+    /// No physical form of the security exists.
+    /// Encoded/decoded by serializers as &quot;DEMT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DEMT")]
+    [IsoId("_gGmZgFAtEfCpNoeDQdjnVw")]
+    [Description(@"No physical form of the security exists.")]
+    Dematerialised,
 
     /// <summary>
     /// Registered security where ownership is determined by account entry by a registrar, CSD or trustee.
@@ -74,15 +83,6 @@ public enum FormOfSecurityCode
     [IsoId("_l3pyIFAtEfCpNoeDQdjnVw")]
     [Description(@"The bond exists in the form of an account entry with the owner's details.")]
     DematerialisedBookEntry,
-
-    /// <summary>
-    /// No physical form of the security exists.
-    /// Encoded/decoded by serializers as &quot;DEMT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DEMT")]
-    [IsoId("_gGmZgFAtEfCpNoeDQdjnVw")]
-    [Description(@"No physical form of the security exists.")]
-    Dematerialised,
 
     /// <summary>
     /// The bond exists in the form of an account entry with the owner's details.
@@ -122,24 +122,6 @@ public enum FormOfSecurityCode
 
     /// <summary>
     /// No physical certificate exists and ownership is held through an account entry.
-    /// Encoded/decoded by serializers as &quot;UCRB&quot;.
-    /// </summary>
-    [EnumMember(Value = "UCRB")]
-    [IsoId("_zQmwQFAtEfCpNoeDQdjnVw")]
-    [Description(@"No physical certificate exists and ownership is held through an account entry.")]
-    UncertifiedDematerialisedBookEntry,
-
-    /// <summary>
-    /// Registered bond where ownership is determined by account entry by a registrar, CSD or trustee.
-    /// Encoded/decoded by serializers as &quot;UCRT&quot;.
-    /// </summary>
-    [EnumMember(Value = "UCRT")]
-    [IsoId("_yTDi4FAtEfCpNoeDQdjnVw")]
-    [Description(@"Registered bond where ownership is determined by account entry by a registrar, CSD or trustee.")]
-    Uncertified,
-
-    /// <summary>
-    /// No physical certificate exists and ownership is held through an account entry.
     /// Encoded/decoded by serializers as &quot;UNCB&quot;.
     /// </summary>
     [EnumMember(Value = "UNCB")]
@@ -155,4 +137,22 @@ public enum FormOfSecurityCode
     [IsoId("_wypgEFAtEfCpNoeDQdjnVw")]
     [Description(@"Ownership is determined by a form of account entry with the owners details.")]
     UncertificatedRegistered,
+
+    /// <summary>
+    /// Registered bond where ownership is determined by account entry by a registrar, CSD or trustee.
+    /// Encoded/decoded by serializers as &quot;UCRT&quot;.
+    /// </summary>
+    [EnumMember(Value = "UCRT")]
+    [IsoId("_yTDi4FAtEfCpNoeDQdjnVw")]
+    [Description(@"Registered bond where ownership is determined by account entry by a registrar, CSD or trustee.")]
+    Uncertified,
+
+    /// <summary>
+    /// No physical certificate exists and ownership is held through an account entry.
+    /// Encoded/decoded by serializers as &quot;UCRB&quot;.
+    /// </summary>
+    [EnumMember(Value = "UCRB")]
+    [IsoId("_zQmwQFAtEfCpNoeDQdjnVw")]
+    [Description(@"No physical certificate exists and ownership is held through an account entry.")]
+    UncertifiedDematerialisedBookEntry,
 }

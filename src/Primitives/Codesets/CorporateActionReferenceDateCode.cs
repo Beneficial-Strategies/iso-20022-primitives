@@ -24,7 +24,7 @@ public enum CorporateActionReferenceDateCode
     [EnumMember(Value = "ANOU")]
     [IsoId("_bR_2s9p-Ed-ak6NoX_4Aeg_545674128")]
     [Description(@"Date on which the issuer announced that a corporate action event will occur.")]
-    AnnouncementDate,
+    AnnouncementDate = 1,
 
     /// <summary>
     /// Date on which securities become available for trading, for example first dealing date.

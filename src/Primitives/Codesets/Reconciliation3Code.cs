@@ -26,8 +26,7 @@ public enum Reconciliation3Code
     [Description(
         @"Trade repository has both sides of the trade reported but fields are not valuation reconciled."
     )]
-    DualSidedEEAPartiallyReconciledNoValuationReconciliation =
-        ReconciliationCode.DualSidedEEAPartiallyReconciledNoValuationReconciliation, // same ordinal as derivation source for type conversions
+    DualSidedEEAPartiallyReconciledNoValuationReconciliation = ReconciliationCode.DualSidedEEAPartiallyReconciledNoValuationReconciliation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade repository has both sides of the trade reported but fields are valuation reconciled only.
@@ -38,8 +37,7 @@ public enum Reconciliation3Code
     [Description(
         @"Trade repository has both sides of the trade reported but fields are valuation reconciled only."
     )]
-    DualSidedEEAPartiallyReconciledValuationReconciliationOnly =
-        ReconciliationCode.DualSidedEEAPartiallyReconciledValuationReconciliationOnly, // same ordinal as derivation source for type conversions
+    DualSidedEEAPartiallyReconciledValuationReconciliationOnly = ReconciliationCode.DualSidedEEAPartiallyReconciledValuationReconciliationOnly, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade repository has both sides of the trade reported and all fields match.
@@ -101,8 +99,7 @@ public enum Reconciliation3Code
     [Description(
         @"Trade repository has one side of the trade, knows which trade repository holds the other side of the trade, has already performed the comparison of the reports, but fields are not valuation reconciled."
     )]
-    SingleSidedEEAPartiallyReconciledNoValuationReconciliation =
-        ReconciliationCode.SingleSidedEEAPartiallyReconciledNoValuationReconciliation, // same ordinal as derivation source for type conversions
+    SingleSidedEEAPartiallyReconciledNoValuationReconciliation = ReconciliationCode.SingleSidedEEAPartiallyReconciledNoValuationReconciliation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade repository has one side of the trade, knows which trade repository holds the other side of the trade, has already performed the comparison of the reports, but fields are valuation reconciled only.
@@ -113,8 +110,7 @@ public enum Reconciliation3Code
     [Description(
         @"Trade repository has one side of the trade, knows which trade repository holds the other side of the trade, has already performed the comparison of the reports, but fields are valuation reconciled only."
     )]
-    SingleSidedEEAPartiallyReconciledValuationReconciliationOnly =
-        ReconciliationCode.SingleSidedEEAPartiallyReconciledValuationReconciliationOnly, // same ordinal as derivation source for type conversions
+    SingleSidedEEAPartiallyReconciledValuationReconciliationOnly = ReconciliationCode.SingleSidedEEAPartiallyReconciledValuationReconciliationOnly, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Trade repository has one side of the trade, knows that the other side is EEA counterparty and does not know which TR holds the other side of the trade.

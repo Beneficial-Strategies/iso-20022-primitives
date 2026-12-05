@@ -29,7 +29,7 @@ public enum FundCashAccountCode
     [EnumMember(Value = "CASH")]
     [IsoId("_asv0k9p-Ed-ak6NoX_4Aeg_1873437246")]
     [Description(@"Cash account.")]
-    CashAccount,
+    CashAccount = 1,
 
     /// <summary>
     /// Central Provident Fund (CPF) ordinary account.

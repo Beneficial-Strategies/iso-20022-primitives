@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalDateTypeCode")]
+[IsoId("_HkZiwDHyEe6BxvG014AZzQ")]
 [Description(@"Defines the type of date, as published in an external date type code list.")]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ExternalDateTypeCode>))]
 public enum ExternalDateTypeCode
@@ -23,7 +23,7 @@ public enum ExternalDateTypeCode
     [EnumMember(Value = "INDA")]
     [IsoId("_ExternalDateTypeCode_InvoiceDate")]
     [Description(@"Relates to the invoice date.")]
-    InvoiceDate,
+    InvoiceDate = 1,
 
     /// <summary>
     /// Date type is not available.

@@ -24,7 +24,7 @@ public enum BeneficiaryTypeCode
     [EnumMember(Value = "DEPE")]
     [IsoId("__reU0FNgEeijdq8ilaxyOA")]
     [Description(@"Beneficiary is a dependent.")]
-    Dependent,
+    Dependent = 1,
 
     /// <summary>
     /// Beneficiary is a nominee.

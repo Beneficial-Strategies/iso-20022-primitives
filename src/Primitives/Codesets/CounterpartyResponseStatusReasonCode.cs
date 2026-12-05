@@ -24,7 +24,7 @@ public enum CounterpartyResponseStatusReasonCode
     [EnumMember(Value = "CPTR")]
     [IsoId("_0lnHoAlIEeGATtfOBToyew_-1081107811")]
     [Description(@"Specifies that the response is related to an allegement from the counterparty.")]
-    CounterpartyTransaction,
+    CounterpartyTransaction = 1,
 
     /// <summary>
     /// Specifies that the response is related to the cancellation request of the counterparty.

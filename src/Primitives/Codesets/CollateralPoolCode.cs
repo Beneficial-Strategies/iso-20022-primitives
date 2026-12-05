@@ -26,7 +26,7 @@ public enum CollateralPoolCode
     [EnumMember(Value = "POOL")]
     [IsoId("_xpEdAN7FEeSaBeqd_btViQ")]
     [Description(@"Collateral is of pool type.")]
-    Pool,
+    Pool = 1,
 
     /// <summary>
     /// Collateral is not of pool type.

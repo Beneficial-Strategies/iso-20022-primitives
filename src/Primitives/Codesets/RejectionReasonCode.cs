@@ -50,7 +50,7 @@ public enum RejectionReasonCode
     [EnumMember(Value = "CTRA")]
     [IsoId("__7wOoNojEeC60axPepSq7g_1546871580")]
     [Description(@"Unrecognised or invalid closing closing amount.")]
-    ClosingTransactionAmount,
+    ClosingTransactionAmount = 1,
 
     /// <summary>
     /// Market member executed the order exceeding the requested quantity.

@@ -30,7 +30,7 @@ public enum TradeTransactionConditionCode
     [EnumMember(Value = "CBNS")]
     [IsoId("_YpT9M9p-Ed-ak6NoX_4Aeg_-1512742366")]
     [Description(@"Indicates whether the trade is executed cum bonus.")]
-    CumBonus,
+    CumBonus = 1,
 
     /// <summary>
     /// Indicates whether the trade is executed ex bonus.

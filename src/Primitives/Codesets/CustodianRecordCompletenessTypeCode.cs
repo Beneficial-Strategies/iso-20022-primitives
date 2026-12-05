@@ -26,7 +26,7 @@ public enum CustodianRecordCompletenessTypeCode
     [EnumMember(Value = "COMP")]
     [IsoId("_11pasDL3EeKU9IrkkToqcw_-85851678")]
     [Description(@"Custodian record is complete.")]
-    Complete,
+    Complete = 1,
 
     /// <summary>
     /// Custodian record is incomplete.

@@ -24,7 +24,7 @@ public enum EligibleCode
     [EnumMember(Value = "ELIG")]
     [IsoId("_iJlkUCC9EeWPMvNwVtiMsA")]
     [Description(@"Item is eligible.")]
-    Eligible,
+    Eligible = 1,
 
     /// <summary>
     /// Item is not eligible.

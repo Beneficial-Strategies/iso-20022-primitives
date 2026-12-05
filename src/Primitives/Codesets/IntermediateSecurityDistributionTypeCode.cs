@@ -32,7 +32,7 @@ public enum IntermediateSecurityDistributionTypeCode
     [EnumMember(Value = "BIDS")]
     [IsoId("_aaj4ZNp-Ed-ak6NoX_4Aeg_599238283")]
     [Description(@"Distribution of reverser rights.")]
-    ReverseRights,
+    ReverseRights = 1,
 
     /// <summary>
     /// Distribution of bonus rights.

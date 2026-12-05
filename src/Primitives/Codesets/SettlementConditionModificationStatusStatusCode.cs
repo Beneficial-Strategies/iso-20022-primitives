@@ -24,7 +24,7 @@ public enum SettlementConditionModificationStatusStatusCode
     [EnumMember(Value = "PACK")]
     [IsoId("_ZK_t8dp-Ed-ak6NoX_4Aeg_-1855259727")]
     [Description(@"Instruction has been acknowledged/accepted by the account servicer.")]
-    AcknowledgedAccepted,
+    AcknowledgedAccepted = 1,
 
     /// <summary>
     /// Instruction has been rejected for further processing.

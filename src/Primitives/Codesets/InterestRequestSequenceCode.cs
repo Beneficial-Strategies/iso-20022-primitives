@@ -24,7 +24,7 @@ public enum InterestRequestSequenceCode
     [EnumMember(Value = "INIT")]
     [IsoId("_YbT9ctp-Ed-ak6NoX_4Aeg_1628760532")]
     [Description(@"Indicates this is a new interest payment request.")]
-    Initial,
+    Initial = 1,
 
     /// <summary>
     /// Indicates this is an updated interest payement request.

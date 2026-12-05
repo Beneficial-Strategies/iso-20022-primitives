@@ -27,7 +27,7 @@ public enum ExternalRejectedReasonCode
     [EnumMember(Value = "ADEA")]
     [IsoId("_uVsmM_RYEeuLhpyIdtJzwg")]
     [Description(@"Received after the servicer's deadline")]
-    ServicerDeadlineMissed,
+    ServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Date is not a business day

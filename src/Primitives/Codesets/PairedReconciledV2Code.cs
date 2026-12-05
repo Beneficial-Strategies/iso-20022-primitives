@@ -24,7 +24,7 @@ public enum PairedReconciledV2Code
     [EnumMember(Value = "RECO")]
     [IsoId("_YsCg2Zh8EeumhIk_Pv20Lg")]
     [Description(@"Both loan and collateral matched.")]
-    Reconciled,
+    Reconciled = 1,
 
     /// <summary>
     /// Loan is paired, but not reconciled.

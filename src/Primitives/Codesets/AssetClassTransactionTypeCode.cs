@@ -24,7 +24,7 @@ public enum AssetClassTransactionTypeCode
     [EnumMember(Value = "FUTR")]
     [IsoId("_r5UUkNDSEeSv_Pll20DdbA")]
     [Description(@"Futures.")]
-    Futures,
+    Futures = 1,
 
     /// <summary>
     /// Options.

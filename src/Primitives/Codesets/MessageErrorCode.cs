@@ -24,7 +24,7 @@ public enum MessageErrorCode
     [EnumMember(Value = "OTHN")]
     [IsoId("_iwO2n_GuEeiGNursv3uE_g")]
     [Description(@"Other reason defined at national level to reject a message.")]
-    OtherNational,
+    OtherNational = 1,
 
     /// <summary>
     /// Other reason to reject a message defined at private level.

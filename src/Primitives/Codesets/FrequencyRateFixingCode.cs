@@ -27,7 +27,7 @@ public enum FrequencyRateFixingCode
     [EnumMember(Value = "OVNG")]
     [IsoId("_IeNDkI9MEeqMo4JxiuZGSw")]
     [Description(@"Daily fixing according to the tenor of the index.")]
-    Overnight,
+    Overnight = 1,
 
     /// <summary>
     /// Periodic fixing of the rate in line with   (according to) the Tenor of the rate.

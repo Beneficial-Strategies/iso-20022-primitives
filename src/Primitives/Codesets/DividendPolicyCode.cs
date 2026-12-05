@@ -24,7 +24,7 @@ public enum DividendPolicyCode
     [EnumMember(Value = "DACR")]
     [IsoId("_axET4tp-Ed-ak6NoX_4Aeg_1318003656")]
     [Description(@"Dividend is paid daily and can be accrued.")]
-    DailyAccruingDividend,
+    DailyAccruingDividend = 1,
 
     /// <summary>
     /// Dividend is paid in cash.

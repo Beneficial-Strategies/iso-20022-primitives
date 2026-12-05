@@ -106,8 +106,7 @@ public enum CorporateActionEventStage1Code
     [Description(
         @"Original call amount is reduced by the agent. The original announcement is cancelled and a new original lottery is issued."
     )]
-    PartialReversalLotteryNotification =
-        CorporateActionEventStageCode.PartialReversalLotteryNotification, // same ordinal as derivation source for type conversions
+    PartialReversalLotteryNotification = CorporateActionEventStageCode.PartialReversalLotteryNotification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Original and or supplemental lottery details have changed and the lottery is being cancelled.
@@ -118,6 +117,5 @@ public enum CorporateActionEventStage1Code
     [Description(
         @"Original and or supplemental lottery details have changed and the lottery is being cancelled."
     )]
-    RescissionReversalLotteryNotification =
-        CorporateActionEventStageCode.RescissionReversalLotteryNotification, // same ordinal as derivation source for type conversions
+    RescissionReversalLotteryNotification = CorporateActionEventStageCode.RescissionReversalLotteryNotification, // same ordinal as derivation source for type conversions
 }

@@ -24,7 +24,7 @@ public enum ProvidedCode
     [EnumMember(Value = "PROV")]
     [IsoId("_EOnjEBKFEeKj15WxqwlXPw")]
     [Description(@"Provided.")]
-    Provided,
+    Provided = 1,
 
     /// <summary>
     /// Not provided.

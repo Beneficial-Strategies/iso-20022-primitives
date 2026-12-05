@@ -28,7 +28,7 @@ public enum PaymentInstrumentCode
     [Description(
         @"Direct debit instruction in which the debtor and the creditor are financial institutions."
     )]
-    BankDebitTransfer,
+    BankDebitTransfer = 1,
 
     /// <summary>
     /// Funds transfer in which the debtor and the creditor are financial institutions.

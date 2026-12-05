@@ -24,7 +24,7 @@ public enum MarketType9Code
     /// Encoded/decoded by serializers as &quot;FUND&quot;.
     /// </summary>
     [EnumMember(Value = "FUND")]
-    [IsoId("")]
+    [IsoId("_N8OmgYVYEe-Pv9KR9bv9IA")]
     [Description(@"The place is a fund (transfer agent, fund itself, etc.).")]
     Fund = MarketTypeCode.Fund, // same ordinal as derivation source for type conversions
 
@@ -33,25 +33,16 @@ public enum MarketType9Code
     /// Encoded/decoded by serializers as &quot;LMAR&quot;.
     /// </summary>
     [EnumMember(Value = "LMAR")]
-    [IsoId("")]
+    [IsoId("_N8Omg4VYEe-Pv9KR9bv9IA")]
     [Description(@"The place is a local market.")]
     LocalMarket = MarketTypeCode.LocalMarket, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Source of price quotation is a smart contract automated pricing system.
-    /// Encoded/decoded by serializers as &quot;SCAS&quot;.
-    /// </summary>
-    [EnumMember(Value = "SCAS")]
-    [IsoId("")]
-    [Description(@"Source of price quotation is a smart contract automated pricing system.")]
-    SmartContractAutomatedPricingSystem = MarketTypeCode.SmartContractAutomatedPricingSystem, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The place is theoretical.
     /// Encoded/decoded by serializers as &quot;THEO&quot;.
     /// </summary>
     [EnumMember(Value = "THEO")]
-    [IsoId("")]
+    [IsoId("_N8OmhYVYEe-Pv9KR9bv9IA")]
     [Description(@"The place is theoretical.")]
     Theoretical = MarketTypeCode.Theoretical, // same ordinal as derivation source for type conversions
 
@@ -60,7 +51,16 @@ public enum MarketType9Code
     /// Encoded/decoded by serializers as &quot;VEND&quot;.
     /// </summary>
     [EnumMember(Value = "VEND")]
-    [IsoId("")]
+    [IsoId("_N8Omh4VYEe-Pv9KR9bv9IA")]
     [Description(@"The place is a vendor.")]
     Vendor = MarketTypeCode.Vendor, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Source of price quotation is a smart contract automated pricing system.
+    /// Encoded/decoded by serializers as &quot;SCAS&quot;.
+    /// </summary>
+    [EnumMember(Value = "SCAS")]
+    [IsoId("_QXyqAYVYEe-Pv9KR9bv9IA")]
+    [Description(@"Source of price quotation is a smart contract automated pricing system.")]
+    SmartContractAutomatedPricingSystem = MarketTypeCode.SmartContractAutomatedPricingSystem, // same ordinal as derivation source for type conversions
 }

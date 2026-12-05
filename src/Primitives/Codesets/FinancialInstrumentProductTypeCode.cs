@@ -26,7 +26,7 @@ public enum FinancialInstrumentProductTypeCode
     [Description(
         @"Business loan, usually fixed or variable, for an extended term of up to 10 years. A term loan generally provides an agreed upon payment schedule with the amounts paid not able to be re-borrowed."
     )]
-    TermLoan,
+    TermLoan = 1,
 
     /// <summary>
     /// Loan that allows the borrower to borrow, repay and re-borrow, as needed over the life of the loan facility.

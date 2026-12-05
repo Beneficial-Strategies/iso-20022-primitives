@@ -24,7 +24,7 @@ public enum AttributeTypeCode
     [EnumMember(Value = "CNAT")]
     [IsoId("_TVyU5wEcEeCQm6a_G2yO_w_1569239356")]
     [Description(@"Common name of the attribute (ASN.1 Object Identifier: id-at-commonName).")]
-    CommonName,
+    CommonName = 1,
 
     /// <summary>
     /// Locality of the attribute (ASN.1 Object Identifier: id-at-localityName).

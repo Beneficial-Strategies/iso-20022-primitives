@@ -26,7 +26,7 @@ public enum LegalFrameworkCode
     [Description(
         @"Relates to the French legal framework for repos, that is, relates to a ""Pension Livrée""."
     )]
-    PensionLivree,
+    PensionLivree = 1,
 
     /// <summary>
     /// Relates to the European legal framework for alternative investment fund.

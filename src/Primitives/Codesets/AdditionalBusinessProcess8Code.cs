@@ -20,7 +20,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum AdditionalBusinessProcess8Code
 {
     /// <summary>
-    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV//CONS).
+    /// Relates to a consent within a corporate action event other than a Consent event (: 22F:: CAEV
     /// Encoded/decoded by serializers as &quot;CONS&quot;.
     /// </summary>
     [EnumMember(Value = "CONS")]

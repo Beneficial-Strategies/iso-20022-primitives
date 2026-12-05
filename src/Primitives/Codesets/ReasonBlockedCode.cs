@@ -23,7 +23,7 @@ public enum ReasonBlockedCode
     [EnumMember(Value = "BKRP")]
     [IsoId("_cbdYMC15EeKmpfjBm48yhA_-383720373")]
     [Description(@"Account is part of a bankruptcy action.")]
-    Bankruptcy,
+    Bankruptcy = 1,
 
     /// <summary>
     /// Account has been given as a warranty.

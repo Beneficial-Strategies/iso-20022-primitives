@@ -30,7 +30,7 @@ public enum ConditionallyAcceptedStatusReasonCode
     [Description(
         @"Order is accepted for further processing but the execution of the order is pending until there is enough cash in the account to pay the subscription."
     )]
-    AwaitingMoney,
+    AwaitingMoney = 1,
 
     /// <summary>
     /// Order is accepted for further processing but the execution of the order is pending until there are enough funds in the account to complete it.

@@ -24,7 +24,7 @@ public enum TransactionActivityCode
     [EnumMember(Value = "BOLE")]
     [IsoId("_YrP259p-Ed-ak6NoX_4Aeg_-330582251")]
     [Description(@"Transaction relates to lending/borrowing.")]
-    BorrowingLendingActivity,
+    BorrowingLendingActivity = 1,
 
     /// <summary>
     /// Transaction relates to a market claim following a corporate action.

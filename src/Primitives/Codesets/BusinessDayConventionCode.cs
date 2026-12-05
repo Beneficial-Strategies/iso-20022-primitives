@@ -25,7 +25,7 @@ public enum BusinessDayConventionCode
     [EnumMember(Value = "FWNG")]
     [IsoId("_bVR0MNp-Ed-ak6NoX_4Aeg_627416390")]
     [Description(@"The date will be the first following day that is a business day.")]
-    Following,
+    Following = 1,
 
     /// <summary>
     /// The date will be the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a business day.

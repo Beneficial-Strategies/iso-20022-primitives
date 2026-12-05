@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_yhZnkIogEeSirOZJBRz_nA")]
 [Description(@"Describes the type of withdrawal selected by the customer.")]
-[DerivedFrom(typeof(ATMServiceTypeCode))]
+[DerivedFrom(typeof(ATMServiceTypeV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMServiceType1Code>))]
 public enum ATMServiceType1Code
 {
@@ -24,7 +24,7 @@ public enum ATMServiceType1Code
     [EnumMember(Value = "CHSN")]
     [IsoId("_1VkYUYogEeSirOZJBRz_nA")]
     [Description(@"Amount and notes values are chosen by the customer.")]
-    ChosenWithdrawal = ATMServiceTypeCode.ChosenWithdrawal, // same ordinal as derivation source for type conversions
+    ChosenWithdrawal = ATMServiceTypeV2Code.ChosenWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message.
@@ -35,7 +35,7 @@ public enum ATMServiceType1Code
     [Description(
         @"Withdrawal transaction was pre-authorised by another channel, for instance a mobile. The amount could be absent from the withdrawal request message."
     )]
-    PreAuthorisedWithdrawal = ATMServiceTypeCode.PreAuthorisedWithdrawal, // same ordinal as derivation source for type conversions
+    PreAuthorisedWithdrawal = ATMServiceTypeV2Code.PreAuthorisedWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Amount and notes Values are pre-defined by the customer profile.
@@ -44,7 +44,7 @@ public enum ATMServiceType1Code
     [EnumMember(Value = "PRFL")]
     [IsoId("_1gFmQYogEeSirOZJBRz_nA")]
     [Description(@"Amount and notes Values are pre-defined by the customer profile.")]
-    ProfileWithdrawal = ATMServiceTypeCode.ProfileWithdrawal, // same ordinal as derivation source for type conversions
+    ProfileWithdrawal = ATMServiceTypeV2Code.ProfileWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Standard withdrawal of items.
@@ -53,7 +53,7 @@ public enum ATMServiceType1Code
     [EnumMember(Value = "STDR")]
     [IsoId("_1mPRkYogEeSirOZJBRz_nA")]
     [Description(@"Standard withdrawal of items.")]
-    StandardWithdrawal = ATMServiceTypeCode.StandardWithdrawal, // same ordinal as derivation source for type conversions
+    StandardWithdrawal = ATMServiceTypeV2Code.StandardWithdrawal, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Withdrawal authorised by a supervisor.
@@ -62,5 +62,5 @@ public enum ATMServiceType1Code
     [EnumMember(Value = "SPRV")]
     [IsoId("_1rPtYYogEeSirOZJBRz_nA")]
     [Description(@"Withdrawal authorised by a supervisor.")]
-    SupervisedWithdrawal = ATMServiceTypeCode.SupervisedWithdrawal, // same ordinal as derivation source for type conversions
+    SupervisedWithdrawal = ATMServiceTypeV2Code.SupervisedWithdrawal, // same ordinal as derivation source for type conversions
 }

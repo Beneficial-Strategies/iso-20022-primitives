@@ -13,26 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TWrsygEcEeCQm6a_G2yO_w_-1624727429")]
 [Description(@"Category of data set to transfer.")]
-[Derivations(
-    typeof(DataSetCategory3Code),
-    typeof(DataSetCategory6Code),
-    typeof(DataSetCategory14Code),
-    typeof(DataSetCategory2Code),
-    typeof(DataSetCategory15Code),
-    typeof(DataSetCategory16Code),
-    typeof(DataSetCategory13Code),
-    typeof(DataSetCategory5Code),
-    typeof(DataSetCategory4Code),
-    typeof(DataSetCategory9Code),
-    typeof(DataSetCategory17Code),
-    typeof(DataSetCategory11Code),
-    typeof(DataSetCategory1Code),
-    typeof(DataSetCategory18Code),
-    typeof(DataSetCategory7Code),
-    typeof(DataSetCategory10Code),
-    typeof(DataSetCategory12Code),
-    typeof(DataSetCategory8Code)
-)]
+[Derivations(typeof(DataSetCategory10Code), typeof(DataSetCategory11Code), typeof(DataSetCategory12Code), typeof(DataSetCategory13Code), typeof(DataSetCategory14Code), typeof(DataSetCategory15Code), typeof(DataSetCategory16Code), typeof(DataSetCategory17Code), typeof(DataSetCategory18Code), typeof(DataSetCategory19Code), typeof(DataSetCategory1Code), typeof(DataSetCategory20Code), typeof(DataSetCategory2Code), typeof(DataSetCategory3Code), typeof(DataSetCategory4Code), typeof(DataSetCategory5Code), typeof(DataSetCategory6Code), typeof(DataSetCategory7Code), typeof(DataSetCategory8Code), typeof(DataSetCategory9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<DataSetCategoryCode>))]
 public enum DataSetCategoryCode
 {
@@ -43,7 +24,7 @@ public enum DataSetCategoryCode
     [EnumMember(Value = "SWPK")]
     [IsoId("_TWrsywEcEeCQm6a_G2yO_w_890065487")]
     [Description(@"Software module.")]
-    SoftwareModule,
+    SoftwareModule = 1,
 
     /// <summary>
     /// Point of interaction parameters defined by the manufacturer for instance the PIN verification capabilities.
@@ -411,4 +392,22 @@ public enum DataSetCategoryCode
         @"Service Provider specific parameters for the point of interaction (POI) system."
     )]
     ServiceProviderParameters,
+
+    /// <summary>
+    /// Package (e.g. software library) related to a POIComponent or the POI System.
+    /// Encoded/decoded by serializers as &quot;TPKG&quot;.
+    /// </summary>
+    [EnumMember(Value = "TPKG")]
+    [IsoId("_a0_-MI8PEe6r6f2NSkdeiA")]
+    [Description(@"Package (e.g. software library) related to a POIComponent or the POI System.")]
+    TerminalPackages,
+
+    /// <summary>
+    /// Probe used to monitor a feature on the POI.
+    /// Encoded/decoded by serializers as &quot;PROB&quot;.
+    /// </summary>
+    [EnumMember(Value = "PROB")]
+    [IsoId("_RKmrUJwzEe--557UVrMuSQ")]
+    [Description(@"Probe used to monitor a feature on the POI.")]
+    Probe,
 }

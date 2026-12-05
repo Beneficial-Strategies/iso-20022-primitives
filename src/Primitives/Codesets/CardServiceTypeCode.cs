@@ -13,13 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_l0Ao8Hu8EeSLmfFG0DG7zQ")]
 [Description(@"Type of administrative service.")]
-[Derivations(
-    typeof(CardServiceType2Code),
-    typeof(CardServiceType4Code),
-    typeof(CardServiceType3Code),
-    typeof(CardServiceType1Code),
-    typeof(CardServiceType5Code)
-)]
+[Derivations(typeof(CardServiceType1Code), typeof(CardServiceType2Code), typeof(CardServiceType3Code), typeof(CardServiceType4Code), typeof(CardServiceType5Code), typeof(CardServiceType6Code), typeof(CardServiceType7Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardServiceTypeCode>))]
 public enum CardServiceTypeCode
 {
@@ -30,7 +24,7 @@ public enum CardServiceTypeCode
     [EnumMember(Value = "PART")]
     [IsoId("_pMYS8Hu8EeSLmfFG0DG7zQ")]
     [Description(@"Partial reconciliation of the day.")]
-    CheckPoint,
+    CheckPoint = 1,
 
     /// <summary>
     /// Final reconciliation.

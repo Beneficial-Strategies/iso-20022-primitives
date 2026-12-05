@@ -26,7 +26,7 @@ public enum RestrictionReferenceCode
     [Description(
         @"Addition of a securities restriction reference representing a securities sub-position to be utilised within the settlement instruction for the delivery or receipt of securities."
     )]
-    AddSecuritiesRestrictionReference,
+    AddSecuritiesRestrictionReference = 1,
 
     /// <summary>
     /// Removal of a securities restriction reference, already present within the settlement instruction, representing a securities sub-position to be utilised within the settlement instruction for the delivery or receipt of securities.

@@ -22,7 +22,7 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;ASVO&quot;.
     /// </summary>
     [EnumMember(Value = "ASVO")]
-    [IsoId("")]
+    [IsoId("_bY6GYWHGEe6yt_d72zQZeQ")]
     [Description(@"Option is offered by the account servicer only.")]
     AccountServicerOption = OptionFeaturesCode.AccountServicerOption, // same ordinal as derivation source for type conversions
 
@@ -31,27 +31,16 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;BOIS&quot;.
     /// </summary>
     [EnumMember(Value = "BOIS")]
-    [IsoId("")]
+    [IsoId("_bY6GY2HGEe6yt_d72zQZeQ")]
     [Description(@"Indicates that the holder needs to instruct at beneficiary owner level only.")]
     BeneficiaryOwnerInstruction = OptionFeaturesCode.BeneficiaryOwnerInstruction, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Option applicability is not subject to the account owner decision but depends on the terms defined by the issuer, for example in the case of equity linked notes or warrants.
-    /// Encoded/decoded by serializers as &quot;CAOS&quot;.
-    /// </summary>
-    [EnumMember(Value = "CAOS")]
-    [IsoId("")]
-    [Description(
-        @"Option applicability is not subject to the account owner decision but depends on the terms defined by the issuer, for example in the case of equity linked notes or warrants."
-    )]
-    OptionApplicability = OptionFeaturesCode.OptionApplicability, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Feature whereby the holder can elect to place a condition on the acceptance of the option.
     /// Encoded/decoded by serializers as &quot;COND&quot;.
     /// </summary>
     [EnumMember(Value = "COND")]
-    [IsoId("")]
+    [IsoId("_bY6GZWHGEe6yt_d72zQZeQ")]
     [Description(
         @"Feature whereby the holder can elect to place a condition on the acceptance of the option."
     )]
@@ -62,7 +51,7 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;MAXC&quot;.
     /// </summary>
     [EnumMember(Value = "MAXC")]
-    [IsoId("")]
+    [IsoId("_bY6GZ2HGEe6yt_d72zQZeQ")]
     [Description(
         @"Maximum cash option, may be subject to scaling, as such you may receive a combination of cash and securities outturn."
     )]
@@ -73,7 +62,7 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;MAXS&quot;.
     /// </summary>
     [EnumMember(Value = "MAXS")]
-    [IsoId("")]
+    [IsoId("_bY6GaWHGEe6yt_d72zQZeQ")]
     [Description(
         @"Maximum stock option, may be subject to scaling, as such you may receive a combination of securities and cash outturn."
     )]
@@ -84,7 +73,7 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;NOSE&quot;.
     /// </summary>
     [EnumMember(Value = "NOSE")]
-    [IsoId("")]
+    [IsoId("_bY6Ga2HGEe6yt_d72zQZeQ")]
     [Description(
         @"Feature whereby the holder must elect directly to the issuer's agent (issuer only supported option)."
     )]
@@ -95,16 +84,27 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;OPLF&quot;.
     /// </summary>
     [EnumMember(Value = "OPLF")]
-    [IsoId("")]
+    [IsoId("_bY6GbWHGEe6yt_d72zQZeQ")]
     [Description(@"Tender or exchange with the odd lot preference.")]
     OddLotPreference = OptionFeaturesCode.OddLotPreference, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Option applicability is not subject to the account owner decision but depends on the terms defined by the issuer, for example in the case of equity linked notes or warrants.
+    /// Encoded/decoded by serializers as &quot;CAOS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CAOS")]
+    [IsoId("_bY6Gb2HGEe6yt_d72zQZeQ")]
+    [Description(
+        @"Option applicability is not subject to the account owner decision but depends on the terms defined by the issuer, for example in the case of equity linked notes or warrants."
+    )]
+    OptionApplicability = OptionFeaturesCode.OptionApplicability, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Indicates the previously sent instructions becomes invalid. This is only applicable after a market deadline extension.
     /// Encoded/decoded by serializers as &quot;PINS&quot;.
     /// </summary>
     [EnumMember(Value = "PINS")]
-    [IsoId("")]
+    [IsoId("_bY6GcWHGEe6yt_d72zQZeQ")]
     [Description(
         @"Indicates the previously sent instructions becomes invalid. This is only applicable after a market deadline extension."
     )]
@@ -115,27 +115,47 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;PROR&quot;.
     /// </summary>
     [EnumMember(Value = "PROR")]
-    [IsoId("")]
+    [IsoId("_bY6Gc2HGEe6yt_d72zQZeQ")]
     [Description(
         @"Feature whereby the option can be subject to pro ration in case, for example, of over-subscription."
     )]
     Proration = OptionFeaturesCode.Proration, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Reduced withholding tax rate applies to the option.
+    /// Encoded/decoded by serializers as &quot;VVPR&quot;.
+    /// </summary>
+    [EnumMember(Value = "VVPR")]
+    [IsoId("_bY6GdWHGEe6yt_d72zQZeQ")]
+    [Description(@"Reduced withholding tax rate applies to the option.")]
+    ReducedWithholdingTax = OptionFeaturesCode.ReducedWithholdingTax, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Feature whereby the holder should only instruct a cash amount.
     /// Encoded/decoded by serializers as &quot;QCAS&quot;.
     /// </summary>
     [EnumMember(Value = "QCAS")]
-    [IsoId("")]
+    [IsoId("_bY6Gd2HGEe6yt_d72zQZeQ")]
     [Description(@"Feature whereby the holder should only instruct a cash amount.")]
     InstructCashAmount = OptionFeaturesCode.InstructCashAmount, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Indicates usage of a reference number to identify an investor or a shareholder with the issuer or the registration provider (for instance allocation code).
+    /// Encoded/decoded by serializers as &quot;SHAR&quot;.
+    /// </summary>
+    [EnumMember(Value = "SHAR")]
+    [IsoId("_bY6GeWHGEe6yt_d72zQZeQ")]
+    [Description(
+        @"Indicates usage of a reference number to identify an investor or a shareholder with the issuer or the registration provider (for instance allocation code)."
+    )]
+    ShareholderNumber = OptionFeaturesCode.ShareholderNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Gross dividend is reinvested.
     /// Encoded/decoded by serializers as &quot;RGRS&quot;.
     /// </summary>
     [EnumMember(Value = "RGRS")]
-    [IsoId("")]
+    [IsoId("_N81tYWHHEe6yt_d72zQZeQ")]
     [Description(@"Gross dividend is reinvested.")]
     GrossDividendReinvestment = OptionFeaturesCode.GrossDividendReinvestment, // same ordinal as derivation source for type conversions
 
@@ -144,27 +164,7 @@ public enum OptionFeatures13Code
     /// Encoded/decoded by serializers as &quot;RNET&quot;.
     /// </summary>
     [EnumMember(Value = "RNET")]
-    [IsoId("")]
+    [IsoId("_OT6JkWHHEe6yt_d72zQZeQ")]
     [Description(@"Dividend reinvestment is processed net of withholding tax.")]
     NetDividendReinvestment = OptionFeaturesCode.NetDividendReinvestment, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Indicates usage of a reference number to identify an investor or a shareholder with the issuer or the registration provider (for instance allocation code).
-    /// Encoded/decoded by serializers as &quot;SHAR&quot;.
-    /// </summary>
-    [EnumMember(Value = "SHAR")]
-    [IsoId("")]
-    [Description(
-        @"Indicates usage of a reference number to identify an investor or a shareholder with the issuer or the registration provider (for instance allocation code)."
-    )]
-    ShareholderNumber = OptionFeaturesCode.ShareholderNumber, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Reduced withholding tax rate applies to the option.
-    /// Encoded/decoded by serializers as &quot;VVPR&quot;.
-    /// </summary>
-    [EnumMember(Value = "VVPR")]
-    [IsoId("")]
-    [Description(@"Reduced withholding tax rate applies to the option.")]
-    ReducedWithholdingTax = OptionFeaturesCode.ReducedWithholdingTax, // same ordinal as derivation source for type conversions
 }

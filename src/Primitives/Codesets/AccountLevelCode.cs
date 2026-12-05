@@ -24,7 +24,7 @@ public enum AccountLevelCode
     [EnumMember(Value = "INTM")]
     [IsoId("_6Ukd85qlEeGSON8vddiWzQ_-2115419931")]
     [Description(@"Intermediate level within an account hierarchy.")]
-    Intermediate,
+    Intermediate = 1,
 
     /// <summary>
     /// Highest level within an account hierarchy.

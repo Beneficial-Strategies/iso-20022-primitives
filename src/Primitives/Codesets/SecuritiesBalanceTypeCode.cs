@@ -31,7 +31,7 @@ public enum SecuritiesBalanceTypeCode
     [Description(
         @"Balance of securities that are blocked or frozen. A financial instrument may be unavailable due to external circumstances such as a court order, death of beneficiary or account owner, or bankruptcy."
     )]
-    Blocked,
+    Blocked = 1,
 
     /// <summary>
     /// Balance of securities that have been borrowed from another party.

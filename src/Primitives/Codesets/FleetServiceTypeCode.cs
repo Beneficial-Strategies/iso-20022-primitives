@@ -24,7 +24,7 @@ public enum FleetServiceTypeCode
     [EnumMember(Value = "FLSV")]
     [IsoId("_9zEEJfjUEeiM7KpzmLtmTQ")]
     [Description(@"Full service")]
-    FullService,
+    FullService = 1,
 
     /// <summary>
     /// Self service

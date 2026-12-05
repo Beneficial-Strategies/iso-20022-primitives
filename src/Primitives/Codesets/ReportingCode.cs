@@ -24,7 +24,7 @@ public enum ReportingCode
     [EnumMember(Value = "STEX")]
     [IsoId("_ZTMAp9p-Ed-ak6NoX_4Aeg_1418569257")]
     [Description(@"Trade details are to be reported to a stock exchange.")]
-    StockExchange,
+    StockExchange = 1,
 
     /// <summary>
     /// Trade details are to be reported to a regulatory organisation.

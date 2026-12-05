@@ -296,8 +296,7 @@ public enum InstructionProcessingStatus1Code
     [EnumMember(Value = "SUSP")]
     [IsoId("_aYCI19p-Ed-ak6NoX_4Aeg_1100065721")]
     [Description(@"Trading is suspended by the stock exchange.")]
-    TradingSuspendedByStockExchange =
-        InstructionProcessingStatusCode.TradingSuspendedByStockExchange, // same ordinal as derivation source for type conversions
+    TradingSuspendedByStockExchange = InstructionProcessingStatusCode.TradingSuspendedByStockExchange, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction has been treated (triparty collateral status).

@@ -24,7 +24,7 @@ public enum OrganisationTypeCode
     [EnumMember(Value = "PUBL")]
     [IsoId("_EUp3kCCfEeWJd9HF2tO7BA")]
     [Description(@"Organisation is a public company.")]
-    Public,
+    Public = 1,
 
     /// <summary>
     /// Organisation is a private association.

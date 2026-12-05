@@ -28,7 +28,7 @@ public enum ExternalEmissionAllowanceSubProductTypeCode
     [Description(
         @"Commodity attribute of type emissions allowance CER (Certified Emission Reduction)."
     )]
-    CER,
+    CER = 1,
 
     /// <summary>
     /// Commodity attribute of type emissions allowance ERU (European Reduction Unit).

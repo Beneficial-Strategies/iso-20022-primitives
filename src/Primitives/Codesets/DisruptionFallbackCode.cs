@@ -27,7 +27,7 @@ public enum DisruptionFallbackCode
     [Description(
         @"As per the 1998 FX and Currency Option Definitions published by the International Swaps and Derivatives Association inc., the Emerging Market Traders Association and the Foreign Exchange Committee."
     )]
-    AssignmentOfClaim,
+    AssignmentOfClaim = 1,
 
     /// <summary>
     /// As per the 1998 FX and Currency Option Definitions published by the International Swaps and Derivatives Association inc., the Emerging Market Traders Association and the Foreign Exchange Committee.

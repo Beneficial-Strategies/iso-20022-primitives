@@ -24,7 +24,7 @@ public enum AmountUnitCode
     [EnumMember(Value = "POIN")]
     [IsoId("_bvF9YNtlEeipuvJHTHIw9A")]
     [Description(@"The amount is expressed in point.")]
-    Point,
+    Point = 1,
 
     /// <summary>
     /// The amount is expressed in a monetary value in a currency.

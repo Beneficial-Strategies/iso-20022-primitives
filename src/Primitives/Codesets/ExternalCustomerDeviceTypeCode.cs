@@ -27,7 +27,7 @@ public enum ExternalCustomerDeviceTypeCode
     [EnumMember(Value = "EMBD")]
     [IsoId("_w8ArL41wEfC7DL86GVtK-Q")]
     [Description(@"Payment-enabled component integrated into another device or appliance.")]
-    Embedded,
+    Embedded = 1,
 
     /// <summary>
     /// Console or gaming system that supports in-game or digital purchases.

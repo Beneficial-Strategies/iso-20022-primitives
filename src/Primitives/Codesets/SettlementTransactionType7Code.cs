@@ -206,8 +206,7 @@ public enum SettlementTransactionType7Code
     [EnumMember(Value = "RELE")]
     [IsoId("__xoCQNojEeC60axPepSq7g_713440447")]
     [Description(@"Relates to a release (into/from local) of depository receipt operation.")]
-    DepositoryReceiptReleaseCancellation =
-        SecuritiesTransactionTypeV3Code.DepositoryReceiptReleaseCancellation, // same ordinal as derivation source for type conversions
+    DepositoryReceiptReleaseCancellation = SecuritiesTransactionTypeV3Code.DepositoryReceiptReleaseCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Relates to a repurchase agreement transaction.

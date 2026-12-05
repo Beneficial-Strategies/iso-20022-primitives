@@ -28,7 +28,7 @@ public enum ExternalDocumentLineTypeCode
     [Description(
         @"Line item reference is an additional product identification assigned by the manufacturer."
     )]
-    AdditionalProductIdentificationAssignedByTheManufacturer,
+    AdditionalProductIdentificationAssignedByTheManufacturer = 1,
 
     /// <summary>
     /// Line item reference is an alternate International Standard Book Number (ISBN).

@@ -20,25 +20,21 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum InformationQualifyCode
 {
     /// <summary>
-    /// The information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.
+    /// Information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.
     /// Encoded/decoded by serializers as &quot;STAT&quot;.
     /// </summary>
     [EnumMember(Value = "STAT")]
     [IsoId("_7GdBANuVEeiB5uLfkg9ZJA")]
-    [Description(
-        @"The information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer."
-    )]
-    Status,
+    [Description(@"Information is a new state on which the message sender is entering. For instance, during a payment, the POI could display to the Cashier that POI request an authorisation to the host acquirer.")]
+    Status = 1,
 
     /// <summary>
-    /// The information is related to an error situation occurring on the message sender.
+    /// Information is related to an error situation occurring on the message sender.
     /// Encoded/decoded by serializers as &quot;ERRO&quot;.
     /// </summary>
     [EnumMember(Value = "ERRO")]
     [IsoId("__aCWENuVEeiB5uLfkg9ZJA")]
-    [Description(
-        @"The information is related to an error situation occurring on the message sender."
-    )]
+    [Description(@"Information is related to an error situation occurring on the message sender.")]
     Error,
 
     /// <summary>

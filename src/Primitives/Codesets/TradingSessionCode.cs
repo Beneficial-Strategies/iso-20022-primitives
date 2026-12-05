@@ -26,7 +26,7 @@ public enum TradingSessionCode
     [Description(
         @"Orders that are traded in regularly occuring auctions: orders are accumulated and executed on basis of defined algorithms."
     )]
-    Auction,
+    Auction = 1,
 
     /// <summary>
     /// Trading process where orders are executed directly against each others as they hit the marketplace.

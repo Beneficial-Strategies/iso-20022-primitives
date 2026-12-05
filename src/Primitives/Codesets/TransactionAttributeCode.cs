@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_vCRBUBYfEeiXa46FI4OtcQ")]
 [Description(@"Attribute related to the transaction")]
-[Derivations(typeof(TransactionAttribute1Code), typeof(TransactionAttribute2Code))]
+[Derivations(typeof(TransactionAttribute1Code), typeof(TransactionAttribute2Code), typeof(TransactionAttribute3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TransactionAttributeCode>))]
 public enum TransactionAttributeCode
 {
@@ -24,7 +24,7 @@ public enum TransactionAttributeCode
     [EnumMember(Value = "RCPT")]
     [IsoId("_1wqzABYfEeiXa46FI4OtcQ")]
     [Description(@"An occurrence of a recurring payment..")]
-    RecurringPayment,
+    RecurringPayment = 1,
 
     /// <summary>
     /// Payment is an instalment one.

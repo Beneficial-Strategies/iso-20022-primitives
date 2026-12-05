@@ -24,7 +24,7 @@ public enum ResponseModeCode
     [EnumMember(Value = "NREQ")]
     [IsoId("_BRnwQN6rEeiwsev40qZGEQ")]
     [Description(@"The Message Response is not required, except in case of error.")]
-    NotRequired,
+    NotRequired = 1,
 
     /// <summary>
     /// The Message Response is immediate, after taking into account the request.

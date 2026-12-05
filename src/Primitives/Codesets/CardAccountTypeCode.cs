@@ -28,7 +28,7 @@ public enum CardAccountTypeCode
     [EnumMember(Value = "DFLT")]
     [IsoId("_TV8F7QEcEeCQm6a_G2yO_w_-1096315740")]
     [Description(@"Default account.")]
-    Default,
+    Default = 1,
 
     /// <summary>
     /// Savings account.

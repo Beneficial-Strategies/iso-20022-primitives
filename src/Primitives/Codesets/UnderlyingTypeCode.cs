@@ -23,7 +23,7 @@ public enum UnderlyingTypeCode
     [EnumMember(Value = "EQUI")]
     [IsoId("_Y2IRNtp-Ed-ak6NoX_4Aeg_-1988802884")]
     [Description(@"The underlying is an equity.")]
-    Equity,
+    Equity = 1,
 
     /// <summary>
     /// The underlying is an index.

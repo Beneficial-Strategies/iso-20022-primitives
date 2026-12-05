@@ -24,7 +24,7 @@ public enum AccountChoiceMethodCode
     [EnumMember(Value = "ACSL")]
     [IsoId("_L62-QHs7EeSTS7uHCe8FPQ")]
     [Description(@"Account selected in an account list.")]
-    AccountSelected,
+    AccountSelected = 1,
 
     /// <summary>
     /// Account identification is entered by the customer.

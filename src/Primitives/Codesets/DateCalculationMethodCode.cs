@@ -26,7 +26,7 @@ public enum DateCalculationMethodCode
     [EnumMember(Value = "FIFO")]
     [IsoId("_oGUJ51SUEempisJfoIfvvQ")]
     [Description(@"First in, first out. ")]
-    Fifo,
+    Fifo = 1,
 
     /// <summary>
     /// Last in, first out.

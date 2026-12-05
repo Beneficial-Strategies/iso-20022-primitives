@@ -24,7 +24,7 @@ public enum ConsolidationTypeCode
     [EnumMember(Value = "GENL")]
     [IsoId("_mJEkwCDVEeWCLu74WLgP4w")]
     [Description(@"Consolidation is general.")]
-    General,
+    General = 1,
 
     /// <summary>
     /// Consolidation is at the level of the participant.

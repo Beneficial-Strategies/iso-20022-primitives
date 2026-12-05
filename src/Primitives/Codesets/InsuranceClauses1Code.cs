@@ -138,6 +138,5 @@ public enum InsuranceClauses1Code
     [Description(
         @"Institute Radioactive Contamination Exclusion Clause (standard policy wordings issued by the Institute of London Underwriters or the American Institute of Marine Underwriters)."
     )]
-    InstituteRadioactiveContaminationExclusionClause =
-        InsuranceClausesCode.InstituteRadioactiveContaminationExclusionClause, // same ordinal as derivation source for type conversions
+    InstituteRadioactiveContaminationExclusionClause = InsuranceClausesCode.InstituteRadioactiveContaminationExclusionClause, // same ordinal as derivation source for type conversions
 }

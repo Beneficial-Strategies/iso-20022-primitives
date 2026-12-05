@@ -24,7 +24,7 @@ public enum LockStatusCode
     [EnumMember(Value = "LOCK")]
     [IsoId("_fvXfoGjMEeiRg5NzP0jkQg")]
     [Description(@"Party has been locked for operations.")]
-    Locked,
+    Locked = 1,
 
     /// <summary>
     /// Party is ready for operations.

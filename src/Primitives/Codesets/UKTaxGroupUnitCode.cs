@@ -26,7 +26,7 @@ public enum UKTaxGroupUnitCode
     [EnumMember(Value = "GRP1")]
     [IsoId("_Yzcwpdp-Ed-ak6NoX_4Aeg_2015540551")]
     [Description(@"The units that were purchased prior to the last ex-div date.")]
-    Group1,
+    Group1 = 1,
 
     /// <summary>
     /// The units that were purchased since the ex-div date, and that benefit from the tax exemption.

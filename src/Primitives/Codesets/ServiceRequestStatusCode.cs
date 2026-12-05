@@ -18,31 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum ServiceRequestStatusCode
 {
     /// <summary>
-    /// Authentication, syntactical and semantical validation are successful.
-    /// Encoded/decoded by serializers as &quot;ACTC&quot;.
-    /// </summary>
-    [EnumMember(Value = "ACTC")]
-    [IsoId("_eXhhefF5EemQ7oqCO5NTQw")]
-    [Description(@"Authentication, syntactical and semantical validation are successful.")]
-    AcceptedTechnicalValidation,
-
-    /// <summary>
     /// Service request has been rejected.
     /// Encoded/decoded by serializers as &quot;RJCT&quot;.
     /// </summary>
     [EnumMember(Value = "RJCT")]
     [IsoId("_eXhhgfF5EemQ7oqCO5NTQw")]
     [Description(@"Service request has been rejected.")]
-    Rejected,
-
-    /// <summary>
-    /// Service request is pending.
-    /// Encoded/decoded by serializers as &quot;PDNG&quot;.
-    /// </summary>
-    [EnumMember(Value = "PDNG")]
-    [IsoId("_eXhhc_F5EemQ7oqCO5NTQw")]
-    [Description(@"Service request is pending.")]
-    Pending,
+    Rejected = 1,
 
     /// <summary>
     /// Service request is accepted.

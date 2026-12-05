@@ -20,20 +20,20 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum AssessmentOfValueRequiredUnderCOLLUKTypeCode
 {
     /// <summary>
-    /// Assessement of value is not required.
-    /// Encoded/decoded by serializers as &quot;NSCO&quot;.
-    /// </summary>
-    [EnumMember(Value = "NSCO")]
-    [IsoId("")]
-    [Description(@"Assessement of value is not required.")]
-    No,
-
-    /// <summary>
     /// Assessement of value is required.
     /// Encoded/decoded by serializers as &quot;YSCO&quot;.
     /// </summary>
     [EnumMember(Value = "YSCO")]
-    [IsoId("")]
+    [IsoId("_2TM08CuUEe6GGqp7D_oKtA")]
     [Description(@"Assessement of value is required.")]
-    Yes,
+    Yes = 1,
+
+    /// <summary>
+    /// Assessement of value is not required.
+    /// Encoded/decoded by serializers as &quot;NSCO&quot;.
+    /// </summary>
+    [EnumMember(Value = "NSCO")]
+    [IsoId("_4k7nACuUEe6GGqp7D_oKtA")]
+    [Description(@"Assessement of value is not required.")]
+    No,
 }

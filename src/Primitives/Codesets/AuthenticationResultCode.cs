@@ -24,7 +24,7 @@ public enum AuthenticationResultCode
     [EnumMember(Value = "DENY")]
     [IsoId("_pHOwwLABEeah1_v59tW6Rg")]
     [Description(@"The authentication didn’t succeed.")]
-    Denial,
+    Denial = 1,
 
     /// <summary>
     /// The card does not participate in the authentication programme.

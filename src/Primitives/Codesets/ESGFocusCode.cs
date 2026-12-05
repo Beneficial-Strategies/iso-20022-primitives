@@ -24,7 +24,7 @@ public enum ESGFocusCode
     [EnumMember(Value = "ENVR")]
     [IsoId("_3oVl4M2uEeuAE-cYsQdwHQ")]
     [Description(@"Main focus will be environmental.")]
-    Environmental,
+    Environmental = 1,
 
     /// <summary>
     /// Main focus will be social.

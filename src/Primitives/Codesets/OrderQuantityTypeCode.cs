@@ -28,7 +28,7 @@ public enum OrderQuantityTypeCode
     [EnumMember(Value = "UNIT")]
     [IsoId("_aRVD6Np-Ed-ak6NoX_4Aeg_1363215467")]
     [Description(@"Order is placed by unit.")]
-    Unit,
+    Unit = 1,
 
     /// <summary>
     /// Order is placed by amount of money.

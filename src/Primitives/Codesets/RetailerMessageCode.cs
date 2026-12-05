@@ -26,7 +26,7 @@ public enum RetailerMessageCode
     [Description(
         @"Request a financial service like payment, reversal, loyalty, Balance Inquiry, etc."
     )]
-    SaleFinancialServiceRequest,
+    SaleFinancialServiceRequest = 1,
 
     /// <summary>
     /// Response to a financial service request.

@@ -24,7 +24,7 @@ public enum UnrealisedCode
     [EnumMember(Value = "GAIN")]
     [IsoId("_m50OZPNBEeCuA5Tr22BnwA_667402002")]
     [Description(@"Unrealised gain.")]
-    Gain,
+    Gain = 1,
 
     /// <summary>
     /// Unrealised loss.

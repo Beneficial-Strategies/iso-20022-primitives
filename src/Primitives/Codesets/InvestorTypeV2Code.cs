@@ -24,7 +24,7 @@ public enum InvestorTypeV2Code
     [EnumMember(Value = "BOT2")]
     [IsoId("_nezffbVMEeqkjqDuFVh1-A")]
     [Description(@"Investor is both professional and retail.")]
-    BothProfessionalAndRetail,
+    BothProfessionalAndRetail = 1,
 
     /// <summary>
     /// Investor is both professional per se and elective professional.

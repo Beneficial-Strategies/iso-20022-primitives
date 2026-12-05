@@ -26,7 +26,7 @@ public enum MarginCallResponseCode
     [EnumMember(Value = "NVDA")]
     [IsoId("_YdGGIdp-Ed-ak6NoX_4Aeg_-1089065484")]
     [Description(@"Indicates that the margin call request was sent on a non valuation day.")]
-    NonValuationDay,
+    NonValuationDay = 1,
 
     /// <summary>
     /// Indicates that the margin call request was sent after the notification time.

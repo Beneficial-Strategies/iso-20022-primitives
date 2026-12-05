@@ -24,7 +24,7 @@ public enum LinkageTypeCode
     [EnumMember(Value = "LINK")]
     [IsoId("_afCIsdp-Ed-ak6NoX_4Aeg_1642832919")]
     [Description(@"Request is to link the referenced transactions.")]
-    Link,
+    Link = 1,
 
     /// <summary>
     /// Request is to unlink the referenced transactions.

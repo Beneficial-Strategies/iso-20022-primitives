@@ -26,7 +26,7 @@ public enum OwnershipLegalRestrictionsCode
     [Description(
         @"Ownership or transfer of an unregistered security issued, pursuant to US legal restrictions 144A."
     )]
-    USLegal144A,
+    USLegal144A = 1,
 
     /// <summary>
     /// Ownership or transfer of a security that is not subject to restrictions.

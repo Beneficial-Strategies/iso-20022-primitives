@@ -28,7 +28,7 @@ public enum QualifiedDividendTaxCode
     [Description(
         @"Dividend income is potentially qualified (for instance common or preferred stock dividends, income distribution by mutual funds)."
     )]
-    FullyQualified,
+    FullyQualified = 1,
 
     /// <summary>
     /// Part of dividend income is potentially qualified (for instance income form a mutual fund which holds both stocks and bonds).

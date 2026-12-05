@@ -26,7 +26,7 @@ public enum OperationV2Code
     [Description(
         @"Indicates that only when all if all of its elements are valid, the whole expression is valid."
     )]
-    And,
+    And = 1,
 
     /// <summary>
     /// Indicates that when at least one of its elements is valid, the whole expression is valid.

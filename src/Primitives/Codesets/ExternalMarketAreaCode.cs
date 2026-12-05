@@ -28,7 +28,7 @@ public enum ExternalMarketAreaCode
     [EnumMember(Value = "ANYY")]
     [IsoId("_-ctnEPouEe2ClqPWkEN24A")]
     [Description(@"Any market area.")]
-    Any,
+    Any = 1,
 
     /// <summary>
     /// Bank to bank cash movements.

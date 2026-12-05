@@ -26,7 +26,7 @@ public enum ClosedStatusReasonCode
     [Description(
         @"Account is closed, following an instruction from the client, or an authorised party, to close the account."
     )]
-    ClientInstruction,
+    ClientInstruction = 1,
 
     /// <summary>
     /// Account is closed, following an instruction from the account servicer to close the account.

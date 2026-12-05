@@ -24,7 +24,7 @@ public enum BlockedReasonCode
     [EnumMember(Value = "CMMT")]
     [IsoId("_qE3NMBHaEeKVqeHljBM1MQ")]
     [Description(@"Commitment.")]
-    Commitment,
+    Commitment = 1,
 
     /// <summary>
     /// Pledged.

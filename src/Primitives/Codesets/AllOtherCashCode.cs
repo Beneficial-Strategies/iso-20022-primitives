@@ -26,7 +26,7 @@ public enum AllOtherCashCode
     [Description(
         @"Remaining assets in a portfolio not listed for transfer should be liquidated and transferred as cash."
     )]
-    LiquidatedTransferAsCash,
+    LiquidatedTransferAsCash = 1,
 
     /// <summary>
     /// Remaining assets in a portfolio not listed for transfer should not be liquidated and transferred as cash.

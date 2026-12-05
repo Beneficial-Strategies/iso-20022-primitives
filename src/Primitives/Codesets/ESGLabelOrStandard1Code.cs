@@ -105,8 +105,7 @@ public enum ESGLabelOrStandard1Code
     [EnumMember(Value = "J010")]
     [IsoId("_7iW6sdA7EeuSBa1PsnseFg")]
     [Description(@"Kein Verstoss gegen Atomwaffensperrvertrag.")]
-    KeinVerstoßGegenAtomwaffensperrvertrag =
-        ESGLabelOrStandardCode.KeinVerstoßGegenAtomwaffensperrvertrag, // same ordinal as derivation source for type conversions
+    KeinVerstoßGegenAtomwaffensperrvertrag = ESGLabelOrStandardCode.KeinVerstoßGegenAtomwaffensperrvertrag, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// LuxFLAG climate finance label.

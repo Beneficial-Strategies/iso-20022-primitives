@@ -72,15 +72,6 @@ public enum OfficialDocumentType2Code
     IdentityCard = OfficialDocumentTypeCode.IdentityCard, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Interpol-issued travel or related document.
-    /// Encoded/decoded by serializers as &quot;INPO&quot;.
-    /// </summary>
-    [EnumMember(Value = "INPO")]
-    [IsoId("_ENCIP1N7EfC0lMwgjvMClw")]
-    [Description(@"Interpol-issued travel or related document ")]
-    Interpol = OfficialDocumentTypeCode.Interpol, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Internal travel document.
     /// Encoded/decoded by serializers as &quot;INTE&quot;.
     /// </summary>
@@ -88,6 +79,15 @@ public enum OfficialDocumentType2Code
     [IsoId("_ENCIPVN7EfC0lMwgjvMClw")]
     [Description(@"Internal travel document.")]
     Internal = OfficialDocumentTypeCode.Internal, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Interpol-issued travel or related document.
+    /// Encoded/decoded by serializers as &quot;INPO&quot;.
+    /// </summary>
+    [EnumMember(Value = "INPO")]
+    [IsoId("_ENCIP1N7EfC0lMwgjvMClw")]
+    [Description(@"Interpol-issued travel or related document ")]
+    Interpol = OfficialDocumentTypeCode.Interpol, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Emergency travel or related document.
@@ -108,6 +108,15 @@ public enum OfficialDocumentType2Code
     Passport = OfficialDocumentTypeCode.Passport, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Visa issued by a government or related authority.
+    /// Encoded/decoded by serializers as &quot;VISA&quot;.
+    /// </summary>
+    [EnumMember(Value = "VISA")]
+    [IsoId("_ENCISVN7EfC0lMwgjvMClw")]
+    [Description(@"Visa issued by a government or related authority.")]
+    PassportVisa = OfficialDocumentTypeCode.PassportVisa, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Permit.
     /// Encoded/decoded by serializers as &quot;PERM&quot;.
     /// </summary>
@@ -124,13 +133,4 @@ public enum OfficialDocumentType2Code
     [IsoId("_ENCITVN7EfC0lMwgjvMClw")]
     [Description(@"Travel or related document issued to refugees.")]
     Refugee = OfficialDocumentTypeCode.Refugee, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Visa issued by a government or related authority.
-    /// Encoded/decoded by serializers as &quot;VISA&quot;.
-    /// </summary>
-    [EnumMember(Value = "VISA")]
-    [IsoId("_ENCISVN7EfC0lMwgjvMClw")]
-    [Description(@"Visa issued by a government or related authority.")]
-    PassportVisa = OfficialDocumentTypeCode.PassportVisa, // same ordinal as derivation source for type conversions
 }

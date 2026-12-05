@@ -24,7 +24,7 @@ public enum OfficialDocumentTypeCode
     [EnumMember(Value = "ARNU")]
     [IsoId("_ClTHwHhOEee6_vnrijrKgg")]
     [Description(@"Number assigned by a government agency to identify foreign nationals.")]
-    AlienRegistration,
+    AlienRegistration = 1,
 
     /// <summary>
     /// Travel authorisation assigned by a government agency (e.g. ESTA, etc.)

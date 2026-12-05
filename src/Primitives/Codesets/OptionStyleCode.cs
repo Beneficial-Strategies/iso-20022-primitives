@@ -32,7 +32,7 @@ public enum OptionStyleCode
     [EnumMember(Value = "AMER")]
     [IsoId("_aQR7Bdp-Ed-ak6NoX_4Aeg_-1399661738")]
     [Description(@"Option can be exercised before or on expiry date.")]
-    American,
+    American = 1,
 
     /// <summary>
     /// Option that can be exercised on expiry date only.

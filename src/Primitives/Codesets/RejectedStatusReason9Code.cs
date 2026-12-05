@@ -33,8 +33,7 @@ public enum RejectedStatusReason9Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_ZfQtwdp-Ed-ak6NoX_4Aeg_-2115616477")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order reference is a duplicate of a previously received order.

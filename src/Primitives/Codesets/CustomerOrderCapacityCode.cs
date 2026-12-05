@@ -24,7 +24,7 @@ public enum CustomerOrderCapacityCode
     [EnumMember(Value = "OWNE")]
     [IsoId("_axz6xdp-Ed-ak6NoX_4Aeg_335336024")]
     [Description(@"Member trading for their own account.")]
-    MemberOwnAccount,
+    MemberOwnAccount = 1,
 
     /// <summary>
     /// Clearing firm trading for its proprietary account.

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_OiEAwFdJEeeIAMBcVOw01w")]
 [Description(@"Type of settlement report.")]
-[Derivations(typeof(SettlementReportType1Code))]
+[Derivations(typeof(SettlementReportType1Code), typeof(SettlementReportType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<SettlementReportTypeCode>))]
 public enum SettlementReportTypeCode
 {
@@ -24,7 +24,7 @@ public enum SettlementReportTypeCode
     [EnumMember(Value = "FIPO")]
     [IsoId("_cLDmAFdJEeeIAMBcVOw01w")]
     [Description(@"Final settlement position.")]
-    FinalPosition,
+    FinalPosition = 1,
 
     /// <summary>
     /// Interim settlement position.

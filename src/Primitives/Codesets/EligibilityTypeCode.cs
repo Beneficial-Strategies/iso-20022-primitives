@@ -24,7 +24,7 @@ public enum EligibilityTypeCode
     [EnumMember(Value = "SECU")]
     [IsoId("_jBmr4u5NEeCisYr99QEiWA_-356717849")]
     [Description(@"Eligibility applies at securities level.")]
-    Securities,
+    Securities = 1,
 
     /// <summary>
     /// Eligibility applies at the level of issuer CSD.

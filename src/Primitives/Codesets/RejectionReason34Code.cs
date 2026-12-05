@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason why the instruction/cancellation request has a rejected status."
 )]
-[DerivedFrom(typeof(RejectionReasonV2Code))]
+[DerivedFrom(typeof(RejectionReasonV3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RejectionReason34Code>))]
 public enum RejectionReason34Code
 {
@@ -24,65 +24,65 @@ public enum RejectionReason34Code
     /// Encoded/decoded by serializers as &quot;ADEA&quot;.
     /// </summary>
     [EnumMember(Value = "ADEA")]
-    [IsoId("_jWLNtO5NEeCisYr99QEiWA_440385589")]
+    [IsoId("_PeLRwYkuEe64YtiuxmT1NA")]
     [Description(
         @"Transaction/instruction received after the account servicer's specified deadline."
     )]
-    AccountServicerDeadlineMissed = RejectionReasonV2Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
+    AccountServicerDeadlineMissed = RejectionReasonV3Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Received after market deadline.
     /// Encoded/decoded by serializers as &quot;LATE&quot;.
     /// </summary>
     [EnumMember(Value = "LATE")]
-    [IsoId("_jWUXoO5NEeCisYr99QEiWA_-620966370")]
+    [IsoId("_PeLRw4kuEe64YtiuxmT1NA")]
     [Description(@"Received after market deadline.")]
-    MarketDeadlineMissed = RejectionReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
+    MarketDeadlineMissed = RejectionReasonV3Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid cash account.
     /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
     [EnumMember(Value = "CASH")]
-    [IsoId("_jWUXoe5NEeCisYr99QEiWA_-442847698")]
+    [IsoId("_PeLRxYkuEe64YtiuxmT1NA")]
     [Description(@"Unrecognised or invalid cash account.")]
-    CashAccount = RejectionReasonV2Code.CashAccount, // same ordinal as derivation source for type conversions
+    CashAccount = RejectionReasonV3Code.CashAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// More than one instruction match the criteria.
     /// Encoded/decoded by serializers as &quot;NRGM&quot;.
     /// </summary>
     [EnumMember(Value = "NRGM")]
-    [IsoId("_jWUXou5NEeCisYr99QEiWA_-734805436")]
+    [IsoId("_PeLRx4kuEe64YtiuxmT1NA")]
     [Description(@"More than one instruction match the criteria.")]
-    NoMatch = RejectionReasonV2Code.NoMatch, // same ordinal as derivation source for type conversions
+    NoMatch = RejectionReasonV3Code.NoMatch, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction could not be found.
     /// Encoded/decoded by serializers as &quot;NRGN&quot;.
     /// </summary>
     [EnumMember(Value = "NRGN")]
-    [IsoId("_jWUXo-5NEeCisYr99QEiWA_-556686764")]
+    [IsoId("_PeLRyYkuEe64YtiuxmT1NA")]
     [Description(@"Instruction could not be found.")]
-    NotFoundRejection = RejectionReasonV2Code.NotFoundRejection, // same ordinal as derivation source for type conversions
+    NotFoundRejection = RejectionReasonV3Code.NotFoundRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
     [EnumMember(Value = "OTHR")]
-    [IsoId("_jWUXpO5NEeCisYr99QEiWA_-1618038723")]
+    [IsoId("_PeLRy4kuEe64YtiuxmT1NA")]
     [Description(@"Other. See Narrative.")]
-    Other = RejectionReasonV2Code.Other, // same ordinal as derivation source for type conversions
+    Other = RejectionReasonV3Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has a reference identical to another previously received instruction.
     /// Encoded/decoded by serializers as &quot;REFE&quot;.
     /// </summary>
     [EnumMember(Value = "REFE")]
-    [IsoId("_jWeIoO5NEeCisYr99QEiWA_-1731877789")]
+    [IsoId("_PeLRzYkuEe64YtiuxmT1NA")]
     [Description(
         @"Instruction has a reference identical to another previously received instruction."
     )]
-    ReferenceRejection = RejectionReasonV2Code.ReferenceRejection, // same ordinal as derivation source for type conversions
+    ReferenceRejection = RejectionReasonV3Code.ReferenceRejection, // same ordinal as derivation source for type conversions
 }

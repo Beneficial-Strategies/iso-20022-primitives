@@ -147,8 +147,7 @@ public enum ActionType12Code
     [Description(
         @"Request Cardholder Authentification according to the ConsumerDeviceCardholderVerificationMethod."
     )]
-    ConsumerDeviceCardholderVerificationMethod =
-        ActionTypeCode.ConsumerDeviceCardholderVerificationMethod, // same ordinal as derivation source for type conversions
+    ConsumerDeviceCardholderVerificationMethod = ActionTypeCode.ConsumerDeviceCardholderVerificationMethod, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Additional authentication of cardholder required.

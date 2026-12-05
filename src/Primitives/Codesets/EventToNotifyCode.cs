@@ -24,7 +24,7 @@ public enum EventToNotifyCode
     [EnumMember(Value = "MAIR")]
     [IsoId("_hTcWsN6aEeiwsev40qZGEQ")]
     [Description(@"Maintenance required by the POI.")]
-    MaintenanceRequired,
+    MaintenanceRequired = 1,
 
     /// <summary>
     /// Begin of POI Maintenance.

@@ -20,11 +20,29 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum RejectionReason81Code
 {
     /// <summary>
+    /// Validation of the advice/instruction/request failed.
+    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
+    /// </summary>
+    [EnumMember(Value = "FAIL")]
+    [IsoId("_7KnCUVvEEe6gDOpEK7Q4ig")]
+    [Description(@"Validation of the advice/instruction/request failed.")]
+    FailedValidation = RejectionReasonV3Code.FailedValidation, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Invalid corporate action identification supplied.
+    /// Encoded/decoded by serializers as &quot;REFI&quot;.
+    /// </summary>
+    [EnumMember(Value = "REFI")]
+    [IsoId("_8IKPslvEEe6gDOpEK7Q4ig")]
+    [Description(@"Invalid corporate action identification supplied.")]
+    InvalidCAIdentification = RejectionReasonV3Code.InvalidCAIdentification, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Cancellation request was rejected since the instruction has already been cancelled.
     /// Encoded/decoded by serializers as &quot;DCAN&quot;.
     /// </summary>
     [EnumMember(Value = "DCAN")]
-    [IsoId("")]
+    [IsoId("__XlZElvEEe6gDOpEK7Q4ig")]
     [Description(
         @"Cancellation request was rejected since the instruction has already been cancelled."
     )]
@@ -35,27 +53,9 @@ public enum RejectionReason81Code
     /// Encoded/decoded by serializers as &quot;DPRG&quot;.
     /// </summary>
     [EnumMember(Value = "DPRG")]
-    [IsoId("")]
+    [IsoId("_Ar3rclvFEe6gDOpEK7Q4ig")]
     [Description(
         @"Cancellation request has been rejected because the instruction process is in progress or has been processed."
     )]
     RejectedSinceInProgress = RejectionReasonV3Code.RejectedSinceInProgress, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Validation of the advice/instruction/request failed.
-    /// Encoded/decoded by serializers as &quot;FAIL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FAIL")]
-    [IsoId("")]
-    [Description(@"Validation of the advice/instruction/request failed.")]
-    FailedValidation = RejectionReasonV3Code.FailedValidation, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Invalid corporate action identification supplied.
-    /// Encoded/decoded by serializers as &quot;REFI&quot;.
-    /// </summary>
-    [EnumMember(Value = "REFI")]
-    [IsoId("")]
-    [Description(@"Invalid corporate action identification supplied.")]
-    InvalidCAIdentification = RejectionReasonV3Code.InvalidCAIdentification, // same ordinal as derivation source for type conversions
 }

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_o7g-JvJ7EeiJn9rM2Znz2w")]
 [Description(@"Specifies the specific type of tax(es) applicable to a transaction.")]
-[Derivations(typeof(AddendumTaxType1Code), typeof(AddendumTaxType2Code))]
+[Derivations(typeof(AddendumTaxType1Code), typeof(AddendumTaxType2Code), typeof(AddendumTaxType3Code), typeof(AddendumTaxType4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<AddendumTaxTypeCode>))]
 public enum AddendumTaxTypeCode
 {
@@ -24,7 +24,7 @@ public enum AddendumTaxTypeCode
     [EnumMember(Value = "VATB")]
     [IsoId("_o7kBRPJ7EeiJn9rM2Znz2w")]
     [Description(@"Tax for which a zero rate applies.")]
-    ValueAddedTaxOfZeroRate,
+    ValueAddedTaxOfZeroRate = 1,
 
     /// <summary>
     /// Provincial tax
@@ -1145,11 +1145,11 @@ public enum AddendumTaxTypeCode
     TotalNonRoomTax,
 
     /// <summary>
-    /// Departure Tax.
+    /// Departure Tax
     /// Encoded/decoded by serializers as &quot;DPTX&quot;.
     /// </summary>
     [EnumMember(Value = "DPTX")]
-    [IsoId("_oLcL-1XZEfC0lMwgjvMClw")]
-    [Description(@"Departure Tax.")]
+    [IsoId("_hjnLUJqAEe6bZt44gtg6XQ")]
+    [Description(@"Departure Tax")]
     DepartureTax,
 }

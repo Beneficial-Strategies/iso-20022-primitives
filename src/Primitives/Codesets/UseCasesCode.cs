@@ -24,7 +24,7 @@ public enum UseCasesCode
     [EnumMember(Value = "OPEN")]
     [IsoId("_Ya3Rgtp-Ed-ak6NoX_4Aeg_1759403756")]
     [Description(@"Code indicating the opening of an account.")]
-    Opening,
+    Opening = 1,
 
     /// <summary>
     /// Code indicating the maintenance of an account.

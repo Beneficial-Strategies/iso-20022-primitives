@@ -24,7 +24,7 @@ public enum ReportSortedTypeCode
     [EnumMember(Value = "COUN")]
     [IsoId("_VqbxRdp-Ed-ak6NoX_4Aeg_-2144991897")]
     [Description(@"Type of criterion is a nation.")]
-    Country,
+    Country = 1,
 
     /// <summary>
     /// Type of criterion is an entity, eg, a financial institution.

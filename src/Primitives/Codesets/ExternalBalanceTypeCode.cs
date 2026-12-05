@@ -29,7 +29,7 @@ public enum ExternalBalanceTypeCode
     [Description(
         @"Closing balance of amount of money that is at the disposal of the account owner on the date specified. "
     )]
-    ClosingAvailable,
+    ClosingAvailable = 1,
 
     /// <summary>
     /// Balance of the account at the end of the pre-agreed account reporting period. It is the sum of the opening booked balance at the beginning of the period and all entries booked to the account during the pre-agreed account reporting period.

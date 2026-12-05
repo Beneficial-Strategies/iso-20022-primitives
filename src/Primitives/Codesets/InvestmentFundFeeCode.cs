@@ -24,7 +24,7 @@ public enum InvestmentFundFeeCode
     [EnumMember(Value = "ACCT")]
     [IsoId("_SutpUziAEeaH-93K5JKmzw")]
     [Description(@"Fee paid for accounting services rendered.")]
-    AccountingFee,
+    AccountingFee = 1,
 
     /// <summary>
     /// Fee paid by the investor to the fund or fund management company when redeeming.
@@ -260,7 +260,7 @@ public enum InvestmentFundFeeCode
     /// Encoded/decoded by serializers as &quot;NTWK&quot;.
     /// </summary>
     [EnumMember(Value = "NTWK")]
-    [IsoId("5e813292-611a-477a-ae08-d681737d1834")]
+    [IsoId("b1c7e1c9-966a-4873-b0e6-a40efe3da52b")]
     [Description(@"Network fee assigned to a transaction on a DLT network.")]
     NetworkFee,
 }

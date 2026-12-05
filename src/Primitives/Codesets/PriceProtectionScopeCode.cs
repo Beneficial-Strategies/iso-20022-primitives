@@ -24,7 +24,7 @@ public enum PriceProtectionScopeCode
     [EnumMember(Value = "LOCA")]
     [IsoId("_aI1PN9p-Ed-ak6NoX_4Aeg_1048703534")]
     [Description(@"Price protection is local (for example, Exchange, ECN, ATS).")]
-    Local,
+    Local = 1,
 
     /// <summary>
     /// Price protection is national (across all national markets).

@@ -24,7 +24,7 @@ public enum BusinessProcessTypeCode
     [EnumMember(Value = "ISUP")]
     [IsoId("__0wOxNojEeC60axPepSq7g_1792633552")]
     [Description(@"Specifies the processing of a transaction in a central matching utility model.")]
-    TripartiteCentralMatching,
+    TripartiteCentralMatching = 1,
 
     /// <summary>
     /// Specifies the processing of a transaction in a local matching model.

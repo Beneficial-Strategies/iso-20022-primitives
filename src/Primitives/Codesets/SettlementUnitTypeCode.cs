@@ -24,7 +24,7 @@ public enum SettlementUnitTypeCode
     [EnumMember(Value = "FAMT")]
     [IsoId("_hblKk2liEeGaMcKyqKNRfQ_1606915778")]
     [Description(@"Represent the face amount, for example the principal of a debt instrument.")]
-    FaceAmount,
+    FaceAmount = 1,
 
     /// <summary>
     /// Represent the unit as a number, for example a number of shares.

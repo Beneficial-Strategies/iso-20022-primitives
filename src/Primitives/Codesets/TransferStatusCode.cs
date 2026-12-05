@@ -30,7 +30,7 @@ public enum TransferStatusCode
     [EnumMember(Value = "CAND")]
     [IsoId("_YvRbRNp-Ed-ak6NoX_4Aeg_-57488337")]
     [Description(@"Transfer or settlement instruction has been cancelled.")]
-    Cancelled,
+    Cancelled = 1,
 
     /// <summary>
     /// Transfer or settlement instruction has been sent to the next party, that is, the next intermediary.

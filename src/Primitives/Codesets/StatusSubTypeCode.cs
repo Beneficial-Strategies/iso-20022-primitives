@@ -24,7 +24,7 @@ public enum StatusSubTypeCode
     [EnumMember(Value = "NONE")]
     [IsoId("_fI1ssB3cEeKXIbeXfdPzuw")]
     [Description(@"No flag has been set for the sub status of the trade notification.")]
-    NoFlagsSet,
+    NoFlagsSet = 1,
 
     /// <summary>
     /// Same day flag has been set to true for the sub status of the trade notification.

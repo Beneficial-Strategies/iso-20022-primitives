@@ -26,7 +26,7 @@ public enum PhysicalTransferTypeCode
     [EnumMember(Value = "PHYS")]
     [IsoId("_Xi4DgfrqEeCJc7cZxzE2fg")]
     [Description(@"Physical transfer.")]
-    Physical,
+    Physical = 1,
 
     /// <summary>
     /// Dematerialised transfer.

@@ -44,8 +44,7 @@ public enum SettlementTransactionCondition5Code
     [Description(
         @"Partial settlement is allowed but must satisfy a cash value minimum (value defined in static data)."
     )]
-    PartialSettlementCashThresholdAllowed =
-        SettlementTransactionConditionCode.PartialSettlementCashThresholdAllowed, // same ordinal as derivation source for type conversions
+    PartialSettlementCashThresholdAllowed = SettlementTransactionConditionCode.PartialSettlementCashThresholdAllowed, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Partial settlement is allowed but must satisfy a minimum quantity of securities (quantity defined in static data).
@@ -56,6 +55,5 @@ public enum SettlementTransactionCondition5Code
     [Description(
         @"Partial settlement is allowed but must satisfy a minimum quantity of securities (quantity defined in static data)."
     )]
-    PartialSettlementQuantityThresholdAllowed =
-        SettlementTransactionConditionCode.PartialSettlementQuantityThresholdAllowed, // same ordinal as derivation source for type conversions
+    PartialSettlementQuantityThresholdAllowed = SettlementTransactionConditionCode.PartialSettlementQuantityThresholdAllowed, // same ordinal as derivation source for type conversions
 }

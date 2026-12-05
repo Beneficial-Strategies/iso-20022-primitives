@@ -24,7 +24,7 @@ public enum TimeUnitCode
     [EnumMember(Value = "SECO")]
     [IsoId("_YmCmwdp-Ed-ak6NoX_4Aeg_-1938121752")]
     [Description(@"Time unit is second.")]
-    Second,
+    Second = 1,
 
     /// <summary>
     /// Time unit is minute.

@@ -24,7 +24,7 @@ public enum OptionRightCode
     [EnumMember(Value = "EXER")]
     [IsoId("__vYmktojEeC60axPepSq7g_1129606095")]
     [Description(@"Exercise option right.")]
-    Exercise,
+    Exercise = 1,
 
     /// <summary>
     /// Option right assignment.

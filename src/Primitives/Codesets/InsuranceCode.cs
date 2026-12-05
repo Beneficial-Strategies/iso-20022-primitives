@@ -24,7 +24,7 @@ public enum InsuranceCode
     [EnumMember(Value = "LIFE")]
     [IsoId("_qztGcBQaEeKebsB9eKJSkA")]
     [Description(@"Life insurance.")]
-    LifeInsurance,
+    LifeInsurance = 1,
 
     /// <summary>
     /// Permanent disability insurance.

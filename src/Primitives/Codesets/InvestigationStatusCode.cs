@@ -28,7 +28,7 @@ public enum InvestigationStatusCode
     [Description(
         @"Search for requested data is complete, the data has been found and will be sent using a separate message flow."
     )]
-    DataFound,
+    DataFound = 1,
 
     /// <summary>
     /// Search for requested data is complete, data not found.

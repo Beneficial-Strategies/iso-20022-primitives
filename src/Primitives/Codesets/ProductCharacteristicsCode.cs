@@ -24,7 +24,7 @@ public enum ProductCharacteristicsCode
     [EnumMember(Value = "BISP")]
     [IsoId("_ZVkmQ9p-Ed-ak6NoX_4Aeg_461860613")]
     [Description(@"Detailed product information as assigned by the buyer.")]
-    BuyersItemSpecification,
+    BuyersItemSpecification = 1,
 
     /// <summary>
     /// Unique identifier affixed by manufacturer to a chassis for identification purposes.

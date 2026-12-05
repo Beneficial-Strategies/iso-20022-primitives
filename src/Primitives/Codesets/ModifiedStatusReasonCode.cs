@@ -24,7 +24,7 @@ public enum ModifiedStatusReasonCode
     [EnumMember(Value = "MDBY")]
     [IsoId("_0ldWowlIEeGATtfOBToyew_471915014")]
     [Description(@"Modification of a transaction by the account owner.")]
-    ModifiedByYourself,
+    ModifiedByYourself = 1,
 
     /// <summary>
     /// Other. See Narrative.

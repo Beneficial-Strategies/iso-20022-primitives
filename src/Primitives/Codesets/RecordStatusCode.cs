@@ -24,7 +24,7 @@ public enum RecordStatusCode
     [EnumMember(Value = "ACPT")]
     [IsoId("_iqDKAdHDEeaokquJJ-K6uA")]
     [Description(@"Record has been accepted.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Record has been accepted, following a pending status.

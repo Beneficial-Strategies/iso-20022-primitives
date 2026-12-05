@@ -18,12 +18,12 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum AccountOwnershipType5Code
 {
     /// <summary>
-    /// The person is ...
+    /// Person having the temporary right to use and derive income or benefit from someone else's property.
     /// Encoded/decoded by serializers as &quot;USUF&quot;.
     /// </summary>
     [EnumMember(Value = "USUF")]
     [IsoId("_WUASAZNiEem9mu_a5rvrBw")]
-    [Description(@"The person is ...")]
+    [Description(@"Person having the temporary right to use and derive income or benefit from someone else's property.")]
     Usufructuary = AccountOwnershipTypeCode.Usufructuary, // same ordinal as derivation source for type conversions
 
     /// <summary>

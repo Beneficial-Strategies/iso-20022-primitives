@@ -26,7 +26,7 @@ public enum TerminalManagementAdditionalProcessCode
     [EnumMember(Value = "MANC")]
     [IsoId("_KUh0k31DEeCF8NjrBemJWQ_1927674034")]
     [Description(@"Manual confirmation of the merchant before the terminal management action.")]
-    ManualConfirmation,
+    ManualConfirmation = 1,
 
     /// <summary>
     /// Acquirer reconciliation to be performed before the terminal management action.

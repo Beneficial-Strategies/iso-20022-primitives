@@ -25,7 +25,7 @@ public enum ExternalRequestStatusCode
     [EnumMember(Value = "ACPT")]
     [IsoId("")]
     [Description(@"Message has been accepted.")]
-    Accepted,
+    Accepted = 1,
 
     /// <summary>
     /// Message has been partially accepted.

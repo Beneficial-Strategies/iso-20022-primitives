@@ -11,8 +11,9 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ATMActionTypeCode")]
+[IsoId("_y3ltsJwPEe-lcJUzP43V5g")]
 [Description(@"Type of action that could be run on a configuration.")]
+[Derivations(typeof(ATMActionType1Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMActionTypeCode>))]
 public enum ATMActionTypeCode
 {
@@ -21,16 +22,16 @@ public enum ATMActionTypeCode
     /// Encoded/decoded by serializers as &quot;APLY&quot;.
     /// </summary>
     [EnumMember(Value = "APLY")]
-    [IsoId("_ATMActionTypeCode_Apply")]
+    [IsoId("_5t-9wJwPEe-lcJUzP43V5g")]
     [Description(@"The received configuration must be applied.")]
-    Apply,
+    Apply = 1,
 
     /// <summary>
     /// There is no specific action required with the received configuration.
     /// Encoded/decoded by serializers as &quot;NONE&quot;.
     /// </summary>
     [EnumMember(Value = "NONE")]
-    [IsoId("_ATMActionTypeCode_None")]
+    [IsoId("_98aGAJwPEe-lcJUzP43V5g")]
     [Description(@"There is no specific action required with the received configuration.")]
     None,
 }

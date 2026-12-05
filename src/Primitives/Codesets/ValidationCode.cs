@@ -24,7 +24,7 @@ public enum ValidationCode
     [EnumMember(Value = "OKAY")]
     [IsoId("_xJi0gMmKEeWAGphE2LvqeA")]
     [Description(@"Validation of the signature is successful.")]
-    ValidationSuccessful,
+    ValidationSuccessful = 1,
 
     /// <summary>
     /// Validation of the signature is unknown or not yet executed.

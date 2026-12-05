@@ -26,7 +26,7 @@ public enum StoredValueTransactionTypeCode
     [EnumMember(Value = "RESV")]
     [IsoId("_UaaHoNuNEeiB5uLfkg9ZJA")]
     [Description(@"Reserve the account (e.g. get an activation code).")]
-    Reserve,
+    Reserve = 1,
 
     /// <summary>
     /// Activate the account or the card.
@@ -105,7 +105,7 @@ public enum StoredValueTransactionTypeCode
     /// Encoded/decoded by serializers as &quot;BALC&quot;.
     /// </summary>
     [EnumMember(Value = "BALC")]
-    [IsoId("")]
+    [IsoId("_CFlBoI8QEe6r6f2NSkdeiA")]
     [Description(@"Balance enquiry.")]
     Balance,
 }

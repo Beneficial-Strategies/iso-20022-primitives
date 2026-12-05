@@ -18,22 +18,22 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum BusinessDayConvention2Code
 {
     /// <summary>
-    /// Floating rate note convention.
-    /// Encoded/decoded by serializers as &quot;FRNC&quot;.
-    /// </summary>
-    [EnumMember(Value = "FRNC")]
-    [IsoId("_DySJARfwEeSBdtDwJiNe1g")]
-    [Description(@"Floating rate note convention.")]
-    FloatingRateNoteConvention = BusinessDayConventionV2Code.FloatingRateNoteConvention,
-
-    /// <summary>
     /// Date will be the first following day that is a business day.
     /// Encoded/decoded by serializers as &quot;FWNG&quot;.
     /// </summary>
     [EnumMember(Value = "FWNG")]
     [IsoId("_DpW2gRfwEeSBdtDwJiNe1g")]
     [Description(@"Date will be the first following day that is a business day.")]
-    Following = BusinessDayConventionV2Code.Following,
+    Following = BusinessDayConventionV2Code.Following, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Floating rate note convention.
+    /// Encoded/decoded by serializers as &quot;FRNC&quot;.
+    /// </summary>
+    [EnumMember(Value = "FRNC")]
+    [IsoId("_DySJARfwEeSBdtDwJiNe1g")]
+    [Description(@"Floating rate note convention.")]
+    FloatingRateNoteConvention = BusinessDayConventionV2Code.FloatingRateNoteConvention, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Date will be the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a business day.
@@ -42,7 +42,7 @@ public enum BusinessDayConvention2Code
     [EnumMember(Value = "MODF")]
     [IsoId("_D09pkRfwEeSBdtDwJiNe1g")]
     [Description(@"Date will be the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a business day.")]
-    ModifiedFollowing = BusinessDayConventionV2Code.ModifiedFollowing,
+    ModifiedFollowing = BusinessDayConventionV2Code.ModifiedFollowing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Date will be the first preceding day that is a business day unless that day falls on a day other than a sunday or a monday, and will be the first following day that is a business day, if the relevant date otherwise falls on a Sunday or a Monday.
@@ -51,7 +51,7 @@ public enum BusinessDayConvention2Code
     [EnumMember(Value = "NEAR")]
     [IsoId("_D3yUERfwEeSBdtDwJiNe1g")]
     [Description(@"Date will be the first preceding day that is a business day unless that day falls on a day other than a sunday or a monday, and will be the first following day that is a business day, if the relevant date otherwise falls on a Sunday or a Monday.")]
-    Nearest = BusinessDayConventionV2Code.Nearest,
+    Nearest = BusinessDayConventionV2Code.Nearest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Other business day convention.
@@ -60,7 +60,7 @@ public enum BusinessDayConvention2Code
     [EnumMember(Value = "OTHR")]
     [IsoId("_D7NbgRfwEeSBdtDwJiNe1g")]
     [Description(@"Other business day convention.")]
-    Other = BusinessDayConventionV2Code.Other,
+    Other = BusinessDayConventionV2Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Non-business day will be adjusted to the first preceding day that is a business day.
@@ -69,5 +69,5 @@ public enum BusinessDayConvention2Code
     [EnumMember(Value = "PREC")]
     [IsoId("_EDi4IRfwEeSBdtDwJiNe1g")]
     [Description(@"Non-business day will be adjusted to the first preceding day that is a business day.")]
-    Preceding = BusinessDayConventionV2Code.Preceding,
+    Preceding = BusinessDayConventionV2Code.Preceding, // same ordinal as derivation source for type conversions
 }

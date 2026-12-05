@@ -24,7 +24,7 @@ public enum SignatureTypeV2Code
     [EnumMember(Value = "ORIG")]
     [IsoId("_Pkt70F-cEeavlvCtut5bgg")]
     [Description(@"Written signature. May also be known as a physical or wet signature.")]
-    Original,
+    Original = 1,
 
     /// <summary>
     /// Technical signature that includes algorithms and private key and public key information. Used to sign and verify the contents of a message.

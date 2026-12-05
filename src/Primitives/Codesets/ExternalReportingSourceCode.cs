@@ -27,7 +27,7 @@ public enum ExternalReportingSourceCode
     [EnumMember(Value = "ACCT")]
     [IsoId("_t4fFxvRYEeuLhpyIdtJzwg")]
     [Description(@"Statement or Report is based on accounting data.")]
-    Accounting,
+    Accounting = 1,
 
     /// <summary>
     /// An account reconciliation system that provides full reconciliation that usually addresses checks

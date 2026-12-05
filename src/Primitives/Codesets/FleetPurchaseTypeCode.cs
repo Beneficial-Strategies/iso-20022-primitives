@@ -24,7 +24,7 @@ public enum FleetPurchaseTypeCode
     [EnumMember(Value = "FUEL")]
     [IsoId("_I2eB1PjCEeiJaN6-Lf-c_w")]
     [Description(@"Fuel")]
-    Fuel,
+    Fuel = 1,
 
     /// <summary>
     /// Non fuel

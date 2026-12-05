@@ -24,7 +24,7 @@ public enum TransferReasonCode
     [EnumMember(Value = "TRAO")]
     [IsoId("_mFSbt_r4EeCu2Z1WwxJVWA")]
     [Description(@"Transfer is ordinary.")]
-    OrdinaryTransfer,
+    OrdinaryTransfer = 1,
 
     /// <summary>
     /// Transfer is between spouses.

@@ -27,7 +27,7 @@ public enum ExternalStatusReasonCode
     [EnumMember(Value = "AB01")]
     [IsoId("_t9aCA_RYEeuLhpyIdtJzwg")]
     [Description(@"Clearing process aborted due to timeout.   ")]
-    AbortedClearingTimeout,
+    AbortedClearingTimeout = 1,
 
     /// <summary>
     /// Clearing process aborted due to a fatal error.

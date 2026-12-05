@@ -21,26 +21,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PenaltyCalculationMethodCode
 {
     /// <summary>
-    /// Sum of the penalty based on the quantity of securities failed to be delivered and penalty rate of the securities and the penalty based on the amount of cash failed to be delivered and the discount rate of the currency.
-    /// Encoded/decoded by serializers as &quot;BOTH&quot;.
+    /// Penalty is based on the quantity of securities failed to be delivered and penalty rate of the securities.
+    /// Encoded/decoded by serializers as &quot;SECU&quot;.
     /// </summary>
-    [EnumMember(Value = "BOTH")]
-    [IsoId("_R7-doDkUEem897H7zB2RJg")]
+    [EnumMember(Value = "SECU")]
+    [IsoId("_RrlRMDkUEem897H7zB2RJg")]
     [Description(
-        @"Sum of the penalty based on the quantity of securities failed to be delivered and penalty rate of the securities and the penalty based on the amount of cash failed to be delivered and the discount rate of the currency."
+        @"Penalty is based on the quantity of securities failed to be delivered and penalty rate of the securities."
     )]
-    Both,
-
-    /// <summary>
-    /// Penalty is based on the amount of cash failed to be delivered and the penalty rate is the discount rate of the relevant currency.
-    /// Encoded/decoded by serializers as &quot;CASH&quot;.
-    /// </summary>
-    [EnumMember(Value = "CASH")]
-    [IsoId("_R5l4ADkUEem897H7zB2RJg")]
-    [Description(
-        @"Penalty is based on the amount of cash failed to be delivered and the penalty rate is the discount rate of the relevant currency."
-    )]
-    Cash,
+    Securities = 1,
 
     /// <summary>
     /// Penalty is based on the quantity of securities failed to be delivered and penalty rate is the discount rate of the relevant currency.
@@ -54,13 +43,24 @@ public enum PenaltyCalculationMethodCode
     Mixed,
 
     /// <summary>
-    /// Penalty is based on the quantity of securities failed to be delivered and penalty rate of the securities.
-    /// Encoded/decoded by serializers as &quot;SECU&quot;.
+    /// Penalty is based on the amount of cash failed to be delivered and the penalty rate is the discount rate of the relevant currency.
+    /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
-    [EnumMember(Value = "SECU")]
-    [IsoId("_RrlRMDkUEem897H7zB2RJg")]
+    [EnumMember(Value = "CASH")]
+    [IsoId("_R5l4ADkUEem897H7zB2RJg")]
     [Description(
-        @"Penalty is based on the quantity of securities failed to be delivered and penalty rate of the securities."
+        @"Penalty is based on the amount of cash failed to be delivered and the penalty rate is the discount rate of the relevant currency."
     )]
-    Securities,
+    Cash,
+
+    /// <summary>
+    /// Sum of the penalty based on the quantity of securities failed to be delivered and penalty rate of the securities and the penalty based on the amount of cash failed to be delivered and the discount rate of the currency.
+    /// Encoded/decoded by serializers as &quot;BOTH&quot;.
+    /// </summary>
+    [EnumMember(Value = "BOTH")]
+    [IsoId("_R7-doDkUEem897H7zB2RJg")]
+    [Description(
+        @"Sum of the penalty based on the quantity of securities failed to be delivered and penalty rate of the securities and the penalty based on the amount of cash failed to be delivered and the discount rate of the currency."
+    )]
+    Both,
 }

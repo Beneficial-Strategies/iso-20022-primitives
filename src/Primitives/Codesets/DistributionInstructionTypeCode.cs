@@ -26,7 +26,7 @@ public enum DistributionInstructionTypeCode
     [Description(
         @"Instruction to debit the positions held under all clients accounts in the underlying resouces of the given event and option. This order applies to all clients who are eligible to participate to the CA event."
     )]
-    GlobalDebitOrder,
+    GlobalDebitOrder = 1,
 
     /// <summary>
     /// An instruction, on a per client basis, to debit the position held in the underlying resources (securities and/or cash) and/or the credit of the proceeds (securities and/or cash).

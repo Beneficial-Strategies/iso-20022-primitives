@@ -29,49 +29,13 @@ public enum FailingReason6Code
     AccountBlocked = PendingFailingReasonV2Code.AccountBlocked, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Certificate number error.
-    /// Encoded/decoded by serializers as &quot;CERT&quot;.
+    /// Trade will settle in partials.
+    /// Encoded/decoded by serializers as &quot;PART&quot;.
     /// </summary>
-    [EnumMember(Value = "CERT")]
-    [IsoId("_TkOVAY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Certificate number error.")]
-    WrongCertificatesNumbers = PendingFailingReasonV2Code.WrongCertificatesNumbers, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.
-    /// Encoded/decoded by serializers as &quot;CYCL&quot;.
-    /// </summary>
-    [EnumMember(Value = "CYCL")]
-    [IsoId("_Nz58MY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.")]
-    AwaitingNextSettlementCycle = PendingFailingReasonV2Code.AwaitingNextSettlementCycle, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Not all the instructions part of a pool have been received.
-    /// Encoded/decoded by serializers as &quot;INBC&quot;.
-    /// </summary>
-    [EnumMember(Value = "INBC")]
-    [IsoId("_XTFzcY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Not all the instructions part of a pool have been received.")]
-    IncompleteNumberCount = PendingFailingReasonV2Code.IncompleteNumberCount, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Insufficient financial instruments in your account.
-    /// Encoded/decoded by serializers as &quot;LACK&quot;.
-    /// </summary>
-    [EnumMember(Value = "LACK")]
-    [IsoId("_Mg-UsY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Insufficient financial instruments in your account.")]
-    LackOfSecurities = PendingFailingReasonV2Code.LackOfSecurities, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Instruction was received after market deadline.
-    /// Encoded/decoded by serializers as &quot;LATE&quot;.
-    /// </summary>
-    [EnumMember(Value = "LATE")]
-    [IsoId("_SHBXMY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Instruction was received after market deadline.")]
-    MarketDeadlineMissed = PendingFailingReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "PART")]
+    [IsoId("_Kf3YkY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Trade will settle in partials.")]
+    TradeSettlesInPartials = PendingFailingReasonV2Code.TradeSettlesInPartials, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your instruction is pending settlement because the instruction linked to it is pending.
@@ -83,6 +47,33 @@ public enum FailingReason6Code
     PendingLinkedInstruction = PendingFailingReasonV2Code.PendingLinkedInstruction, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Insufficient financial instruments in your account.
+    /// Encoded/decoded by serializers as &quot;LACK&quot;.
+    /// </summary>
+    [EnumMember(Value = "LACK")]
+    [IsoId("_Mg-UsY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Insufficient financial instruments in your account.")]
+    LackOfSecurities = PendingFailingReasonV2Code.LackOfSecurities, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.
+    /// Encoded/decoded by serializers as &quot;CYCL&quot;.
+    /// </summary>
+    [EnumMember(Value = "CYCL")]
+    [IsoId("_Nz58MY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Your instruction is confirmed in the local market or is ready for settlement, awaiting next settlement cycle.")]
+    AwaitingNextSettlementCycle = PendingFailingReasonV2Code.AwaitingNextSettlementCycle, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Financial instruments are blocked due to a corporate action event, realignment, etc.
+    /// Encoded/decoded by serializers as &quot;SBLO&quot;.
+    /// </summary>
+    [EnumMember(Value = "SBLO")]
+    [IsoId("_QO0fcY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Financial instruments are blocked due to a corporate action event, realignment, etc.")]
+    SecuritiesBlocked = PendingFailingReasonV2Code.SecuritiesBlocked, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Other. See Narrative.
     /// Encoded/decoded by serializers as &quot;OTHR&quot;.
     /// </summary>
@@ -92,13 +83,22 @@ public enum FailingReason6Code
     Other = PendingFailingReasonV2Code.Other, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Trade will settle in partials.
-    /// Encoded/decoded by serializers as &quot;PART&quot;.
+    /// Instruction was received after market deadline.
+    /// Encoded/decoded by serializers as &quot;LATE&quot;.
     /// </summary>
-    [EnumMember(Value = "PART")]
-    [IsoId("_Kf3YkY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Trade will settle in partials.")]
-    TradeSettlesInPartials = PendingFailingReasonV2Code.TradeSettlesInPartials, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "LATE")]
+    [IsoId("_SHBXMY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Instruction was received after market deadline.")]
+    MarketDeadlineMissed = PendingFailingReasonV2Code.MarketDeadlineMissed, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Certificate number error.
+    /// Encoded/decoded by serializers as &quot;CERT&quot;.
+    /// </summary>
+    [EnumMember(Value = "CERT")]
+    [IsoId("_TkOVAY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Certificate number error.")]
+    WrongCertificatesNumbers = PendingFailingReasonV2Code.WrongCertificatesNumbers, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Transaction was put on hold/frozen by the system.
@@ -110,11 +110,11 @@ public enum FailingReason6Code
     SystemOnHold = PendingFailingReasonV2Code.SystemOnHold, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Financial instruments are blocked due to a corporate action event, realignment, etc.
-    /// Encoded/decoded by serializers as &quot;SBLO&quot;.
+    /// Not all the instructions part of a pool have been received.
+    /// Encoded/decoded by serializers as &quot;INBC&quot;.
     /// </summary>
-    [EnumMember(Value = "SBLO")]
-    [IsoId("_QO0fcY5dEfC_4ZEXsY0Xyg")]
-    [Description(@"Financial instruments are blocked due to a corporate action event, realignment, etc.")]
-    SecuritiesBlocked = PendingFailingReasonV2Code.SecuritiesBlocked, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "INBC")]
+    [IsoId("_XTFzcY5dEfC_4ZEXsY0Xyg")]
+    [Description(@"Not all the instructions part of a pool have been received.")]
+    IncompleteNumberCount = PendingFailingReasonV2Code.IncompleteNumberCount, // same ordinal as derivation source for type conversions
 }

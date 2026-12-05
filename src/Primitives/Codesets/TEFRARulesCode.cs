@@ -26,7 +26,7 @@ public enum TEFRARulesCode
     [EnumMember(Value = "RULC")]
     [IsoId("_Yg95h9p-Ed-ak6NoX_4Aeg_-698951025")]
     [Description(@"Indicates that the security is issued under the TEFRA rule C.")]
-    C,
+    C = 1,
 
     /// <summary>
     /// Indicates that the security is issued under the TEFRA rule D.

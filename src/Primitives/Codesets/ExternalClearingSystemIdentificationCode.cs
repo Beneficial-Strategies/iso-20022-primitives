@@ -27,7 +27,7 @@ public enum ExternalClearingSystemIdentificationCode
     [EnumMember(Value = "ATBLZ")]
     [IsoId("_tlQnw_RYEeuLhpyIdtJzwg")]
     [Description(@"Bank Branch code used in Austria")]
-    AustrianBankleitzahl,
+    AustrianBankleitzahl = 1,
 
     /// <summary>
     /// Bank Branch code used in Australia

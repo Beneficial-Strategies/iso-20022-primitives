@@ -24,7 +24,7 @@ public enum RelativeSizeCode
     [EnumMember(Value = "SMAL")]
     [IsoId("_ZsOLs9p-Ed-ak6NoX_4Aeg_336258694")]
     [Description(@"Indicates that the relative size is small.")]
-    Small,
+    Small = 1,
 
     /// <summary>
     /// Indicates that the relative size is medium.

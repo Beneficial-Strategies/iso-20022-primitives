@@ -23,7 +23,7 @@ public enum PartyVerificationScopeCode
     [EnumMember(Value = "CRDT")]
     [IsoId("_QLqvAIVXEe-IQaB-yw3sIw")]
     [Description(@"Verification is in scope of a credit transfer process.")]
-    CreditTransfer,
+    CreditTransfer = 1,
 
     /// <summary>
     /// Verification is in scope of a direct debit process.
@@ -35,15 +35,6 @@ public enum PartyVerificationScopeCode
     DirectDebit,
 
     /// <summary>
-    /// Verification is in scope of a different process than those covered by the other codes.
-    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTHR")]
-    [IsoId("_Dp1JoIVYEe-IQaB-yw3sIw")]
-    [Description(@"Verification is in scope of a different process than those covered by the other codes.")]
-    Other,
-
-    /// <summary>
     /// Verification is in scope of a party account registration or maintenance process.
     /// Encoded/decoded by serializers as &quot;REGI&quot;.
     /// </summary>
@@ -51,4 +42,13 @@ public enum PartyVerificationScopeCode
     [IsoId("_59MsQIVXEe-IQaB-yw3sIw")]
     [Description(@"Verification is in scope of a party account registration or maintenance process.")]
     Registration,
+
+    /// <summary>
+    /// Verification is in scope of a different process than those covered by the other codes.
+    /// Encoded/decoded by serializers as &quot;OTHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHR")]
+    [IsoId("_Dp1JoIVYEe-IQaB-yw3sIw")]
+    [Description(@"Verification is in scope of a different process than those covered by the other codes.")]
+    Other,
 }

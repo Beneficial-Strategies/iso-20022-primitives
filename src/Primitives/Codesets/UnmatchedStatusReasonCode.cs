@@ -27,7 +27,7 @@ public enum UnmatchedStatusReasonCode
     [EnumMember(Value = "CMIS")]
     [IsoId("_Y7f5aNp-Ed-ak6NoX_4Aeg_689720527")]
     [Description(@"Matching instruction from the counterparty could not be found.")]
-    MatchingInstructionNotFound,
+    MatchingInstructionNotFound = 1,
 
     /// <summary>
     /// Counterparty disagrees with the settlement date/time.

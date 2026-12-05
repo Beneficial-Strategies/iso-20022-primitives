@@ -28,7 +28,7 @@ public enum ExternalMandateReasonCode
     [EnumMember(Value = "AC01")]
     [IsoId("_tqLkCfRYEeuLhpyIdtJzwg")]
     [Description(@"Format of the account number specified is not correct")]
-    IncorrectAccountNumber,
+    IncorrectAccountNumber = 1,
 
     /// <summary>
     /// Account number specified has been closed on the Receiver&apos;s books

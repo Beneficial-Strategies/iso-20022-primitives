@@ -51,8 +51,7 @@ public enum PendingOpeningStatusReason1Code
     [EnumMember(Value = "KYCM")]
     [IsoId("_v9PwMWCKEeabZtzjEVWYCQ")]
     [Description(@"Know Your Customer (KYC) document is missing.")]
-    KnowYourCustomerDocumentMissing =
-        PendingOpeningStatusReasonCode.KnowYourCustomerDocumentMissing, // same ordinal as derivation source for type conversions
+    KnowYourCustomerDocumentMissing = PendingOpeningStatusReasonCode.KnowYourCustomerDocumentMissing, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Account is not yet open, even for partial use.

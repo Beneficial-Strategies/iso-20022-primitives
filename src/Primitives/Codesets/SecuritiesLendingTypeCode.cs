@@ -24,7 +24,7 @@ public enum SecuritiesLendingTypeCode
     [EnumMember(Value = "NWRG")]
     [IsoId("__wR-cNojEeC60axPepSq7g_-1240739325")]
     [Description(@"Securities lending contract is new and registered.")]
-    NewRegistration,
+    NewRegistration = 1,
 
     /// <summary>
     /// Securities lending contract is renewed.

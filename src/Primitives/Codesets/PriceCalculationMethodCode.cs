@@ -24,7 +24,7 @@ public enum PriceCalculationMethodCode
     [EnumMember(Value = "AVCL")]
     [IsoId("_b7jVkIDNEe-eGe8fbP3Zug")]
     [Description(@"Price of the asset at close of a given day.")]
-    AverageClosingPrice,
+    AverageClosingPrice = 1,
 
     /// <summary>
     /// Price at a certain amount of time prior to the date it is announced.

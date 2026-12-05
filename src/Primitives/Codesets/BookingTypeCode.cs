@@ -26,7 +26,7 @@ public enum BookingTypeCode
     [EnumMember(Value = "REGU")]
     [IsoId("_bU-SM9p-Ed-ak6NoX_4Aeg_-1429261582")]
     [Description(@"Booking type is regular.")]
-    Regular,
+    Regular = 1,
 
     /// <summary>
     /// Order is to be booked out as a CFD.

@@ -154,8 +154,7 @@ public enum RejectionReason28Code
     [EnumMember(Value = "ICUS")]
     [IsoId("__ohwpNojEeC60axPepSq7g_-1374441739")]
     [Description(@"Unrecognised or invalid receiving or delivering custodian.")]
-    ReceivingOrDeliveringCustodianRejection =
-        RejectionReasonCode.ReceivingOrDeliveringCustodianRejection, // same ordinal as derivation source for type conversions
+    ReceivingOrDeliveringCustodianRejection = RejectionReasonCode.ReceivingOrDeliveringCustodianRejection, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid buyer or seller.
@@ -332,8 +331,7 @@ public enum RejectionReason28Code
     [Description(
         @"A message with the same Transaction Notice Reference, Market Member, and Intermediary has already been processed."
     )]
-    TransactionNoticeAlreadyAcceptedOrRejected =
-        RejectionReasonCode.TransactionNoticeAlreadyAcceptedOrRejected, // same ordinal as derivation source for type conversions
+    TransactionNoticeAlreadyAcceptedOrRejected = RejectionReasonCode.TransactionNoticeAlreadyAcceptedOrRejected, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The combination of the Transaction Notice Reference, Market Member, and Intermediary is unknown.
@@ -353,8 +351,7 @@ public enum RejectionReason28Code
     [EnumMember(Value = "TQHI")]
     [IsoId("__pINlNojEeC60axPepSq7g_-1104189042")]
     [Description(@"Market member executed the order exceeding the requested quantity.")]
-    TradedQuantityHigherThanOriginalOrderQuantity =
-        RejectionReasonCode.TradedQuantityHigherThanOriginalOrderQuantity, // same ordinal as derivation source for type conversions
+    TradedQuantityHigherThanOriginalOrderQuantity = RejectionReasonCode.TradedQuantityHigherThanOriginalOrderQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Traded securities quantity not provided.

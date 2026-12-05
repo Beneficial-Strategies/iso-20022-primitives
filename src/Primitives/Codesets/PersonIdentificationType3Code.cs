@@ -60,8 +60,7 @@ public enum PersonIdentificationType3Code
     [EnumMember(Value = "FINN")]
     [IsoId("_aG5Vgtp-Ed-ak6NoX_4Aeg_266470261")]
     [Description(@"Number assigned to a foreign investor (other than the alien number).")]
-    ForeignInvestmentIdentityNumber =
-        PersonIdentificationTypeV2Code.ForeignInvestmentIdentityNumber, // same ordinal as derivation source for type conversions
+    ForeignInvestmentIdentityNumber = PersonIdentificationTypeV2Code.ForeignInvestmentIdentityNumber, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Number assigned by a tax authority to an entity.

@@ -30,7 +30,7 @@ public enum TransferUnmatchedReasonCode
     [EnumMember(Value = "CMIS")]
     [IsoId("_Y8FvRdp-Ed-ak6NoX_4Aeg_13972700")]
     [Description(@"No potential match has been found.")]
-    NoMatch,
+    NoMatch = 1,
 
     /// <summary>
     /// Settlement date or transfer date does not match.

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_OwYzt_ffEei89sMSHxl1ew")]
 [Description(@"Charge types for temporary services")]
-[Derivations(typeof(TemporaryServicesCharge1Code))]
+[Derivations(typeof(TemporaryServicesCharge1Code), typeof(TemporaryServicesCharge2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TemporaryServicesChargeCode>))]
 public enum TemporaryServicesChargeCode
 {
@@ -24,7 +24,7 @@ public enum TemporaryServicesChargeCode
     [EnumMember(Value = "HOLI")]
     [IsoId("_OwYzuvffEei89sMSHxl1ew")]
     [Description(@"Holiday")]
-    Holiday,
+    Holiday = 1,
 
     /// <summary>
     /// On call

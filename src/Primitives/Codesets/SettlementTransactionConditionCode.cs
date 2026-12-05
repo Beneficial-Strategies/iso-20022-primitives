@@ -46,7 +46,7 @@ public enum SettlementTransactionConditionCode
     [EnumMember(Value = "PART")]
     [IsoId("_ZM7nodp-Ed-ak6NoX_4Aeg_-423758793")]
     [Description(@"Partial settlement is allowed.")]
-    PartialAllowed,
+    PartialAllowed = 1,
 
     /// <summary>
     /// Partial settlement is not allowed.
@@ -351,7 +351,7 @@ public enum SettlementTransactionConditionCode
     /// Encoded/decoded by serializers as &quot;GATE&quot;.
     /// </summary>
     [EnumMember(Value = "GATE")]
-    [IsoId("_H0KYAfINEfCMaqDZ_tShqQ")]
+    [IsoId("_mj8UgPIMEfCMaqDZ_tShqQ")]
     [Description(@"Gating event participation. Hold until event start time.")]
     GatingEventParticipation,
 }

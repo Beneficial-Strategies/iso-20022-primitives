@@ -24,7 +24,7 @@ public enum CorporateActionInstructionCancellationProcessingStatusCode
     [EnumMember(Value = "CAND")]
     [IsoId("_bKZZ4Np-Ed-ak6NoX_4Aeg_110983323")]
     [Description(@"Cancellation request has been completed.")]
-    CancellationCompleted,
+    CancellationCompleted = 1,
 
     /// <summary>
     /// Cancellation request is pending. It is not known at this time whether cancellation can be affected.

@@ -75,8 +75,7 @@ public enum InstructionCancellationReason2Code
     [Description(
         @"Original instruction has been cancelled and replaced to allow a partial or split settlement."
     )]
-    CancelledDueToSplitPartialSettlement =
-        InstructionCancellationReasonCode.CancelledDueToSplitPartialSettlement, // same ordinal as derivation source for type conversions
+    CancelledDueToSplitPartialSettlement = InstructionCancellationReasonCode.CancelledDueToSplitPartialSettlement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Instruction has been cancelled due to a corporate action.

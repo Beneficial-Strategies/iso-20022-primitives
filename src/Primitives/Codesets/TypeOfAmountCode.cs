@@ -13,25 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TVWQDwEcEeCQm6a_G2yO_w_-259543426")]
 [Description(@"Identification or qualification of the type of amount.")]
-[Derivations(
-    typeof(TypeOfAmount11Code),
-    typeof(TypeOfAmount7Code),
-    typeof(TypeOfAmount19Code),
-    typeof(TypeOfAmount6Code),
-    typeof(TypeOfAmount10Code),
-    typeof(TypeOfAmount3Code),
-    typeof(TypeOfAmount4Code),
-    typeof(TypeOfAmount5Code),
-    typeof(TypeOfAmount20Code),
-    typeof(TypeOfAmount18Code),
-    typeof(TypeOfAmount1Code),
-    typeof(TypeOfAmount21Code),
-    typeof(TypeOfAmount22Code),
-    typeof(TypeOfAmount17Code),
-    typeof(TypeOfAmount8Code),
-    typeof(TypeOfAmount2Code),
-    typeof(TypeOfAmount12Code)
-)]
+[Derivations(typeof(TypeOfAmount10Code), typeof(TypeOfAmount11Code), typeof(TypeOfAmount12Code), typeof(TypeOfAmount17Code), typeof(TypeOfAmount18Code), typeof(TypeOfAmount19Code), typeof(TypeOfAmount1Code), typeof(TypeOfAmount20Code), typeof(TypeOfAmount21Code), typeof(TypeOfAmount22Code), typeof(TypeOfAmount23Code), typeof(TypeOfAmount24Code), typeof(TypeOfAmount25Code), typeof(TypeOfAmount2Code), typeof(TypeOfAmount3Code), typeof(TypeOfAmount4Code), typeof(TypeOfAmount5Code), typeof(TypeOfAmount6Code), typeof(TypeOfAmount7Code), typeof(TypeOfAmount8Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TypeOfAmountCode>))]
 public enum TypeOfAmountCode
 {
@@ -42,7 +24,7 @@ public enum TypeOfAmountCode
     [EnumMember(Value = "CSHB")]
     [IsoId("_TVfZ8AEcEeCQm6a_G2yO_w_-1930184107")]
     [Description(@"Cash-back amount.")]
-    Cashback,
+    Cashback = 1,
 
     /// <summary>
     /// Gratuity amount.

@@ -24,7 +24,7 @@ public enum IssuerStatusCode
     [EnumMember(Value = "ASEC")]
     [IsoId("_1nV49DL3EeKU9IrkkToqcw_-588924573")]
     [Description(@"Event is approved by SEC (Securities and Exchange Commission).")]
-    ApprovedBySEC,
+    ApprovedBySEC = 1,
 
     /// <summary>
     /// Event is approved by shareholders.

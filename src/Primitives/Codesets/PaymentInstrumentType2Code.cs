@@ -45,28 +45,6 @@ public enum PaymentInstrumentType2Code
     Check = PaymentInstrumentTypeCode.Check, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Payment made by transferring an amount of money from a debtor to a creditor.
-    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
-    /// </summary>
-    [EnumMember(Value = "CRTF")]
-    [IsoId("_nME8EaDhEe-MRKYsaX6JDg")]
-    [Description(
-        @"Payment made by transferring an amount of money from a debtor to a creditor. The payment flows through one or more financial institutions or systems."
-    )]
-    CreditTransfer = PaymentInstrumentTypeCode.CreditTransfer, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor.
-    /// Encoded/decoded by serializers as &quot;DRDT&quot;.
-    /// </summary>
-    [EnumMember(Value = "DRDT")]
-    [IsoId("_mqXWIaDhEe-MRKYsaX6JDg")]
-    [Description(
-        @"Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor. A direct debit can be pre-authorised or not. In most countries, authorisation is in the form of a mandate between the debtor and creditor."
-    )]
-    DirectDebit = PaymentInstrumentTypeCode.DirectDebit, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Account using loyalty processing.
     /// Encoded/decoded by serializers as &quot;LOYT&quot;.
     /// </summary>
@@ -83,6 +61,28 @@ public enum PaymentInstrumentType2Code
     [IsoId("_qwEnqZxJEe-Jl6tBAvMHqA")]
     [Description(@"Account accessed by a stored value instrument such as a card or a certificate.")]
     StoredValueAccount = PaymentInstrumentTypeCode.StoredValueAccount, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor.
+    /// Encoded/decoded by serializers as &quot;DRDT&quot;.
+    /// </summary>
+    [EnumMember(Value = "DRDT")]
+    [IsoId("_mqXWIaDhEe-MRKYsaX6JDg")]
+    [Description(
+        @"Payment, initiated by the creditor, to debit a debtor's account in favour of the creditor. A direct debit can be pre-authorised or not. In most countries, authorisation is in the form of a mandate between the debtor and creditor."
+    )]
+    DirectDebit = PaymentInstrumentTypeCode.DirectDebit, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Payment made by transferring an amount of money from a debtor to a creditor.
+    /// Encoded/decoded by serializers as &quot;CRTF&quot;.
+    /// </summary>
+    [EnumMember(Value = "CRTF")]
+    [IsoId("_nME8EaDhEe-MRKYsaX6JDg")]
+    [Description(
+        @"Payment made by transferring an amount of money from a debtor to a creditor. The payment flows through one or more financial institutions or systems."
+    )]
+    CreditTransfer = PaymentInstrumentTypeCode.CreditTransfer, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Bond of the redeemable transaction type which is worth a certain monetary value and which may be spent only for specific reasons or on specific goods.

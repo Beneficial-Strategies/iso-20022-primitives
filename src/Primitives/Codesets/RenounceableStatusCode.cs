@@ -24,7 +24,7 @@ public enum RenounceableStatusCode
     [EnumMember(Value = "NREN")]
     [IsoId("_Zsq3o9p-Ed-ak6NoX_4Aeg_175924753")]
     [Description(@"Intermediate securities cannot be sold.")]
-    NonRenounceable,
+    NonRenounceable = 1,
 
     /// <summary>
     /// Intermediate securities can be sold.

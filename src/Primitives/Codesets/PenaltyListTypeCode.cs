@@ -18,13 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum PenaltyListTypeCode
 {
     /// <summary>
-    /// To report the new penalties and the modified penalties in one single message /report.
-    /// Encoded/decoded by serializers as &quot;CURR&quot;.
+    /// To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)
+    /// Encoded/decoded by serializers as &quot;FWIS&quot;.
     /// </summary>
-    [EnumMember(Value = "CURR")]
-    [IsoId("_dd7xYNfOEeiJ1vId85LeLw")]
-    [Description(@"To report the new penalties and the modified penalties in one single message /report.")]
-    Current,
+    [EnumMember(Value = "FWIS")]
+    [IsoId("_dVJo0NfOEeiJ1vId85LeLw")]
+    [Description(@"To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)")]
+    ForwardInitialSubmission = 1,
 
     /// <summary>
     /// To report a penalty list that has been amended.
@@ -38,13 +38,11 @@ public enum PenaltyListTypeCode
     ForwardAmend,
 
     /// <summary>
-    /// To report a daily penalty list created for the first time.
-    /// Encoded/decoded by serializers as &quot;FWIS&quot;.
+    /// To report the new penalties and the modified penalties in one single message /report.
+    /// Encoded/decoded by serializers as &quot;CURR&quot;.
     /// </summary>
-    [EnumMember(Value = "FWIS")]
-    [IsoId("_dVJo0NfOEeiJ1vId85LeLw")]
-    [Description(
-        @"To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)."
-    )]
-    ForwardInitialSubmission,
+    [EnumMember(Value = "CURR")]
+    [IsoId("_dd7xYNfOEeiJ1vId85LeLw")]
+    [Description(@"To report the new penalties and the modified penalties in one single message /report.")]
+    Current,
 }

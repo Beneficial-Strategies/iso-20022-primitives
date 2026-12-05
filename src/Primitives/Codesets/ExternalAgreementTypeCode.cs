@@ -24,7 +24,7 @@ public enum ExternalAgreementTypeCode
     [EnumMember(Value = "AUSL")]
     [IsoId("_usWLoPRYEeuLhpyIdtJzwg")]
     [Description(@"Australian Masters Securities Lending Agreement (AMSLA).")]
-    AustralianMastersSecuritiesLendingAgreementAMSLA,
+    AustralianMastersSecuritiesLendingAgreementAMSLA = 1,
 
     /// <summary>
     /// Bilateral agreement.

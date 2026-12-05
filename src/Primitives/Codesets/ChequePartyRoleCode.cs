@@ -24,7 +24,7 @@ public enum ChequePartyRoleCode
     [EnumMember(Value = "PAYE")]
     [IsoId("_hn9FECmxEeutWNGMV2XKIQ")]
     [Description(@"Party that receives an amount of money as specified in the cheque.")]
-    Payee,
+    Payee = 1,
 
     /// <summary>
     /// Specifies the agent servicing the account of the cheque payer.

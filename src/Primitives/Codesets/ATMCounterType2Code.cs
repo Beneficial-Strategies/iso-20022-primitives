@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_tkUcgOg5EeSbwP3G-MV9YA")]
 [Description(@"Type of ATM cassette counters.")]
-[DerivedFrom(typeof(ATMCounterTypeCode))]
+[DerivedFrom(typeof(ATMCounterTypeV2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ATMCounterType2Code>))]
 public enum ATMCounterType2Code
 {
@@ -24,7 +24,7 @@ public enum ATMCounterType2Code
     [EnumMember(Value = "BDAY")]
     [IsoId("_1uqAseg5EeSbwP3G-MV9YA")]
     [Description(@"Counters since the beginning of the business day.")]
-    BusinessDay = ATMCounterTypeCode.BusinessDay, // same ordinal as derivation source for type conversions
+    BusinessDay = ATMCounterTypeV2Code.BusinessDay, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counters since the last counters inquiry.
@@ -33,7 +33,7 @@ public enum ATMCounterType2Code
     [EnumMember(Value = "INQU")]
     [IsoId("_14WIMeg5EeSbwP3G-MV9YA")]
     [Description(@"Counters since the last counters inquiry.")]
-    CountersInquiry = ATMCounterTypeCode.CountersInquiry, // same ordinal as derivation source for type conversions
+    CountersInquiry = ATMCounterTypeV2Code.CountersInquiry, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counters since the last cut-off.
@@ -42,7 +42,7 @@ public enum ATMCounterType2Code
     [EnumMember(Value = "CTOF")]
     [IsoId("_2Osyseg5EeSbwP3G-MV9YA")]
     [Description(@"Counters since the last cut-off.")]
-    CutOff = ATMCounterTypeCode.CutOff, // same ordinal as derivation source for type conversions
+    CutOff = ATMCounterTypeV2Code.CutOff, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Counters since the last update by an operator on the ATM.
@@ -51,5 +51,5 @@ public enum ATMCounterType2Code
     [EnumMember(Value = "OPER")]
     [IsoId("_2iEaoeg5EeSbwP3G-MV9YA")]
     [Description(@"Counters since the last update by an operator on the ATM.")]
-    OperatorAdjust = ATMCounterTypeCode.OperatorAdjust, // same ordinal as derivation source for type conversions
+    OperatorAdjust = ATMCounterTypeV2Code.OperatorAdjust, // same ordinal as derivation source for type conversions
 }

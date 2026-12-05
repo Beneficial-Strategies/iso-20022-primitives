@@ -26,7 +26,7 @@ public enum DerivativeEventTypeV2Code
     [Description(
         @"Allocation event, where an existing derivative is allocated to different counterparties and reported as new derivatives."
     )]
-    Allocation,
+    Allocation = 1,
 
     /// <summary>
     /// Process in which a CCP interposes itself between the counterparties to the contract becoming the buyer to the counterparty that was a seller and the seller to the counterparty that was a buyer.

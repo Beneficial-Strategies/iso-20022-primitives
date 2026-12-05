@@ -30,7 +30,7 @@ public enum CollateralisationTypeCode
     [Description(
         @"There is no collateral agreement between the counterparties or the collateral agreement between the counterparties stipulates that no collateral (neither initial margin nor variation margin) has to be posted with respect to the derivative transaction."
     )]
-    Uncollateralised,
+    Uncollateralised = 1,
 
     /// <summary>
     /// The collateral agreement between the counterparties stipulates that both counterparties regularly post only variation margin with respect to the derivative transaction.

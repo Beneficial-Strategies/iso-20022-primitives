@@ -24,7 +24,7 @@ public enum NonEquityAssetClassCode
     [EnumMember(Value = "IRDV")]
     [IsoId("_rG2DwHBZEeqTZuDtO9NgaQ")]
     [Description(@"Interest rate derivative.")]
-    InterestRateDerivative,
+    InterestRateDerivative = 1,
 
     /// <summary>
     /// Equity derivative.

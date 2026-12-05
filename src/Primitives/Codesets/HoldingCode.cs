@@ -24,7 +24,7 @@ public enum HoldingCode
     [EnumMember(Value = "PRTH")]
     [IsoId("_qyrf8BKfEeKj15WxqwlXPw")]
     [Description(@"Partial holding.")]
-    PartialHolding,
+    PartialHolding = 1,
 
     /// <summary>
     /// Non partial holding.

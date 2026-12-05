@@ -24,7 +24,7 @@ public enum NonFinancialPartySectorCode
     [EnumMember(Value = "AGRI")]
     [IsoId("_KwGxUBQYEeWSI-Fz8Zwg6g")]
     [Description(@"Agriculture, forestry and fishing activities.|")]
-    AgricultureForestryAndFishing,
+    AgricultureForestryAndFishing = 1,
 
     /// <summary>
     /// Mining and quarrying activities.

@@ -233,8 +233,7 @@ public enum SettlementTransactionCondition8Code
     [Description(
         @"Settlement is on a bilaterally accepted transaction that is to be accepted beyond the regular settlement deadline."
     )]
-    AcceptAfterRegularSettlementDeadline =
-        SettlementTransactionConditionCode.AcceptAfterRegularSettlementDeadline, // same ordinal as derivation source for type conversions
+    AcceptAfterRegularSettlementDeadline = SettlementTransactionConditionCode.AcceptAfterRegularSettlementDeadline, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Relates to a transaction that is for reporting purposes only.

@@ -35,8 +35,7 @@ public enum MaturityRedemptionType1Code
     [Description(
         @"Indicates that the type of redemption at maturity is partial without reduction."
     )]
-    PartialRedemptionWithoutReduction =
-        MaturityRedemptionTypeCode.PartialRedemptionWithoutReduction, // same ordinal as derivation source for type conversions
+    PartialRedemptionWithoutReduction = MaturityRedemptionTypeCode.PartialRedemptionWithoutReduction, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Indicates that the type of redemption at maturity is partial with reduction.

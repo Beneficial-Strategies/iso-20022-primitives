@@ -24,7 +24,7 @@ public enum FlowDirectionTypeCode
     [EnumMember(Value = "INCG")]
     [IsoId("_aq9E1tp-Ed-ak6NoX_4Aeg_124504889")]
     [Description(@"Amount of money received.")]
-    Incoming,
+    Incoming = 1,
 
     /// <summary>
     /// Amount of money paid out.

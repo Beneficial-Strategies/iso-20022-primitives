@@ -145,6 +145,5 @@ public enum LimitType2Code
     [Description(
         @"Total daily payments limit for financial institutions direct debits not to be exceeded by the total of all direct debit transactions initiated by financial institutions."
     )]
-    TotalDailyFinancialInstitutionDirectDebit =
-        LimitTypeCode.TotalDailyFinancialInstitutionDirectDebit, // same ordinal as derivation source for type conversions
+    TotalDailyFinancialInstitutionDirectDebit = LimitTypeCode.TotalDailyFinancialInstitutionDirectDebit, // same ordinal as derivation source for type conversions
 }

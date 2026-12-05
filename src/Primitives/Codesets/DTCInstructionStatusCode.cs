@@ -33,7 +33,7 @@ public enum DTCInstructionStatusCode
     [Description(
         @"Instruction waiting for position. Instruction will subsequently either become “Made” or “Dropped” by end of day."
     )]
-    Recycle,
+    Recycle = 1,
 
     /// <summary>
     /// Fully processed instruction.

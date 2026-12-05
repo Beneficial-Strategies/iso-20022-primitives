@@ -26,7 +26,7 @@ public enum AllocationIndicatorCode
     [EnumMember(Value = "POST")]
     [IsoId("_wb0g0CjnEeK1Sbo8NpBROA")]
     [Description(@"Trade is a post-allocation trade.")]
-    Post_allocation,
+    Post_allocation = 1,
 
     /// <summary>
     /// Trade is a pre-allocation trade.

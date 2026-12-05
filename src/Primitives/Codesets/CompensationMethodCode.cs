@@ -24,7 +24,7 @@ public enum CompensationMethodCode
     [EnumMember(Value = "NOCP")]
     [IsoId("_6VwwxJqlEeGSON8vddiWzQ_375454543")]
     [Description(@"Account does not pay and charges or taxes due.")]
-    No,
+    No = 1,
 
     /// <summary>
     /// Account is debited for any charges or taxes due.

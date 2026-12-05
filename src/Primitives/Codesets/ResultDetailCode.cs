@@ -30,7 +30,7 @@ public enum ResultDetailCode
     [EnumMember(Value = "CRDW")]
     [IsoId("_CxNnoHuHEeSZrqGdHyoIrw")]
     [Description(@"Other card used for the original transaction.")]
-    WrongCard,
+    WrongCard = 1,
 
     /// <summary>
     /// Number of withdrawal transactions exceeds card limit.
@@ -952,47 +952,47 @@ public enum ResultDetailCode
     InvalidService,
 
     /// <summary>
-    /// Cardholder agrees with the dynamic currency conversion.
-    /// Encoded/decoded by serializers as &quot;ADCC&quot;.
-    /// </summary>
-    [EnumMember(Value = "ADCC")]
-    [IsoId("_V5et4Jw2Ee--557UVrMuSQ")]
-    [Description(@"Cardholder agrees with the dynamic currency conversion.")]
-    AgreeDCC,
-
-    /// <summary>
-    /// Cardholder agrees with the fee.
-    /// Encoded/decoded by serializers as &quot;AGFE&quot;.
-    /// </summary>
-    [EnumMember(Value = "AGFE")]
-    [IsoId("_Nci90Jw2Ee--557UVrMuSQ")]
-    [Description(@"Cardholder agrees with the fee.")]
-    AgreeFee,
-
-    /// <summary>
-    /// Account matches multiple accounts.
+    /// The account details provided in the request message matches multiple accounts.
     /// Encoded/decoded by serializers as &quot;AMMA&quot;.
     /// </summary>
     [EnumMember(Value = "AMMA")]
     [IsoId("_JR_B4Jw2Ee--557UVrMuSQ")]
-    [Description(@"Account matches multiple accounts.")]
+    [Description(@"The account details provided in the request message matches multiple accounts.")]
     AccountMatchesMultipleAccounts,
 
     /// <summary>
-    /// Fee is missing.
-    /// Encoded/decoded by serializers as &quot;FEEM&quot;.
+    /// Consumer must agree fee from those provided to authorise the transaction. See &lt;Tx&gt;&lt;AuthstnRslt&gt;&lt;FeeToAdd&gt;.
+    /// Encoded/decoded by serializers as &quot;AGFE&quot;.
     /// </summary>
-    [EnumMember(Value = "FEEM")]
-    [IsoId("_RDMoEKjyEe--FqfI7l8ySw")]
-    [Description(@"Fee is missing.")]
-    FeeMissing,
+    [EnumMember(Value = "AGFE")]
+    [IsoId("_Nci90Jw2Ee--557UVrMuSQ")]
+    [Description(@"Consumer must agree fee from those provided to authorise the transaction. See <Tx><AuthstnRslt><FeeToAdd>.")]
+    AgreeFee,
 
     /// <summary>
-    /// Select account.
+    /// Consumer must select an account from those provided to authorise the transaction. See &lt;Tx&gt;&lt;AcctInf&gt;.
     /// Encoded/decoded by serializers as &quot;SACT&quot;.
     /// </summary>
     [EnumMember(Value = "SACT")]
     [IsoId("_RrAiUJw2Ee--557UVrMuSQ")]
-    [Description(@"Select account.")]
+    [Description(@"Consumer must select an account from those provided to authorise the transaction. See <Tx><AcctInf>.")]
     SelectAccount,
+
+    /// <summary>
+    /// Consumer must choose whether to accept DCC offer provided to authorise the transaction. See &lt;Tx&gt;&lt;CcyConvsElgblty&gt;.
+    /// Encoded/decoded by serializers as &quot;ADCC&quot;.
+    /// </summary>
+    [EnumMember(Value = "ADCC")]
+    [IsoId("_V5et4Jw2Ee--557UVrMuSQ")]
+    [Description(@"Consumer must choose whether to accept DCC offer provided to authorise the transaction. See <Tx><CcyConvsElgblty>.")]
+    AgreeDCC,
+
+    /// <summary>
+    /// Transaction fee is missing from the request.
+    /// Encoded/decoded by serializers as &quot;FEEM&quot;.
+    /// </summary>
+    [EnumMember(Value = "FEEM")]
+    [IsoId("_RDMoEKjyEe--FqfI7l8ySw")]
+    [Description(@"Transaction fee is missing from the request.")]
+    FeeMissing,
 }

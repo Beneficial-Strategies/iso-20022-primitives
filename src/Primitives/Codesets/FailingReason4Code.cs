@@ -72,8 +72,7 @@ public enum FailingReason4Code
     [Description(
         @"Instruction was in suspense. Suspense period is finished so your cancellation or confirmation of instruction is required."
     )]
-    CancellationConfirmationRequested =
-        PendingFailingReasonV2Code.CancellationConfirmationRequested, // same ordinal as derivation source for type conversions
+    CancellationConfirmationRequested = PendingFailingReasonV2Code.CancellationConfirmationRequested, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting financial instruments from a corporate action or other procedure, for example, conversion, dematerialisation, exchange, registration, stamping, splitting.
@@ -104,8 +103,7 @@ public enum FailingReason4Code
     [Description(
         @"Financial instruments have not yet been received from the counterparty (if receive against payment trade), the money has been delivered."
     )]
-    AwaitingSecuritiesFromCounterparty =
-        PendingFailingReasonV2Code.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingSecuritiesFromCounterparty = PendingFailingReasonV2Code.AwaitingSecuritiesFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement is physical. Financial instruments are being delivered.
@@ -132,8 +130,7 @@ public enum FailingReason4Code
     [EnumMember(Value = "DOCY")]
     [IsoId("_QUsRhSXAEeyr3ZXX_BfH2g")]
     [Description(@"Awaiting documents or endorsements from you.")]
-    AwaitingDocumentsOrEndorsementsFromYou =
-        PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromYou = PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromYou, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Covering money/financial instruments were received too late for completing settlement on a same day basis.
@@ -144,8 +141,7 @@ public enum FailingReason4Code
     [Description(
         @"Covering money/financial instruments were received too late for completing settlement on a same day basis."
     )]
-    MoneySecuritiesTooLateForSettlement =
-        PendingFailingReasonV2Code.MoneySecuritiesTooLateForSettlement, // same ordinal as derivation source for type conversions
+    MoneySecuritiesTooLateForSettlement = PendingFailingReasonV2Code.MoneySecuritiesTooLateForSettlement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Awaiting documents or endorsements from counterparty.
@@ -154,8 +150,7 @@ public enum FailingReason4Code
     [EnumMember(Value = "DOCC")]
     [IsoId("_QUsRiSXAEeyr3ZXX_BfH2g")]
     [Description(@"Awaiting documents or endorsements from counterparty.")]
-    AwaitingDocumentsOrEndorsementsFromCounterparty =
-        PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
+    AwaitingDocumentsOrEndorsementsFromCounterparty = PendingFailingReasonV2Code.AwaitingDocumentsOrEndorsementsFromCounterparty, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Your account is blocked, no instruction can settle over the account.
@@ -193,8 +188,7 @@ public enum FailingReason4Code
     [Description(
         @"Insufficient deliverable financial instruments in counterparty's account or counterparty does not hold financial instruments."
     )]
-    CounterpartyInsufficientSecurities =
-        PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
+    CounterpartyInsufficientSecurities = PendingFailingReasonV2Code.CounterpartyInsufficientSecurities, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quantity instructed is not a multiple of an existing settlement quantity lot for the financial instrument.
@@ -279,8 +273,7 @@ public enum FailingReason4Code
     [Description(
         @"Deposit of shares for the issuing of depositary receipts has been refused. The allotment granted by the issuer is exceeded by your transaction."
     )]
-    RefusedDepositForIssueOfDepositaryReceipts =
-        PendingFailingReasonV2Code.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
+    RefusedDepositForIssueOfDepositaryReceipts = PendingFailingReasonV2Code.RefusedDepositForIssueOfDepositaryReceipts, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Insufficient deliverable financial instruments in your account as maximum foreign limit has been reached.
@@ -495,8 +488,7 @@ public enum FailingReason4Code
     [Description(
         @"Quantity instructed does not match the denomination available/deliverable. Physical securities need to be obtained in deliverable denominated quantities."
     )]
-    UnavailableDeliverableDenominatedQuantity =
-        PendingFailingReasonV2Code.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
+    UnavailableDeliverableDenominatedQuantity = PendingFailingReasonV2Code.UnavailableDeliverableDenominatedQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Exceptional closing of all financial institutions due to natural disaster, for example, earthquake.
@@ -614,8 +606,7 @@ public enum FailingReason4Code
     [Description(
         @"Instruction is in a hold/frozen/preadvice mode. Market infrastructure platform is awaiting release."
     )]
-    ConditionalDeliveryAwaitingRelease =
-        PendingFailingReasonV2Code.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
+    ConditionalDeliveryAwaitingRelease = PendingFailingReasonV2Code.ConditionalDeliveryAwaitingRelease, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Central securities depository sets the instruction in a hold/frozen/preadvice mode.

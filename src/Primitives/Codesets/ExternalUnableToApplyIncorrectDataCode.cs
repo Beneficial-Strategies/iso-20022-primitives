@@ -27,7 +27,7 @@ public enum ExternalUnableToApplyIncorrectDataCode
     [EnumMember(Value = "IN01")]
     [IsoId("_p-vHYN4jEeqt1ZcLzWyWFw")]
     [Description(@"Related transaction reference is incorrect.")]
-    IncorrectRelatedReference,
+    IncorrectRelatedReference = 1,
 
     /// <summary>
     /// Payment type service level is incorrect (former IncorrectBankOperationCode).

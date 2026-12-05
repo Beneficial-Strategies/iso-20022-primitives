@@ -18,15 +18,6 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum SoftwareType1Code
 {
     /// <summary>
-    /// Application Software.
-    /// Encoded/decoded by serializers as &quot;APSW&quot;.
-    /// </summary>
-    [EnumMember(Value = "APSW")]
-    [IsoId("_LeEV5W6hEe6DxcrvCrq6hQ")]
-    [Description(@"Application Software.")]
-    ApplicationSoftware = SoftwareTypeCode.ApplicationSoftware, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Manufacturer Firmware.
     /// Encoded/decoded by serializers as &quot;MFFW&quot;.
     /// </summary>
@@ -45,13 +36,13 @@ public enum SoftwareType1Code
     ManufacturerSoftware = SoftwareTypeCode.ManufacturerSoftware, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// National code.
-    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
+    /// Application Software.
+    /// Encoded/decoded by serializers as &quot;APSW&quot;.
     /// </summary>
-    [EnumMember(Value = "OTHN")]
-    [IsoId("_LeEV6W6hEe6DxcrvCrq6hQ")]
-    [Description(@"National code.")]
-    OtherNational = SoftwareTypeCode.OtherNational, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "APSW")]
+    [IsoId("_LeEV5W6hEe6DxcrvCrq6hQ")]
+    [Description(@"Application Software.")]
+    ApplicationSoftware = SoftwareTypeCode.ApplicationSoftware, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Private code.
@@ -61,4 +52,13 @@ public enum SoftwareType1Code
     [IsoId("_LeEV526hEe6DxcrvCrq6hQ")]
     [Description(@"Private code.")]
     OtherPrivate = SoftwareTypeCode.OtherPrivate, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// National code.
+    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHN")]
+    [IsoId("_LeEV6W6hEe6DxcrvCrq6hQ")]
+    [Description(@"National code.")]
+    OtherNational = SoftwareTypeCode.OtherNational, // same ordinal as derivation source for type conversions
 }

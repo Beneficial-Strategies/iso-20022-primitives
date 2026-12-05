@@ -109,15 +109,13 @@ public enum OrderEventType1Code
     ReplacedByMarketOperationsAutomatic = OrderEventTypeCode.ReplacedByMarketOperationsAutomatic, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book.
-    /// Encoded/decoded by serializers as &quot;REME&quot;.
+    /// Order received but rejected by the operator of the trading venue.
+    /// Encoded/decoded by serializers as &quot;REMO&quot;.
     /// </summary>
-    [EnumMember(Value = "REME")]
-    [IsoId("__P2hAWvgEe2Re-GccwOX8g")]
-    [Description(
-        @"Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book. "
-    )]
-    ReplacedByTheMemberOrParticipantOfTheTradingVenue = OrderEventTypeCode.ReplacedByTheMemberOrParticipantOfTheTradingVenue, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "REMO")]
+    [IsoId("__Ck6AWvgEe2Re-GccwOX8g")]
+    [Description(@"Order received but rejected by the operator of the trading venue. ")]
+    RejectedOrder = OrderEventTypeCode.RejectedOrder, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Where any characteristic of an order is changed by a trading venue operator's staff.
@@ -131,33 +129,15 @@ public enum OrderEventType1Code
     ReplacedByMarketOperationsHumanIntervention = OrderEventTypeCode.ReplacedByMarketOperationsHumanIntervention, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Order received but rejected by the operator of the trading venue.
-    /// Encoded/decoded by serializers as &quot;REMO&quot;.
+    /// Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book.
+    /// Encoded/decoded by serializers as &quot;REME&quot;.
     /// </summary>
-    [EnumMember(Value = "REMO")]
-    [IsoId("__Ck6AWvgEe2Re-GccwOX8g")]
-    [Description(@"Order received but rejected by the operator of the trading venue. ")]
-    RejectedOrder = OrderEventTypeCode.RejectedOrder, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Response to a request for quote submitted by one or more members or participants.
-    /// Encoded/decoded by serializers as &quot;RFQR&quot;.
-    /// </summary>
-    [EnumMember(Value = "RFQR")]
-    [IsoId("_qcD50XYkEe2qcfPWtIciGg")]
+    [EnumMember(Value = "REME")]
+    [IsoId("__P2hAWvgEe2Re-GccwOX8g")]
     [Description(
-        @"Response to a request for quote submitted by one or more members or participants. "
+        @"Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book. "
     )]
-    QuoteResponse = OrderEventTypeCode.QuoteResponse, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Request for quote by one or more members or participants.
-    /// Encoded/decoded by serializers as &quot;RFQS&quot;.
-    /// </summary>
-    [EnumMember(Value = "RFQS")]
-    [IsoId("_qU2ekXYkEe2qcfPWtIciGg")]
-    [Description(@"Request for quote by one or more members or participants.")]
-    QuoteRequest = OrderEventTypeCode.QuoteRequest, // same ordinal as derivation source for type conversions
+    ReplacedByTheMemberOrParticipantOfTheTradingVenue = OrderEventTypeCode.ReplacedByTheMemberOrParticipantOfTheTradingVenue, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition.
@@ -169,4 +149,24 @@ public enum OrderEventType1Code
         @"Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition. "
     )]
     Triggered = OrderEventTypeCode.Triggered, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Request for quote by one or more members or participants.
+    /// Encoded/decoded by serializers as &quot;RFQS&quot;.
+    /// </summary>
+    [EnumMember(Value = "RFQS")]
+    [IsoId("_qU2ekXYkEe2qcfPWtIciGg")]
+    [Description(@"Request for quote by one or more members or participants.")]
+    QuoteRequest = OrderEventTypeCode.QuoteRequest, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Response to a request for quote submitted by one or more members or participants.
+    /// Encoded/decoded by serializers as &quot;RFQR&quot;.
+    /// </summary>
+    [EnumMember(Value = "RFQR")]
+    [IsoId("_qcD50XYkEe2qcfPWtIciGg")]
+    [Description(
+        @"Response to a request for quote submitted by one or more members or participants. "
+    )]
+    QuoteResponse = OrderEventTypeCode.QuoteResponse, // same ordinal as derivation source for type conversions
 }

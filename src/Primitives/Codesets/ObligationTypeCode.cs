@@ -24,7 +24,7 @@ public enum ObligationTypeCode
     [EnumMember(Value = "FAIL")]
     [IsoId("_YZ95pdp-Ed-ak6NoX_4Aeg_2016902374")]
     [Description(@"Specifies that the obligation is related to a failed trade.")]
-    Fails,
+    Fails = 1,
 
     /// <summary>
     /// Specifies that the obligation is related to new a trade.

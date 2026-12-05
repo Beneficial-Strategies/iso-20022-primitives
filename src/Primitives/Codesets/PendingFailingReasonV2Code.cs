@@ -15,19 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Specifies the reason the transaction/instruction is pending or failing settlement. Settlement on the instructed settlement date is still possible, status is pending. Settlement on the instructed settlement date is no longer possible, status is failing."
 )]
-[Derivations(
-    typeof(PendingReason24Code),
-    typeof(PendingReason23Code),
-    typeof(FailingReason4Code),
-    typeof(PendingReason18Code),
-    typeof(PendingReason16Code),
-    typeof(PendingReason20Code),
-    typeof(PendingReason14Code),
-    typeof(PendingReason22Code),
-    typeof(PendingFailingReason1Code),
-    typeof(PendingReason30Code),
-    typeof(PendingReason31Code)
-)]
+[Derivations(typeof(FailingReason4Code), typeof(FailingReason5Code), typeof(FailingReason6Code), typeof(PendingFailingReason1Code), typeof(PendingReason14Code), typeof(PendingReason16Code), typeof(PendingReason18Code), typeof(PendingReason20Code), typeof(PendingReason22Code), typeof(PendingReason23Code), typeof(PendingReason24Code), typeof(PendingReason25Code), typeof(PendingReason27Code), typeof(PendingReason28Code), typeof(PendingReason29Code), typeof(PendingReason30Code), typeof(PendingReason31Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<PendingFailingReasonV2Code>))]
 public enum PendingFailingReasonV2Code
 {
@@ -40,7 +28,7 @@ public enum PendingFailingReasonV2Code
     [Description(
         @"Financial instruments are delivered, but still awaiting money from counterparty."
     )]
-    AwaitingMoney,
+    AwaitingMoney = 1,
 
     /// <summary>
     /// Instruction was received after the account servicer&apos;s deadline. Processed on best effort basis.
@@ -54,12 +42,12 @@ public enum PendingFailingReasonV2Code
     AccountServicerDeadlineMissed,
 
     /// <summary>
-    /// Tax reclaim has been sent to the tax authorities.
+    /// Instruction/event is pending because the reclaim is sent to the tax authorities.
     /// Encoded/decoded by serializers as &quot;AUTH&quot;.
     /// </summary>
     [EnumMember(Value = "AUTH")]
     [IsoId("_99WtVol6EeavwKddCbm3hg")]
-    [Description(@"Tax reclaim has been sent to the tax authorities.")]
+    [Description(@"Instruction/event is pending because the reclaim is sent to the tax authorities.")]
     SentToTaxAuthorities,
 
     /// <summary>
@@ -1264,7 +1252,7 @@ public enum PendingFailingReasonV2Code
     /// Encoded/decoded by serializers as &quot;IPED&quot;.
     /// </summary>
     [EnumMember(Value = "IPED")]
-    [IsoId("")]
+    [IsoId("_CmyakFx2Ee6fgZt44_IqFA")]
     [Description(@"Instruction was received prior to entitlement date.")]
     InstructionPriorToEntitlementDate,
 
@@ -1278,6 +1266,15 @@ public enum PendingFailingReasonV2Code
     BuyerProtectionMismatch,
 
     /// <summary>
+    /// Allegement has been sent out to counterparty. Waiting for the response.
+    /// Encoded/decoded by serializers as &quot;WCTF&quot;.
+    /// </summary>
+    [EnumMember(Value = "WCTF")]
+    [IsoId("__LumIDPsEfCIZLORDJsr-g")]
+    [Description(@"Allegement has been sent out to counterparty. Waiting for the response.")]
+    AwaitingCounterpartyResponse,
+
+    /// <summary>
     /// Received after the election to counterparty response market deadline.
     /// Encoded/decoded by serializers as &quot;ECRD&quot;.
     /// </summary>
@@ -1287,11 +1284,38 @@ public enum PendingFailingReasonV2Code
     ElectionToCounterpartyResponseDeadlineMissed,
 
     /// <summary>
-    /// Allegement has been sent out to counterparty. Waiting for the response.
-    /// Encoded/decoded by serializers as &quot;WCTF&quot;.
+    /// Partial match resolution of disagreement on  partial indicator preventing partial settlement.
+    /// Encoded/decoded by serializers as &quot;PATM&quot;.
     /// </summary>
-    [EnumMember(Value = "WCTF")]
-    [IsoId("__LumIDPsEfCIZLORDJsr-g")]
-    [Description(@"Allegement has been sent out to counterparty. Waiting for the response.")]
-    AwaitingCounterpartyResponse,
+    [EnumMember(Value = "PATM")]
+    [IsoId("_SgPPYHbDEfGvZqF1W1pwNw")]
+    [Description(@"Partial match resolution of disagreement on  partial indicator preventing partial settlement.")]
+    PartialMatchResolution,
+
+    /// <summary>
+    /// Instruction is pending due to gating event eligibility initiated by the instructing party.
+    /// Encoded/decoded by serializers as &quot;GATE&quot;.
+    /// </summary>
+    [EnumMember(Value = "GATE")]
+    [IsoId("_31DUQHbEEfGvZqF1W1pwNw")]
+    [Description(@"Instruction is pending due to gating event eligibility initiated by the instructing party.")]
+    GateEligibilityByInstructingParty,
+
+    /// <summary>
+    /// Instruction is pending due to gating event eligibility initiated by the counterparty.
+    /// Encoded/decoded by serializers as &quot;GATC&quot;.
+    /// </summary>
+    [EnumMember(Value = "GATC")]
+    [IsoId("_8eeuwHbKEfGvZqF1W1pwNw")]
+    [Description(@"Instruction is pending due to gating event eligibility initiated by the counterparty.")]
+    GatingEligibilityByCounterparty,
+
+    /// <summary>
+    /// Instruction is pending due to gating event eligibility initiated by both parties.
+    /// Encoded/decoded by serializers as &quot;GATB&quot;.
+    /// </summary>
+    [EnumMember(Value = "GATB")]
+    [IsoId("_DcN88HbLEfGvZqF1W1pwNw")]
+    [Description(@"Instruction is pending due to gating event eligibility initiated by both parties.")]
+    GatingEligibilityByBothParties,
 }

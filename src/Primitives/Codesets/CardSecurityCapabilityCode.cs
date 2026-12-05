@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_w7olUJitEeefZKJHxQTztg")]
 [Description(@"Identifies security capabilties of the card.")]
-[Derivations(typeof(CardSecurityCapability1Code))]
+[Derivations(typeof(CardSecurityCapability1Code), typeof(CardSecurityCapability2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CardSecurityCapabilityCode>))]
 public enum CardSecurityCapabilityCode
 {
@@ -24,7 +24,7 @@ public enum CardSecurityCapabilityCode
     [EnumMember(Value = "MSWS")]
     [IsoId("_5aLe8JitEeefZKJHxQTztg")]
     [Description(@"Card contains a card security code in the magstripe")]
-    MagneticStripeWithSecurityCode,
+    MagneticStripeWithSecurityCode = 1,
 
     /// <summary>
     /// Card does not contain a card security code in the magstripe

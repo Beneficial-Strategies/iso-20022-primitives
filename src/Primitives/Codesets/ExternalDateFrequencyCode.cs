@@ -27,7 +27,7 @@ public enum ExternalDateFrequencyCode
     [EnumMember(Value = "MNTH")]
     [IsoId("_uO_hQ_RYEeuLhpyIdtJzwg")]
     [Description(@"Frequency is monthly.")]
-    Monthly,
+    Monthly = 1,
 
     /// <summary>
     /// Frequency is quarterly (every three months).

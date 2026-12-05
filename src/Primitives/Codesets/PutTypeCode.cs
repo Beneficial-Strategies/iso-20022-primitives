@@ -24,7 +24,7 @@ public enum PutTypeCode
     [EnumMember(Value = "MAND")]
     [IsoId("_ha1jtGliEeGaMcKyqKNRfQ_-304925813")]
     [Description(@"Type of execution of the put feature is mandatory.")]
-    Mandatory,
+    Mandatory = 1,
 
     /// <summary>
     /// Type of execution of the put feature is optional.

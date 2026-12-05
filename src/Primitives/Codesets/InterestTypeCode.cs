@@ -24,7 +24,7 @@ public enum InterestTypeCode
     [EnumMember(Value = "CINT")]
     [IsoId("__215dNojEeC60axPepSq7g_-1809717898")]
     [Description(@"Indicates deal price including accrued interest.")]
-    CumInterest,
+    CumInterest = 1,
 
     /// <summary>
     /// Indicates deal price excluding accrued interest.

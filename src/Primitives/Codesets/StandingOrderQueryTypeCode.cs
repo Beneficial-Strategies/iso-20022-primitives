@@ -28,7 +28,7 @@ public enum StandingOrderQueryTypeCode
     [Description(
         @"Used to query the list of liquidity transfer standing orders defined in the system."
     )]
-    StandingOrderList,
+    StandingOrderList = 1,
 
     /// <summary>
     /// Used to query a specific liquidity transfer standing order based on a set of search criteria.

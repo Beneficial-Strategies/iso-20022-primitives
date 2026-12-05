@@ -26,7 +26,7 @@ public enum ReinvestmentTypeCode
     [Description(
         @"Reinvestment type is registered money market fund that is a public debt constant net asset value money market fund, low volatility net asset value money market fund or variable net asset value money market fund."
     )]
-    RegisteredMoneyMarketFund,
+    RegisteredMoneyMarketFund = 1,
 
     /// <summary>
     /// Reinvestment type is a pool of commingled assets.

@@ -40,17 +40,6 @@ public enum ExtendedEventType8Code
     FinalPaydown = ExtendedEventTypeV2Code.FinalPaydown, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Exercise of a privilege by the issuer to repay, in full, any debt security prior to maturity when the issuer deposits assets in trust. This irrevocably restricts their use to satisfaction of the debt.
-    /// Encoded/decoded by serializers as &quot;FPRE&quot;.
-    /// </summary>
-    [EnumMember(Value = "FPRE")]
-    [IsoId("_oKhakaNZEfC9id413JK-Ig")]
-    [Description(
-        @"Exercise of a privilege by the issuer to repay, in full, any debt security prior to maturity when the issuer deposits assets in trust. This irrevocably restricts their use to satisfaction of the debt."
-    )]
-    FullPrefunding = ExtendedEventTypeV2Code.FullPrefunding, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Event is a redemption of warrant.
     /// Encoded/decoded by serializers as &quot;REDW&quot;.
     /// </summary>
@@ -69,4 +58,15 @@ public enum ExtendedEventType8Code
         @"Security, usually a form of a derivative, for which the agent or issuer has decided to terminate the derivative based on a change to the underlying security(ies) or a change in strategy. Distinguishes from Mandatory Exchange, Exchange Offer event types mapped to the same ISO event type code."
     )]
     Termination = ExtendedEventTypeV2Code.Termination, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Exercise of a privilege by the issuer to repay, in full, any debt security prior to maturity when the issuer deposits assets in trust. This irrevocably restricts their use to satisfaction of the debt.
+    /// Encoded/decoded by serializers as &quot;FPRE&quot;.
+    /// </summary>
+    [EnumMember(Value = "FPRE")]
+    [IsoId("_oKhakaNZEfC9id413JK-Ig")]
+    [Description(
+        @"Exercise of a privilege by the issuer to repay, in full, any debt security prior to maturity when the issuer deposits assets in trust. This irrevocably restricts their use to satisfaction of the debt."
+    )]
+    FullPrefunding = ExtendedEventTypeV2Code.FullPrefunding, // same ordinal as derivation source for type conversions
 }

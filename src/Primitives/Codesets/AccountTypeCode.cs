@@ -24,7 +24,7 @@ public enum AccountTypeCode
     [EnumMember(Value = "CASH")]
     [IsoId("_brxoodp-Ed-ak6NoX_4Aeg_-841858447")]
     [Description(@"Cash account.")]
-    Cash,
+    Cash = 1,
 
     /// <summary>
     /// Securities account.

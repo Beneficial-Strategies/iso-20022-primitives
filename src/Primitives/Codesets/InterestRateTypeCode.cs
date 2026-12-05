@@ -24,7 +24,7 @@ public enum InterestRateTypeCode
     [EnumMember(Value = "FIXE")]
     [IsoId("_b3lpIe7nEeK-Kt3xkpFJcA_207640149")]
     [Description(@"Rate is fixed.")]
-    Fixed,
+    Fixed = 1,
 
     /// <summary>
     /// No specific repurchase rate applies to the transaction Repo, only a forfeit.

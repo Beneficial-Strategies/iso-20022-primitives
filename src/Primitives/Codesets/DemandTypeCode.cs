@@ -24,7 +24,7 @@ public enum DemandTypeCode
     [EnumMember(Value = "PAYM")]
     [IsoId("_vHYM0HyVEeGWJuGCfvwOsQ")]
     [Description(@"Pay only.")]
-    PayOnly,
+    PayOnly = 1,
 
     /// <summary>
     /// Pay or extend.

@@ -29,7 +29,7 @@ public enum ServiceLevelCode
     [EnumMember(Value = "SDVA")]
     [IsoId("_ZKjCB9p-Ed-ak6NoX_4Aeg_269040383")]
     [Description(@"Payment must be executed with same day value to the creditor.")]
-    SameDayValue,
+    SameDayValue = 1,
 
     /// <summary>
     /// Payment must be executed following the Single Euro Payments Area scheme.

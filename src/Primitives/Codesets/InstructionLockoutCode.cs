@@ -24,7 +24,7 @@ public enum InstructionLockoutCode
     [EnumMember(Value = "SYLK")]
     [IsoId("_1oOpwDL3EeKU9IrkkToqcw_-978797614")]
     [Description(@"System suspended elections processing based on business rules.")]
-    SystemicLocked,
+    SystemicLocked = 1,
 
     /// <summary>
     /// DTC (the Depository Trust Company) personnel suspended elections processing.

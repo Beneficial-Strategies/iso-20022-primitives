@@ -26,7 +26,7 @@ public enum TradeMarketCode
     [Description(
         @"Transaction is a North American Free Trade Association (NAFTA) transaction, ie, the first and final agent are both located in the NAFTA area."
     )]
-    NAFTA,
+    NAFTA = 1,
 
     /// <summary>
     /// Transaction has an origin in one country and a destination in another and is made in the currency of either the origin or destination country.

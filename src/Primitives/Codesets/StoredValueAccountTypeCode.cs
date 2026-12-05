@@ -26,7 +26,7 @@ public enum StoredValueAccountTypeCode
     [Description(
         @"Payment mean issued by retailers or banks as a substitute to a non-monetary gift. Usually, this Stored Value item is used only once."
     )]
-    GiftCard,
+    GiftCard = 1,
 
     /// <summary>
     /// Stored value instrument used to pay telephone services (e.g. card or identifier).

@@ -24,7 +24,7 @@ public enum MovementResponseTypeCode
     [EnumMember(Value = "FULL")]
     [IsoId("_jQ9Wg-5NEeCisYr99QEiWA_1188914924")]
     [Description(@"Response will include full details on the movements reported.")]
-    Full,
+    Full = 1,
 
     /// <summary>
     /// Response will include limited details including the status on the movements reported.

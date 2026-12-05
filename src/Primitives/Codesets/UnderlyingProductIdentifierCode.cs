@@ -26,7 +26,7 @@ public enum UnderlyingProductIdentifierCode
     [EnumMember(Value = "FORW")]
     [IsoId("_hVYioCjmEeK1Sbo8NpBROA")]
     [Description(@"Underlying product type of the transaction is a Foreign Exchange Forward.")]
-    ForeignExchangeForward,
+    ForeignExchangeForward = 1,
 
     /// <summary>
     /// Underlying product type of the transaction is a Foreign Exchange Non Deliverable Forward.

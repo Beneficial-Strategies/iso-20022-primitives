@@ -24,5 +24,5 @@ public enum TradingDateCode
     [EnumMember(Value = "VARI")]
     [IsoId("__ztF4tojEeC60axPepSq7g_-94040938")]
     [Description(@"Partial trades have occurred over a period of two or more days.")]
-    Various,
+    Various = 1,
 }

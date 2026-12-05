@@ -86,8 +86,7 @@ public enum InvestigationExecutionConfirmation1Code
     [Description(
         @"Used when a payment instruction (eg. MT103) has been initiated to resolve a case."
     )]
-    PaymentInstructionInitiated =
-        InvestigationExecutionConfirmationCode.PaymentInstructionInitiated, // same ordinal as derivation source for type conversions
+    PaymentInstructionInitiated = InvestigationExecutionConfirmationCode.PaymentInstructionInitiated, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Used when additional information has been sent to the beneficiary of a payment.

@@ -13,15 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_Y4XF0tp-Ed-ak6NoX_4Aeg_385163498")]
 [Description(@"Identifies the unit of measure by means of a code.")]
-[Derivations(
-    typeof(UnitOfMeasure11Code),
-    typeof(UnitOfMeasure10Code),
-    typeof(UnitOfMeasure8Code),
-    typeof(UnitOfMeasure1Code),
-    typeof(UnitOfMeasure6Code),
-    typeof(UnitOfMeasure12Code),
-    typeof(UnitOfMeasure9Code)
-)]
+[Derivations(typeof(UnitOfMeasure10Code), typeof(UnitOfMeasure11Code), typeof(UnitOfMeasure12Code), typeof(UnitOfMeasure14Code), typeof(UnitOfMeasure1Code), typeof(UnitOfMeasure6Code), typeof(UnitOfMeasure8Code), typeof(UnitOfMeasure9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<UnitOfMeasureCode>))]
 public enum UnitOfMeasureCode
 {
@@ -32,7 +24,7 @@ public enum UnitOfMeasureCode
     [EnumMember(Value = "KILO")]
     [IsoId("_Y4XF09p-Ed-ak6NoX_4Aeg_839534438")]
     [Description(@"Basic unit of mass in the SI system, 1000 grams.")]
-    Kilogram,
+    Kilogram = 1,
 
     /// <summary>
     /// Standard length of cloth, wallpaper, as an item for sale or amount of a substance.
@@ -940,7 +932,7 @@ public enum UnitOfMeasureCode
     /// Encoded/decoded by serializers as &quot;CHMT&quot;.
     /// </summary>
     [EnumMember(Value = "CHMT")]
-    [IsoId("22ffdd48-384e-4597-9fb1-37615343c85a")]
+    [IsoId("_LYR9gErhEfCMZJtj4J7UGQ")]
     [Description(@"EV Charging minutes.")]
     ChargingMinutes,
 }

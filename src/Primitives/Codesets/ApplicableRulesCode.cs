@@ -24,7 +24,7 @@ public enum ApplicableRulesCode
     [EnumMember(Value = "YPRE")]
     [IsoId("_ALp7oFNfEeijdq8ilaxyOA")]
     [Description(@"Pre A Day rules applies.")]
-    PreADay,
+    PreADay = 1,
 
     /// <summary>
     /// Pre A Day rules do not apply.

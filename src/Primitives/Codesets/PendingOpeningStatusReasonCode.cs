@@ -24,7 +24,7 @@ public enum PendingOpeningStatusReasonCode
     [EnumMember(Value = "KYCM")]
     [IsoId("_Qr7pYGCKEeabZtzjEVWYCQ")]
     [Description(@"Know Your Customer (KYC) document is missing.")]
-    KnowYourCustomerDocumentMissing,
+    KnowYourCustomerDocumentMissing = 1,
 
     /// <summary>
     /// FATCA reporting date is missing.

@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_lnn88BZNEeiXa46FI4OtcQ")]
 [Description(@"Entity to perform verification.")]
-[Derivations(typeof(VerificationEntity1Code), typeof(VerificationEntity2Code))]
+[Derivations(typeof(VerificationEntity1Code), typeof(VerificationEntity2Code), typeof(VerificationEntity3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<VerificationEntityCode>))]
 public enum VerificationEntityCode
 {
@@ -24,7 +24,7 @@ public enum VerificationEntityCode
     [EnumMember(Value = "ACQR")]
     [IsoId("_eMluyBZNEeiXa46FI4OtcQ")]
     [Description(@"Acquirer of the transaction.")]
-    Acquirer,
+    Acquirer = 1,
 
     /// <summary>
     /// Entity providing card payment processing services acting as an intermediary between (or on behalf of) an acquirer and an issuer.

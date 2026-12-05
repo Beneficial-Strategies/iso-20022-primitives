@@ -26,7 +26,7 @@ public enum EUCapitalGainCode
     [EnumMember(Value = "EUSI")]
     [IsoId("_aiKVMNp-Ed-ak6NoX_4Aeg_-950239779")]
     [Description(@"Capital gain is in the scope of the directive.")]
-    CapitalGainInScope,
+    CapitalGainInScope = 1,
 
     /// <summary>
     /// Capital gain is out of the scope of the directive.

@@ -24,7 +24,7 @@ public enum InvestorRestrictionTypeCode
     [EnumMember(Value = "LERE")]
     [IsoId("_adQAA9p-Ed-ak6NoX_4Aeg_1438807698")]
     [Description(@"Restriction applies to a legal resident.")]
-    LegalResident,
+    LegalResident = 1,
 
     /// <summary>
     /// Restriction applies to a citizen.

@@ -24,7 +24,7 @@ public enum CallTypeCode
     [EnumMember(Value = "LOTT")]
     [IsoId("_ha1juGliEeGaMcKyqKNRfQ_-1311622256")]
     [Description(@"Type of execution of the call feature is a lottery.")]
-    Lottery,
+    Lottery = 1,
 
     /// <summary>
     /// Type of execution of the call feature is pro-rata.

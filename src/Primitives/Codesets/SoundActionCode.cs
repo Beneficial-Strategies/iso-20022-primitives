@@ -24,7 +24,7 @@ public enum SoundActionCode
     [EnumMember(Value = "STAS")]
     [IsoId("_fGWpsN6-Eeiwsev40qZGEQ")]
     [Description(@"Start the sound as specified in the message.")]
-    StartSound,
+    StartSound = 1,
 
     /// <summary>
     /// Stop the sound in progress.

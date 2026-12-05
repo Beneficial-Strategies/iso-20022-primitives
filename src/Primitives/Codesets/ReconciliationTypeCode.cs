@@ -26,7 +26,7 @@ public enum ReconciliationTypeCode
     [Description(
         @"Reconciliation with closure of the current period, without	any Acquirers synchronisation."
     )]
-    SaleReconciliation,
+    SaleReconciliation = 1,
 
     /// <summary>
     /// Reconciliation and closure of the current period, with synchronisation of the reconciliation between the POI and Acquirers.

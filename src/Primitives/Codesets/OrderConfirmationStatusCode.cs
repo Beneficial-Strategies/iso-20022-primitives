@@ -26,7 +26,7 @@ public enum OrderConfirmationStatusCode
     [EnumMember(Value = "COAC")]
     [IsoId("_aQ4X9tp-Ed-ak6NoX_4Aeg_-1108714477")]
     [Description(@"Order confirmation or order confirmation amendment is accepted.")]
-    ConfirmationAccepted,
+    ConfirmationAccepted = 1,
 
     /// <summary>
     /// Order confirmation or order confirmation amendment is received, ie, technical validation of the message is ok, and the message is now at the receiving side.

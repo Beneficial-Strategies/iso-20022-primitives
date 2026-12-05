@@ -24,7 +24,7 @@ public enum RoundingDirectionCode
     [EnumMember(Value = "FULL")]
     [IsoId("_Y-LZ9dp-Ed-ak6NoX_4Aeg_1751583430")]
     [Description(@"Pre-allocate shares only if fully dealt.")]
-    Full,
+    Full = 1,
 
     /// <summary>
     /// No fractional shares are allowed.

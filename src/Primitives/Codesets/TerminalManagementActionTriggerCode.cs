@@ -24,7 +24,7 @@ public enum TerminalManagementActionTriggerCode
     [EnumMember(Value = "DATE")]
     [IsoId("_KUYDk31DEeCF8NjrBemJWQ_2024412951")]
     [Description(@"Date and time trigger the terminal management action.")]
-    DateTime,
+    DateTime = 1,
 
     /// <summary>
     /// Acquirer triggers the terminal management action.

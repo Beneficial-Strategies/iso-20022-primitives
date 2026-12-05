@@ -13,40 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_TUvzFgEcEeCQm6a_G2yO_w_-366537525")]
 [Description(@"Type of process related to a specific message.")]
-[Derivations(
-    typeof(MessageFunction25Code),
-    typeof(MessageFunction40Code),
-    typeof(MessageFunction12Code),
-    typeof(MessageFunction17Code),
-    typeof(MessageFunction44Code),
-    typeof(MessageFunction29Code),
-    typeof(MessageFunction39Code),
-    typeof(MessageFunction9Code),
-    typeof(MessageFunction15Code),
-    typeof(MessageFunction5Code),
-    typeof(MessageFunction41Code),
-    typeof(MessageFunction2Code),
-    typeof(MessageFunction13Code),
-    typeof(MessageFunction23Code),
-    typeof(MessageFunction6Code),
-    typeof(MessageFunction4Code),
-    typeof(MessageFunction46Code),
-    typeof(MessageFunction27Code),
-    typeof(MessageFunction18Code),
-    typeof(MessageFunction7Code),
-    typeof(MessageFunction8Code),
-    typeof(MessageFunction16Code),
-    typeof(MessageFunction14Code),
-    typeof(MessageFunction45Code),
-    typeof(MessageFunction1Code),
-    typeof(MessageFunction43Code),
-    typeof(MessageFunction11Code),
-    typeof(MessageFunction3Code),
-    typeof(MessageFunction10Code),
-    typeof(MessageFunction37Code),
-    typeof(MessageFunction42Code),
-    typeof(MessageFunction20Code)
-)]
+[Derivations(typeof(MessageFunction10Code), typeof(MessageFunction11Code), typeof(MessageFunction12Code), typeof(MessageFunction13Code), typeof(MessageFunction14Code), typeof(MessageFunction15Code), typeof(MessageFunction16Code), typeof(MessageFunction17Code), typeof(MessageFunction18Code), typeof(MessageFunction1Code), typeof(MessageFunction20Code), typeof(MessageFunction23Code), typeof(MessageFunction25Code), typeof(MessageFunction27Code), typeof(MessageFunction29Code), typeof(MessageFunction2Code), typeof(MessageFunction37Code), typeof(MessageFunction39Code), typeof(MessageFunction3Code), typeof(MessageFunction40Code), typeof(MessageFunction41Code), typeof(MessageFunction42Code), typeof(MessageFunction43Code), typeof(MessageFunction44Code), typeof(MessageFunction45Code), typeof(MessageFunction46Code), typeof(MessageFunction47Code), typeof(MessageFunction4Code), typeof(MessageFunction5Code), typeof(MessageFunction6Code), typeof(MessageFunction7Code), typeof(MessageFunction8Code), typeof(MessageFunction9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<MessageFunctionCode>))]
 public enum MessageFunctionCode
 {
@@ -59,7 +26,7 @@ public enum MessageFunctionCode
     [Description(
         @"The initiator requests an authorisation without financial impact to complete the transaction."
     )]
-    AuthorisationRequest,
+    AuthorisationRequest = 1,
 
     /// <summary>
     /// Response for authorisation without financial capture.
@@ -1757,7 +1724,7 @@ public enum MessageFunctionCode
     /// Encoded/decoded by serializers as &quot;ATAF&quot;.
     /// </summary>
     [EnumMember(Value = "ATAF")]
-    [IsoId("")]
+    [IsoId("_45N68KDbEe-MRKYsaX6JDg")]
     [Description(@"Concatenation of multiple exchanges in one file.")]
     AcceptorToAcquirerBatchFileExchange,
 }

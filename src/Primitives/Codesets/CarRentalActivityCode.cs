@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_S_0LwFyqEeeve7Je9cXtkQ")]
 [Description(@"Activity type assigned to a car rental company.")]
-[Derivations(typeof(CarRentalActivity1Code))]
+[Derivations(typeof(CarRentalActivity1Code), typeof(CarRentalActivity2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<CarRentalActivityCode>))]
 public enum CarRentalActivityCode
 {
@@ -24,7 +24,7 @@ public enum CarRentalActivityCode
     [EnumMember(Value = "CARS")]
     [IsoId("_cjkZ8FyqEeeve7Je9cXtkQ")]
     [Description(@"Company specialised in car sharing activities.")]
-    CarSharing,
+    CarSharing = 1,
 
     /// <summary>
     /// Global car rental activities.

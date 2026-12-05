@@ -190,8 +190,7 @@ public enum NRATax2Code
     [Description(
         @"Tax category for U.S. government interest on contracts Notes & mortgages proceeds."
     )]
-    USGovernmentInterestOnContractsNotesAndMortgages =
-        NRATaxCode.USGovernmentInterestOnContractsNotesAndMortgages, // same ordinal as derivation source for type conversions
+    USGovernmentInterestOnContractsNotesAndMortgages = NRATaxCode.USGovernmentInterestOnContractsNotesAndMortgages, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Tax category for U.S. government interest on GNMA 1 &amp; 2 proceeds.
@@ -209,8 +208,7 @@ public enum NRATax2Code
     [EnumMember(Value = "T047")]
     [IsoId("_DwDwmqbHEeSDHtMWsSZVOg")]
     [Description(@"Tax category for interest on collateralized mortgage obligations proceeds.")]
-    InterestOnCollatralizedMortgageObligations =
-        NRATaxCode.InterestOnCollatralizedMortgageObligations, // same ordinal as derivation source for type conversions
+    InterestOnCollatralizedMortgageObligations = NRATaxCode.InterestOnCollatralizedMortgageObligations, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Tax category for interests on certificates of deposits proceeds.

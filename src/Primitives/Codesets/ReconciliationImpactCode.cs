@@ -24,7 +24,7 @@ public enum ReconciliationImpactCode
     [EnumMember(Value = "CRDT")]
     [IsoId("_fGhYzsyqEeiqqJhU2tqK8A")]
     [Description(@"Credit category")]
-    Credit,
+    Credit = 1,
 
     /// <summary>
     /// Debit category

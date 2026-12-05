@@ -27,40 +27,13 @@ public enum FraudType2Code
     AccountTakeover = FraudTypeCode.AccountTakeover, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Fraudulent use in a card-not-present environment of an account.
-    /// Encoded/decoded by serializers as &quot;CNPA&quot;.
+    /// Fraudulent transaction where the acquirer confirmed that the IIN (Issuer Identification Number) used was either never issued or is invalid.
+    /// Encoded/decoded by serializers as &quot;CWUI&quot;.
     /// </summary>
-    [EnumMember(Value = "CNPA")]
-    [IsoId("_mdbzpxODEfC1ZfCQz0xB3g")]
-    [Description(@"Fraudulent use in a card-not-present environment of an account.")]
-    CardNotPresentAccountUse = FraudTypeCode.CardNotPresentAccountUse, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Two parties colluding for the purpose of creating fraudulent transaction. For example, a cardholder and merchant.
-    /// Encoded/decoded by serializers as &quot;COSN&quot;.
-    /// </summary>
-    [EnumMember(Value = "COSN")]
-    [IsoId("_mdbzqxODEfC1ZfCQz0xB3g")]
-    [Description(@"Two parties colluding for the purpose of creating fraudulent transaction. For example, a cardholder and merchant.")]
-    Collusion = FraudTypeCode.Collusion, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fraudulent transaction with a card that has been reported as lost.
-    /// Encoded/decoded by serializers as &quot;CRDL&quot;.
-    /// </summary>
-    [EnumMember(Value = "CRDL")]
-    [IsoId("_mdbznRODEfC1ZfCQz0xB3g")]
-    [Description(@"Fraudulent transaction with a card that has been reported as lost.")]
-    LostCard = FraudTypeCode.LostCard, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fraudulent transaction with a card that has been reported as stolen.
-    /// Encoded/decoded by serializers as &quot;CRDS&quot;.
-    /// </summary>
-    [EnumMember(Value = "CRDS")]
-    [IsoId("_mdbzpRODEfC1ZfCQz0xB3g")]
-    [Description(@"Fraudulent transaction with a card that has been reported as stolen.")]
-    StolenCard = FraudTypeCode.StolenCard, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CWUI")]
+    [IsoId("_mdbzkxODEfC1ZfCQz0xB3g")]
+    [Description(@"Fraudulent transaction where the acquirer confirmed that the IIN (Issuer Identification Number) used was either never issued or is invalid.")]
+    CounterfeitWithUnassignedIIN = FraudTypeCode.CounterfeitWithUnassignedIIN, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Fraudulent transaction with a card that was not received by the cardholder.
@@ -70,24 +43,6 @@ public enum FraudType2Code
     [IsoId("_mdbzlRODEfC1ZfCQz0xB3g")]
     [Description(@"Fraudulent transaction with a card that was not received by the cardholder.")]
     CardNotReceived = FraudTypeCode.CardNotReceived, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fraudulent transaction with an altered or duplicated card in a card-present environment where the cardholder did not knowingly participate or the account was not created.
-    /// Encoded/decoded by serializers as &quot;CWKA&quot;.
-    /// </summary>
-    [EnumMember(Value = "CWKA")]
-    [IsoId("_mdbzmxODEfC1ZfCQz0xB3g")]
-    [Description(@"Fraudulent transaction with an altered or duplicated card in a card-present environment where the cardholder did not knowingly participate or the account was not created.")]
-    CounterfeitWithExistingAccount = FraudTypeCode.CounterfeitWithExistingAccount, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Fraudulent transaction where the acquirer confirmed that the IIN (Issuer Identification Number) used was either never issued or is invalid.
-    /// Encoded/decoded by serializers as &quot;CWUI&quot;.
-    /// </summary>
-    [EnumMember(Value = "CWUI")]
-    [IsoId("_mdbzkxODEfC1ZfCQz0xB3g")]
-    [Description(@"Fraudulent transaction where the acquirer confirmed that the IIN (Issuer Identification Number) used was either never issued or is invalid.")]
-    CounterfeitWithUnassignedIIN = FraudTypeCode.CounterfeitWithUnassignedIIN, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Fraudulent use of an account.
@@ -108,6 +63,24 @@ public enum FraudType2Code
     FraudulentApplication = FraudTypeCode.FraudulentApplication, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Fraudulent transaction with an altered or duplicated card in a card-present environment where the cardholder did not knowingly participate or the account was not created.
+    /// Encoded/decoded by serializers as &quot;CWKA&quot;.
+    /// </summary>
+    [EnumMember(Value = "CWKA")]
+    [IsoId("_mdbzmxODEfC1ZfCQz0xB3g")]
+    [Description(@"Fraudulent transaction with an altered or duplicated card in a card-present environment where the cardholder did not knowingly participate or the account was not created.")]
+    CounterfeitWithExistingAccount = FraudTypeCode.CounterfeitWithExistingAccount, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Fraudulent transaction with a card that has been reported as lost
+    /// Encoded/decoded by serializers as &quot;CRDL&quot;.
+    /// </summary>
+    [EnumMember(Value = "CRDL")]
+    [IsoId("_mdbznRODEfC1ZfCQz0xB3g")]
+    [Description(@"Fraudulent transaction with a card that has been reported as lost")]
+    LostCard = FraudTypeCode.LostCard, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Fraudulent transaction that cannot be categorised as one of the standard fraud types.
     /// Encoded/decoded by serializers as &quot;MISC&quot;.
     /// </summary>
@@ -117,6 +90,24 @@ public enum FraudType2Code
     Miscellaneous = FraudTypeCode.Miscellaneous, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Fraudulent transaction with a card that has been reported as stolen.
+    /// Encoded/decoded by serializers as &quot;CRDS&quot;.
+    /// </summary>
+    [EnumMember(Value = "CRDS")]
+    [IsoId("_mdbzpRODEfC1ZfCQz0xB3g")]
+    [Description(@"Fraudulent transaction with a card that has been reported as stolen.")]
+    StolenCard = FraudTypeCode.StolenCard, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Fraudulent use in a card-not-present environment of an account.
+    /// Encoded/decoded by serializers as &quot;CNPA&quot;.
+    /// </summary>
+    [EnumMember(Value = "CNPA")]
+    [IsoId("_mdbzpxODEfC1ZfCQz0xB3g")]
+    [Description(@"Fraudulent use in a card-not-present environment of an account.")]
+    CardNotPresentAccountUse = FraudTypeCode.CardNotPresentAccountUse, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Merchant makes additional transactions against a card when consumer authorised for one legitimate transaction.
     /// Encoded/decoded by serializers as &quot;MUFD&quot;.
     /// </summary>
@@ -124,4 +115,13 @@ public enum FraudType2Code
     [IsoId("_mdbzqRODEfC1ZfCQz0xB3g")]
     [Description(@"Merchant makes additional transactions against a card when consumer authorised for one legitimate transaction.")]
     MultipleUseFraud = FraudTypeCode.MultipleUseFraud, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Two parties colluding for the purpose of creating fraudulent transaction. For example, a cardholder and merchant.
+    /// Encoded/decoded by serializers as &quot;COSN&quot;.
+    /// </summary>
+    [EnumMember(Value = "COSN")]
+    [IsoId("_mdbzqxODEfC1ZfCQz0xB3g")]
+    [Description(@"Two parties colluding for the purpose of creating fraudulent transaction. For example, a cardholder and merchant.")]
+    Collusion = FraudTypeCode.Collusion, // same ordinal as derivation source for type conversions
 }

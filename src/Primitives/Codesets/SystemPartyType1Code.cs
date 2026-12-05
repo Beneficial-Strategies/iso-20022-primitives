@@ -59,8 +59,7 @@ public enum SystemPartyType1Code
     [Description(
         @"Participant of a central securities depositary defined within the system, for which the account holder is the central securities depository."
     )]
-    CentralSecuritiesDepositoryParticipant =
-        SystemPartyTypeCode.CentralSecuritiesDepositoryParticipant, // same ordinal as derivation source for type conversions
+    CentralSecuritiesDepositoryParticipant = SystemPartyTypeCode.CentralSecuritiesDepositoryParticipant, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Infrastructure that holds or controls the holding of physical or dematerialised financial instruments belonging to all, or a large portion of, the investors in a securities market. This effects the centralised transfer of ownership of such securities by entries on its books and records.

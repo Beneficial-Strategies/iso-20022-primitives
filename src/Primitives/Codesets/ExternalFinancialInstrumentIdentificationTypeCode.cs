@@ -30,7 +30,7 @@ public enum ExternalFinancialInstrumentIdentificationTypeCode
     [Description(
         @"National securities identification number for BE issued by the National Numbering Association SIX Telekurs Belgium."
     )]
-    CodeSRWSecretariaatVoorRoerendeWaardenOrSVMSecrétariatDesValeursMobilières,
+    CodeSRWSecretariaatVoorRoerendeWaardenOrSVMSecrétariatDesValeursMobilières = 1,
 
     /// <summary>
     /// Ticker-like code assigned by Bloomberg to identify financial instruments.

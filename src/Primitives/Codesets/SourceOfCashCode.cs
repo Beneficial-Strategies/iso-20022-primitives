@@ -24,7 +24,7 @@ public enum SourceOfCashCode
     [EnumMember(Value = "REPY")]
     [IsoId("_LMUZIDlFEealR6-8aQ15BA")]
     [Description(@"Income from a retirement policy.")]
-    RetirementPolicy,
+    RetirementPolicy = 1,
 
     /// <summary>
     /// Income from self-employment.

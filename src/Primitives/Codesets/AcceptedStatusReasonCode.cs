@@ -26,7 +26,7 @@ public enum AcceptedStatusReasonCode
     [Description(
         @"Status of the account modification instruction is accepted but modification of the account data will not be carried out for the sector code."
     )]
-    SectorNotAllowed,
+    SectorNotAllowed = 1,
 
     /// <summary>
     /// Status of the account modification instruction is accepted but modification of the account data will not be carried out for the place.

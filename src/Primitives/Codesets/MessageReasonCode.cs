@@ -24,7 +24,7 @@ public enum MessageReasonCode
     [EnumMember(Value = "ASTD")]
     [IsoId("_22EdMHs3EeSTS7uHCe8FPQ")]
     [Description(@"Stand-in processing at the acquirer's option.")]
-    AcquirerStandin,
+    AcquirerStandin = 1,
 
     /// <summary>
     /// Amount inconsistent between request and response.

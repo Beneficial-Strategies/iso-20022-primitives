@@ -24,7 +24,7 @@ public enum ReportItemStatusCode
     [EnumMember(Value = "ACWE")]
     [IsoId("_sjRYqkirEeSlHoYg_EudVQ")]
     [Description(@"Entry has been accepted with exceptions by the receiver of the report.")]
-    AcceptedWithException,
+    AcceptedWithException = 1,
 
     /// <summary>
     /// Entry has been rejected by the receiver of the report.

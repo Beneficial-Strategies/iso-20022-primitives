@@ -24,7 +24,7 @@ public enum CardDepositType2Code
     [EnumMember(Value = "ENVL")]
     [IsoId("_uIwlRT_dEfCQAqQ9lolFUg")]
     [Description(@"Envelope")]
-    Envelope = CardDepositTypeCode.Envelope,
+    Envelope = CardDepositTypeCode.Envelope, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cheque
@@ -33,7 +33,7 @@ public enum CardDepositType2Code
     [EnumMember(Value = "CHEC")]
     [IsoId("_uIwlRz_dEfCQAqQ9lolFUg")]
     [Description(@"Cheque")]
-    Cheque = CardDepositTypeCode.Cheque,
+    Cheque = CardDepositTypeCode.Cheque, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Cash
@@ -42,5 +42,5 @@ public enum CardDepositType2Code
     [EnumMember(Value = "CASH")]
     [IsoId("_uIwlST_dEfCQAqQ9lolFUg")]
     [Description(@"Cash")]
-    Cash = CardDepositTypeCode.Cash,
+    Cash = CardDepositTypeCode.Cash, // same ordinal as derivation source for type conversions
 }

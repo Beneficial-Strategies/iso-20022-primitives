@@ -24,7 +24,7 @@ public enum DTCCQuantitySoughtCode
     [EnumMember(Value = "QTTY")]
     [IsoId("_1oiLxDL3EeKU9IrkkToqcw_1656668752")]
     [Description(@"Quantity Sought expressed as quantity.")]
-    Quantity,
+    Quantity = 1,
 
     /// <summary>
     /// Check Quantity Sought Comments for quantity sought (irregular expression).

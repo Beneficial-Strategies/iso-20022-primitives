@@ -28,7 +28,7 @@ public enum CorporateActionFrequencyTypeV2Code
     [EnumMember(Value = "FINL")]
     [IsoId("_OR5uuCXeEeO8J8_akw9vuw")]
     [Description(@"Payment of a dividend, less amounts already paid through interim dividends.")]
-    Final,
+    Final = 1,
 
     /// <summary>
     /// Dividend declared and paid before annual earnings have been determined.

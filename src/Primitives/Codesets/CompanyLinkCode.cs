@@ -24,7 +24,7 @@ public enum CompanyLinkCode
     [EnumMember(Value = "BROK")]
     [IsoId("_OnADYCCaEeWJd9HF2tO7BA")]
     [Description(@"Employee, operator or agent of the broker.")]
-    Broker,
+    Broker = 1,
 
     /// <summary>
     /// Autonomous agent accredited by the broker.

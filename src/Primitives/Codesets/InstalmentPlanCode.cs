@@ -24,7 +24,7 @@ public enum InstalmentPlanCode
     [EnumMember(Value = "EQPM")]
     [IsoId("_-LwUkDDgEeO9waS4ina8CA")]
     [Description(@"The payment is split in several instalments of equal amounts.")]
-    EqualPayment,
+    EqualPayment = 1,
 
     /// <summary>
     /// The payment is split in several instalments of different amounts.

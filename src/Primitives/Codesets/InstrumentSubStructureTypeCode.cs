@@ -24,7 +24,7 @@ public enum InstrumentSubStructureTypeCode
     [EnumMember(Value = "ABSE")]
     [IsoId("_hbIeoWliEeGaMcKyqKNRfQ_1630077322")]
     [Description(@"Sub structured type of the financial instrument is an asset backed security.")]
-    AssetBackedSecurity,
+    AssetBackedSecurity = 1,
 
     /// <summary>
     /// Sub structured type of the financial instrument is an airline trust.

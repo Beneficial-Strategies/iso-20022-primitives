@@ -26,7 +26,7 @@ public enum ExchangePolicyCode
     [Description(
         @"Exchange is performed if requested by the acquirer in a previous exchange, or at any time by the acceptor."
     )]
-    OnDemand,
+    OnDemand = 1,
 
     /// <summary>
     /// Exchange is performed just after the transaction completion.

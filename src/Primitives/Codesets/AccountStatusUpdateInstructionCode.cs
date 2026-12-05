@@ -26,7 +26,7 @@ public enum AccountStatusUpdateInstructionCode
     [Description(
         @"Account is to be reactivated, any previous instruction to close the account is rescinded."
     )]
-    Reactive,
+    Reactive = 1,
 
     /// <summary>
     /// Account is to be closed.

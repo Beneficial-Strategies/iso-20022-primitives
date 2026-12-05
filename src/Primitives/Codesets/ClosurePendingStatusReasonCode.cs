@@ -24,7 +24,7 @@ public enum ClosurePendingStatusReasonCode
     [EnumMember(Value = "PEND")]
     [IsoId("_OTSsIGCMEeabZtzjEVWYCQ")]
     [Description(@"Account will be closed when conditions are met.")]
-    PendingConditions,
+    PendingConditions = 1,
 
     /// <summary>
     /// Account closing is in process.

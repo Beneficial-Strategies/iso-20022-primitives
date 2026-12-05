@@ -24,7 +24,7 @@ public enum ProxyTypeCode
     [EnumMember(Value = "CHRM")]
     [IsoId("_ZWnIE9p-Ed-ak6NoX_4Aeg_-149773313")]
     [Description(@"Chairman of the meeting is the proxy.")]
-    Chairman,
+    Chairman = 1,
 
     /// <summary>
     /// Any type of proxy is allowed.

@@ -24,7 +24,7 @@ public enum FutureAndOptionContractTypeCode
     [EnumMember(Value = "ORDY")]
     [IsoId("__2sIdNojEeC60axPepSq7g_-1350560951")]
     [Description(@"Ordinary future and option contract.")]
-    Ordinary,
+    Ordinary = 1,
 
     /// <summary>
     /// Future and option contract on an index as opposed to an underlying equity.

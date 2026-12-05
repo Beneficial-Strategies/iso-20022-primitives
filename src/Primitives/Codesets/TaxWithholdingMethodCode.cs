@@ -30,7 +30,7 @@ public enum TaxWithholdingMethodCode
     [EnumMember(Value = "WTHD")]
     [IsoId("_YlcJ1tp-Ed-ak6NoX_4Aeg_-1878814849")]
     [Description(@"Tax is withheld at source.")]
-    WithholdTax,
+    WithholdTax = 1,
 
     /// <summary>
     /// Tax information is reported to the tax authorities and therefore not withheld at source.

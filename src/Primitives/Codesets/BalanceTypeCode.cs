@@ -39,7 +39,7 @@ public enum BalanceTypeCode
     [EnumMember(Value = "RECE")]
     [IsoId("_m88a4PNBEeCuA5Tr22BnwA_-921442707")]
     [Description(@"Balance attributed to receivables.")]
-    Receivables,
+    Receivables = 1,
 
     /// <summary>
     /// Balance attributed to payables.

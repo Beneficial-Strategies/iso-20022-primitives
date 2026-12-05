@@ -24,16 +24,16 @@ public enum OutcomeOfPRINValueAssessmentOrReviewUKTypeCode
     /// Encoded/decoded by serializers as &quot;PRI1&quot;.
     /// </summary>
     [EnumMember(Value = "PRI1")]
-    [IsoId("")]
+    [IsoId("_IZrx0CuYEe6GGqp7D_oKtA")]
     [Description(@"Product expected to provide fair value for a reasonably foreseeable period.")]
-    FairValue,
+    FairValue = 1,
 
     /// <summary>
     /// Review indicates significant changes are required in order to provide fair value.
     /// Encoded/decoded by serializers as &quot;PRI2&quot;.
     /// </summary>
     [EnumMember(Value = "PRI2")]
-    [IsoId("")]
+    [IsoId("_TK4DgCuYEe6GGqp7D_oKtA")]
     [Description(
         @"Review indicates significant changes are required in order to provide fair value."
     )]

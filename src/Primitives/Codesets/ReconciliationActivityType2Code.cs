@@ -36,11 +36,11 @@ public enum ReconciliationActivityType2Code
     Consolidated = ReconciliationActivityTypeCode.Consolidated, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Issuing activity.
+    /// Issuing activity
     /// Encoded/decoded by serializers as &quot;ISSG&quot;.
     /// </summary>
     [EnumMember(Value = "ISSG")]
     [IsoId("_RpSF5XSAEfC68Y4jZPNEug")]
-    [Description(@"Issuing activity.")]
+    [Description(@"Issuing activity")]
     Issuing = ReconciliationActivityTypeCode.Issuing, // same ordinal as derivation source for type conversions
 }

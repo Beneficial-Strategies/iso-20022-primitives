@@ -18,6 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum VerificationEntity3Code
 {
     /// <summary>
+    /// Acceptor (for example signature verification by the attendant).
+    /// Encoded/decoded by serializers as &quot;MERC&quot;.
+    /// </summary>
+    [EnumMember(Value = "MERC")]
+    [IsoId("_1hN5MT1vEfCQAqQ9lolFUg")]
+    [Description(@"Acceptor (for example signature verification by the attendant).")]
+    Acceptor = VerificationEntityCode.Acceptor, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Acquirer of the transaction.
     /// Encoded/decoded by serializers as &quot;ACQR&quot;.
     /// </summary>
@@ -36,6 +45,15 @@ public enum VerificationEntity3Code
     Agent = VerificationEntityCode.Agent, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Card issuer.
+    /// Encoded/decoded by serializers as &quot;ISSR&quot;.
+    /// </summary>
+    [EnumMember(Value = "ISSR")]
+    [IsoId("_1hN5Nz1vEfCQAqQ9lolFUg")]
+    [Description(@"Card issuer.")]
+    Issuer = VerificationEntityCode.Issuer, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Type of Device to accept payment
     /// Encoded/decoded by serializers as &quot;CDAD&quot;.
     /// </summary>
@@ -52,22 +70,4 @@ public enum VerificationEntity3Code
     [IsoId("_1hN5Pz1vEfCQAqQ9lolFUg")]
     [Description(@"Application in the smart card.")]
     CardApplication = VerificationEntityCode.CardApplication, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Card issuer.
-    /// Encoded/decoded by serializers as &quot;ISSR&quot;.
-    /// </summary>
-    [EnumMember(Value = "ISSR")]
-    [IsoId("_1hN5Nz1vEfCQAqQ9lolFUg")]
-    [Description(@"Card issuer.")]
-    Issuer = VerificationEntityCode.Issuer, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Acceptor (for example signature verification by the attendant).
-    /// Encoded/decoded by serializers as &quot;MERC&quot;.
-    /// </summary>
-    [EnumMember(Value = "MERC")]
-    [IsoId("_1hN5MT1vEfCQAqQ9lolFUg")]
-    [Description(@"Acceptor (for example signature verification by the attendant).")]
-    Acceptor = VerificationEntityCode.Acceptor, // same ordinal as derivation source for type conversions
 }

@@ -26,7 +26,7 @@ public enum DTCBaseDisbursedCode
     [EnumMember(Value = "BASE")]
     [IsoId("_1qBZgTL3EeKU9IrkkToqcw_682874645")]
     [Description(@"Based on base security.")]
-    Base,
+    Base = 1,
 
     /// <summary>
     /// Based on disbursed security.

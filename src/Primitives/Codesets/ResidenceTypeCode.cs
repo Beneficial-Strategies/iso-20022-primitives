@@ -26,7 +26,7 @@ public enum ResidenceTypeCode
     [EnumMember(Value = "DMST")]
     [IsoId("_AyErkGjNEeiRg5NzP0jkQg")]
     [Description(@"Residence is domestic.")]
-    Domestic,
+    Domestic = 1,
 
     /// <summary>
     /// Residence is foreign.

@@ -26,7 +26,7 @@ public enum AgentRoleCode
     [Description(
         @"The System Paying Agent (SPA) is the party within the CSD that is responsible for the distribution of cash and security proceeds related to a specific distribution to other CSD Parties."
     )]
-    SystemPayingAgent,
+    SystemPayingAgent = 1,
 
     /// <summary>
     /// Sub-agent appointed to execute the payment for the corporate action event on behalf of the issuer company/offeror.

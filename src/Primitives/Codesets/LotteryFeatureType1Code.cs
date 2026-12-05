@@ -18,6 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum LotteryFeatureType1Code
 {
     /// <summary>
+    /// Extraordinary redemption. Extraordinary redemption allows the issuer to call its bonds before maturity if certain specified events occur, such as the project for which the bond was issued to finance has been damaged or destroyed. This feature must be specified in the bond’s offering statement.
+    /// Encoded/decoded by serializers as &quot;XTRA&quot;.
+    /// </summary>
+    [EnumMember(Value = "XTRA")]
+    [IsoId("_WLShwZSbEfCQbtmJ-bHX4Q")]
+    [Description(@"Extraordinary redemption. Extraordinary redemption allows the issuer to call its bonds before maturity if certain specified events occur, such as the project for which the bond was issued to finance has been damaged or destroyed. This feature must be specified in the bond’s offering statement.")]
+    Extraordinary = LotteryFeatureTypeCode.Extraordinary, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Issuer has the right to redeem all or part of the bonds before their maturity dates.
     /// Encoded/decoded by serializers as &quot;OPTL&quot;.
     /// </summary>
@@ -36,20 +45,11 @@ public enum LotteryFeatureType1Code
     SinkingFund = LotteryFeatureTypeCode.SinkingFund, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Special redemption bond.
+    /// Special redemption bond. Bond that can be redeemed before maturity due to an unusual event, such as a catastrophe that impacts the source of the bond’s revenue. This feature must be specified in the bond’s offering statement. Special redemption can be done pursuant to the provisions of the indenture.
     /// Encoded/decoded by serializers as &quot;SPCL&quot;.
     /// </summary>
     [EnumMember(Value = "SPCL")]
     [IsoId("_WbEqMZSbEfCQbtmJ-bHX4Q")]
-    [Description(@"Special redemption bond. Bond that can be redeemed before maturity due to an unusual event, such as a catastrophe that impacts the source of the bond's revenue. This feature must be specified in the bond's offering statement. Special redemption can be done pursuant to the provisions of the indenture.")]
+    [Description(@"Special redemption bond. Bond that can be redeemed before maturity due to an unusual event, such as a catastrophe that impacts the source of the bond’s revenue. This feature must be specified in the bond’s offering statement. Special redemption can be done pursuant to the provisions of the indenture.")]
     Special = LotteryFeatureTypeCode.Special, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Extraordinary redemption.
-    /// Encoded/decoded by serializers as &quot;XTRA&quot;.
-    /// </summary>
-    [EnumMember(Value = "XTRA")]
-    [IsoId("_WLShwZSbEfCQbtmJ-bHX4Q")]
-    [Description(@"Extraordinary redemption. Extraordinary redemption allows the issuer to call its bonds before maturity if certain specified events occur, such as the project for which the bond was issued to finance has been damaged or destroyed. This feature must be specified in the bond's offering statement.")]
-    Extraordinary = LotteryFeatureTypeCode.Extraordinary, // same ordinal as derivation source for type conversions
 }

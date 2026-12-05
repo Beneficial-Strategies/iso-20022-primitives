@@ -24,7 +24,7 @@ public enum SecuritiesQuantityTypeCode
     [EnumMember(Value = "SQNO")]
     [IsoId("_QXSwEDFwEeGKkIZzgd38VA")]
     [Description(@"No Maximum / Minimum number provided.")]
-    No,
+    No = 1,
 
     /// <summary>
     /// Maximum / Minimum number provided.

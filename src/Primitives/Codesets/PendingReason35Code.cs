@@ -29,13 +29,13 @@ public enum PendingReason35Code
     AccountServicerDeadlineMissed = PendingFailingReasonV4Code.AccountServicerDeadlineMissed, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Awaiting cancellation of one of the party.
-    /// Encoded/decoded by serializers as &quot;CDAC&quot;.
+    /// Awaiting confirmation from the counterparty.
+    /// Encoded/decoded by serializers as &quot;CONF&quot;.
     /// </summary>
-    [EnumMember(Value = "CDAC")]
-    [IsoId("_I0Gn9ym5EfGfZ9PfK70MMg")]
-    [Description(@"Awaiting cancellation of one of the party.")]
-    ConditionalDeliveryAwaitingCancellation = PendingFailingReasonV4Code.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "CONF")]
+    [IsoId("_I0Gn8ym5EfGfZ9PfK70MMg")]
+    [Description(@"Awaiting confirmation from the counterparty.")]
+    AwaitingConfirmation = PendingFailingReasonV4Code.AwaitingConfirmation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Execution is conditional to the execution of a process linked to the currency of the transaction.
@@ -47,6 +47,15 @@ public enum PendingReason35Code
         @"Execution is conditional to the execution of a process linked to the currency of the transaction."
     )]
     ConditionalCurrency = PendingFailingReasonV4Code.ConditionalCurrency, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Awaiting cancellation of one of the party.
+    /// Encoded/decoded by serializers as &quot;CDAC&quot;.
+    /// </summary>
+    [EnumMember(Value = "CDAC")]
+    [IsoId("_I0Gn9ym5EfGfZ9PfK70MMg")]
+    [Description(@"Awaiting cancellation of one of the party.")]
+    ConditionalDeliveryAwaitingCancellation = PendingFailingReasonV4Code.ConditionalDeliveryAwaitingCancellation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Execution is conditional to the execution of a process of realignment at the issuer CSD.
@@ -67,15 +76,6 @@ public enum PendingReason35Code
     [IsoId("_I0Gn-ym5EfGfZ9PfK70MMg")]
     [Description(@"Execution is conditional to the execution of a process at the registrar.")]
     ConditionalRegistrar = PendingFailingReasonV4Code.ConditionalRegistrar, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Awaiting confirmation from the counterparty.
-    /// Encoded/decoded by serializers as &quot;CONF&quot;.
-    /// </summary>
-    [EnumMember(Value = "CONF")]
-    [IsoId("_I0Gn8ym5EfGfZ9PfK70MMg")]
-    [Description(@"Awaiting confirmation from the counterparty.")]
-    AwaitingConfirmation = PendingFailingReasonV4Code.AwaitingConfirmation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Not all the instructions part of a pool have been received.

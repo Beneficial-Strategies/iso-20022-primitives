@@ -26,7 +26,7 @@ public enum PartyIdentificationTypeCode
     [EnumMember(Value = "TRCO")]
     [IsoId("_c_-Z0EU9EeSGWeX3z5zSZQ")]
     [Description(@"Specifies the traders.")]
-    TraderCode,
+    TraderCode = 1,
 
     /// <summary>
     /// Legal full title of the trading members.

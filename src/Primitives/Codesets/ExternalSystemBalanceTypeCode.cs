@@ -29,7 +29,7 @@ public enum ExternalSystemBalanceTypeCode
     [Description(
         @"Average balance to be held in the settlement account at the end of each day in order to fulfil the reserve due.|The approximation will be always made rounding up."
     )]
-    Adjustment,
+    Adjustment = 1,
 
     /// <summary>
     /// Balance represents the available discounted market value for discount window repo.

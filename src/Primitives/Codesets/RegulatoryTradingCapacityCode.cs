@@ -24,7 +24,7 @@ public enum RegulatoryTradingCapacityCode
     [EnumMember(Value = "DEAL")]
     [IsoId("_P5TPcO8bEeSLA89yUYsVSw")]
     [Description(@"Transaction was carried out as a deal under own account.")]
-    DealOnOwnAccount,
+    DealOnOwnAccount = 1,
 
     /// <summary>
     /// Transaction was carried out as a matched principal trading.

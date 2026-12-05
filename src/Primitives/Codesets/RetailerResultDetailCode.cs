@@ -26,7 +26,7 @@ public enum RetailerResultDetailCode
     [Description(
         @"The Initiator of the request has sent an Abort message request, which was accepted and processed."
     )]
-    Aborted,
+    Aborted = 1,
 
     /// <summary>
     /// The system is busy, try later.

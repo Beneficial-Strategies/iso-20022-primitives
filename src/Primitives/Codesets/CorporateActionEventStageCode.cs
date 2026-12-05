@@ -24,7 +24,7 @@ public enum CorporateActionEventStageCode
     [EnumMember(Value = "APPD")]
     [IsoId("_bD_P4dp-Ed-ak6NoX_4Aeg_-1858264134")]
     [Description(@"Approved at the relevant meeting, eg, dividend.")]
-    Approved,
+    Approved = 1,
 
     /// <summary>
     /// The offer is closed for acceptance.

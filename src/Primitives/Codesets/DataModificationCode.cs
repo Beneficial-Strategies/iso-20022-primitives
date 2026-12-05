@@ -24,7 +24,7 @@ public enum DataModificationCode
     [EnumMember(Value = "INSE")]
     [IsoId("_ax9EuNp-Ed-ak6NoX_4Aeg_1708524214")]
     [Description(@"Insert a new set of data.")]
-    InsertNewDataSet,
+    InsertNewDataSet = 1,
 
     /// <summary>
     /// Update the details of an existing set of data.

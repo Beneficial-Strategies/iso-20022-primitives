@@ -24,7 +24,7 @@ public enum DrawdownStatusCode
     [EnumMember(Value = "NONE")]
     [IsoId("_0F5KIFKiEeiSDqv62fL07g")]
     [Description(@"Pension is not in drawdown.")]
-    None,
+    None = 1,
 
     /// <summary>
     /// Pension is in partial drawdown.

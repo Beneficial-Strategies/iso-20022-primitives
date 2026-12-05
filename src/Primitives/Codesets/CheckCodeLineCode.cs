@@ -24,7 +24,7 @@ public enum CheckCodeLineCode
     [EnumMember(Value = "CMC7")]
     [IsoId("_O9mmUK4EEeWL1uap3dNhCQ")]
     [Description(@"Magnetic ink character digitally encoded with 7 sticks.")]
-    CMC7,
+    CMC7 = 1,
 
     /// <summary>
     /// Magnetic ink character recognition., conform to ISO 1004.

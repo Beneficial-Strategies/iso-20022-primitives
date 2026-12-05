@@ -24,7 +24,7 @@ public enum SupportedPaymentOptionCode
     [EnumMember(Value = "PART")]
     [IsoId("_mVwtsDANEeOqioR9srQH1g")]
     [Description(@"The entity supports a partial approval of the payment transaction.")]
-    PartialApproval,
+    PartialApproval = 1,
 
     /// <summary>
     /// The entity supports the approval of the payment service along with the decline of additional requested services (as cash-back).

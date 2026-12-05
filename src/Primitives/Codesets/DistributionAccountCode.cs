@@ -26,7 +26,7 @@ public enum DistributionAccountCode
     [Description(
         @"General free account. DTC (The Depository Trust Company) allows immediate use of securities."
     )]
-    GeneralFree,
+    GeneralFree = 1,
 
     /// <summary>
     /// RRG account. Sub account. DTC (The Depository Trust Company) does not allow immediate use of securities.

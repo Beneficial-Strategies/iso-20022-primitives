@@ -304,8 +304,7 @@ public enum RejectionReason78Code
     [Description(
         @"A message with the same Transaction Notice Reference, Market Member, and Intermediary has already been processed."
     )]
-    TransactionNoticeAlreadyAcceptedOrRejected =
-        RejectionReasonV3Code.TransactionNoticeAlreadyAcceptedOrRejected, // same ordinal as derivation source for type conversions
+    TransactionNoticeAlreadyAcceptedOrRejected = RejectionReasonV3Code.TransactionNoticeAlreadyAcceptedOrRejected, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The combination of the Transaction Notice Reference, Market Member, and Intermediary is unknown.
@@ -325,8 +324,7 @@ public enum RejectionReason78Code
     [EnumMember(Value = "TQHI")]
     [IsoId("_0JI4wQaZEe2u7bd67K_0bA")]
     [Description(@"Market member executed the order exceeding the requested quantity.")]
-    TradedQuantityHigherThanOriginalOrderQuantity =
-        RejectionReasonV3Code.TradedQuantityHigherThanOriginalOrderQuantity, // same ordinal as derivation source for type conversions
+    TradedQuantityHigherThanOriginalOrderQuantity = RejectionReasonV3Code.TradedQuantityHigherThanOriginalOrderQuantity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Traded securities quantity not provided.

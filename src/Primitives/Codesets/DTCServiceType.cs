@@ -26,7 +26,7 @@ public enum DTCServiceType
     [EnumMember(Value = "CILR")]
     [IsoId("_14xnMTL3EeKU9IrkkToqcw_1528822829")]
     [Description(@"Cash In Lieu or Round Up service.")]
-    CashInLieuRoundUp,
+    CashInLieuRoundUp = 1,
 
     /// <summary>
     /// U.S. Tax Withholding service.

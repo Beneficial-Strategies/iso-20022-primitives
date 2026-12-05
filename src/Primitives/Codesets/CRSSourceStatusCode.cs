@@ -24,7 +24,7 @@ public enum CRSSourceStatusCode
     [EnumMember(Value = "CALC")]
     [IsoId("_rSF5wUNsEeaS-NnwLNvMPg")]
     [Description(@"Source of the Common Reporting Standard (CRS) status is calculated.")]
-    Calculated,
+    Calculated = 1,
 
     /// <summary>
     /// Source of the Common Reporting Standard (CRS) status is as declared by the investor.

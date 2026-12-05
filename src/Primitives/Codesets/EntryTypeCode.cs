@@ -24,7 +24,7 @@ public enum EntryTypeCode
     [EnumMember(Value = "RECE")]
     [IsoId("_B6l14HvJEemW9qhOy0scyg")]
     [Description(@"Financial Instruments  or amount are to be received in Party A's account.|")]
-    Received,
+    Received = 1,
 
     /// <summary>
     /// Financial Instruments or amount are to be delivered out of Party A&apos;s account.

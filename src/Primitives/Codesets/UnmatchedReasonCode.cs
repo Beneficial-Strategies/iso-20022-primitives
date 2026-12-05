@@ -43,7 +43,7 @@ public enum UnmatchedReasonCode
     [EnumMember(Value = "OTHI")]
     [IsoId("__5-F8NojEeC60axPepSq7g_-304664773")]
     [Description(@"OtherIdentification of financial instrument identification does not match.")]
-    OtherFinancialInstrumentIdentification,
+    OtherFinancialInstrumentIdentification = 1,
 
     /// <summary>
     /// LendingWithCollateral does not match.
@@ -846,12 +846,12 @@ public enum UnmatchedReasonCode
     TerminationAmount,
 
     /// <summary>
-    /// Termination Currency does not match
+    /// Termination Currency does not match.
     /// Encoded/decoded by serializers as &quot;TMCY&quot;.
     /// </summary>
     [EnumMember(Value = "TMCY")]
     [IsoId("_AMg1QNCqEeqVwOG0fcjVKA")]
-    [Description(@"Termination Currency does not match")]
+    [Description(@"Termination Currency does not match.")]
     TerminationCurrency,
 
     /// <summary>

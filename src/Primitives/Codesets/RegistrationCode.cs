@@ -28,7 +28,7 @@ public enum RegistrationCode
     [Description(
         @"Hold the securities in street name. If there is a standing instruction in place to register on receipt, then this standing instruction is to be ignored."
     )]
-    StreetName,
+    StreetName = 1,
 
     /// <summary>
     /// Register on receipt. If there is a standing instruction in place to hold the securities in street name, then this standing instruction is to be ignored.

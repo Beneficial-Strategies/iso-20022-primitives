@@ -29,7 +29,7 @@ public enum ExternalBalanceSubTypeCode
     [Description(
         @"Balance to be held in the settlement account in order to comply with the average reserve due, in the event that the bank's balance is equal to the reserve due during the remaining days of the maintenance period."
     )]
-    Adjustment,
+    Adjustment = 1,
 
     /// <summary>
     /// Balance representing the amount in the domestic or base accounting currency.

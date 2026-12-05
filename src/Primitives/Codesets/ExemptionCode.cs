@@ -24,7 +24,7 @@ public enum ExemptionCode
     [EnumMember(Value = "MINT")]
     [IsoId("_1Ma54AxyEeqdx6buGpCCQw")]
     [Description(@"Transaction is initiated by the Card Acceptor.")]
-    MerchantInitiatedTransaction,
+    MerchantInitiatedTransaction = 1,
 
     /// <summary>
     /// Transaction is one of a series of recurring payment.

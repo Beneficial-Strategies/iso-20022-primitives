@@ -38,13 +38,11 @@ public enum PenaltyListType1Code
     ForwardAmend = PenaltyListTypeCode.ForwardAmend, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// To report a daily penalty list created for the first time.
+    /// To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)
     /// Encoded/decoded by serializers as &quot;FWIS&quot;.
     /// </summary>
     [EnumMember(Value = "FWIS")]
     [IsoId("_Y9HcIdfPEeiJ1vId85LeLw")]
-    [Description(
-        @"To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)."
-    )]
+    [Description(@"To report a daily penalty list created for the first time (that is the penalty list contains only newly computed penalties)")]
     ForwardInitialSubmission = PenaltyListTypeCode.ForwardInitialSubmission, // same ordinal as derivation source for type conversions
 }

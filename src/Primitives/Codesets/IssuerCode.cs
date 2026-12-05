@@ -26,7 +26,7 @@ public enum IssuerCode
     [Description(
         @"Based in Luxembourg, the holding, clearing and settlement agency for certain international securities, especially Eurobonds."
     )]
-    ClearstreamBankLuxemburg,
+    ClearstreamBankLuxemburg = 1,
 
     /// <summary>
     /// Caja de Valores S.A.

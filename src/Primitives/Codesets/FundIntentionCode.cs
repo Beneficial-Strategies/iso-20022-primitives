@@ -24,7 +24,7 @@ public enum FundIntentionCode
     [EnumMember(Value = "YQUA")]
     [IsoId("_4WlzMCDXEeWCLu74WLgP4w")]
     [Description(@"Qualified.")]
-    Qualified,
+    Qualified = 1,
 
     /// <summary>
     /// Not qualified.

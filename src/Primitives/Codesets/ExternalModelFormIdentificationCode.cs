@@ -29,7 +29,7 @@ public enum ExternalModelFormIdentificationCode
     [Description(
         @"ISP98 model form for standby incorporating annexed form of payment demand with statement."
     )]
-    ISP98ModelForm1,
+    ISP98ModelForm1 = 1,
 
     /// <summary>
     /// ISP98 model form or standby providing for extension and incorporating annexed form of payment demand with alternative non-extension statement.

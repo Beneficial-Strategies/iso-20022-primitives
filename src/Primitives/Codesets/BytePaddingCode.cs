@@ -28,7 +28,7 @@ public enum BytePaddingCode
     [Description(
         @"Message to encrypt is completed by a byte value containing the total number of added bytes."
     )]
-    LengthPadding,
+    LengthPadding = 1,
 
     /// <summary>
     /// Message to encrypt is completed by one bit of value 1, followed by null bits until the encryption block length is reached.

@@ -16,7 +16,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Determines the type of file action service.|ISO 8583:87 bit 91; ISO 8583:93/2003 bit 24"
 )]
-[Derivations(typeof(FileActionType1Code), typeof(FileActionType2Code))]
+[Derivations(typeof(FileActionType1Code), typeof(FileActionType2Code), typeof(FileActionType3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<FileActionTypeCode>))]
 public enum FileActionTypeCode
 {
@@ -27,7 +27,7 @@ public enum FileActionTypeCode
     [EnumMember(Value = "ADDD")]
     [IsoId("_r5DkgFDpEee94_dUz-hvgw")]
     [Description(@"Add a new record or file.")]
-    Add,
+    Add = 1,
 
     /// <summary>
     /// Update an existing record or file.

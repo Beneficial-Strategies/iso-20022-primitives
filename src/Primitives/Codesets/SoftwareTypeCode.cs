@@ -18,22 +18,13 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum SoftwareTypeCode
 {
     /// <summary>
-    /// Application Software.
-    /// Encoded/decoded by serializers as &quot;APSW&quot;.
-    /// </summary>
-    [EnumMember(Value = "APSW")]
-    [IsoId("_4K74UG6gEe6DxcrvCrq6hQ")]
-    [Description(@"Application Software.")]
-    ApplicationSoftware,
-
-    /// <summary>
     /// Manufacturer Firmware.
     /// Encoded/decoded by serializers as &quot;MFFW&quot;.
     /// </summary>
     [EnumMember(Value = "MFFW")]
     [IsoId("_k4v18G6gEe6DxcrvCrq6hQ")]
     [Description(@"Manufacturer Firmware.")]
-    ManufacturerFirmware,
+    ManufacturerFirmware = 1,
 
     /// <summary>
     /// Manufacturer Software.
@@ -45,13 +36,13 @@ public enum SoftwareTypeCode
     ManufacturerSoftware,
 
     /// <summary>
-    /// National code.
-    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
+    /// Application Software.
+    /// Encoded/decoded by serializers as &quot;APSW&quot;.
     /// </summary>
-    [EnumMember(Value = "OTHN")]
-    [IsoId("_BicaQG6hEe6DxcrvCrq6hQ")]
-    [Description(@"National code.")]
-    OtherNational,
+    [EnumMember(Value = "APSW")]
+    [IsoId("_4K74UG6gEe6DxcrvCrq6hQ")]
+    [Description(@"Application Software.")]
+    ApplicationSoftware,
 
     /// <summary>
     /// Private code.
@@ -61,4 +52,13 @@ public enum SoftwareTypeCode
     [IsoId("_8GP3UG6gEe6DxcrvCrq6hQ")]
     [Description(@"Private code.")]
     OtherPrivate,
+
+    /// <summary>
+    /// National code.
+    /// Encoded/decoded by serializers as &quot;OTHN&quot;.
+    /// </summary>
+    [EnumMember(Value = "OTHN")]
+    [IsoId("_BicaQG6hEe6DxcrvCrq6hQ")]
+    [Description(@"National code.")]
+    OtherNational,
 }

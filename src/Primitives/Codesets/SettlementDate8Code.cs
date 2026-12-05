@@ -27,6 +27,15 @@ public enum SettlementDate8Code
     AsSoonAsPossible = SettlementDateV2Code.AsSoonAsPossible, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Transfer is to be effected at the end of the contract.
+    /// Encoded/decoded by serializers as &quot;ENDC&quot;.
+    /// </summary>
+    [EnumMember(Value = "ENDC")]
+    [IsoId("_wMExce3uEe6nAu63uIo75Q")]
+    [Description(@"Transfer is to be effected at the end of the contract.")]
+    AtEndOfContract = SettlementDateV2Code.AtEndOfContract, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Settlement takes place on the trade date.
     /// Encoded/decoded by serializers as &quot;CASH&quot;.
     /// </summary>
@@ -45,13 +54,13 @@ public enum SettlementDate8Code
     Cleared = SettlementDateV2Code.Cleared, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Transfer is to be effected at the end of the contract.
-    /// Encoded/decoded by serializers as &quot;ENDC&quot;.
+    /// Settlement takes place at the end of the month.
+    /// Encoded/decoded by serializers as &quot;MONT&quot;.
     /// </summary>
-    [EnumMember(Value = "ENDC")]
-    [IsoId("_wMExce3uEe6nAu63uIo75Q")]
-    [Description(@"Transfer is to be effected at the end of the contract.")]
-    AtEndOfContract = SettlementDateV2Code.AtEndOfContract, // same ordinal as derivation source for type conversions
+    [EnumMember(Value = "MONT")]
+    [IsoId("_wcZFYe3uEe6nAu63uIo75Q")]
+    [Description(@"Settlement takes place at the end of the month.")]
+    EndOfMonth = SettlementDateV2Code.EndOfMonth, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Settlement takes place on the trade date plus six or more business days.
@@ -61,15 +70,6 @@ public enum SettlementDate8Code
     [IsoId("_wilM8e3uEe6nAu63uIo75Q")]
     [Description(@"Settlement takes place on the trade date plus six or more business days.")]
     Future = SettlementDateV2Code.Future, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Settlement takes place at the end of the month.
-    /// Encoded/decoded by serializers as &quot;MONT&quot;.
-    /// </summary>
-    [EnumMember(Value = "MONT")]
-    [IsoId("_wcZFYe3uEe6nAu63uIo75Q")]
-    [Description(@"Settlement takes place at the end of the month.")]
-    EndOfMonth = SettlementDateV2Code.EndOfMonth, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Event occurs on the previous day.
@@ -162,24 +162,6 @@ public enum SettlementDate8Code
     TPlusTwo = SettlementDateV2Code.TPlusTwo, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Settlement takes place when the financial instrument is distributed.
-    /// Encoded/decoded by serializers as &quot;WDIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "WDIS")]
-    [IsoId("_y4hJke3uEe6nAu63uIo75Q")]
-    [Description(@"Settlement takes place when the financial instrument is distributed.")]
-    WhenDistributed = SettlementDateV2Code.WhenDistributed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Settlement takes place when the financial instrument is issued or distributed.
-    /// Encoded/decoded by serializers as &quot;WHID&quot;.
-    /// </summary>
-    [EnumMember(Value = "WHID")]
-    [IsoId("_zDH3Ee3uEe6nAu63uIo75Q")]
-    [Description(@"Settlement takes place when the financial instrument is issued or distributed.")]
-    WhenIssuedOrDistributed = SettlementDateV2Code.WhenIssuedOrDistributed, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Settlement takes place when the financial instrument is issued by the issuer.
     /// Encoded/decoded by serializers as &quot;WHIF&quot;.
     /// </summary>
@@ -189,6 +171,15 @@ public enum SettlementDate8Code
     WhenAndIfIssued = SettlementDateV2Code.WhenAndIfIssued, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Settlement takes place when the financial instrument is distributed.
+    /// Encoded/decoded by serializers as &quot;WDIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "WDIS")]
+    [IsoId("_y4hJke3uEe6nAu63uIo75Q")]
+    [Description(@"Settlement takes place when the financial instrument is distributed.")]
+    WhenDistributed = SettlementDateV2Code.WhenDistributed, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// Settlement is to be done when the security is issued.
     /// Encoded/decoded by serializers as &quot;WISS&quot;.
     /// </summary>
@@ -196,4 +187,13 @@ public enum SettlementDate8Code
     [IsoId("_y90gUe3uEe6nAu63uIo75Q")]
     [Description(@"Settlement is to be done when the security is issued.")]
     WhenIssued = SettlementDateV2Code.WhenIssued, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Settlement takes place when the financial instrument is issued or distributed.
+    /// Encoded/decoded by serializers as &quot;WHID&quot;.
+    /// </summary>
+    [EnumMember(Value = "WHID")]
+    [IsoId("_zDH3Ee3uEe6nAu63uIo75Q")]
+    [Description(@"Settlement takes place when the financial instrument is issued or distributed.")]
+    WhenIssuedOrDistributed = SettlementDateV2Code.WhenIssuedOrDistributed, // same ordinal as derivation source for type conversions
 }

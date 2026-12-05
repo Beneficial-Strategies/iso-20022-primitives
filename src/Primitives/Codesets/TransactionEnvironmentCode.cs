@@ -28,7 +28,7 @@ public enum TransactionEnvironmentCode
     [EnumMember(Value = "MERC")]
     [IsoId("_TVWQDAEcEeCQm6a_G2yO_w_-194113759")]
     [Description(@"Merchant environment.")]
-    Merchant,
+    Merchant = 1,
 
     /// <summary>
     /// Private environment.

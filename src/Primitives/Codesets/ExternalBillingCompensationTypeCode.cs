@@ -29,7 +29,7 @@ public enum ExternalBillingCompensationTypeCode
     [Description(
         @"Total amount of service charges that can be offset by an earnings allowance credit. Such services carry a Payment Method code of ”Balance Compensable”.  This amount is included in SettleChargeTtl-Current Period (AFP code 00 03 00). This value must be sent if the bank is providing an earnings credit based on deposit balances. AFP code=00 03 31"
     )]
-    BalanceCompensableServices,
+    BalanceCompensableServices = 1,
 
     /// <summary>
     /// Amount due to the bank for the settlement period, after all adjustments and deductions. Includes both service and tax charges. If nothing is due this value must be sent as zero. AFP code=00 03 14

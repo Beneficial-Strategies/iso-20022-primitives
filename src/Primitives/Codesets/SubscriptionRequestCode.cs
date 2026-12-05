@@ -24,7 +24,7 @@ public enum SubscriptionRequestCode
     [EnumMember(Value = "SNAP")]
     [IsoId("_ZQzbANp-Ed-ak6NoX_4Aeg_336259529")]
     [Description(@"Specifies that the request is to subscribe to snapshots.")]
-    Snapshot,
+    Snapshot = 1,
 
     /// <summary>
     /// Specifies that the request is to subscribe to snapshots and updates.

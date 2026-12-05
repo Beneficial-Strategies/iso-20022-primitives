@@ -24,7 +24,7 @@ public enum PoliticalExposureTypeCode
     [EnumMember(Value = "PEXD")]
     [IsoId("_CDrmUBRvEeOKWo1NF21OVw")]
     [Description(@"Political exposure type is domestic.")]
-    PoliticalExposureDomestic,
+    PoliticalExposureDomestic = 1,
 
     /// <summary>
     /// Political exposure type is foreign.

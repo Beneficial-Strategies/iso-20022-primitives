@@ -24,7 +24,7 @@ public enum TriggerPriceTypeCode
     [EnumMember(Value = "BEOF")]
     [IsoId("_YwBCJtp-Ed-ak6NoX_4Aeg_-1305643677")]
     [Description(@"Trigger is compared to best offer.")]
-    BestOffer,
+    BestOffer = 1,
 
     /// <summary>
     /// Trigger is compared to last trade.

@@ -28,7 +28,7 @@ public enum CancellationRightCode
     [Description(
         @"Investor is entitled to a ""cooling off"" period with cancellation rights under compliance rules."
     )]
-    Entitled,
+    Entitled = 1,
 
     /// <summary>
     /// Investor is not entitled to cancellation rights under compliance rules, as the investor is an execution&apos;s only client.

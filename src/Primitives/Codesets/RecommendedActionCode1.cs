@@ -7,12 +7,12 @@ using System.Text.Json.Serialization;
 namespace BeneficialStrategies.Iso20022.Codesets;
 
 /// <summary>
-/// Type of action to be performed by the POI system (Point Of Interaction).
+/// Recommended action for the card issuer.
 /// </summary>
 [DataContract]
 [Serializable]
 [IsoId("_VZPPYRNaEfC1ZfCQz0xB3g")]
-[Description(@"Type of action to be performed by the POI system (Point Of Interaction).")]
+[Description(@"Recommended action for the card issuer.")]
 [DerivedFrom(typeof(ActionTypeCode))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<RecommendedActionCode1>))]
 public enum RecommendedActionCode1
@@ -54,6 +54,15 @@ public enum RecommendedActionCode1
     Decline = ActionTypeCode.Decline, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Additional identification required (passport, ID card, etc.).
+    /// Encoded/decoded by serializers as &quot;RQID&quot;.
+    /// </summary>
+    [EnumMember(Value = "RQID")]
+    [IsoId("_VgtJWRNaEfC1ZfCQz0xB3g")]
+    [Description(@"Additional identification required (passport, ID card, etc.).")]
+    IdentificationRequired = ActionTypeCode.IdentificationRequired, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// No reason for declining the transaction.
     /// Encoded/decoded by serializers as &quot;NDCL&quot;.
     /// </summary>
@@ -70,15 +79,6 @@ public enum RecommendedActionCode1
     [IsoId("_VgtJXRNaEfC1ZfCQz0xB3g")]
     [Description(@"Referral has to be performed.")]
     Referral = ActionTypeCode.Referral, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Additional identification required (passport, ID card, etc.).
-    /// Encoded/decoded by serializers as &quot;RQID&quot;.
-    /// </summary>
-    [EnumMember(Value = "RQID")]
-    [IsoId("_VgtJWRNaEfC1ZfCQz0xB3g")]
-    [Description(@"Additional identification required (passport, ID card, etc.).")]
-    IdentificationRequired = ActionTypeCode.IdentificationRequired, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Further authentication required (e.g. one-time password)

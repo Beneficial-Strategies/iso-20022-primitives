@@ -24,7 +24,7 @@ public enum EntryCode
     [EnumMember(Value = "TRIA")]
     [IsoId("_ahauUNp-Ed-ak6NoX_4Aeg_-1237295637")]
     [Description(@"Trial pay-in schedule.")]
-    Trial,
+    Trial = 1,
 
     /// <summary>
     /// Official pay-in schedule.

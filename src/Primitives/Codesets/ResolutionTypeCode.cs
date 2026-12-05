@@ -26,7 +26,7 @@ public enum ResolutionTypeCode
     [Description(
         @"Meeting resolution is ordinary and is not subject to any specific voting requirements."
     )]
-    Ordinary,
+    Ordinary = 1,
 
     /// <summary>
     /// Meeting resolution is extraordinary and may be subject to specific voting requirements.

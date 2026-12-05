@@ -18,6 +18,77 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum OrderEventTypeCode
 {
     /// <summary>
+    /// Receipt of a new order by the operator of the trading venue.
+    /// Encoded/decoded by serializers as &quot;NEWO&quot;.
+    /// </summary>
+    [EnumMember(Value = "NEWO")]
+    [IsoId("_anggkGvfEe2Re-GccwOX8g")]
+    [Description(@"Receipt of a new order by the operator of the trading venue. ")]
+    NewOrder = 1,
+
+    /// <summary>
+    /// Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition.
+    /// Encoded/decoded by serializers as &quot;TRIG&quot;.
+    /// </summary>
+    [EnumMember(Value = "TRIG")]
+    [IsoId("_d2VNAGvfEe2Re-GccwOX8g")]
+    [Description(
+        @"Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition. "
+    )]
+    Triggered,
+
+    /// <summary>
+    /// Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book.
+    /// Encoded/decoded by serializers as &quot;REME&quot;.
+    /// </summary>
+    [EnumMember(Value = "REME")]
+    [IsoId("_ixkX8GvfEe2Re-GccwOX8g")]
+    [Description(
+        @"Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book. "
+    )]
+    ReplacedByTheMemberOrParticipantOfTheTradingVenue,
+
+    /// <summary>
+    /// Where any characteristic of an order is changed by the trading venue operator's IT systems.
+    /// Encoded/decoded by serializers as &quot;REMA&quot;.
+    /// </summary>
+    [EnumMember(Value = "REMA")]
+    [IsoId("_tFjJMGvfEe2Re-GccwOX8g")]
+    [Description(
+        @"Where any characteristic of an order is changed by the trading venue operator's IT systems. This includes where a peg order's or a trailing stop order's current characteristics are changed to reflect how the order is located within the order book. "
+    )]
+    ReplacedByMarketOperationsAutomatic,
+
+    /// <summary>
+    /// Where any characteristic of an order is changed by a trading venue operator's staff.
+    /// Encoded/decoded by serializers as &quot;REMH&quot;.
+    /// </summary>
+    [EnumMember(Value = "REMH")]
+    [IsoId("_80crAGvfEe2Re-GccwOX8g")]
+    [Description(
+        @"Where any characteristic of an order is changed by a trading venue operator's staff. This includes the situation where a member, participant of the trading venue has IT issues and needs its orders to be cancelled urgently. "
+    )]
+    ReplacedByMarketOperationsHumanIntervention,
+
+    /// <summary>
+    /// Includes activation and deactivation.
+    /// Encoded/decoded by serializers as &quot;CHME&quot;.
+    /// </summary>
+    [EnumMember(Value = "CHME")]
+    [IsoId("_FXqCMGvgEe2Re-GccwOX8g")]
+    [Description(@"Includes activation and deactivation.")]
+    ChangeOfStatusAtTheInitiativeOfTheMemberOrParticipantOfTheTradingVenue,
+
+    /// <summary>
+    /// Change of status due to market operations.
+    /// Encoded/decoded by serializers as &quot;CHMO&quot;.
+    /// </summary>
+    [EnumMember(Value = "CHMO")]
+    [IsoId("_QZO5QGvgEe2Re-GccwOX8g")]
+    [Description(@"Change of status due to market operations.")]
+    ChangeOfStatusDuetoMarketOperations,
+
+    /// <summary>
     /// Member, participant or client decides upon its own initiative to cancel the order it has previously entered.
     /// Encoded/decoded by serializers as &quot;CAME&quot;.
     /// </summary>
@@ -40,22 +111,13 @@ public enum OrderEventTypeCode
     CancelledByMarketOperations,
 
     /// <summary>
-    /// Includes activation and deactivation.
-    /// Encoded/decoded by serializers as &quot;CHME&quot;.
+    /// Order received but rejected by the operator of the trading venue.
+    /// Encoded/decoded by serializers as &quot;REMO&quot;.
     /// </summary>
-    [EnumMember(Value = "CHME")]
-    [IsoId("_FXqCMGvgEe2Re-GccwOX8g")]
-    [Description(@"Includes activation and deactivation.")]
-    ChangeOfStatusAtTheInitiativeOfTheMemberOrParticipantOfTheTradingVenue,
-
-    /// <summary>
-    /// Change of status due to market operations.
-    /// Encoded/decoded by serializers as &quot;CHMO&quot;.
-    /// </summary>
-    [EnumMember(Value = "CHMO")]
-    [IsoId("_QZO5QGvgEe2Re-GccwOX8g")]
-    [Description(@"Change of status due to market operations.")]
-    ChangeOfStatusDuetoMarketOperations,
+    [EnumMember(Value = "REMO")]
+    [IsoId("_nrvWcGvgEe2Re-GccwOX8g")]
+    [Description(@"Order received but rejected by the operator of the trading venue. ")]
+    RejectedOrder,
 
     /// <summary>
     /// Where the order is removed from the order book upon the end of its validity period.
@@ -69,24 +131,6 @@ public enum OrderEventTypeCode
     ExpiredOrder,
 
     /// <summary>
-    /// Where there is no more quantity to be executed.
-    /// Encoded/decoded by serializers as &quot;FILL&quot;.
-    /// </summary>
-    [EnumMember(Value = "FILL")]
-    [IsoId("_3x798GvgEe2Re-GccwOX8g")]
-    [Description(@"Where there is no more quantity to be executed.")]
-    Filled,
-
-    /// <summary>
-    /// Receipt of a new order by the operator of the trading venue.
-    /// Encoded/decoded by serializers as &quot;NEWO&quot;.
-    /// </summary>
-    [EnumMember(Value = "NEWO")]
-    [IsoId("_anggkGvfEe2Re-GccwOX8g")]
-    [Description(@"Receipt of a new order by the operator of the trading venue. ")]
-    NewOrder,
-
-    /// <summary>
     /// Where the order is not fully executed so that there remains a quantity to be executed.
     /// Encoded/decoded by serializers as &quot;PARF&quot;.
     /// </summary>
@@ -98,57 +142,13 @@ public enum OrderEventTypeCode
     PartiallyFilled,
 
     /// <summary>
-    /// Where any characteristic of an order is changed by the trading venue operator's IT systems.
-    /// Encoded/decoded by serializers as &quot;REMA&quot;.
+    /// Where there is no more quantity to be executed.
+    /// Encoded/decoded by serializers as &quot;FILL&quot;.
     /// </summary>
-    [EnumMember(Value = "REMA")]
-    [IsoId("_tFjJMGvfEe2Re-GccwOX8g")]
-    [Description(
-        @"Where any characteristic of an order is changed by the trading venue operator's IT systems. This includes where a peg order's or a trailing stop order's current characteristics are changed to reflect how the order is located within the order book. "
-    )]
-    ReplacedByMarketOperationsAutomatic,
-
-    /// <summary>
-    /// Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book.
-    /// Encoded/decoded by serializers as &quot;REME&quot;.
-    /// </summary>
-    [EnumMember(Value = "REME")]
-    [IsoId("_ixkX8GvfEe2Re-GccwOX8g")]
-    [Description(
-        @"Where a member, participant or client of the trading venue decides upon its own initiative to change any characteristic of the order it has previously entered into the order book. "
-    )]
-    ReplacedByTheMemberOrParticipantOfTheTradingVenue,
-
-    /// <summary>
-    /// Where any characteristic of an order is changed by a trading venue operator's staff.
-    /// Encoded/decoded by serializers as &quot;REMH&quot;.
-    /// </summary>
-    [EnumMember(Value = "REMH")]
-    [IsoId("_80crAGvfEe2Re-GccwOX8g")]
-    [Description(
-        @"Where any characteristic of an order is changed by a trading venue operator's staff. This includes the situation where a member, participant of the trading venue has IT issues and needs its orders to be cancelled urgently. "
-    )]
-    ReplacedByMarketOperationsHumanIntervention,
-
-    /// <summary>
-    /// Order received but rejected by the operator of the trading venue.
-    /// Encoded/decoded by serializers as &quot;REMO&quot;.
-    /// </summary>
-    [EnumMember(Value = "REMO")]
-    [IsoId("_nrvWcGvgEe2Re-GccwOX8g")]
-    [Description(@"Order received but rejected by the operator of the trading venue. ")]
-    RejectedOrder,
-
-    /// <summary>
-    /// Response to a request for quote submitted by one or more members or participants.
-    /// Encoded/decoded by serializers as &quot;RFQR&quot;.
-    /// </summary>
-    [EnumMember(Value = "RFQR")]
-    [IsoId("_FnRgMHYgEe2qcfPWtIciGg")]
-    [Description(
-        @"Response to a request for quote submitted by one or more members or participants. "
-    )]
-    QuoteResponse,
+    [EnumMember(Value = "FILL")]
+    [IsoId("_3x798GvgEe2Re-GccwOX8g")]
+    [Description(@"Where there is no more quantity to be executed.")]
+    Filled,
 
     /// <summary>
     /// Request for quote by one or more members or participants.
@@ -160,13 +160,13 @@ public enum OrderEventTypeCode
     QuoteRequest,
 
     /// <summary>
-    /// Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition.
-    /// Encoded/decoded by serializers as &quot;TRIG&quot;.
+    /// Response to a request for quote submitted by one or more members or participants.
+    /// Encoded/decoded by serializers as &quot;RFQR&quot;.
     /// </summary>
-    [EnumMember(Value = "TRIG")]
-    [IsoId("_d2VNAGvfEe2Re-GccwOX8g")]
+    [EnumMember(Value = "RFQR")]
+    [IsoId("_FnRgMHYgEe2qcfPWtIciGg")]
     [Description(
-        @"Order which becomes executable or, as the case may be, non-executable upon the realisation of a pre-determined condition. "
+        @"Response to a request for quote submitted by one or more members or participants. "
     )]
-    Triggered,
+    QuoteResponse,
 }

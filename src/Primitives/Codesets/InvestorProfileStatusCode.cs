@@ -24,7 +24,7 @@ public enum InvestorProfileStatusCode
     [EnumMember(Value = "ANLY")]
     [IsoId("_ibDNICDQEeWCLu74WLgP4w")]
     [Description(@"Status of the investor profile is in analysis.")]
-    InAnalysis,
+    InAnalysis = 1,
 
     /// <summary>
     /// Status of the investor profile is pending approval.

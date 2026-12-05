@@ -57,8 +57,7 @@ public enum AttendanceAdmissionConditions1Code
     [Description(
         @"Attendees will be placed on a attendee list or issued with a letter of representation, and must bring photographic identification with them."
     )]
-    AllowedWithLetterOfRepresentation =
-        AttendanceAdmissionConditionsCode.AllowedWithLetterOfRepresentation, // same ordinal as derivation source for type conversions
+    AllowedWithLetterOfRepresentation = AttendanceAdmissionConditionsCode.AllowedWithLetterOfRepresentation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Attendees must request proof of holding and register for attendance directly with Issuer.

@@ -24,7 +24,7 @@ public enum HoldingAccountLevelCode
     [EnumMember(Value = "SAFE")]
     [IsoId("_H5588E1qEeSvz4A_x0ui8g")]
     [Description(@"Holding account is defined as the safekeeping account (Level 0).")]
-    SafekeepingAccount,
+    SafekeepingAccount = 1,
 
     /// <summary>
     /// Holding account is defined as the sub-level 1 account.

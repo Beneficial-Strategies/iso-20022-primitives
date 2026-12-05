@@ -27,7 +27,7 @@ public enum ExternalPendingProcessingReasonCode
     [EnumMember(Value = "ADEA")]
     [IsoId("_uVP6RvRYEeuLhpyIdtJzwg")]
     [Description(@"Received after the servicer's deadline. Processed on best effort basis")]
-    ServicerDeadlineMissed,
+    ServicerDeadlineMissed = 1,
 
     /// <summary>
     /// Exceptional closing of all financial institutions due to natural disaster, for example, earthquake

@@ -26,7 +26,7 @@ public enum ChargeBearerCode
     [EnumMember(Value = "OUR")]
     [IsoId("_a8F4I9p-Ed-ak6NoX_4Aeg_268292445")]
     [Description(@"All transaction charges are to be borne by the debtor.")]
-    BorneByDebtor,
+    BorneByDebtor = 1,
 
     /// <summary>
     /// All transaction charges are to be borne by the creditor.

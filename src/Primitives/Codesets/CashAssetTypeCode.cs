@@ -24,7 +24,7 @@ public enum CashAssetTypeCode
     [EnumMember(Value = "CSH1")]
     [IsoId("_ikEq8EyIEeir2sRRVd9XhA")]
     [Description(@"Cash is attributed to a cash investment.")]
-    CashInvestment,
+    CashInvestment = 1,
 
     /// <summary>
     /// Cash is cash in the holding not yet invested.

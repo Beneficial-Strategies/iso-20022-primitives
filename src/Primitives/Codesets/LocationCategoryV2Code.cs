@@ -15,7 +15,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Description(
     @"Location category code of the place where the merchant actually performed the transaction."
 )]
-[Derivations(typeof(LocationCategory4Code))]
+[Derivations(typeof(LocationCategory3Code), typeof(LocationCategory4Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<LocationCategoryV2Code>))]
 public enum LocationCategoryV2Code
 {
@@ -29,7 +29,7 @@ public enum LocationCategoryV2Code
     [Description(
         @"Aboard is used when the sale is done in a vehicle (e.g a bus, train, ship, airplane,|taxi, etc)."
     )]
-    Aboard,
+    Aboard = 1,
 
     /// <summary>
     /// Customer home.

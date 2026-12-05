@@ -26,7 +26,7 @@ public enum LoyaltyTypeTransactionTotalsCode
     [Description(
         @"Direct or payment related award on a loyalty account. Award alone, award associated to a payment (may be with an additional award alone), award because of a payment resulting on rebates."
     )]
-    Award,
+    Award = 1,
 
     /// <summary>
     /// Refund of a loyalty award transaction.

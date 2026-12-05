@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalDeviceOperatingSystemTypeCode")]
+[IsoId("_yytDwG9uEe6DxcrvCrq6hQ")]
 [Description(
     @"Type of operating system deployed on device, as published separately in an external device operating system type code set."
 )]
@@ -25,7 +25,7 @@ public enum ExternalDeviceOperatingSystemTypeCode
     [EnumMember(Value = "BLCK")]
     [IsoId("_ExternalDeviceOperatingSystemTypeCode_Blackberry")]
     [Description(@"Blackberry operating system.")]
-    Blackberry,
+    Blackberry = 1,
 
     /// <summary>
     /// Android operating system.

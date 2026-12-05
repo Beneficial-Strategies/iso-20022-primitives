@@ -24,7 +24,7 @@ public enum BuyInStateCode
     [EnumMember(Value = "BSSY")]
     [IsoId("_bHt9IJwVEeqtp-LOti013g")]
     [Description(@"Buy-in was successful.")]
-    Successful,
+    Successful = 1,
 
     /// <summary>
     /// Buy-in was unsuccessful.

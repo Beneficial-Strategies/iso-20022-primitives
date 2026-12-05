@@ -39,6 +39,5 @@ public enum CollateralSubstitutionType1Code
     [Description(
         @"Specifies if the collateral that is substituted was posted against the independent amount."
     )]
-    AgainstSegregatedIndependentAmount =
-        CollateralSubstitutionTypeCode.AgainstSegregatedIndependentAmount, // same ordinal as derivation source for type conversions
+    AgainstSegregatedIndependentAmount = CollateralSubstitutionTypeCode.AgainstSegregatedIndependentAmount, // same ordinal as derivation source for type conversions
 }

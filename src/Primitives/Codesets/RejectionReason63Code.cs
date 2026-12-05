@@ -46,8 +46,7 @@ public enum RejectionReason63Code
     [EnumMember(Value = "CCIX")]
     [IsoId("_svdYBRIvEeyHZKWo4KVxBw")]
     [Description(@"Unrecognised or invalid client collateral instruction identification.")]
-    ClientCollateralInstructionIdentification =
-        RejectionReasonV3Code.ClientCollateralInstructionIdentification, // same ordinal as derivation source for type conversions
+    ClientCollateralInstructionIdentification = RejectionReasonV3Code.ClientCollateralInstructionIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised or invalid Client Collateral Transaction Identification.
@@ -56,8 +55,7 @@ public enum RejectionReason63Code
     [EnumMember(Value = "CCTI")]
     [IsoId("_svdYBxIvEeyHZKWo4KVxBw")]
     [Description(@"Unrecognised or invalid Client Collateral Transaction Identification.")]
-    ClientCollateralTransactionIdentification =
-        RejectionReasonV3Code.ClientCollateralTransactionIdentification, // same ordinal as derivation source for type conversions
+    ClientCollateralTransactionIdentification = RejectionReasonV3Code.ClientCollateralTransactionIdentification, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unrecognised, invalid or missing common reference.
@@ -180,6 +178,5 @@ public enum RejectionReason63Code
     [Description(
         @"Cancellation, modification or termination request has been rejected since the instruction could not be found."
     )]
-    NotFoundRejectionForCancellationModificationOrTermination =
-        RejectionReasonV3Code.NotFoundRejectionForCancellationModificationOrTermination, // same ordinal as derivation source for type conversions
+    NotFoundRejectionForCancellationModificationOrTermination = RejectionReasonV3Code.NotFoundRejectionForCancellationModificationOrTermination, // same ordinal as derivation source for type conversions
 }

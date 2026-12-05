@@ -26,7 +26,7 @@ public enum DTCCLinkTypeCode
     [Description(
         @"Events that are concurrent and affect the same underlying security (for example: Stock Split followed by a Reverse Split)."
     )]
-    CorrespondingEvent,
+    CorrespondingEvent = 1,
 
     /// <summary>
     /// Events (event records) are duplicate of each other.

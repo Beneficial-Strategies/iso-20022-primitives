@@ -24,7 +24,7 @@ public enum OrderWaiverReasonCode
     [EnumMember(Value = "LATE")]
     [IsoId("_ZwscB9p-Ed-ak6NoX_4Aeg_-1281455618")]
     [Description(@"Dealing of the trade is outside the normal limit.")]
-    LateTradeDealing,
+    LateTradeDealing = 1,
 
     /// <summary>
     /// Front end load charge differs from PPM.

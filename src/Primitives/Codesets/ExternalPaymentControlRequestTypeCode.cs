@@ -28,7 +28,7 @@ public enum ExternalPaymentControlRequestTypeCode
     [EnumMember(Value = "RT01")]
     [IsoId("_udl99vRYEeuLhpyIdtJzwg")]
     [Description(@"Type is a request to release the pending transactions.")]
-    ReleasePending,
+    ReleasePending = 1,
 
     /// <summary>
     /// Type is a request to hold normal transactions.

@@ -13,36 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_ZyoVs9p-Ed-ak6NoX_4Aeg_-359397827")]
 [Description(@"Specifies the entitled party.")]
-[Derivations(
-    typeof(PartyType11Code),
-    typeof(PartyType3Code),
-    typeof(PartyType19Code),
-    typeof(PartyType2Code),
-    typeof(PartyType4Code),
-    typeof(PartyType28Code),
-    typeof(PartyType10Code),
-    typeof(PartyType17Code),
-    typeof(PartyType16Code),
-    typeof(PartyType26Code),
-    typeof(PartyType22Code),
-    typeof(PartyType1Code),
-    typeof(PartyType7Code),
-    typeof(PartyType20Code),
-    typeof(PartyType6Code),
-    typeof(PartyType5Code),
-    typeof(PartyType23Code),
-    typeof(PartyType9Code),
-    typeof(PartyType12Code),
-    typeof(PartyType18Code),
-    typeof(PartyType15Code),
-    typeof(PartyType21Code),
-    typeof(PartyType33Code),
-    typeof(PartyType25Code),
-    typeof(PartyType32Code),
-    typeof(PartyType14Code),
-    typeof(PartyType13Code),
-    typeof(PartyType35Code)
-)]
+[Derivations(typeof(ATICAPartyType1Code), typeof(PartyType10Code), typeof(PartyType11Code), typeof(PartyType12Code), typeof(PartyType13Code), typeof(PartyType14Code), typeof(PartyType15Code), typeof(PartyType16Code), typeof(PartyType17Code), typeof(PartyType18Code), typeof(PartyType19Code), typeof(PartyType1Code), typeof(PartyType20Code), typeof(PartyType21Code), typeof(PartyType22Code), typeof(PartyType23Code), typeof(PartyType25Code), typeof(PartyType26Code), typeof(PartyType28Code), typeof(PartyType2Code), typeof(PartyType32Code), typeof(PartyType33Code), typeof(PartyType34Code), typeof(PartyType35Code), typeof(PartyType3Code), typeof(PartyType4Code), typeof(PartyType5Code), typeof(PartyType6Code), typeof(PartyType7Code), typeof(PartyType9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<PartyTypeCode>))]
 public enum PartyTypeCode
 {
@@ -53,7 +24,7 @@ public enum PartyTypeCode
     [EnumMember(Value = "SALE")]
     [IsoId("_sSrgkL4pEeKkGaJ0UrThyA_-1476346300")]
     [Description(@"Party selling goods and services.")]
-    SaleSystem,
+    SaleSystem = 1,
 
     /// <summary>
     /// Party component of a POI system or POI terminal (Point of Interaction).

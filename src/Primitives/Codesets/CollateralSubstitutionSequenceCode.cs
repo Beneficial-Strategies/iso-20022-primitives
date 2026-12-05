@@ -24,7 +24,7 @@ public enum CollateralSubstitutionSequenceCode
     [EnumMember(Value = "INIT")]
     [IsoId("_YcDkUtp-Ed-ak6NoX_4Aeg_556952094")]
     [Description(@"Indicates this is a new collateral substitution request.")]
-    Initial,
+    Initial = 1,
 
     /// <summary>
     /// Indicates this is an updated collateral substitution request.

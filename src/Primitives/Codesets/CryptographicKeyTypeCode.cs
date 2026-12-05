@@ -30,7 +30,7 @@ public enum CryptographicKeyTypeCode
     [EnumMember(Value = "DESC")]
     [IsoId("_KU95cH1DEeCF8NjrBemJWQ_84198797")]
     [Description(@"Data encryption standard.")]
-    DES,
+    DES = 1,
 
     /// <summary>
     /// Advanced encryption standard.
@@ -240,13 +240,11 @@ public enum CryptographicKeyTypeCode
     ISO20038KeyWrap,
 
     /// <summary>
-    /// UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standard.
+    /// UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standards (FIPS 197 - November 6, 2001 - Advanced Encryption Standard).
     /// Encoded/decoded by serializers as &quot;UKA2&quot;.
     /// </summary>
     [EnumMember(Value = "UKA2")]
     [IsoId("_vO2YYKB5EfC4Q_xhaK1hdQ")]
-    [Description(
-        @"UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standard."
-    )]
+    [Description(@"UKPT (Unique Key Per Transaction) or Master Session Key key encryption, using Advanced Encryption Standard with a 192 bits cryptographic key, approved by the Federal Information Processing Standards (FIPS 197 - November 6, 2001 - Advanced Encryption Standard).")]
     UKPTAES192,
 }

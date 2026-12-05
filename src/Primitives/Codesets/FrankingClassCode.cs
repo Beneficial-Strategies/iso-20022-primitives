@@ -26,7 +26,7 @@ public enum FrankingClassCode
     [EnumMember(Value = "DVCA")]
     [IsoId("_cSBE4FfuEeOuDtoQo1qilA")]
     [Description(@"Franking information applies to ordinary cash dividend.")]
-    CashDividend,
+    CashDividend = 1,
 
     /// <summary>
     /// Franking information applies to interest payment.

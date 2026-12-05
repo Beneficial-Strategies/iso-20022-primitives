@@ -24,7 +24,7 @@ public enum FrequencyGranularityTypeCode
     [EnumMember(Value = "DAIL")]
     [IsoId("_wdB9ADy5EeS4E7Ac8_OV3g")]
     [Description(@"Event takes place every day.")]
-    Daily,
+    Daily = 1,
 
     /// <summary>
     /// Event takes place at the end of each month or period of one month.

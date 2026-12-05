@@ -24,7 +24,7 @@ public enum CardServiceType6Code
     [EnumMember(Value = "PART")]
     [IsoId("_0dBToRQiEfC_aaedwHHlmw")]
     [Description(@"Partial reconciliation of the day.")]
-    CheckPoint = CardServiceTypeCode.CheckPoint,
+    CheckPoint = CardServiceTypeCode.CheckPoint, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Final reconciliation.
@@ -33,5 +33,5 @@ public enum CardServiceType6Code
     [EnumMember(Value = "FINL")]
     [IsoId("_0dBToxQiEfC_aaedwHHlmw")]
     [Description(@"Final reconciliation.")]
-    Final = CardServiceTypeCode.Final,
+    Final = CardServiceTypeCode.Final, // same ordinal as derivation source for type conversions
 }

@@ -24,7 +24,7 @@ public enum RankCode
     [EnumMember(Value = "PRIM")]
     [IsoId("_vYs0wC1hEeGp2Zpvgj9Dtw_-405919000")]
     [Description(@"Element is the primary one.")]
-    Primary,
+    Primary = 1,
 
     /// <summary>
     /// Element is the primary one.

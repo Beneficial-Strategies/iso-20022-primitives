@@ -24,7 +24,7 @@ public enum ISATypeCode
     [EnumMember(Value = "MINE")]
     [IsoId("_adsE4Np-Ed-ak6NoX_4Aeg_391181286")]
     [Description(@"Type of ISA that offers a stocks and shares component only (no cash).")]
-    MiniEquity,
+    MiniEquity = 1,
 
     /// <summary>
     /// Type of ISA that must offer a stocks and shares component and, optionally, a cash component.

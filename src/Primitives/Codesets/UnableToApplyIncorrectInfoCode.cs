@@ -24,7 +24,7 @@ public enum UnableToApplyIncorrectInfoCode
     [EnumMember(Value = "IN01")]
     [IsoId("_Yz5ck9p-Ed-ak6NoX_4Aeg_504594197")]
     [Description(@"RelatedReference is incorrect.")]
-    IncorrectRelatedReference,
+    IncorrectRelatedReference = 1,
 
     /// <summary>
     /// BankOperationCode is incorrect.

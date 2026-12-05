@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_1orVtDL3EeKU9IrkkToqcw_-113809036")]
 [Description(@"Specifies DTCC (The Depository Trust and Clearing Corporation) specific options.")]
-[Derivations(typeof(ExtendedOptionFeature1Code))]
+[Derivations(typeof(ExtendedOptionFeature1Code), typeof(ExtendedOptionFeature2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ExtendedOptionFeatureCode>))]
 public enum ExtendedOptionFeatureCode
 {
@@ -26,7 +26,7 @@ public enum ExtendedOptionFeatureCode
     [Description(
         @"DTC (The Depository Trust Company) only option. The event and security are eligible for the Foreign Tax Relief service at DTC. Option to select unfavourable tax rate. The Foreign Tax Unfavourable option is the default option."
     )]
-    ForeignTaxUnfavorable,
+    ForeignTaxUnfavorable = 1,
 
     /// <summary>
     /// DTC (The Depository Trust Company) only option. The event and security are eligible for the Foreign Tax Relief service at DTC. An election into this option ensures the participant receives their payment at a favourable tax withholding rate.
@@ -126,4 +126,13 @@ public enum ExtendedOptionFeatureCode
         @"DTC (The Depository Trust Company) only option. The event and security are eligible for both the Foreign Currency and Foreign Tax services at DTC. Participants electing this option will receive their distribution in a foreign currency and will be exempt from any tax withholding."
     )]
     ForeignCurrencyPaymentExempt,
+
+    /// <summary>
+    /// Indicates option in which holders must not provide a shareholder number if provided will be rejected.
+    /// Encoded/decoded by serializers as &quot;NSHR&quot;.
+    /// </summary>
+    [EnumMember(Value = "NSHR")]
+    [IsoId("_Q7L0YIbsEe--EK81FcmyRA")]
+    [Description(@"Indicates option in which holders must not provide a shareholder number if provided will be rejected.")]
+    ShareholderNumberNotAllowed,
 }

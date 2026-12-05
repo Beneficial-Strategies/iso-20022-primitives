@@ -26,7 +26,7 @@ public enum CalculationTypeCode
     [Description(
         @"Measure of change in duration (linear measure of changes in bond price in reaction to interest rate changes) of a bond as interest rate changes over time."
     )]
-    Convexity,
+    Convexity = 1,
 
     /// <summary>
     /// A statistical measure of the dispersion of returns for a given security or market index. Volatility can either be measured by using the standard deviation or variance between returns from that same security or market index.

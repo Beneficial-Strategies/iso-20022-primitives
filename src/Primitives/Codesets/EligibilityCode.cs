@@ -28,7 +28,7 @@ public enum EligibilityCode
     [Description(
         @"Eligible customers are the most sophisticated level of investor, able to opt out of some the protections afforded by conduct of business rules."
     )]
-    EligibleCounterparty,
+    EligibleCounterparty = 1,
 
     /// <summary>
     /// Retail customers are the least sophisticated level of investor.

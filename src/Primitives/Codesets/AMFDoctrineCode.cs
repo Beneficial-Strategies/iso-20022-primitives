@@ -26,7 +26,7 @@ public enum AMFDoctrineCode
     [EnumMember(Value = "AMF1")]
     [IsoId("_16WU4M3AEeuAE-cYsQdwHQ")]
     [Description(@"Approach based on a significantly engaging methodology.")]
-    SignificantlyEngagingMethodology,
+    SignificantlyEngagingMethodology = 1,
 
     /// <summary>
     /// Approach based on a non-significantly engaging methodology.

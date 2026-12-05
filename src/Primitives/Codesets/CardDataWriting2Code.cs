@@ -24,7 +24,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "ICPY")]
     [IsoId("_ekUN4RQVEfC1ZfCQz0xB3g")]
     [Description(@"ICC contactless proximity")]
-    ICCProximity = CardDataReadingCode.ICCProximity,
+    ICCProximity = CardDataReadingCode.ICCProximity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Magnetic stripe is read, only partial data is available.
@@ -33,7 +33,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "MGSP")]
     [IsoId("_ekUN4xQVEfC1ZfCQz0xB3g")]
     [Description(@"Magnetic stripe is read, only partial data is available.")]
-    MagneticStripePartial = CardDataReadingCode.MagneticStripePartial,
+    MagneticStripePartial = CardDataReadingCode.MagneticStripePartial, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Integrated circuit card read; only partial data is available.
@@ -42,7 +42,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "ICCP")]
     [IsoId("_ekUN5RQVEfC1ZfCQz0xB3g")]
     [Description(@"Integrated circuit card read; only partial data is available.")]
-    ICCContactPartial = CardDataReadingCode.ICCContactPartial,
+    ICCContactPartial = CardDataReadingCode.ICCContactPartial, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Magstripe image contactless proximity
@@ -51,7 +51,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "MSIP")]
     [IsoId("_ekUN5xQVEfC1ZfCQz0xB3g")]
     [Description(@"Magstripe image contactless proximity")]
-    MSIProximity = CardDataReadingCode.MSIProximity,
+    MSIProximity = CardDataReadingCode.MSIProximity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unspecified capability.
@@ -60,7 +60,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "UNSP")]
     [IsoId("_ekUN6xQVEfC1ZfCQz0xB3g")]
     [Description(@"Unspecified capability.")]
-    Unspecified = CardDataReadingCode.Unspecified,
+    Unspecified = CardDataReadingCode.Unspecified, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Magnetic stripe.
@@ -69,7 +69,7 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "MGST")]
     [IsoId("_BGFHoXFyEfC68Y4jZPNEug")]
     [Description(@"Magnetic stripe.")]
-    MagneticStripe = CardDataReadingCode.MagneticStripe,
+    MagneticStripe = CardDataReadingCode.MagneticStripe, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// ICC contact capability
@@ -78,5 +78,5 @@ public enum CardDataWriting2Code
     [EnumMember(Value = "ICCY")]
     [IsoId("_EaPnEXFyEfC68Y4jZPNEug")]
     [Description(@"ICC contact capability")]
-    ICCContact = CardDataReadingCode.ICCContact,
+    ICCContact = CardDataReadingCode.ICCContact, // same ordinal as derivation source for type conversions
 }

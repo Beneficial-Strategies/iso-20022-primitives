@@ -26,7 +26,7 @@ public enum ResponseStatusCode
     [EnumMember(Value = "ACCP")]
     [IsoId("_Y94fAdp-Ed-ak6NoX_4Aeg_-2007141387")]
     [Description(@"Part of the collateral is accepted, a part rejected.")]
-    PartlyAccepted,
+    PartlyAccepted = 1,
 
     /// <summary>
     /// Claim, substitution, proposal is fully accepted.

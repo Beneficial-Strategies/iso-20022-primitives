@@ -24,7 +24,7 @@ public enum OptionPartyCode
     [EnumMember(Value = "SLLR")]
     [IsoId("_aP_AFtp-Ed-ak6NoX_4Aeg_1933638709")]
     [Description(@"Seller in a trade.")]
-    Seller,
+    Seller = 1,
 
     /// <summary>
     /// Buyer in a trade.

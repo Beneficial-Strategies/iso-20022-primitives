@@ -27,6 +27,15 @@ public enum GoodAndServiceDeliveryChannel2Code
     ElectronicDelivery = GoodAndServiceDeliveryChannelCode.ElectronicDelivery, // same ordinal as derivation source for type conversions
 
     /// <summary>
+    /// Pick up locally
+    /// Encoded/decoded by serializers as &quot;PULC&quot;.
+    /// </summary>
+    [EnumMember(Value = "PULC")]
+    [IsoId("_8kWEEyd-EfCJ9IDAfAjwLA")]
+    [Description(@"Pick up locally")]
+    LocalPickUp = GoodAndServiceDeliveryChannelCode.LocalPickUp, // same ordinal as derivation source for type conversions
+
+    /// <summary>
     /// No delivery.
     /// Encoded/decoded by serializers as &quot;NDEL&quot;.
     /// </summary>
@@ -36,29 +45,20 @@ public enum GoodAndServiceDeliveryChannel2Code
     NoDelivery = GoodAndServiceDeliveryChannelCode.NoDelivery, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Pick up locally.
-    /// Encoded/decoded by serializers as &quot;PULC&quot;.
-    /// </summary>
-    [EnumMember(Value = "PULC")]
-    [IsoId("_8kWEEyd-EfCJ9IDAfAjwLA")]
-    [Description(@"Pick up locally.")]
-    LocalPickUp = GoodAndServiceDeliveryChannelCode.LocalPickUp, // same ordinal as derivation source for type conversions
-
-    /// <summary>
-    /// Shipping to cardholder billing address.
+    /// Shipping to cardholder billing address
     /// Encoded/decoded by serializers as &quot;SCBA&quot;.
     /// </summary>
     [EnumMember(Value = "SCBA")]
     [IsoId("_8kWEGyd-EfCJ9IDAfAjwLA")]
-    [Description(@"Shipping to cardholder billing address.")]
+    [Description(@"Shipping to cardholder billing address")]
     ShippingToCardholderBillingAddress = GoodAndServiceDeliveryChannelCode.ShippingToCardholderBillingAddress, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Shipping to consumer specified shipping address.
+    /// Shipping to consumer specified shipping address
     /// Encoded/decoded by serializers as &quot;SCSA&quot;.
     /// </summary>
     [EnumMember(Value = "SCSA")]
     [IsoId("_8kWEHSd-EfCJ9IDAfAjwLA")]
-    [Description(@"Shipping to consumer specified shipping address.")]
+    [Description(@"Shipping to consumer specified shipping address")]
     ShippingToConsumerSpecifiedShippingAddress = GoodAndServiceDeliveryChannelCode.ShippingToConsumerSpecifiedShippingAddress, // same ordinal as derivation source for type conversions
 }

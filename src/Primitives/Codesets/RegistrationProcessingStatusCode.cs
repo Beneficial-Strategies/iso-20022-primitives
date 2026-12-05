@@ -24,7 +24,7 @@ public enum RegistrationProcessingStatusCode
     [EnumMember(Value = "PACK")]
     [IsoId("_ZbFYZNp-Ed-ak6NoX_4Aeg_-713352141")]
     [Description(@"Registration has been acknowledged/accepted by the issuer/registrar.")]
-    AcknowledgedAccepted,
+    AcknowledgedAccepted = 1,
 
     /// <summary>
     /// Registration has been rejected by the issuer/registrar.

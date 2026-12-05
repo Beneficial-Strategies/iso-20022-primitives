@@ -26,7 +26,7 @@ public enum CorporateActionTaxableIncomePerShareCalculatedCode
     [EnumMember(Value = "TDIY")]
     [IsoId("_bTVTddp-Ed-ak6NoX_4Aeg_1953385011")]
     [Description(@"Fund is calculating the taxable income per dividend/taxable income per share.")]
-    Calculated,
+    Calculated = 1,
 
     /// <summary>
     /// Fund is not calculating the taxable income per dividend/taxable income per share.

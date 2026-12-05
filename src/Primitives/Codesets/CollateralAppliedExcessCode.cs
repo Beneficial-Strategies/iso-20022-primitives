@@ -26,7 +26,7 @@ public enum CollateralAppliedExcessCode
     [Description(
         @"Collateral used by the collateral receiver to discharge liabilities owed to it by the collateral provider.|"
     )]
-    Applied,
+    Applied = 1,
 
     /// <summary>
     /// Collateral held by the collateral receiver either in anticipation of future liabilities or towards previously liabilities no longer owed to it.

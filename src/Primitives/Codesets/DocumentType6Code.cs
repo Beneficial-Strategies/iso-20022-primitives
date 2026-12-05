@@ -37,8 +37,7 @@ public enum DocumentType6Code
     [Description(
         @"Document is a credit note for the final amount settled for a commercial transaction."
     )]
-    CreditNoteRelatedToFinancialAdjustment =
-        DocumentTypeCode.CreditNoteRelatedToFinancialAdjustment, // same ordinal as derivation source for type conversions
+    CreditNoteRelatedToFinancialAdjustment = DocumentTypeCode.CreditNoteRelatedToFinancialAdjustment, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Document is a debit note for the final amount settled for a commercial transaction.

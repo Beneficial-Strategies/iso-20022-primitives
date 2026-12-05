@@ -28,7 +28,7 @@ public enum CorporateActionEventStatusCode
     [EnumMember(Value = "ACTI")]
     [IsoId("_bESK1tp-Ed-ak6NoX_4Aeg_-540954264")]
     [Description(@"The CA event is active.")]
-    Active,
+    Active = 1,
 
     /// <summary>
     /// The CA event is deactivated. The clients cannot send instruction anymore.

@@ -69,8 +69,7 @@ public enum RetailerService9Code
     [EnumMember(Value = "DCIP")]
     [IsoId("_dfCe4d7EEeiwsev40qZGEQ")]
     [Description(@"The POI system responds to the Sale System for a card reader initialisation.")]
-    DeviceInitialisationCardReaderResponse =
-        RetailerServiceCode.DeviceInitialisationCardReaderResponse, // same ordinal as derivation source for type conversions
+    DeviceInitialisationCardReaderResponse = RetailerServiceCode.DeviceInitialisationCardReaderResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI system responds to the Sale System for a card reader Application Protocol Data Unit sending.
@@ -81,8 +80,7 @@ public enum RetailerService9Code
     [Description(
         @"The POI system responds to the Sale System for a card reader Application Protocol Data Unit sending."
     )]
-    DeviceSendApplicationProtocolDataUnitCardReaderResponse =
-        RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderResponse, // same ordinal as derivation source for type conversions
+    DeviceSendApplicationProtocolDataUnitCardReaderResponse = RetailerServiceCode.DeviceSendApplicationProtocolDataUnitCardReaderResponse, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// The POI system responds to the Sale System for a card reader power off.

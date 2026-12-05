@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_k1I4cfNvEeqRfth943bvEA")]
 [Description(@"Specifies the status of an instruction.")]
-[Derivations(typeof(Status9Code))]
+[Derivations(typeof(Status10Code), typeof(Status11Code), typeof(Status9Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<StatusV2Code>))]
 public enum StatusV2Code
 {
@@ -24,7 +24,7 @@ public enum StatusV2Code
     [EnumMember(Value = "PPRC")]
     [IsoId("_k1I4dvNvEeqRfth943bvEA")]
     [Description(@"Processing of the instruction is pending.")]
-    PendingProcessing,
+    PendingProcessing = 1,
 
     /// <summary>
     /// Instruction has been acknowledged and accepted and is validated for further processing.
@@ -168,20 +168,20 @@ public enum StatusV2Code
     RegisteredToParticipateAtMeeting,
 
     /// <summary>
-    /// Processing has been partially completed.
-    /// Encoded/decoded by serializers as &quot;PART&quot;.
-    /// </summary>
-    [EnumMember(Value = "PART")]
-    [IsoId("_kBGIRym6EfGfZ9PfK70MMg")]
-    [Description(@"Processing has been partially completed.")]
-    PartiallyCompleted,
-
-    /// <summary>
     /// Rights holder has been deregistered from the meeting participants list.
     /// Encoded/decoded by serializers as &quot;DREG&quot;.
     /// </summary>
     [EnumMember(Value = "DREG")]
-    [IsoId("_-7x7sYY_Ee-5eN4DwJpixA")]
+    [IsoId("_a448QIY_Ee-5eN4DwJpixA")]
     [Description(@"Rights holder has been deregistered from the meeting participants list.")]
     DeregistrationCompleted,
+
+    /// <summary>
+    /// Processing has been partially completed.
+    /// Encoded/decoded by serializers as &quot;PART&quot;.
+    /// </summary>
+    [EnumMember(Value = "PART")]
+    [IsoId("_d_hAUSm6EfGfZ9PfK70MMg")]
+    [Description(@"Processing has been partially completed.")]
+    PartiallyCompleted,
 }

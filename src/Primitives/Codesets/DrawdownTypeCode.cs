@@ -24,7 +24,7 @@ public enum DrawdownTypeCode
     [EnumMember(Value = "FLEX")]
     [IsoId("_kBqAgFNdEeijdq8ilaxyOA")]
     [Description(@"Drawdown type is flexi-access.")]
-    FlexibleAccessDrawdown,
+    FlexibleAccessDrawdown = 1,
 
     /// <summary>
     /// Drawdown type is capped.

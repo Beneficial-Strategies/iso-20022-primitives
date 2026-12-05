@@ -29,7 +29,7 @@ public enum ExternalTradeMarketCode
     [Description(
         @"Factoring service provider, Factoring client and third party in the same country"
     )]
-    FactoringDomestic,
+    FactoringDomestic = 1,
 
     /// <summary>
     /// Factoring service provider, Factoring client in the same country, third party in another country

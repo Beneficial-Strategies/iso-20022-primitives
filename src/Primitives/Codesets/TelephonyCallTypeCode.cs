@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("__R_VYPfFEei89sMSHxl1ew")]
 [Description(@"Indicates the call type")]
-[Derivations(typeof(TelephonyCallType1Code))]
+[Derivations(typeof(TelephonyCallType1Code), typeof(TelephonyCallType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<TelephonyCallTypeCode>))]
 public enum TelephonyCallTypeCode
 {
@@ -24,7 +24,7 @@ public enum TelephonyCallTypeCode
     [EnumMember(Value = "OGPC")]
     [IsoId("__R_VY_fFEei89sMSHxl1ew")]
     [Description(@"Outgoing phone call")]
-    OutgoingCall,
+    OutgoingCall = 1,
 
     /// <summary>
     /// Voice mail

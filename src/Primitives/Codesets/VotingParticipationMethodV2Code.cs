@@ -26,7 +26,7 @@ public enum VotingParticipationMethodV2Code
     [EnumMember(Value = "MAIL")]
     [IsoId("_VmIhJhrkEeyhRdHRjakS2w")]
     [Description(@"Vote participation is via documents sent through physical post / mail.")]
-    Correspondence,
+    Correspondence = 1,
 
     /// <summary>
     /// Vote participation is through electronic means like dedicated standards messaging or web based voting applications.

@@ -181,8 +181,7 @@ public enum RejectedStatusReason7Code
     [EnumMember(Value = "IDNA")]
     [IsoId("_ZeqQ1dp-Ed-ak6NoX_4Aeg_1763646172")]
     [Description(@"Identification of the security and the security name are not the same.")]
-    FinancialInstrumentIdentificationAndName =
-        RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
+    FinancialInstrumentIdentificationAndName = RejectedStatusReasonCode.FinancialInstrumentIdentificationAndName, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Percentage of commission waiving exceeds the commission percentage or commission amount.
@@ -229,8 +228,7 @@ public enum RejectedStatusReason7Code
     [EnumMember(Value = "URSC")]
     [IsoId("_ZeqQ2tp-Ed-ak6NoX_4Aeg_1763646681")]
     [Description(@"Settlement currency requested is not supported.")]
-    UnacceptedRequestedSettlementCurrency =
-        RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
+    UnacceptedRequestedSettlementCurrency = RejectedStatusReasonCode.UnacceptedRequestedSettlementCurrency, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Quantity of units or amount of money in the order is too high for a subscription.
@@ -290,8 +288,7 @@ public enum RejectedStatusReason7Code
     [EnumMember(Value = "IPAC")]
     [IsoId("_Ze0B1dp-Ed-ak6NoX_4Aeg_1764567335")]
     [Description(@"Instructing party is not allowed to instruct for this investment account.")]
-    InstructingPartyNotAllowedForAccount =
-        RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
+    InstructingPartyNotAllowedForAccount = RejectedStatusReasonCode.InstructingPartyNotAllowedForAccount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Order type is invalid.

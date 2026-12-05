@@ -26,7 +26,7 @@ public enum GovernanceIdentificationCode
     [Description(
         @"The version of the ICC Uniform Rules For Demand Guarantees (URDG) as published by the International Chamber of Commerce (ICC) that is in effect on the date of issue of the undertaking."
     )]
-    UniformRulesForDemandGuarantees,
+    UniformRulesForDemandGuarantees = 1,
 
     /// <summary>
     /// The version of the International Standby Practices (ISP) that is in effect on the date of issue of the undertaking.

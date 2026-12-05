@@ -26,7 +26,7 @@ public enum GCAActionTypeCode
     [EnumMember(Value = "RCON")]
     [IsoId("_11ykoTL3EeKU9IrkkToqcw_-1534472255")]
     [Description(@"Custodian needs to be contacted.")]
-    ContactCustodian,
+    ContactCustodian = 1,
 
     /// <summary>
     /// Further research is required.

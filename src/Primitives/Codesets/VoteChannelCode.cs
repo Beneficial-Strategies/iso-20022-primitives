@@ -24,7 +24,7 @@ public enum VoteChannelCode
     [EnumMember(Value = "VOCI")]
     [IsoId("_KyqDEDT9Ee2tRf29bleifQ")]
     [Description(@"Vote is via the chain of intermediaries.")]
-    VoteThroughChain,
+    VoteThroughChain = 1,
 
     /// <summary>
     /// Vote is as per described in the processing text for next intermediary information field.

@@ -26,7 +26,7 @@ public enum NoticeTypeCode
     [EnumMember(Value = "UNVL")]
     [IsoId("_1oOpxDL3EeKU9IrkkToqcw_529250699")]
     [Description(@"Notice is universal.")]
-    Universal,
+    Universal = 1,
 
     /// <summary>
     /// Notice is specific to the securities registered in DTC&apos;s (The Depository Trust Company) nominee name.

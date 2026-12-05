@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_99IlkA8SEeSFHsNYty4C9Q")]
 [Description(@"Specifies whether the value is net (inclusive of tax) or gross.")]
-[Derivations(typeof(ClearingMethod1Code), typeof(ClearingMethod2Code))]
+[Derivations(typeof(ClearingMethod1Code), typeof(ClearingMethod2Code), typeof(ClearingMethod3Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<ClearingMethodCode>))]
 public enum ClearingMethodCode
 {
@@ -26,7 +26,7 @@ public enum ClearingMethodCode
     [Description(
         @"Settlement done by netting amounts (for trades in the same currency and for the same value date)."
     )]
-    NetNegotiation,
+    NetNegotiation = 1,
 
     /// <summary>
     /// Each trade is settled by a single entry to the account of the beneficiary.

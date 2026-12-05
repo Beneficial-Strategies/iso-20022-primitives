@@ -26,7 +26,7 @@ public enum IncotermsCode
     [EnumMember(Value = "EXW")]
     [IsoId("_aWZKENp-Ed-ak6NoX_4Aeg_-1978994117")]
     [Description(@"Ex Works (any mode of transport, including multimodal).")]
-    ExWorks,
+    ExWorks = 1,
 
     /// <summary>
     /// Free Carrier (any mode of transport, including multimodal).

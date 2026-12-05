@@ -24,7 +24,7 @@ public enum QuoteResponseTypeCode
     [EnumMember(Value = "HILI")]
     [IsoId("_ZYG85tp-Ed-ak6NoX_4Aeg_336258287")]
     [Description(@"Acceptance by a party of the conditions of a quote.")]
-    HitLift,
+    HitLift = 1,
 
     /// <summary>
     /// Rejection of the conditions of a quote and proposition of new quote details.

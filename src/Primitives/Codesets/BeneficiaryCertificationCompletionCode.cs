@@ -24,7 +24,7 @@ public enum BeneficiaryCertificationCompletionCode
     [EnumMember(Value = "NCER")]
     [IsoId("_bdn36Np-Ed-ak6NoX_4Aeg_-1094836874")]
     [Description(@"Certification is not required for this fund.")]
-    CertificationNotRequired,
+    CertificationNotRequired = 1,
 
     /// <summary>
     /// Electronic certification is acceptable.

@@ -24,7 +24,7 @@ public enum ResourceActionCode
     [EnumMember(Value = "DVOL")]
     [IsoId("_f977MS7_Eeu125Ip9zFcsQ")]
     [Description(@"Set the default volume of sounds.")]
-    SetDefaultVolume,
+    SetDefaultVolume = 1,
 
     /// <summary>
     /// Start the media resource as specified in the message.

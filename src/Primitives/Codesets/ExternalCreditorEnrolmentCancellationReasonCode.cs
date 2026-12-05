@@ -27,7 +27,7 @@ public enum ExternalCreditorEnrolmentCancellationReasonCode
     [EnumMember(Value = "AM05")]
     [IsoId("_uuuxQ_RYEeuLhpyIdtJzwg")]
     [Description(@"Duplication.")]
-    Duplication,
+    Duplication = 1,
 
     /// <summary>
     /// Reference is not unique.

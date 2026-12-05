@@ -24,8 +24,7 @@ public enum FundingSourceType1Code
     [EnumMember(Value = "SECL")]
     [IsoId("_9FUuIVXJEeeUQbJN-rt4dg")]
     [Description(@"Type of a funding source is cash collateral from securities lending. ")]
-    CashCollateralFromSecuritiesLending =
-        FundingSourcesTypeCode.CashCollateralFromSecuritiesLending, // same ordinal as derivation source for type conversions
+    CashCollateralFromSecuritiesLending = FundingSourcesTypeCode.CashCollateralFromSecuritiesLending, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Type of a funding source is free credits.

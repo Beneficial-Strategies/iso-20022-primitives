@@ -27,7 +27,7 @@ public enum ExternalUndertakingChargeTypeCode
     [EnumMember(Value = "AMND")]
     [IsoId("_uQ7a8_RYEeuLhpyIdtJzwg")]
     [Description(@"Charge related to the issuance of an amendment.")]
-    Amendment,
+    Amendment = 1,
 
     /// <summary>
     /// Charge related to the processing of a claim.

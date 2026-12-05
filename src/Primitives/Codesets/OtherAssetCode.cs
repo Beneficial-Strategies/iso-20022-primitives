@@ -24,7 +24,7 @@ public enum OtherAssetCode
     [EnumMember(Value = "PROP")]
     [IsoId("_fdkQMEyMEeiepssxrmRw1A")]
     [Description(@"Property that is real estate.")]
-    Property,
+    Property = 1,
 
     /// <summary>
     /// Property that is not real estate. Also known as &apos;movable chattels&apos;.

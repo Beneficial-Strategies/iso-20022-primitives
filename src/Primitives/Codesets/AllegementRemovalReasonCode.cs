@@ -24,7 +24,7 @@ public enum AllegementRemovalReasonCode
     [EnumMember(Value = "CANC")]
     [IsoId("_XuwEMN8jEe-NrtAAlrBEgQ")]
     [Description(@"Allegement removed as the counterparty has cancelled its instruction.")]
-    Cancelled,
+    Cancelled = 1,
 
     /// <summary>
     /// Allegement removed as a matching instruction has been received.

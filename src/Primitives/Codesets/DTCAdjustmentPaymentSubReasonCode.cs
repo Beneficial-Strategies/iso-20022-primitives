@@ -25,7 +25,7 @@ public enum DTCAdjustmentPaymentSubReasonCode
     [EnumMember(Value = "S777")]
     [IsoId("_a7mbUGfjEeOB5r-GpjGdRQ")]
     [Description(@"Reorganization related adjustment on user defined date.")]
-    ReorganizationRelatedAdjustment,
+    ReorganizationRelatedAdjustment = 1,
 
     /// <summary>
     /// The interest due on the above cusip was erroneously paid to you by the issuer although the certificate of deposit was transferred to CEDE (DTCC) prior to the interest payment date.

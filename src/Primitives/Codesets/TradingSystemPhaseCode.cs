@@ -19,48 +19,21 @@ public enum TradingSystemPhaseCode
 {
     /// <summary>
     /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;COTR&quot;.
+    /// Encoded/decoded by serializers as &quot;UDUC&quot;.
     /// </summary>
-    [EnumMember(Value = "COTR")]
-    [IsoId("_Ro070GFZEfC91ZUW7iS7ww")]
+    [EnumMember(Value = "UDUC")]
+    [IsoId("_p0iuYGFYEfC91ZUW7iS7ww")]
     [Description(@"Phase in which the trading system is in")]
-    ContinuousTrading,
+    UndefinedAuction = 1,
 
     /// <summary>
     /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;MACT&quot;.
+    /// Encoded/decoded by serializers as &quot;SOAU&quot;.
     /// </summary>
-    [EnumMember(Value = "MACT")]
-    [IsoId("_TXNwQGFZEfC91ZUW7iS7ww")]
+    [EnumMember(Value = "SOAU")]
+    [IsoId("_6e5y4GFYEfC91ZUW7iS7ww")]
     [Description(@"Phase in which the trading system is in")]
-    AtMarketCloseTrading,
-
-    /// <summary>
-    /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;ODAU&quot;.
-    /// </summary>
-    [EnumMember(Value = "ODAU")]
-    [IsoId("_HwRiUGFZEfC91ZUW7iS7ww")]
-    [Description(@"Phase in which the trading system is in")]
-    OnDemandAuction,
-
-    /// <summary>
-    /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;OMST&quot;.
-    /// </summary>
-    [EnumMember(Value = "OMST")]
-    [IsoId("_WHgtoGFZEfC91ZUW7iS7ww")]
-    [Description(@"Phase in which the trading system is in")]
-    OutOfMainSessionTrading,
-
-    /// <summary>
-    /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;OTSP&quot;.
-    /// </summary>
-    [EnumMember(Value = "OTSP")]
-    [IsoId("_kU-48GFZEfC91ZUW7iS7ww")]
-    [Description(@"Phase in which the trading system is in")]
-    Other,
+    ScheduledOpeningAuction,
 
     /// <summary>
     /// Phase in which the trading system is in
@@ -82,12 +55,48 @@ public enum TradingSystemPhaseCode
 
     /// <summary>
     /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;SOAU&quot;.
+    /// Encoded/decoded by serializers as &quot;UAUC&quot;.
     /// </summary>
-    [EnumMember(Value = "SOAU")]
-    [IsoId("_6e5y4GFYEfC91ZUW7iS7ww")]
+    [EnumMember(Value = "UAUC")]
+    [IsoId("_GBlL4GFZEfC91ZUW7iS7ww")]
     [Description(@"Phase in which the trading system is in")]
-    ScheduledOpeningAuction,
+    UnscheduledAuction,
+
+    /// <summary>
+    /// Phase in which the trading system is in
+    /// Encoded/decoded by serializers as &quot;ODAU&quot;.
+    /// </summary>
+    [EnumMember(Value = "ODAU")]
+    [IsoId("_HwRiUGFZEfC91ZUW7iS7ww")]
+    [Description(@"Phase in which the trading system is in")]
+    OnDemandAuction,
+
+    /// <summary>
+    /// Phase in which the trading system is in
+    /// Encoded/decoded by serializers as &quot;COTR&quot;.
+    /// </summary>
+    [EnumMember(Value = "COTR")]
+    [IsoId("_Ro070GFZEfC91ZUW7iS7ww")]
+    [Description(@"Phase in which the trading system is in")]
+    ContinuousTrading,
+
+    /// <summary>
+    /// Phase in which the trading system is in
+    /// Encoded/decoded by serializers as &quot;MACT&quot;.
+    /// </summary>
+    [EnumMember(Value = "MACT")]
+    [IsoId("_TXNwQGFZEfC91ZUW7iS7ww")]
+    [Description(@"Phase in which the trading system is in")]
+    AtMarketCloseTrading,
+
+    /// <summary>
+    /// Phase in which the trading system is in
+    /// Encoded/decoded by serializers as &quot;OMST&quot;.
+    /// </summary>
+    [EnumMember(Value = "OMST")]
+    [IsoId("_WHgtoGFZEfC91ZUW7iS7ww")]
+    [Description(@"Phase in which the trading system is in")]
+    OutOfMainSessionTrading,
 
     /// <summary>
     /// Phase in which the trading system is in
@@ -118,19 +127,10 @@ public enum TradingSystemPhaseCode
 
     /// <summary>
     /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;UAUC&quot;.
+    /// Encoded/decoded by serializers as &quot;OTSP&quot;.
     /// </summary>
-    [EnumMember(Value = "UAUC")]
-    [IsoId("_GBlL4GFZEfC91ZUW7iS7ww")]
+    [EnumMember(Value = "OTSP")]
+    [IsoId("_kU-48GFZEfC91ZUW7iS7ww")]
     [Description(@"Phase in which the trading system is in")]
-    UnscheduledAuction,
-
-    /// <summary>
-    /// Phase in which the trading system is in
-    /// Encoded/decoded by serializers as &quot;UDUC&quot;.
-    /// </summary>
-    [EnumMember(Value = "UDUC")]
-    [IsoId("_p0iuYGFYEfC91ZUW7iS7ww")]
-    [Description(@"Phase in which the trading system is in")]
-    UndefinedAuction,
+    Other,
 }

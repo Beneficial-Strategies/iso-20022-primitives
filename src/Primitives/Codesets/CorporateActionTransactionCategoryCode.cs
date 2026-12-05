@@ -26,7 +26,7 @@ public enum CorporateActionTransactionCategoryCode
     [EnumMember(Value = "TC05")]
     [IsoId("_10mR0jL3EeKU9IrkkToqcw_295524603")]
     [Description(@"Reported event types belong to the cash dividend category.")]
-    CashDividend,
+    CashDividend = 1,
 
     /// <summary>
     /// Reported event types belong to the unit Investment trust security category.

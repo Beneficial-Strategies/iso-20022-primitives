@@ -60,8 +60,7 @@ public enum CorporateActionChangeType2Code
     [EnumMember(Value = "GTGP")]
     [IsoId("_bC8uGdp-Ed-ak6NoX_4Aeg_-1895645673")]
     [Description(@"Change from global temporary to global permanent form.")]
-    GlobalTemporaryToGlobalPermanent =
-        CorporateActionChangeTypeCode.GlobalTemporaryToGlobalPermanent, // same ordinal as derivation source for type conversions
+    GlobalTemporaryToGlobalPermanent = CorporateActionChangeTypeCode.GlobalTemporaryToGlobalPermanent, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Change from global temporary to physical form.

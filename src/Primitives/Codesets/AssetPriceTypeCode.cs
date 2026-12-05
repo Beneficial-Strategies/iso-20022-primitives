@@ -24,7 +24,7 @@ public enum AssetPriceTypeCode
     [EnumMember(Value = "ARGM")]
     [IsoId("_N3C1EBsTEeWhp-Wous5jzA")]
     [Description(@"Argus / Mc Closkey price.")]
-    ArgusMcCloskey,
+    ArgusMcCloskey = 1,
 
     /// <summary>
     /// Baltic price.

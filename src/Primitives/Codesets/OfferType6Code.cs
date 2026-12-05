@@ -49,15 +49,6 @@ public enum OfferType6Code
     FinalOffer = OfferTypeV2Code.FinalOffer, // same ordinal as derivation source for type conversions
 
     /// <summary>
-    /// Dissenter's rights are not applicable for this option of the offer.
-    /// Encoded/decoded by serializers as &quot;NDIS&quot;.
-    /// </summary>
-    [EnumMember(Value = "NDIS")]
-    [IsoId("eec326a5-a374-4497-988a-84ef03db3438")]
-    [Description(@"Dissenter's rights are not applicable for this option of the offer.")]
-    DissenterRightsNotApplicable = OfferTypeV2Code.DissenterRightsNotApplicable, // same ordinal as derivation source for type conversions
-
-    /// <summary>
     /// Offer made by the offeror for a portion of the outstanding shares not already owned by the offeror.
     /// Encoded/decoded by serializers as &quot;PART&quot;.
     /// </summary>
@@ -78,4 +69,13 @@ public enum OfferType6Code
         @"Offer launched by a company, in possession of a large number of the shares (90% - 95%) of a company (generally as a result of a tender offer), in order to acquire the remaining shares of that company."
     )]
     SqueezeOutBid = OfferTypeV2Code.SqueezeOutBid, // same ordinal as derivation source for type conversions
+
+    /// <summary>
+    /// Dissenter’s rights are not applicable for this option of the offer.
+    /// Encoded/decoded by serializers as &quot;NDIS&quot;.
+    /// </summary>
+    [EnumMember(Value = "NDIS")]
+    [IsoId("eec326a5-a374-4497-988a-84ef03db3438")]
+    [Description(@"Dissenter’s rights are not applicable for this option of the offer.")]
+    DissenterRightsNotApplicable = OfferTypeV2Code.DissenterRightsNotApplicable, // same ordinal as derivation source for type conversions
 }

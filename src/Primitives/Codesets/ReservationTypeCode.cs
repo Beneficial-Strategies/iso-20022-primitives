@@ -26,7 +26,7 @@ public enum ReservationTypeCode
     [Description(
         @"Amount set aside by a participant to reserve liquidity from its own account, exclusively for executing cash withdrawals."
     )]
-    CashReservation,
+    CashReservation = 1,
 
     /// <summary>
     /// Amount set aside by a participant to reserve liquidity from its own account, exclusively for executing critical payments called urgent payments.

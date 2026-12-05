@@ -24,7 +24,7 @@ public enum CorporateActionPreliminaryAdviceTypeCode
     [EnumMember(Value = "NEWM")]
     [IsoId("_bR2Fsdp-Ed-ak6NoX_4Aeg_456561091")]
     [Description(@"New movement preliminary advice.")]
-    New,
+    New = 1,
 
     /// <summary>
     /// Movement preliminary advice replacing a previously sent preliminary advice.

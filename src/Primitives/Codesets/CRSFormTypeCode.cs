@@ -24,7 +24,7 @@ public enum CRSFormTypeCode
     [EnumMember(Value = "CER1")]
     [IsoId("_vycYIENvEeaS-NnwLNvMPg")]
     [Description(@"Self certification as a separate document.")]
-    SelfCertificationSeparateDocument,
+    SelfCertificationSeparateDocument = 1,
 
     /// <summary>
     /// Self certification as a document included into contract of the account opening.

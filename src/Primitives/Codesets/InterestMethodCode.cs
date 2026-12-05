@@ -24,7 +24,7 @@ public enum InterestMethodCode
     [EnumMember(Value = "PHYS")]
     [IsoId("_YbAbd9p-Ed-ak6NoX_4Aeg_-1909597864")]
     [Description(@"Indicates that the interest is intended to be settled in cash.")]
-    PhysicalSettlement,
+    PhysicalSettlement = 1,
 
     /// <summary>
     /// Indicates that the interest is intended to be rolled in to existing collateral balances.

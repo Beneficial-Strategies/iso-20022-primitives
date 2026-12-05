@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalCreditorReferenceTypeCode")]
+[IsoId("_6_68QDH2Ee6mzvR3CHiUhA")]
 [Description(
     @"Specifies the type of creditor reference as published in an external creditor reference type code set."
 )]
@@ -25,7 +25,7 @@ public enum ExternalCreditorReferenceTypeCode
     [EnumMember(Value = "DISP")]
     [IsoId("_ExternalCreditorReferenceTypeCode_DispatchAdvice")]
     [Description(@"Document is a dispatch advice.")]
-    DispatchAdvice,
+    DispatchAdvice = 1,
 
     /// <summary>
     /// Document is a pre-agreed or pre-arranged foreign exchange transaction to which the payment transaction refers.

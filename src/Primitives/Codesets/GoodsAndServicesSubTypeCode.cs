@@ -13,7 +13,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 [Serializable]
 [IsoId("_38ZrgOkCEemeDPHh-U9b6w")]
 [Description(@"Sub type of goods and services purchased.")]
-[Derivations(typeof(GoodsAndServicesSubType1Code))]
+[Derivations(typeof(GoodsAndServicesSubType1Code), typeof(GoodsAndServicesSubType2Code))]
 [JsonConverter(typeof(Iso20022EnumJsonConverter<GoodsAndServicesSubTypeCode>))]
 public enum GoodsAndServicesSubTypeCode
 {
@@ -24,7 +24,7 @@ public enum GoodsAndServicesSubTypeCode
     [EnumMember(Value = "SECS")]
     [IsoId("_Ltug8OkDEemeDPHh-U9b6w")]
     [Description(@"Sub type applied is securities.")]
-    Securities,
+    Securities = 1,
 
     /// <summary>
     /// Sub type applied is foreign exchange.

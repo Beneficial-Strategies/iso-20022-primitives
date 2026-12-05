@@ -26,7 +26,7 @@ public enum NonTradingDayReasonCode
     [Description(
         @"Other reasons a day is a non-trading day e.g. technical fault, company specific non-trading day not known in advance."
     )]
-    Other,
+    Other = 1,
 
     /// <summary>
     /// The date is a full day trading holiday with no trades performed.

@@ -11,7 +11,7 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 /// </summary>
 [DataContract]
 [Serializable]
-[IsoId("_ExternalCalculationAgentCode")]
+[IsoId("_O1avsEj8Ee-KhcStGV4xTg")]
 [Description(
     @"Specifies the calculation agent, as published in an external calculation agent code list."
 )]
@@ -25,7 +25,7 @@ public enum ExternalCalculationAgentCode
     [EnumMember(Value = "CNTP")]
     [IsoId("_ExternalCalculationAgentCode_CounterpartySide")]
     [Description(@"Counterparty side will act.")]
-    CounterpartySide,
+    CounterpartySide = 1,
 
     /// <summary>
     /// As defined in the ISDA Master Agreement.

@@ -24,7 +24,7 @@ public enum MoneyMarketTransactionTypeCode
     [EnumMember(Value = "BORR")]
     [IsoId("_lmE4IJfrEeSfnc-VXAEapg")]
     [Description(@"Transaction is a borrowing.")]
-    CashBorrowing,
+    CashBorrowing = 1,
 
     /// <summary>
     /// Transaction is a lending.

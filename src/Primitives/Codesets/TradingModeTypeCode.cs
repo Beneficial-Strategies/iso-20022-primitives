@@ -26,7 +26,7 @@ public enum TradingModeTypeCode
     [Description(
         @"Members could click When market makers quote continuously,or enter RFQ trading process, and make a deal with market makers finally."
     )]
-    QuotationDriven,
+    QuotationDriven = 1,
 
     /// <summary>
     /// Using matchmaking mechanism to match orders which are submitted by members.

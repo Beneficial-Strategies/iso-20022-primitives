@@ -24,7 +24,7 @@ public enum DiscountTypeCode
     [EnumMember(Value = "QUAN")]
     [IsoId("_TQ3_twEcEeCQm6a_G2yO_w_-1191559935")]
     [Description(@"Quantity discount.")]
-    QuantityDiscount,
+    QuantityDiscount = 1,
 
     /// <summary>
     /// Promotional discount.

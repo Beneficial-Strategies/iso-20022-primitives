@@ -24,7 +24,7 @@ public enum FundPaymentTypeCode
     [EnumMember(Value = "CARD")]
     [IsoId("_Pw2Q0F8xEeicg40_9gK9vQ")]
     [Description(@"Payment instrument is a payment card.")]
-    PaymentCard,
+    PaymentCard = 1,
 
     /// <summary>
     /// Payment instrument is a credit transfer.

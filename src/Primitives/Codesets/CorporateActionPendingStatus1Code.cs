@@ -24,7 +24,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "CNFC")]
     [IsoId("_yXId8aUZEfCIzrotrg4VRw")]
     [Description(@"Concurrent full call event exists.")]
-    ConcurrentFullCall = CorporateActionPendingStatusCode.ConcurrentFullCall,
+    ConcurrentFullCall = CorporateActionPendingStatusCode.ConcurrentFullCall, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Pending due to future publication date.
@@ -33,7 +33,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "PUBF")]
     [IsoId("_ysDlEaUZEfCIzrotrg4VRw")]
     [Description(@"Pending due to future publication date.")]
-    FuturePublicationDate = CorporateActionPendingStatusCode.FuturePublicationDate,
+    FuturePublicationDate = CorporateActionPendingStatusCode.FuturePublicationDate, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Concurrent reorganisation announcement exists.
@@ -42,7 +42,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "REOR")]
     [IsoId("_G7bocaUaEfCIzrotrg4VRw")]
     [Description(@"Concurrent reorganisation announcement exists.")]
-    ConcurrentReorganisation = CorporateActionPendingStatusCode.ConcurrentReorganisation,
+    ConcurrentReorganisation = CorporateActionPendingStatusCode.ConcurrentReorganisation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Unable to calculate accrued interest. Missing payment details.
@@ -51,7 +51,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "ACCR")]
     [IsoId("_HAnqcaUaEfCIzrotrg4VRw")]
     [Description(@"Unable to calculate accrued interest. Missing payment details.")]
-    IncalculableInterest = CorporateActionPendingStatusCode.IncalculableInterest,
+    IncalculableInterest = CorporateActionPendingStatusCode.IncalculableInterest, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Invalid Security Called Amount.
@@ -60,7 +60,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "SCAL")]
     [IsoId("_HHWkkaUaEfCIzrotrg4VRw")]
     [Description(@"Invalid Security Called Amount.")]
-    InvalidSecurityCalledAmount = CorporateActionPendingStatusCode.InvalidSecurityCalledAmount,
+    InvalidSecurityCalledAmount = CorporateActionPendingStatusCode.InvalidSecurityCalledAmount, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Late announcement. The declared payment date is outside of acceptable range in the past.
@@ -69,7 +69,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "LATE")]
     [IsoId("_HLKGgaUaEfCIzrotrg4VRw")]
     [Description(@"Late announcement. The declared payment date is outside of acceptable range in the past.")]
-    LateAnnouncement = CorporateActionPendingStatusCode.LateAnnouncement,
+    LateAnnouncement = CorporateActionPendingStatusCode.LateAnnouncement, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Maturing issue. Redemption date is greater than or equal to maturity date.
@@ -78,7 +78,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "MATU")]
     [IsoId("_HOvmAaUaEfCIzrotrg4VRw")]
     [Description(@"Maturing issue. Redemption date is greater than or equal to maturity date.")]
-    MaturingIssue = CorporateActionPendingStatusCode.MaturingIssue,
+    MaturingIssue = CorporateActionPendingStatusCode.MaturingIssue, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Payable date outside of applicable date range.
@@ -87,7 +87,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "PAYD")]
     [IsoId("_HSVskaUaEfCIzrotrg4VRw")]
     [Description(@"Payable date outside of applicable date range.")]
-    PayableDateOutsideRange = CorporateActionPendingStatusCode.PayableDateOutsideRange,
+    PayableDateOutsideRange = CorporateActionPendingStatusCode.PayableDateOutsideRange, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Position discrepancy. Potential partial call.
@@ -96,7 +96,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "POSD")]
     [IsoId("_HXddIaUaEfCIzrotrg4VRw")]
     [Description(@"Position discrepancy. Potential partial call.")]
-    PositionDiscrepancy = CorporateActionPendingStatusCode.PositionDiscrepancy,
+    PositionDiscrepancy = CorporateActionPendingStatusCode.PositionDiscrepancy, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Verify event. Potential conflicting partial call exists.
@@ -105,7 +105,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "CNPC")]
     [IsoId("_HcIhwaUaEfCIzrotrg4VRw")]
     [Description(@"Verify event. Potential conflicting partial call exists.")]
-    PotentialPartialCall = CorporateActionPendingStatusCode.PotentialPartialCall,
+    PotentialPartialCall = CorporateActionPendingStatusCode.PotentialPartialCall, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Verify event. Concurrent redemption event exists.
@@ -114,7 +114,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "CNRD")]
     [IsoId("_HgEmkaUaEfCIzrotrg4VRw")]
     [Description(@"Verify event. Concurrent redemption event exists.")]
-    VerifyConcurrentRedemption = CorporateActionPendingStatusCode.VerifyConcurrentRedemption,
+    VerifyConcurrentRedemption = CorporateActionPendingStatusCode.VerifyConcurrentRedemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Verify event. Concurrent reorganisation event exists.
@@ -123,7 +123,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "CNRE")]
     [IsoId("_HkLDcaUaEfCIzrotrg4VRw")]
     [Description(@"Verify event. Concurrent reorganisation event exists.")]
-    VerifyConcurrentReorganisation = CorporateActionPendingStatusCode.VerifyConcurrentReorganisation,
+    VerifyConcurrentReorganisation = CorporateActionPendingStatusCode.VerifyConcurrentReorganisation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Verify rate. On-cycle redemption.
@@ -132,7 +132,7 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "VRON")]
     [IsoId("_Hpav0aUaEfCIzrotrg4VRw")]
     [Description(@"Verify rate. On-cycle redemption.")]
-    VerifyRateRedemption = CorporateActionPendingStatusCode.VerifyRateRedemption,
+    VerifyRateRedemption = CorporateActionPendingStatusCode.VerifyRateRedemption, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Verify rate. Zero coupon bond.
@@ -141,5 +141,5 @@ public enum CorporateActionPendingStatus1Code
     [EnumMember(Value = "VRZC")]
     [IsoId("_Hsi8UaUaEfCIzrotrg4VRw")]
     [Description(@"Verify rate. Zero coupon bond.")]
-    VerifyRateZeroBond = CorporateActionPendingStatusCode.VerifyRateZeroBond,
+    VerifyRateZeroBond = CorporateActionPendingStatusCode.VerifyRateZeroBond, // same ordinal as derivation source for type conversions
 }

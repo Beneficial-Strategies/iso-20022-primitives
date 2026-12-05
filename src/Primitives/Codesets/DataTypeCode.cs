@@ -24,7 +24,7 @@ public enum DataTypeCode
     [EnumMember(Value = "TRDA")]
     [IsoId("_I7regEeBEeSzluxs8tdrVw")]
     [Description(@"Specified type of data is trading data.")]
-    TradingData,
+    TradingData = 1,
 
     /// <summary>
     /// Specified type of data is exercise data.

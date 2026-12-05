@@ -24,7 +24,7 @@ public enum StatementStructureCode
     [EnumMember(Value = "STAT")]
     [IsoId("_ZQM-Edp-Ed-ak6NoX_4Aeg_1615497706")]
     [Description(@"Statement is sorted by status.")]
-    Statuses,
+    Statuses = 1,
 
     /// <summary>
     /// Statement is sorted by transaction.

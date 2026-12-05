@@ -24,7 +24,7 @@ public enum CSCResultCode
     [EnumMember(Value = "CMCH")]
     [IsoId("_TWrsxAEcEeCQm6a_G2yO_w_-2043310910")]
     [Description(@"Card security code match.")]
-    CSCMatch,
+    CSCMatch = 1,
 
     /// <summary>
     /// No card security code match.

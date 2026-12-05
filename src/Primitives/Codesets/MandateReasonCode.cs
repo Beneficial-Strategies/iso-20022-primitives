@@ -24,7 +24,7 @@ public enum MandateReasonCode
     [EnumMember(Value = "AGNT")]
     [IsoId("_af7gkdp-Ed-ak6NoX_4Aeg_-1939942868")]
     [Description(@"Agent details are incorrect or have changed.")]
-    IncorrectAgent,
+    IncorrectAgent = 1,
 
     /// <summary>
     /// Currency for the mandate is incorrect or has changed.

@@ -27,7 +27,7 @@ public enum ExternalShipmentConditionCode
     [EnumMember(Value = "ADVN")]
     [IsoId("_uUDnefRYEeuLhpyIdtJzwg")]
     [Description(@"Goods/service delivered after payment")]
-    AdvancePayment,
+    AdvancePayment = 1,
 
     /// <summary>
     /// Goods/service delivered at the same time as payment.

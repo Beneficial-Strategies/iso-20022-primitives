@@ -24,8 +24,7 @@ public enum NonFinancialPartySector1Code
     [EnumMember(Value = "WTER")]
     [IsoId("_wE0lARQYEeWSI-Fz8Zwg6g")]
     [Description(@"Water supply, sewerage, waste management and remediation activities.|")]
-    WaterSupplySewerageWasteManagementAndRemediation =
-        NonFinancialPartySectorCode.WaterSupplySewerageWasteManagementAndRemediation, // same ordinal as derivation source for type conversions
+    WaterSupplySewerageWasteManagementAndRemediation = NonFinancialPartySectorCode.WaterSupplySewerageWasteManagementAndRemediation, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Mining and quarrying activities.
@@ -52,8 +51,7 @@ public enum NonFinancialPartySector1Code
     [EnumMember(Value = "SPLY")]
     [IsoId("_wXzLYRQYEeWSI-Fz8Zwg6g")]
     [Description(@"Electricity, gas, steam and air conditioning supply activities.|")]
-    ElectricityGasSteamAndAirConditioningSupply =
-        NonFinancialPartySectorCode.ElectricityGasSteamAndAirConditioningSupply, // same ordinal as derivation source for type conversions
+    ElectricityGasSteamAndAirConditioningSupply = NonFinancialPartySectorCode.ElectricityGasSteamAndAirConditioningSupply, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Construction activities.
@@ -152,8 +150,7 @@ public enum NonFinancialPartySector1Code
     [EnumMember(Value = "PSTA")]
     [IsoId("_5_N0QRVaEeWLrt6TQWUeiw")]
     [Description(@"Professional, scientific and technical activities.|")]
-    ProfessionalScientificAndTechnicalActivity =
-        NonFinancialPartySectorCode.ProfessionalScientificAndTechnicalActivity, // same ordinal as derivation source for type conversions
+    ProfessionalScientificAndTechnicalActivity = NonFinancialPartySectorCode.ProfessionalScientificAndTechnicalActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Public administration and defence, compulsory social security.
@@ -189,8 +186,7 @@ public enum NonFinancialPartySector1Code
     [EnumMember(Value = "ASSA")]
     [IsoId("_BR290exnEeWDzYHCp-PB8g")]
     [Description(@"Administrative and support service activities.|")]
-    AdministrativeAndSupportServiceActivity =
-        NonFinancialPartySectorCode.AdministrativeAndSupportServiceActivity, // same ordinal as derivation source for type conversions
+    AdministrativeAndSupportServiceActivity = NonFinancialPartySectorCode.AdministrativeAndSupportServiceActivity, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Activities of households as employers; undifferentiated goods – and services –producing activities of households for own use.
@@ -210,6 +206,5 @@ public enum NonFinancialPartySector1Code
     [EnumMember(Value = "AEOB")]
     [IsoId("_DXnwcexnEeWDzYHCp-PB8g")]
     [Description(@"Activities of extraterritorial organisations and bodies.|")]
-    ActivityOfExtraterritorialOrganisationAndBody =
-        NonFinancialPartySectorCode.ActivityOfExtraterritorialOrganisationAndBody, // same ordinal as derivation source for type conversions
+    ActivityOfExtraterritorialOrganisationAndBody = NonFinancialPartySectorCode.ActivityOfExtraterritorialOrganisationAndBody, // same ordinal as derivation source for type conversions
 }

@@ -28,7 +28,7 @@ public enum ExposureTypeV2Code
     [Description(
         @"Cross currency agreement between two parties (known as counterparties) where one stream of future interest payments is exchanged for another based on a specified principal amount."
     )]
-    CrossCurrencyIRS,
+    CrossCurrencyIRS = 1,
 
     /// <summary>
     /// Any good exchanged during commerce, which includes goods traded on a commodity exchange.

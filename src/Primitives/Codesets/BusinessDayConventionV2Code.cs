@@ -18,6 +18,15 @@ namespace BeneficialStrategies.Iso20022.Codesets;
 public enum BusinessDayConventionV2Code
 {
     /// <summary>
+    /// Date will be the first following day that is a business day.
+    /// Encoded/decoded by serializers as &quot;FWNG&quot;.
+    /// </summary>
+    [EnumMember(Value = "FWNG")]
+    [IsoId("_4DkfJhfvEeSBdtDwJiNe1g")]
+    [Description(@"Date will be the first following day that is a business day.")]
+    Following = 1,
+
+    /// <summary>
     /// Floating rate note convention.
     /// Encoded/decoded by serializers as &quot;FRNC&quot;.
     /// </summary>
@@ -25,15 +34,6 @@ public enum BusinessDayConventionV2Code
     [IsoId("_4DkfJxfvEeSBdtDwJiNe1g")]
     [Description(@"Floating rate note convention.")]
     FloatingRateNoteConvention,
-
-    /// <summary>
-    /// Date will be the first following day that is a business day.
-    /// Encoded/decoded by serializers as &quot;FWNG&quot;.
-    /// </summary>
-    [EnumMember(Value = "FWNG")]
-    [IsoId("_4DkfJhfvEeSBdtDwJiNe1g")]
-    [Description(@"Date will be the first following day that is a business day.")]
-    Following,
 
     /// <summary>
     /// Date will be the first following day that is a business day unless that day falls in the next calendar month, in which case that date will be the first preceding day that is a business day.

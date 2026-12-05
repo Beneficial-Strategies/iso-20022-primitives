@@ -120,8 +120,7 @@ public enum ReportingWaiverType3Code
     [EnumMember(Value = "TNCP")]
     [IsoId("_ilanhWhhEea4QYLbGPVDhg")]
     [Description(@"Transactions not contributing to the price discovery process.")]
-    TransactionNotContributingToPriceDiscovery =
-        ReportingWaiverTypeCode.TransactionNotContributingToPriceDiscovery, // same ordinal as derivation source for type conversions
+    TransactionNotContributingToPriceDiscovery = ReportingWaiverTypeCode.TransactionNotContributingToPriceDiscovery, // same ordinal as derivation source for type conversions
 
     /// <summary>
     /// Package transaction.

@@ -24,7 +24,7 @@ public enum ResponseModeV2Code
     [EnumMember(Value = "SEND")]
     [IsoId("_wLmRtFDiEeuzhPLt3qllKA")]
     [Description(@"The Response is required at the end of play.")]
-    EndOfPlay,
+    EndOfPlay = 1,
 
     /// <summary>
     /// The Message Response is immediate, after taking into account the request.

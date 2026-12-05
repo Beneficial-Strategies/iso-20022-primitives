@@ -26,7 +26,7 @@ public enum FATCAStatusCode
     [Description(
         @"Account holder type is an owner-documented financial institution with specified US owner(s)."
     )]
-    FATCA101,
+    FATCA101 = 1,
 
     /// <summary>
     /// Account holder type is a passive non-financial entity with substantial US owner(s).
